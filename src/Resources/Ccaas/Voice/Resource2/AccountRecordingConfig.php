@@ -58,7 +58,7 @@ final class AccountRecordingConfig extends \InfobipSDK\Client
     public function get(): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -122,10 +122,10 @@ final class AccountRecordingConfig extends \InfobipSDK\Client
      *
      * Use this method to create an account recording configuration. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public function post(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
+    public function post(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -189,10 +189,10 @@ final class AccountRecordingConfig extends \InfobipSDK\Client
      *
      * Use this method to create or update an account recording configuration. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public function put(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
+    public function put(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body);
         return $result;
     }
 }

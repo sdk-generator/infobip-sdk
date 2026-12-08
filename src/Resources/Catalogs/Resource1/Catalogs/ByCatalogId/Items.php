@@ -65,10 +65,13 @@ final class Items extends \InfobipSDK\Client
      *
      * Use this method to delete a list of filtered items.
      */
-    public function delete(int $catalogId, \InfobipSDK\DeleteParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items $params): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
+    public function delete(int $catalogId, ?\InfobipSDK\Params\Query\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Delete $query = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['catalogId' => $catalogId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['catalogId' => $catalogId], query: $query);
         return $result;
     }
 
@@ -131,10 +134,10 @@ final class Items extends \InfobipSDK\Client
      *
      * Use this method  to get a list of items from a catalog with pagination. Query parameters are optional and can be used to narrow list results.
      */
-    public function get(int $catalogId, ?\InfobipSDK\GetParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items $params = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto
+    public function get(int $catalogId, ?\InfobipSDK\Params\Query\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Get $query = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['catalogId' => $catalogId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['catalogId' => $catalogId], query: $query);
         return $result;
     }
 
@@ -203,10 +206,13 @@ final class Items extends \InfobipSDK\Client
      *
      * Use this method to update list of filtered items.
      */
-    public function patch(int $catalogId, \InfobipSDK\PatchParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items $params): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
+    public function patch(int $catalogId, \InfobipSDK\Collections\ItemsBodyCollection $body, ?\InfobipSDK\Params\Query\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Patch $query = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse $result */
-        $result = $this->executeArguments(self::operation(self::PATCH), path: ['catalogId' => $catalogId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PATCH), path: ['catalogId' => $catalogId], body: $body, query: $query);
         return $result;
     }
 
@@ -277,10 +283,10 @@ final class Items extends \InfobipSDK\Client
      * <strong>NOTE</strong><br>Response details:<ul><li>This endpoint only returns successful results</li><li>Other results are ignored</li><li>Errors are not returned</li>
      * </ul><br><strong>NOTE</strong><br><ul><li>Maximum of <code>1000</code> item field values are allowed.</li></ul>
      */
-    public function post(int $catalogId, \InfobipSDK\Collections\AddItemsBodyArray\ItemsBodyCollection $payload): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Post\ByCatalogIdItemsCollection
+    public function post(int $catalogId, \InfobipSDK\Collections\AddItemsBodyArray\ItemsBodyCollection $body): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Post\ByCatalogIdItemsCollection
     {
         /** @var \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Post\ByCatalogIdItemsCollection $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['catalogId' => $catalogId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['catalogId' => $catalogId], body: $body);
         return $result;
     }
 
@@ -346,7 +352,7 @@ final class Items extends \InfobipSDK\Client
     public function deleteByItemId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items\ByItemId $identifier): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ITEM_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ITEM_ID), path: $identifier);
         return $result;
     }
 
@@ -412,7 +418,7 @@ final class Items extends \InfobipSDK\Client
     public function getByItemId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items\ByItemId $identifier): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogItemDto
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogItemDto $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ITEM_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ITEM_ID), path: $identifier);
         return $result;
     }
 
@@ -481,10 +487,10 @@ final class Items extends \InfobipSDK\Client
      *
      * Use this method to update the field values of items.
      */
-    public function patchByItemId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items\ByItemId $identifier, \InfobipSDK\Collections\ItemsBodyCollection $payload): \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogItemDto\ValuesCollection
+    public function patchByItemId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items\ByItemId $identifier, \InfobipSDK\Collections\ItemsBodyCollection $body): \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogItemDto\ValuesCollection
     {
         /** @var \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogItemDto\ValuesCollection $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_ITEM_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_ITEM_ID), path: $identifier, body: $body);
         return $result;
     }
 }

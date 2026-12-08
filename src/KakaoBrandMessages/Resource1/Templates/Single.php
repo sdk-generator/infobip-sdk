@@ -13,8 +13,8 @@ final class Single extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Get Brand Message template
      * Documentation: https://www.infobip.com/docs/kakaotalk/message-types#chingu-talk
      */
-    public static function get(\InfobipSDK\GetParams\KakaoBrandMessages\Resource1\Templates\Single $params): \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\GetTemplateResponse
+    public static function get(?\InfobipSDK\Params\Query\KakaoBrandMessages\Resource1\Templates\Single\Get $query = null): \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\GetTemplateResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KakaoBrandMessages\Resource1\Templates\Single::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\KakaoBrandMessages\Resource1\Templates\Single::class)->get($query);
     }
 }

@@ -12,9 +12,9 @@ final class Businesses extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns businesses registered under the customer's account with their current vetting status.
      */
-    public static function get(?\InfobipSDK\GetParams\NumberReputation\Resource1\Businesses $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaBusinessPage
+    public static function get(?\InfobipSDK\Params\Query\NumberReputation\Resource1\Businesses\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaBusinessPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses::class)->get($query);
     }
 
     /** POST /number-reputation/1/businesses [operationId: create-business] */
@@ -23,9 +23,9 @@ final class Businesses extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Register a new business for verification. A business must be registered and vetted before phone numbers can be added to it.
      */
-    public static function post(\InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessRequest $payload): \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessResponse
+    public static function post(\InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessRequest $body): \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses::class)->post($body);
     }
 
     /** DELETE /number-reputation/1/businesses/{businessId} [operationId: delete-business] */
@@ -57,8 +57,8 @@ final class Businesses extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Update business registration information. While a business is not in REGISTERED status yet, any field may be updated, and the update triggers a fresh verification attempt. Once a business reaches REGISTERED status, only the contact object can be updated.
      */
-    public static function putByBusinessId(string $businessId, \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessRequest $payload): void
+    public static function putByBusinessId(string $businessId, \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses::class)->putByBusinessId($businessId, $payload);
+        self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses::class)->putByBusinessId($businessId, $body);
     }
 }

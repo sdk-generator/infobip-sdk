@@ -63,7 +63,7 @@ final class Metadata extends \InfobipSDK\Client
     public function get(string $documentId): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\DocumentUploadMetadata
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\DocumentUploadMetadata $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['documentId' => $documentId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['documentId' => $documentId]);
         return $result;
     }
 }

@@ -64,9 +64,9 @@ final class Participants extends \InfobipSDK\Client
      *
      * Removes a participant with given identifier from the flow.
      */
-    public function delete(int $campaignId, ?\InfobipSDK\DeleteParams\Communication\Resource1\Flows\ByCampaignId\Participants $params = null): void
+    public function delete(int $campaignId, ?\InfobipSDK\Params\Query\Communication\Resource1\Flows\ByCampaignId\Participants\Delete $query = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), path: ['campaignId' => $campaignId], parameters: $params);
+        $this->executeInputs(self::operation(self::DELETE), path: ['campaignId' => $campaignId], query: $query);
         return;
     }
 
@@ -131,9 +131,9 @@ final class Participants extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function post(int $campaignId, ?\InfobipSDK\PostParams\Communication\Resource1\Flows\ByCampaignId\Participants $params = null): void
+    public function post(int $campaignId, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowPersonRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\Communication\Resource1\Flows\ByCampaignId\Participants\Post $query = null): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['campaignId' => $campaignId], parameters: $params);
+        $this->executeInputs(self::operation(self::POST), path: ['campaignId' => $campaignId], body: $body, query: $query);
         return;
     }
 }

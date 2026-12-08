@@ -71,7 +71,7 @@ final class Cancel extends \InfobipSDK\Client
      */
     public function post(string $id): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['id' => $id]);
+        $this->executeInputs(self::operation(self::POST), path: ['id' => $id]);
         return;
     }
 }

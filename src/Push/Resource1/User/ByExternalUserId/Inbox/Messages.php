@@ -12,8 +12,8 @@ final class Messages extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Deletes a single Push Inbox message from a specific user's inbox. Requires specifying either campaignId or bulkId.
      */
-    public static function delete(string $externalUserId, ?\InfobipSDK\DeleteParams\Push\Resource1\User\ByExternalUserId\Inbox\Messages $params = null): \InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\DeletionAcceptedResponse
+    public static function delete(string $externalUserId, ?\InfobipSDK\Params\Query\Push\Resource1\User\ByExternalUserId\Inbox\Messages\Delete $query = null): \InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\DeletionAcceptedResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Push\Resource1\User\ByExternalUserId\Inbox\Messages::class)->delete($externalUserId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Push\Resource1\User\ByExternalUserId\Inbox\Messages::class)->delete($externalUserId, $query);
     }
 }

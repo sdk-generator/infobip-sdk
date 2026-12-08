@@ -66,9 +66,6 @@ final class Items extends \InfobipSDK\Client
                 'minimum' => 1,
             ],
         ],
-        'querySerialization' => [
-            'itemIds' => 'multi',
-        ],
     ];
 
     /**
@@ -78,10 +75,13 @@ final class Items extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function delete(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\DeleteParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $params): mixed
+    public function delete(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\Delete $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: $identifier, query: $query);
         return $result;
     }
 
@@ -145,9 +145,6 @@ final class Items extends \InfobipSDK\Client
                 'minimum' => 1,
             ],
         ],
-        'querySerialization' => [
-            'itemIds' => 'multi',
-        ],
     ];
 
     /**
@@ -157,10 +154,13 @@ final class Items extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function get(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\GetParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $params): mixed
+    public function get(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\Get $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier, query: $query);
         return $result;
     }
 
@@ -239,10 +239,10 @@ final class Items extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function post(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\Collections\DeprecatedAppendListItemsBodyArray\ItemsBodyCollection $payload): mixed
+    public function post(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\Collections\DeprecatedAppendListItemsBodyArray\ItemsBodyCollection $body): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 
@@ -307,7 +307,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Requests\\People\\Resource2\\Persons\\ByPersonId\\Lists\\ByListName\\Items\\ByItemId\\Patch',
+            'type' => '\\InfobipSDK\\DTOs\\People\\Resource2\\Persons\\ByPersonId\\Lists\\ByListName\\Items\\ByItemId\\Patch',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -321,10 +321,10 @@ final class Items extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function patchByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\Requests\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Patch $payload): mixed
+    public function patchByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Patch $body): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_ITEM_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_ITEM_ID), path: $identifier, body: $body);
         return $result;
     }
 
@@ -389,7 +389,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Requests\\People\\Resource2\\Persons\\ByPersonId\\Lists\\ByListName\\Items\\ByItemId\\Put',
+            'type' => '\\InfobipSDK\\DTOs\\People\\Resource2\\Persons\\ByPersonId\\Lists\\ByListName\\Items\\ByItemId\\Put',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -403,10 +403,10 @@ final class Items extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function putByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\Requests\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Put $payload): mixed
+    public function putByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Put $body): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_ITEM_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_ITEM_ID), path: $identifier, body: $body);
         return $result;
     }
 }

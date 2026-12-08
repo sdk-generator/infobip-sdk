@@ -14,8 +14,8 @@ final class Notify extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Ensure the sender is configured and launched on the mobile network/carrier that manages the phone numbers being tested for RCS capability. If the sender is not launched on the network, the capability check request will always return a negative status for the tested phone numbers.
      */
-    public static function post(\InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckAsyncRequest $payload): \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckAsyncResponse
+    public static function post(\InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckAsyncRequest $body): \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckAsyncResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource2\CapabilityCheck\Notify::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource2\CapabilityCheck\Notify::class)->post($body);
     }
 }

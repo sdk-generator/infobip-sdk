@@ -16,9 +16,9 @@ final class Overrides extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideResponse
+    public static function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides::class)->delete($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides::class)->delete($configId, $body);
     }
 
     /** GET /signals/2/configs/blocking/{configId}/overrides [operationId: get-blocking-config-override] */
@@ -31,9 +31,9 @@ final class Overrides extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function get(string $configId, ?\InfobipSDK\GetParams\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides $params = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverridePageResponse
+    public static function get(string $configId, ?\InfobipSDK\Params\Query\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides\Get $query = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverridePageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides::class)->get($configId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides::class)->get($configId, $query);
     }
 
     /** PATCH /signals/2/configs/blocking/{configId}/overrides [operationId: update-blocking-config-override] */
@@ -46,9 +46,9 @@ final class Overrides extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function patch(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateOverrideRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse
+    public static function patch(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateOverrideRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides::class)->patch($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides::class)->patch($configId, $body);
     }
 
     /** POST /signals/2/configs/blocking/{configId}/overrides [operationId: create-blocking-config-override] */
@@ -61,8 +61,8 @@ final class Overrides extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateOverrideRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse
+    public static function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateOverrideRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides::class)->post($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides::class)->post($configId, $body);
     }
 }

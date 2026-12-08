@@ -14,9 +14,9 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function delete(int $personId, \InfobipSDK\DeleteParams\People\Resource2\Persons\ByPersonId\Lists $params): void
+    public static function delete(int $personId, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ByPersonId\Lists\Delete $query = null): void
     {
-        self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->delete($personId, $params);
+        self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->delete($personId, $query);
     }
 
     /** GET /people/2/persons/{personId}/lists [operationId: deprecated-get-lists] */
@@ -27,9 +27,9 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function get(int $personId, \InfobipSDK\GetParams\People\Resource2\Persons\ByPersonId\Lists $params): mixed
+    public static function get(int $personId, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ByPersonId\Lists\Get $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->get($personId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->get($personId, $query);
     }
 
     /** PATCH /people/2/persons/{personId}/lists/{listName} [operationId: deprecated-update-list] */
@@ -40,9 +40,9 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function patchByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\ListBodyCollection $payload): mixed
+    public static function patchByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\ListBodyCollection $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->patchByListName($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->patchByListName($identifier, $body);
     }
 
     /** PUT /people/2/persons/{personId}/lists/{listName} [operationId: deprecated-replace-list] */
@@ -53,8 +53,8 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function putByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\DeprecatedReplaceListBodyArray\ListBodyCollection $payload): mixed
+    public static function putByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\DeprecatedReplaceListBodyArray\ListBodyCollection $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->putByListName($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->putByListName($identifier, $body);
     }
 }

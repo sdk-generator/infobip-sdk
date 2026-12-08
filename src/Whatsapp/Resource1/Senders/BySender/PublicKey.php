@@ -28,8 +28,8 @@ final class PublicKey extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *             Previous keys are replaced when new ones are uploaded using this endpoint.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function post(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\UploadKeyApiDoc $payload): void
+    public static function post(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\UploadKeyApiDoc $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\PublicKey::class)->post($sender, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\PublicKey::class)->post($sender, $body);
     }
 }

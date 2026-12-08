@@ -59,7 +59,7 @@ final class All extends \InfobipSDK\Client
      */
     public function delete(): void
     {
-        $this->executeOperation(self::operation(self::DELETE));
+        $this->executeInputs(self::operation(self::DELETE));
         return;
     }
 }

@@ -67,10 +67,10 @@ final class Files extends \InfobipSDK\Client
      *
      * Download a recording file.
      */
-    public function getByFileId(string $fileId, ?\InfobipSDK\GetParams\Callrouting\Resource1\Recordings\Files\ByFileId $params = null): \Psr\Http\Message\ResponseInterface
+    public function getByFileId(string $fileId, ?\InfobipSDK\Params\Query\Callrouting\Resource1\Recordings\Files\ByFileId\Get $query = null, ?\InfobipSDK\Headers\Callrouting\Resource1\Recordings\Files\ByFileId\Get $headers = null): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_FILE_ID), path: ['fileId' => $fileId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_FILE_ID), path: ['fileId' => $fileId], query: $query, headers: $headers);
         return $result;
     }
 }

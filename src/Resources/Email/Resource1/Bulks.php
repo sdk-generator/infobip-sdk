@@ -65,10 +65,13 @@ final class Bulks extends \InfobipSDK\Client
      *
      * See the scheduled time of your Email messages.
      */
-    public function get(\InfobipSDK\GetParams\Email\Resource1\Bulks $params): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkScheduleResponse
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\Bulks\Get $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkScheduleResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkScheduleResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -144,10 +147,13 @@ final class Bulks extends \InfobipSDK\Client
      *
      * Before rescheduling, set the bulk status to `PAUSED`. After rescheduling, set the bulk status to `PENDING` to resume sending.
      */
-    public function put(\InfobipSDK\PutParams\Email\Resource1\Bulks $params): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkRescheduleResponse
+    public function put(\InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkRescheduleRequest $body, ?\InfobipSDK\Params\Query\Email\Resource1\Bulks\Put $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkRescheduleResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkRescheduleResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body, query: $query);
         return $result;
     }
 }

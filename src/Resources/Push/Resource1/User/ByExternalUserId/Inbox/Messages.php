@@ -61,9 +61,6 @@ final class Messages extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\\DeletionAcceptedResponse',
-        'querySerialization' => [
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -71,10 +68,10 @@ final class Messages extends \InfobipSDK\Client
      *
      * Deletes a single Push Inbox message from a specific user's inbox. Requires specifying either campaignId or bulkId.
      */
-    public function delete(string $externalUserId, ?\InfobipSDK\DeleteParams\Push\Resource1\User\ByExternalUserId\Inbox\Messages $params = null): \InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\DeletionAcceptedResponse
+    public function delete(string $externalUserId, ?\InfobipSDK\Params\Query\Push\Resource1\User\ByExternalUserId\Inbox\Messages\Delete $query = null): \InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\DeletionAcceptedResponse
     {
         /** @var \InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\DeletionAcceptedResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['externalUserId' => $externalUserId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['externalUserId' => $externalUserId], query: $query);
         return $result;
     }
 }

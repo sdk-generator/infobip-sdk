@@ -78,10 +78,10 @@ final class Participants extends \InfobipSDK\Client
      *                 (<code>identifyBy</code>, <code>externalId</code> and <code>contactInformation</code>) are unique.<br>
      *                 Optional parameter <code>skipMergeDuplicates</code> might be used to prevent merging to single person. Participant won't be added to campaign in this case.
      */
-    public function post(int $campaignId, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsRequest $payload): \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsResponse
+    public function post(int $campaignId, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsRequest $body): \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsResponse
     {
         /** @var \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['campaignId' => $campaignId], body: $body);
         return $result;
     }
 }

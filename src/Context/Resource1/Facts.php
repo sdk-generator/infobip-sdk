@@ -12,9 +12,9 @@ final class Facts extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Deletes the fact definitions matching the given ids, scoped to the calling account. Unknown ids are ignored silently.
      */
-    public static function delete(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\DeleteFactsApiRequest $payload): void
+    public static function delete(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\DeleteFactsApiRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Facts::class)->delete($payload);
+        self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Facts::class)->delete($body);
     }
 
     /** GET /context/1/facts [operationId: get-facts] */
@@ -23,9 +23,9 @@ final class Facts extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns a paginated list of fact definitions for the calling account. Supports sorting via the `orderBy` and `direction` query parameters.
      */
-    public static function get(?\InfobipSDK\GetParams\Context\Resource1\Facts $params = null): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactPageApiResponse
+    public static function get(?\InfobipSDK\Params\Query\Context\Resource1\Facts\Get $query = null): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactPageApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Facts::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Facts::class)->get($query);
     }
 
     /** POST /context/1/facts [operationId: create-fact] */
@@ -34,9 +34,9 @@ final class Facts extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Creates a fact definition for the calling account. The fact name must be unique within the account; the request is rejected if a fact with the same name already exists. Each account can have at most 100 fact definitions.
      */
-    public static function post(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\CreateFactApiRequest $payload): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
+    public static function post(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\CreateFactApiRequest $body): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Facts::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Facts::class)->post($body);
     }
 
     /** GET /context/1/facts/{id} [operationId: get-fact] */
@@ -56,8 +56,8 @@ final class Facts extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Replaces the name and description of the fact with the given id. The new name must still be unique within the account. The value type cannot be changed after creation.
      */
-    public static function putById(string $id, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\UpdateFactApiRequest $payload): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
+    public static function putById(string $id, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\UpdateFactApiRequest $body): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Facts::class)->putById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Facts::class)->putById($id, $body);
     }
 }

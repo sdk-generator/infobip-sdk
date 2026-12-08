@@ -53,9 +53,6 @@ final class Businesses extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\\HiyaBusinessPage',
-        'querySerialization' => [
-            'status' => 'multi',
-        ],
     ];
 
     /**
@@ -63,10 +60,10 @@ final class Businesses extends \InfobipSDK\Client
      *
      * Returns businesses registered under the customer's account with their current vetting status.
      */
-    public function get(?\InfobipSDK\GetParams\NumberReputation\Resource1\Businesses $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaBusinessPage
+    public function get(?\InfobipSDK\Params\Query\NumberReputation\Resource1\Businesses\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaBusinessPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaBusinessPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -135,10 +132,10 @@ final class Businesses extends \InfobipSDK\Client
      *
      * Register a new business for verification. A business must be registered and vetted before phone numbers can be added to it.
      */
-    public function post(\InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessRequest $payload): \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessResponse
+    public function post(\InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessRequest $body): \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessResponse
     {
         /** @var \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -203,7 +200,7 @@ final class Businesses extends \InfobipSDK\Client
      */
     public function deleteByBusinessId(string $businessId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_BUSINESS_ID), path: ['businessId' => $businessId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_BUSINESS_ID), path: ['businessId' => $businessId]);
         return;
     }
 
@@ -269,7 +266,7 @@ final class Businesses extends \InfobipSDK\Client
     public function getByBusinessId(string $businessId): \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicBusiness
     {
         /** @var \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicBusiness $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_BUSINESS_ID), path: ['businessId' => $businessId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_BUSINESS_ID), path: ['businessId' => $businessId]);
         return $result;
     }
 
@@ -345,9 +342,9 @@ final class Businesses extends \InfobipSDK\Client
      *
      * Update business registration information. While a business is not in REGISTERED status yet, any field may be updated, and the update triggers a fresh verification attempt. Once a business reaches REGISTERED status, only the contact object can be updated.
      */
-    public function putByBusinessId(string $businessId, \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessRequest $payload): void
+    public function putByBusinessId(string $businessId, \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicCreateBusinessRequest $body): void
     {
-        $this->executeBody(self::operation(self::PUT_BY_BUSINESS_ID), $payload, path: ['businessId' => $businessId]);
+        $this->executeInputs(self::operation(self::PUT_BY_BUSINESS_ID), path: ['businessId' => $businessId], body: $body);
         return;
     }
 }

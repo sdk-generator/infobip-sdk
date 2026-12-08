@@ -81,10 +81,10 @@ final class DailyLimits extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsResponse
+    public function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsResponse $result */
-        $result = $this->executeBody(self::operation(self::DELETE), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['configId' => $configId], body: $body);
         return $result;
     }
 
@@ -157,10 +157,10 @@ final class DailyLimits extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function get(string $configId, ?\InfobipSDK\GetParams\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits $params = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitPageResponse
+    public function get(string $configId, ?\InfobipSDK\Params\Query\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits\Get $query = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitPageResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['configId' => $configId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['configId' => $configId], query: $query);
         return $result;
     }
 
@@ -239,10 +239,10 @@ final class DailyLimits extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function patch(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateDailyLimitsRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse
+    public function patch(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateDailyLimitsRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::PATCH), path: ['configId' => $configId], body: $body);
         return $result;
     }
 
@@ -324,10 +324,10 @@ final class DailyLimits extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateDailyLimitsRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse
+    public function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateDailyLimitsRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['configId' => $configId], body: $body);
         return $result;
     }
 }

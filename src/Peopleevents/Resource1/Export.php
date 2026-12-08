@@ -20,9 +20,9 @@ final class Export extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      *
      */
-    public static function post(\InfobipSDK\DTOs\A1a8ff0e2d4e8815c87f131be18d5198cdc635a778df6b963f0f0a4b59822f94\ExportRequestBody $payload): \InfobipSDK\DTOs\A389f65d9a8b852c007cdb5a24c983f5c2dc5fa67bb655d3284926dc5c3ce095\ExportResponseBody
+    public static function post(\InfobipSDK\DTOs\A1a8ff0e2d4e8815c87f131be18d5198cdc635a778df6b963f0f0a4b59822f94\ExportRequestBody $body): \InfobipSDK\DTOs\A389f65d9a8b852c007cdb5a24c983f5c2dc5fa67bb655d3284926dc5c3ce095\ExportResponseBody
     {
-        return self::client()->resource(\InfobipSDK\Resources\Peopleevents\Resource1\Export::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Peopleevents\Resource1\Export::class)->post($body);
     }
 
     /** DELETE /peopleevents/1/export/{requestId} [operationId: cancel-events-export-request] */

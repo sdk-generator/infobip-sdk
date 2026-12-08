@@ -64,9 +64,9 @@ final class Persons extends \InfobipSDK\Client
      *
      * Use this method to delete a person.
      */
-    public function delete(?\InfobipSDK\DeleteParams\People\Resource2\Persons $params = null): void
+    public function delete(?\InfobipSDK\Params\Query\People\Resource2\Persons\Delete $query = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), parameters: $params);
+        $this->executeInputs(self::operation(self::DELETE), query: $query);
         return;
     }
 
@@ -129,10 +129,10 @@ final class Persons extends \InfobipSDK\Client
      *
      * Use this method with a unique person identifier to get a single person. Skip the identifier to return all people or use the `filter` parameter to return a list of people matching your specific conditions.
      */
-    public function get(?\InfobipSDK\GetParams\People\Resource2\Persons $params = null): \InfobipSDK\Responses\People\Resource2\Persons\Get\Resource2PersonsResponse
+    public function get(?\InfobipSDK\Params\Query\People\Resource2\Persons\Get $query = null): \InfobipSDK\Responses\People\Resource2\Persons\Get\Resource2PersonsResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\Get\Resource2PersonsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -206,10 +206,10 @@ final class Persons extends \InfobipSDK\Client
      *
      * Use this method to update a person profile with the data passed in the request body as follows:<br>1. New values for standard and custom profile attributes replace existing values on the profile. If no value is passed in the request, the attribute keeps its value.<br>2. Tags in the request are appended to the profile tag list.<br>3. New contact information (email addresses and phone numbers) in the request is appended to the contact list of the profile.
      */
-    public function patch(?\InfobipSDK\PatchParams\People\Resource2\Persons $params = null): \InfobipSDK\Responses\People\Resource2\Persons\Patch\Resource2PersonsResponse
+    public function patch(\InfobipSDK\Requests\UpdateBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Persons\Patch $query = null): \InfobipSDK\Responses\People\Resource2\Persons\Patch\Resource2PersonsResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\Patch\Resource2PersonsResponse $result */
-        $result = $this->executeArguments(self::operation(self::PATCH), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PATCH), body: $body, query: $query);
         return $result;
     }
 
@@ -283,10 +283,10 @@ final class Persons extends \InfobipSDK\Client
      *
      * Use this method to create a new person.
      */
-    public function post(?\InfobipSDK\Requests\PersonBodyRequest $payload = null): \InfobipSDK\Responses\People\Resource2\Persons\Post\Resource2PersonsResponse
+    public function post(\InfobipSDK\Requests\PersonBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\People\Resource2\Persons\Post\Resource2PersonsResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\Post\Resource2PersonsResponse $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::POST), $payload) : $this->executeArguments(self::operation(self::POST));
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -360,10 +360,10 @@ final class Persons extends \InfobipSDK\Client
      *
      * Use this method to overwrite a person profile with the data passed in the request body as follows:<br>1. New values for standard and custom profile attributes replace existing values on the profile. If no value is passed in the request, the attribute is set to empty.<br>2. Tags in the request replace the existing profile tags. If no tags are passed, the existing profile tag list is cleared.<br>3. New contact information (email addresses and phone numbers) in the request replaces the current information on the profile.
      */
-    public function put(?\InfobipSDK\PutParams\People\Resource2\Persons $params = null): \InfobipSDK\Responses\People\Resource2\Persons\Put\Resource2PersonsResponse
+    public function put(\InfobipSDK\Requests\AllOfUpdateAPersonBody\PersonBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Persons\Put $query = null): \InfobipSDK\Responses\People\Resource2\Persons\Put\Resource2PersonsResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\Put\Resource2PersonsResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body, query: $query);
         return $result;
     }
 }

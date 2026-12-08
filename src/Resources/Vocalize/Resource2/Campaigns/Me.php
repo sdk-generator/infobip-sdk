@@ -51,10 +51,10 @@ final class Me extends \InfobipSDK\Client
      *
      * Get all campaigns for the authenticated user.
      */
-    public function get(?\InfobipSDK\GetParams\Vocalize\Resource2\Campaigns\Me $params = null): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignListResponse
+    public function get(?\InfobipSDK\Params\Query\Vocalize\Resource2\Campaigns\Me\Get $query = null): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignListResponse
     {
         /** @var \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignListResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

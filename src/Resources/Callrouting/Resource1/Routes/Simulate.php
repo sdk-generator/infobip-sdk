@@ -71,10 +71,10 @@ final class Simulate extends \InfobipSDK\Client
      *
      * Simulates which route will be selected upon predefined request.
      */
-    public function post(\InfobipSDK\DTOs\C5d63eb36983d8ea1e54e74166c0e08ea636cff38a55aa9570bd7ba615a520a0\RouteSimulatorRequest $payload): \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse
+    public function post(\InfobipSDK\DTOs\C5d63eb36983d8ea1e54e74166c0e08ea636cff38a55aa9570bd7ba615a520a0\RouteSimulatorRequest $body): \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse
     {
         /** @var \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

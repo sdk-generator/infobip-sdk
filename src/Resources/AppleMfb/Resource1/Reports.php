@@ -51,10 +51,10 @@ final class Reports extends \InfobipSDK\Client
      * If you are unable to receive real-time delivery reports towards your endpoint for various reasons, we offer you an API method to fetch batches of delivery reports to confirm whether specific messages have been delivered. Each request towards this endpoint will return batches of the latest delivery reports. Please note they will be returned only once.
      * Documentation: https://www.infobip.com/docs/apple-messages-for-business
      */
-    public function get(?\InfobipSDK\GetParams\AppleMfb\Resource1\Reports $params = null): \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\DeliveryReports
+    public function get(?\InfobipSDK\Params\Query\AppleMfb\Resource1\Reports\Get $query = null): \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\DeliveryReports
     {
         /** @var \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\DeliveryReports $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

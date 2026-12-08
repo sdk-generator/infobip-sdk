@@ -12,8 +12,8 @@ final class Single extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get an exact resource association.
      */
-    public static function get(\InfobipSDK\GetParams\Provisioning\Resource1\Associations\Single $params): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceAssociationResponse
+    public static function get(?\InfobipSDK\Params\Query\Provisioning\Resource1\Associations\Single\Get $query = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceAssociationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Associations\Single::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Associations\Single::class)->get($query);
     }
 }

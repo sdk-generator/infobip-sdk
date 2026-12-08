@@ -63,9 +63,6 @@ final class Items extends \InfobipSDK\Client
                 'minLength' => 1,
             ],
         ],
-        'querySerialization' => [
-            'itemIds' => 'multi',
-        ],
     ];
 
     /**
@@ -73,10 +70,13 @@ final class Items extends \InfobipSDK\Client
      *
      * Deletes items in a list attribute and returns all items of the updated list.
      */
-    public function delete(string $listName, \InfobipSDK\DeleteParams\People\Resource3\Lists\ByListName\Items $params): mixed
+    public function delete(string $listName, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\Delete $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['listName' => $listName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['listName' => $listName], query: $query);
         return $result;
     }
 
@@ -137,9 +137,6 @@ final class Items extends \InfobipSDK\Client
                 'minLength' => 1,
             ],
         ],
-        'querySerialization' => [
-            'itemIds' => 'multi',
-        ],
     ];
 
     /**
@@ -147,10 +144,13 @@ final class Items extends \InfobipSDK\Client
      *
      * Get a single item or a list of items of a list attribute.
      */
-    public function get(string $listName, \InfobipSDK\GetParams\People\Resource3\Lists\ByListName\Items $params): mixed
+    public function get(string $listName, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\Get $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['listName' => $listName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['listName' => $listName], query: $query);
         return $result;
     }
 
@@ -224,10 +224,13 @@ final class Items extends \InfobipSDK\Client
      *
      * Adds new items to a list attribute and returns all items of the updated list.
      */
-    public function post(string $listName, \InfobipSDK\PostParams\People\Resource3\Lists\ByListName\Items $params): mixed
+    public function post(string $listName, \InfobipSDK\Collections\AppendListItemsBodyArray\ItemsBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\Post $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['listName' => $listName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['listName' => $listName], body: $body, query: $query);
         return $result;
     }
 
@@ -289,7 +292,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Requests\\People\\Resource3\\Lists\\ByListName\\Items\\ByItemId\\Patch',
+            'type' => '\\InfobipSDK\\DTOs\\People\\Resource3\\Lists\\ByListName\\Items\\ByItemId\\Patch',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -303,10 +306,13 @@ final class Items extends \InfobipSDK\Client
      * Missing fields will keep their values.
      * Returns all items of the updated list attribute.
      */
-    public function patchByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\PatchParams\People\Resource3\Lists\ByListName\Items\ByItemId $params): mixed
+    public function patchByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource3\Lists\ByListName\Items\ByItemId\Patch $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\ByItemId\Patch $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::PATCH_BY_ITEM_ID), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_ITEM_ID), path: $identifier, body: $body, query: $query);
         return $result;
     }
 
@@ -368,7 +374,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Requests\\People\\Resource3\\Lists\\ByListName\\Items\\ByItemId\\Put',
+            'type' => '\\InfobipSDK\\DTOs\\People\\Resource3\\Lists\\ByListName\\Items\\ByItemId\\Put',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -380,10 +386,13 @@ final class Items extends \InfobipSDK\Client
      *
      * Replaces an item of a list attribute and returns all items of the updated list.
      */
-    public function putByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\PutParams\People\Resource3\Lists\ByListName\Items\ByItemId $params): mixed
+    public function putByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource3\Lists\ByListName\Items\ByItemId\Put $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\ByItemId\Put $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_ITEM_ID), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_ITEM_ID), path: $identifier, body: $body, query: $query);
         return $result;
     }
 }

@@ -62,10 +62,10 @@ final class Messages extends \InfobipSDK\Client
      * Send one or more messages to multiple recipients.
      * Documentation: https://www.infobip.com/docs/kakaotalk/message-types#alim-talk
      */
-    public function post(\InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\KakaoAlimRequest $payload): \InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\ResponseEnvelopeMessageResponseMessageResponseDetails
+    public function post(\InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\KakaoAlimRequest $body): \InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\ResponseEnvelopeMessageResponseMessageResponseDetails
     {
         /** @var \InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\ResponseEnvelopeMessageResponseMessageResponseDetails $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

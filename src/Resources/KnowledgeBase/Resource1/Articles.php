@@ -60,10 +60,10 @@ final class Articles extends \InfobipSDK\Client
      *
      * Returns a paginated list of articles. Optionally filter by search expression, tag, or workflow status. Results are sorted by last updated date in descending order by default.
      */
-    public function get(?\InfobipSDK\GetParams\KnowledgeBase\Resource1\Articles $params = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageArticleListItemResponse
+    public function get(?\InfobipSDK\Params\Query\KnowledgeBase\Resource1\Articles\Get $query = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageArticleListItemResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageArticleListItemResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -135,10 +135,10 @@ final class Articles extends \InfobipSDK\Client
      *
      * Creates a new knowledge base article with the provided content, tags, and category assignment.
      */
-    public function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse
+    public function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -205,7 +205,7 @@ final class Articles extends \InfobipSDK\Client
      */
     public function deleteByArticleId(string $articleId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_ARTICLE_ID), path: ['articleId' => $articleId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_ARTICLE_ID), path: ['articleId' => $articleId]);
         return;
     }
 
@@ -268,10 +268,10 @@ final class Articles extends \InfobipSDK\Client
      *
      * Returns the full details of a specific article including its content, metadata, and tags. Optionally records a view for analytics.
      */
-    public function getByArticleId(string $articleId, ?\InfobipSDK\GetParams\KnowledgeBase\Resource1\Articles\ByArticleId $params = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleDetailResponse
+    public function getByArticleId(string $articleId, ?\InfobipSDK\Params\Query\KnowledgeBase\Resource1\Articles\ByArticleId\Get $query = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleDetailResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleDetailResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ARTICLE_ID), path: ['articleId' => $articleId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ARTICLE_ID), path: ['articleId' => $articleId], query: $query);
         return $result;
     }
 
@@ -340,10 +340,10 @@ final class Articles extends \InfobipSDK\Client
      *
      * Updates an existing knowledge base article with the provided content, tags, and category assignment.
      */
-    public function putByArticleId(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse
+    public function putByArticleId(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_ARTICLE_ID), $payload, path: ['articleId' => $articleId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_ARTICLE_ID), path: ['articleId' => $articleId], body: $body);
         return $result;
     }
 }

@@ -12,9 +12,9 @@ final class AgentRecordingConfigs extends \InfobipSDK\InfobipOpenAPISpecificatio
      *
      * Use this method to retrieve agent recording configurations. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public static function get(?\InfobipSDK\GetParams\Ccaas\Voice\Resource2\AgentRecordingConfigs $params = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
+    public static function get(?\InfobipSDK\Params\Query\Ccaas\Voice\Resource2\AgentRecordingConfigs\Get $query = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AgentRecordingConfigs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AgentRecordingConfigs::class)->get($query);
     }
 
     /** GET /ccaas/voice/2/agent-recording-configs/{agentId} [operationId: get-conversations-agent-recording-config] */
@@ -34,9 +34,9 @@ final class AgentRecordingConfigs extends \InfobipSDK\InfobipOpenAPISpecificatio
      *
      * Use this method to create an agent recording configuration. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public static function postByAgentId(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
+    public static function postByAgentId(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AgentRecordingConfigs::class)->postByAgentId($agentId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AgentRecordingConfigs::class)->postByAgentId($agentId, $body);
     }
 
     /** PUT /ccaas/voice/2/agent-recording-configs/{agentId} [operationId: update-conversations-agent-recording-config] */
@@ -45,8 +45,8 @@ final class AgentRecordingConfigs extends \InfobipSDK\InfobipOpenAPISpecificatio
      *
      * Use this method to create or update an agent recording configuration. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public static function putByAgentId(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
+    public static function putByAgentId(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AgentRecordingConfigs::class)->putByAgentId($agentId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AgentRecordingConfigs::class)->putByAgentId($agentId, $body);
     }
 }

@@ -74,7 +74,7 @@ final class Flows extends \InfobipSDK\Client
     public function get(string $sender): \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GetSenderFlowsResponse
     {
         /** @var \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GetSenderFlowsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sender' => $sender]);
         return $result;
     }
 
@@ -152,10 +152,10 @@ final class Flows extends \InfobipSDK\Client
      * Create a WhatsApp flow. If successful, flow will be created in DRAFT status with default flow.json. Flow.json contains structure of the flow and other fields given in request can be updated until publication.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function post(string $sender, \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\CreateFlowRequest $payload): \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse
+    public function post(string $sender, \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\CreateFlowRequest $body): \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse
     {
         /** @var \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender], body: $body);
         return $result;
     }
 
@@ -228,7 +228,7 @@ final class Flows extends \InfobipSDK\Client
      */
     public function deleteByFlowId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Flows\ByFlowId $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_FLOW_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_FLOW_ID), path: $identifier);
         return;
     }
 
@@ -305,9 +305,9 @@ final class Flows extends \InfobipSDK\Client
      * Update a WhatsApp flow. Only flows in DRAFT status can be modified.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function patchByFlowId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Flows\ByFlowId $identifier, \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\UpdateFlowRequest $payload): void
+    public function patchByFlowId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Flows\ByFlowId $identifier, \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\UpdateFlowRequest $body): void
     {
-        $this->executeBody(self::operation(self::PATCH_BY_FLOW_ID), $payload, path: $identifier);
+        $this->executeInputs(self::operation(self::PATCH_BY_FLOW_ID), path: $identifier, body: $body);
         return;
     }
 }

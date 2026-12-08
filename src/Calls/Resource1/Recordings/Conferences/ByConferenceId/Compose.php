@@ -12,8 +12,8 @@ final class Compose extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Compose conference recording on calls. All calls will be merged into a single audio or video file.
      */
-    public static function post(string $conferenceId, ?\InfobipSDK\PostParams\Calls\Resource1\Recordings\Conferences\ByConferenceId\Compose $params = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
+    public static function post(string $conferenceId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\OnDemandComposition|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Conferences\ByConferenceId\Compose\Post $query = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Recordings\Conferences\ByConferenceId\Compose::class)->post($conferenceId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Recordings\Conferences\ByConferenceId\Compose::class)->post($conferenceId, $body, $query);
     }
 }

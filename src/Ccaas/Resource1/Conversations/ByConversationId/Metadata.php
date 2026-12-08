@@ -34,9 +34,9 @@ final class Metadata extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method for metadata partial updating. If there is no present metadata, one will be created from request. <a href="https://www.infobip.com/docs/conversations-api" target="_blank">More info</a>
      */
-    public static function patch(string $conversationId, \InfobipSDK\Requests\Ccaas\Resource1\Conversations\ByConversationId\Metadata\Patch $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public static function patch(string $conversationId, \InfobipSDK\DTOs\Ccaas\Resource1\Conversations\ByConversationId\Metadata\Patch $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Conversations\ByConversationId\Metadata::class)->patch($conversationId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Conversations\ByConversationId\Metadata::class)->patch($conversationId, $body);
     }
 
     /** PUT /ccaas/1/conversations/{conversationId}/metadata [operationId: create-metadata] */
@@ -45,8 +45,8 @@ final class Metadata extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to create or update conversation metadata. Method overwrites old metadata. <a href="https://www.infobip.com/docs/conversations-api" target="_blank">More info</a>
      */
-    public static function put(string $conversationId, \InfobipSDK\Requests\Ccaas\Resource1\Conversations\ByConversationId\Metadata\Put $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public static function put(string $conversationId, \InfobipSDK\DTOs\Ccaas\Resource1\Conversations\ByConversationId\Metadata\Put $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Conversations\ByConversationId\Metadata::class)->put($conversationId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Conversations\ByConversationId\Metadata::class)->put($conversationId, $body);
     }
 }

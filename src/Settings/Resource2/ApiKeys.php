@@ -12,9 +12,9 @@ final class ApiKeys extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to fetch an API keys by filter. Only users with certain roles can fetch api keys; for example, Account Manager and Integrations Manager roles.
      */
-    public static function get(?\InfobipSDK\GetParams\Settings\Resource2\ApiKeys $params = null): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\GetApiKeysResponse
+    public static function get(?\InfobipSDK\Params\Query\Settings\Resource2\ApiKeys\Get $query = null): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\GetApiKeysResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource2\ApiKeys::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource2\ApiKeys::class)->get($query);
     }
 
     /** POST /settings/2/api-keys [operationId: create-api-key] */
@@ -23,9 +23,9 @@ final class ApiKeys extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to create an API key. Only users with certain roles can create api keys; for example, Account Manager and Integrations Manager roles.
      */
-    public static function post(\InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateApiKeyRequest $payload): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKey
+    public static function post(\InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateApiKeyRequest $body): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKey
     {
-        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource2\ApiKeys::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource2\ApiKeys::class)->post($body);
     }
 
     /** GET /settings/2/api-keys/{apiKeyId} [operationId: get-api-key] */
@@ -45,8 +45,8 @@ final class ApiKeys extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to update an API key. Only users with certain roles can create api keys; for example, Account Manager and Integrations Manager roles.
      */
-    public static function putByApiKeyId(string $apiKeyId, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\UpdateApiKeyRequest $payload): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKey
+    public static function putByApiKeyId(string $apiKeyId, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\UpdateApiKeyRequest $body): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKey
     {
-        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource2\ApiKeys::class)->putByApiKeyId($apiKeyId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource2\ApiKeys::class)->putByApiKeyId($apiKeyId, $body);
     }
 }

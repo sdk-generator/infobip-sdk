@@ -73,10 +73,10 @@ final class Download extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function getByRecordingId(string $recordingId, ?\InfobipSDK\GetParams\Ccaas\Voice\Resource2\Recording\Download\ByRecordingId $params = null): \Psr\Http\Message\ResponseInterface
+    public function getByRecordingId(string $recordingId, ?\InfobipSDK\Headers\Ccaas\Voice\Resource2\Recording\Download\ByRecordingId\Get $headers = null): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_RECORDING_ID), path: ['recordingId' => $recordingId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_RECORDING_ID), path: ['recordingId' => $recordingId], headers: $headers);
         return $result;
     }
 }

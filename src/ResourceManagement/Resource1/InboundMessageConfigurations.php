@@ -15,9 +15,9 @@ final class InboundMessageConfigurations extends \InfobipSDK\InfobipOpenAPISpeci
      * If you are using <code>configurationKey</code> none of previously mentioned parameters are needed.
      * Documentation: https://www.infobip.com/docs/numbers/keywords-and-actions
      */
-    public static function get(\InfobipSDK\GetParams\ResourceManagement\Resource1\InboundMessageConfigurations $params): \InfobipSDK\Collections\ResourceManagement\Resource1\InboundMessageConfigurations\Get\Resource1InboundMessageConfigurationsCollection
+    public static function get(?\InfobipSDK\Params\Query\ResourceManagement\Resource1\InboundMessageConfigurations\Get $query = null): \InfobipSDK\Collections\ResourceManagement\Resource1\InboundMessageConfigurations\Get\Resource1InboundMessageConfigurationsCollection
     {
-        return self::client()->resource(\InfobipSDK\Resources\ResourceManagement\Resource1\InboundMessageConfigurations::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\ResourceManagement\Resource1\InboundMessageConfigurations::class)->get($query);
     }
 
     /** POST /resource-management/1/inbound-message-configurations [operationId: manage-inbound-configuration] */
@@ -27,9 +27,9 @@ final class InboundMessageConfigurations extends \InfobipSDK\InfobipOpenAPISpeci
      * Create and update configuration details for incoming messages. Each action type and channel will require different parameters.
      * Documentation: https://www.infobip.com/docs/numbers/keywords-and-actions
      */
-    public static function post(\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationRequest $payload): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationResponse
+    public static function post(\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationRequest $body): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\ResourceManagement\Resource1\InboundMessageConfigurations::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\ResourceManagement\Resource1\InboundMessageConfigurations::class)->post($body);
     }
 
     /** DELETE /resource-management/1/inbound-message-configurations/{configurationKey} [operationId: delete-inbound-configuration] */

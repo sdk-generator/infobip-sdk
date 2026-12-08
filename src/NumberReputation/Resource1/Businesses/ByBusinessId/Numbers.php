@@ -12,9 +12,9 @@ final class Numbers extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Remove phone numbers from a business. Provide either phoneNumbers or jobName query parameter (at least one required, cannot provide both).
      */
-    public static function delete(string $businessId, ?\InfobipSDK\DeleteParams\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers $params = null): void
+    public static function delete(string $businessId, ?\InfobipSDK\Params\Query\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers\Delete $query = null): void
     {
-        self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers::class)->delete($businessId, $params);
+        self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers::class)->delete($businessId, $query);
     }
 
     /** GET /number-reputation/1/businesses/{businessId}/numbers [operationId: get-business-phone-numbers] */
@@ -23,9 +23,9 @@ final class Numbers extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get phone numbers registered under a specific business.
      */
-    public static function get(string $businessId, ?\InfobipSDK\GetParams\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaPhoneNumberPage
+    public static function get(string $businessId, ?\InfobipSDK\Params\Query\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaPhoneNumberPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers::class)->get($businessId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers::class)->get($businessId, $query);
     }
 
     /** POST /number-reputation/1/businesses/{businessId}/numbers [operationId: register-phone-numbers] */
@@ -34,8 +34,8 @@ final class Numbers extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Register phone numbers against a business. Numbers are submitted in batches identified by a jobName. Business must be in REGISTERED status.
      */
-    public static function post(string $businessId, \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicRegisterPhoneNumbersRequest $payload): void
+    public static function post(string $businessId, \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicRegisterPhoneNumbersRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers::class)->post($businessId, $payload);
+        self::client()->resource(\InfobipSDK\Resources\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers::class)->post($businessId, $body);
     }
 }

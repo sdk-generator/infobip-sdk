@@ -55,10 +55,10 @@ final class Entities extends \InfobipSDK\Client
      *
      * Get a paginated list of entities.
      */
-    public function get(?\InfobipSDK\GetParams\Provisioning\Resource1\Entities $params = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageEntity
+    public function get(?\InfobipSDK\Params\Query\Provisioning\Resource1\Entities\Get $query = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageEntity
     {
         /** @var \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageEntity $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class Entities extends \InfobipSDK\Client
      *
      * Create an entity associated with the specified `entityId`. <br>An entity attached to a submitted message will get auto created if it doesn't exit yet. It will get the entityId and entityName being the value passed on a message.
      */
-    public function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Entity $payload): mixed
+    public function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Entity $body): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -201,10 +201,10 @@ final class Entities extends \InfobipSDK\Client
      *
      * Delete an entity associated with the specified `entityId`. <br> Deleting an entity will reset all resources that were linked to that entity to application = default and entity = null. You should ensure that any configuration (like resource associations, inbound message configurations, subscriptions, bots, API Keys etc) related to given entity are appropriately reassigned to other entities before attempting to delete the entity.
      */
-    public function deleteByEntityId(string $entityId, ?\InfobipSDK\DeleteParams\Provisioning\Resource1\Entities\ByEntityId $params = null): mixed
+    public function deleteByEntityId(string $entityId, ?\InfobipSDK\Params\Query\Provisioning\Resource1\Entities\ByEntityId\Delete $query = null): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ENTITY_ID), path: ['entityId' => $entityId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ENTITY_ID), path: ['entityId' => $entityId], query: $query);
         return $result;
     }
 
@@ -270,7 +270,7 @@ final class Entities extends \InfobipSDK\Client
     public function getByEntityId(string $entityId): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Entity
     {
         /** @var \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Entity $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ENTITY_ID), path: ['entityId' => $entityId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ENTITY_ID), path: ['entityId' => $entityId]);
         return $result;
     }
 
@@ -351,9 +351,9 @@ final class Entities extends \InfobipSDK\Client
      *
      * Modify a resource `name` property.
      */
-    public function putByEntityId(string $entityId, \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ModifyEntity $payload): void
+    public function putByEntityId(string $entityId, \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ModifyEntity $body): void
     {
-        $this->executeBody(self::operation(self::PUT_BY_ENTITY_ID), $payload, path: ['entityId' => $entityId]);
+        $this->executeInputs(self::operation(self::PUT_BY_ENTITY_ID), path: ['entityId' => $entityId], body: $body);
         return;
     }
 }

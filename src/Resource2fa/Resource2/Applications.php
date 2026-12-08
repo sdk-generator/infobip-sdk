@@ -25,12 +25,9 @@ final class Applications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Create and configure a new 2FA application.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public static function post(?\InfobipSDK\Requests\ApplicationBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\Post\Resource2ApplicationsResponse
+    public static function post(\InfobipSDK\Requests\ApplicationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\Post\Resource2ApplicationsResponse
     {
-        if (func_num_args() <= 0) {
-            return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications::class)->post();
-        }
-        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications::class)->post($body);
     }
 
     /** GET /2fa/2/applications/{appId} [operationId: get-2fa-application] */
@@ -52,11 +49,8 @@ final class Applications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Change configuration options for your existing 2FA application.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public static function putByAppId(string $appId, ?\InfobipSDK\Requests\AllOfUpdate2faApplicationBody\ApplicationBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Put\ApplicationsByAppIdResponse
+    public static function putByAppId(string $appId, \InfobipSDK\Requests\AllOfUpdate2faApplicationBody\ApplicationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Put\ApplicationsByAppIdResponse
     {
-        if (func_num_args() <= 1) {
-            return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications::class)->putByAppId($appId);
-        }
-        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications::class)->putByAppId($appId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications::class)->putByAppId($appId, $body);
     }
 }

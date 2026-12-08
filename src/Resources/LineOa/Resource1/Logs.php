@@ -48,11 +48,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\\LogResponseLogLineOaOutboundContent',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'campaignReferenceId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -61,10 +56,10 @@ final class Logs extends \InfobipSDK\Client
      * Use this method to display logs, for example in a user interface. Logs are available for the last 48 hours.
      * Documentation: https://www.infobip.com/docs/line
      */
-    public function get(?\InfobipSDK\GetParams\LineOa\Resource1\Logs $params = null): \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LogResponseLogLineOaOutboundContent
+    public function get(?\InfobipSDK\Params\Query\LineOa\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LogResponseLogLineOaOutboundContent
     {
         /** @var \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LogResponseLogLineOaOutboundContent $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

@@ -60,10 +60,10 @@ final class Recordings extends \InfobipSDK\Client
      *
      * This method allows searching and filtering based on various recording data properties.
      */
-    public function get(?\InfobipSDK\GetParams\Webrtc\Resource1\Recordings $params = null): \InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102\WebrtcRecordingPageResponse
+    public function get(?\InfobipSDK\Params\Query\Webrtc\Resource1\Recordings\Get $query = null): \InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102\WebrtcRecordingPageResponse
     {
         /** @var \InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102\WebrtcRecordingPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -126,10 +126,10 @@ final class Recordings extends \InfobipSDK\Client
      *
      * This method allows deleting call recordings based on their ID.
      */
-    public function deleteById(string $id, ?\InfobipSDK\DeleteParams\Webrtc\Resource1\Recordings\ById $params = null): \InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102\RecordingResponse
+    public function deleteById(string $id, ?\InfobipSDK\Params\Query\Webrtc\Resource1\Recordings\ById\Delete $query = null): \InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102\RecordingResponse
     {
         /** @var \InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102\RecordingResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ID), path: ['id' => $id], query: $query);
         return $result;
     }
 }

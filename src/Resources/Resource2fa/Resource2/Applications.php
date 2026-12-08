@@ -69,7 +69,7 @@ final class Applications extends \InfobipSDK\Client
     public function get(): \InfobipSDK\Collections\Resource2fa\Resource2\Applications\Get\Resource2ApplicationsCollection
     {
         /** @var \InfobipSDK\Collections\Resource2fa\Resource2\Applications\Get\Resource2ApplicationsCollection $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -147,10 +147,10 @@ final class Applications extends \InfobipSDK\Client
      * Create and configure a new 2FA application.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function post(?\InfobipSDK\Requests\ApplicationBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\Post\Resource2ApplicationsResponse
+    public function post(\InfobipSDK\Requests\ApplicationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\Post\Resource2ApplicationsResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Applications\Post\Resource2ApplicationsResponse $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::POST), $payload) : $this->executeArguments(self::operation(self::POST));
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -222,7 +222,7 @@ final class Applications extends \InfobipSDK\Client
     public function getByAppId(string $appId): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Get\ApplicationsByAppIdResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Get\ApplicationsByAppIdResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_APP_ID), path: ['appId' => $appId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_APP_ID), path: ['appId' => $appId]);
         return $result;
     }
 
@@ -302,10 +302,10 @@ final class Applications extends \InfobipSDK\Client
      * Change configuration options for your existing 2FA application.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function putByAppId(string $appId, ?\InfobipSDK\Requests\AllOfUpdate2faApplicationBody\ApplicationBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Put\ApplicationsByAppIdResponse
+    public function putByAppId(string $appId, \InfobipSDK\Requests\AllOfUpdate2faApplicationBody\ApplicationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Put\ApplicationsByAppIdResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Put\ApplicationsByAppIdResponse $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::PUT_BY_APP_ID), $payload, path: ['appId' => $appId]) : $this->executeArguments(self::operation(self::PUT_BY_APP_ID), path: ['appId' => $appId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_APP_ID), path: ['appId' => $appId], body: $body);
         return $result;
     }
 }

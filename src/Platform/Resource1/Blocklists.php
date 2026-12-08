@@ -22,9 +22,9 @@ final class Blocklists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Only when all properties are listed will the blocklist be removed.
      */
-    public static function delete(\InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistDeleteRequest $payload): void
+    public static function delete(\InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistDeleteRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Platform\Resource1\Blocklists::class)->delete($payload);
+        self::client()->resource(\InfobipSDK\Resources\Platform\Resource1\Blocklists::class)->delete($body);
     }
 
     /** GET /platform/1/blocklists [operationId: get-all-blocklists] */
@@ -33,9 +33,9 @@ final class Blocklists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to get all blocklist records or filter them based on specific parameters.
      */
-    public static function get(?\InfobipSDK\GetParams\Platform\Resource1\Blocklists $params = null): \InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistGetResponse
+    public static function get(?\InfobipSDK\Params\Query\Platform\Resource1\Blocklists\Get $query = null): \InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistGetResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Platform\Resource1\Blocklists::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Platform\Resource1\Blocklists::class)->get($query);
     }
 
     /** POST /platform/1/blocklists [operationId: create-blocklists] */
@@ -44,8 +44,8 @@ final class Blocklists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to add someone to blocklist. It accepts create request with blocklists and asynchronously saves them, leaving out duplicate entries.
      */
-    public static function post(\InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistCreateRequest $payload): void
+    public static function post(\InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistCreateRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Platform\Resource1\Blocklists::class)->post($payload);
+        self::client()->resource(\InfobipSDK\Resources\Platform\Resource1\Blocklists::class)->post($body);
     }
 }

@@ -12,8 +12,8 @@ final class UserActivity extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get a page of a WebRTC user activity matching query criteria.
      */
-    public static function get(\InfobipSDK\GetParams\Webrtc\Resource1\UserActivity $params): \InfobipSDK\DTOs\Dc38425c131b95e4c45181495294ce145519edf2a5db70e09ac8bc816d8bceba\UserActivityPageResponse
+    public static function get(?\InfobipSDK\Params\Query\Webrtc\Resource1\UserActivity\Get $query = null): \InfobipSDK\DTOs\Dc38425c131b95e4c45181495294ce145519edf2a5db70e09ac8bc816d8bceba\UserActivityPageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\UserActivity::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\UserActivity::class)->get($query);
     }
 }

@@ -51,10 +51,10 @@ final class Reports extends \InfobipSDK\Client
      * If you are unable to receive real-time delivery reports towards your endpoint for various reasons, we offer you an API method to fetch batches of delivery reports to confirm whether specific messages have been delivered. Each request towards this endpoint will return batches of the latest delivery reports. Please note they will be returned only once.
      * Documentation: https://www.infobip.com/docs/viber
      */
-    public function get(?\InfobipSDK\GetParams\ViberBot\Resource1\Reports $params = null): \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\DeliveryReports
+    public function get(?\InfobipSDK\Params\Query\ViberBot\Resource1\Reports\Get $query = null): \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\DeliveryReports
     {
         /** @var \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\DeliveryReports $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

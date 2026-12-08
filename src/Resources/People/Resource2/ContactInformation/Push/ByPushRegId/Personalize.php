@@ -66,10 +66,13 @@ final class Personalize extends \InfobipSDK\Client
      *
      * Each person can have Phone numbers, Emails or External ID. These fields are unique identifiers of a person on Infobip platform and provide a capability to personalize any push device registration with a person profile. The platform provides data grouping functions based on these parameters. For example, if two devices will try to save the same Phone number, then both of them will be collected under a single person. Phone number, Email and External ID are also widely used when targeting users with messages across different channels via Infobip platform.
      */
-    public function post(string $pushRegId, \InfobipSDK\PostParams\People\Resource2\ContactInformation\Push\ByPushRegId\Personalize $params): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushUserPersonalizationResponse
+    public function post(string $pushRegId, \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushUserPersonalizationRequest $body, ?\InfobipSDK\Params\Query\People\Resource2\ContactInformation\Push\ByPushRegId\Personalize\Post $query = null, ?\InfobipSDK\Headers\People\Resource2\ContactInformation\Push\ByPushRegId\Personalize\Post $headers = null): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushUserPersonalizationResponse
     {
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushUserPersonalizationResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['pushRegId' => $pushRegId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['pushRegId' => $pushRegId], body: $body, query: $query, headers: $headers);
         return $result;
     }
 }

@@ -13,8 +13,8 @@ final class Logs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Use this method to display logs, for example in a user interface. Logs are available for the last 48 hours.
      * Documentation: https://www.infobip.com/docs/line
      */
-    public static function get(?\InfobipSDK\GetParams\LineOa\Resource1\Logs $params = null): \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LogResponseLogLineOaOutboundContent
+    public static function get(?\InfobipSDK\Params\Query\LineOa\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LogResponseLogLineOaOutboundContent
     {
-        return self::client()->resource(\InfobipSDK\Resources\LineOa\Resource1\Logs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\LineOa\Resource1\Logs::class)->get($query);
     }
 }

@@ -77,7 +77,7 @@ final class PublicKey extends \InfobipSDK\Client
     public function get(string $sender): \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\SenderPublicKeyResponse
     {
         /** @var \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\SenderPublicKeyResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sender' => $sender]);
         return $result;
     }
 
@@ -159,9 +159,9 @@ final class PublicKey extends \InfobipSDK\Client
      *             Previous keys are replaced when new ones are uploaded using this endpoint.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function post(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\UploadKeyApiDoc $payload): void
+    public function post(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\UploadKeyApiDoc $body): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['sender' => $sender], body: $payload);
+        $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender], body: $body);
         return;
     }
 }

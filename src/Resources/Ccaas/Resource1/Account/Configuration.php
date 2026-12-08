@@ -63,10 +63,10 @@ final class Configuration extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function put(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AccountConfigurationRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public function put(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AccountConfigurationRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body);
         return $result;
     }
 }

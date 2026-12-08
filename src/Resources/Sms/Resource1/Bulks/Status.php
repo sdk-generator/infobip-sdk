@@ -61,10 +61,13 @@ final class Status extends \InfobipSDK\Client
      * See the status of [scheduled messages](https://www.infobip.com/docs/sms/sms-over-api#schedule-sms). To schedule a message, use the `sendAt` field when [sending a message](#channels/sms/sms-messaging/outbound-sms/send-sms-messages).
      * Documentation: https://www.infobip.com/docs/sms
      */
-    public function get(\InfobipSDK\GetParams\Sms\Resource1\Bulks\Status $params): \InfobipSDK\DTOs\B28487c847ed2327e816f04e75efdaf507ffcf1d938d91963e2ce7298453183f\BulkStatusResponse
+    public function get(?\InfobipSDK\Params\Query\Sms\Resource1\Bulks\Status\Get $query = null): \InfobipSDK\DTOs\B28487c847ed2327e816f04e75efdaf507ffcf1d938d91963e2ce7298453183f\BulkStatusResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\B28487c847ed2327e816f04e75efdaf507ffcf1d938d91963e2ce7298453183f\BulkStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -129,10 +132,13 @@ final class Status extends \InfobipSDK\Client
      * Change the status or completely cancel sending of [scheduled messages](https://www.infobip.com/docs/sms/sms-over-api#schedule-sms). To schedule a message, use the `sendAt` field when [sending a message](#channels/sms/sms-messaging/outbound-sms/send-sms-messages).
      * Documentation: https://www.infobip.com/docs/sms
      */
-    public function put(\InfobipSDK\PutParams\Sms\Resource1\Bulks\Status $params): \InfobipSDK\DTOs\B28487c847ed2327e816f04e75efdaf507ffcf1d938d91963e2ce7298453183f\BulkStatusResponse
+    public function put(\InfobipSDK\DTOs\C8006fe0d154740d4f3e0ed89b54c9c54d35edf85894782dbfe7d9ae0ea23725\UpdateStatusRequest $body, ?\InfobipSDK\Params\Query\Sms\Resource1\Bulks\Status\Put $query = null): \InfobipSDK\DTOs\B28487c847ed2327e816f04e75efdaf507ffcf1d938d91963e2ce7298453183f\BulkStatusResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\B28487c847ed2327e816f04e75efdaf507ffcf1d938d91963e2ce7298453183f\BulkStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body, query: $query);
         return $result;
     }
 }

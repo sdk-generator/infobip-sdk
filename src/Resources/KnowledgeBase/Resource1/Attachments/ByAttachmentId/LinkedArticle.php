@@ -68,7 +68,7 @@ final class LinkedArticle extends \InfobipSDK\Client
     public function get(string $attachmentId): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\AttachmentLinkedArticleResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\AttachmentLinkedArticleResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['attachmentId' => $attachmentId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['attachmentId' => $attachmentId]);
         return $result;
     }
 }

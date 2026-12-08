@@ -69,10 +69,10 @@ final class Upsert extends \InfobipSDK\Client
      *
      * Use this method to create or partially update person profiles by matching on identifiers such as external ID, email, or phone. If a match is identified, the existing profile is updated only with the provided data; any fields excluded from the request remain unchanged. If no match is identified, a new profile is created. The operation returns a status for each profile: CREATED, UPDATED, or NOT_MODIFIED. <br>**Notes:** <br>1. The batch size limit is 1000 persons. <br>2. Contact information (emails and phone numbers) in the request is checked only for formal validity. Ensure accuracy and absence of errors.
      */
-    public function patch(\InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\UpsertRequestDocsSchema $payload): \InfobipSDK\Responses\People\Resource3\Persons\Upsert\Patch
+    public function patch(\InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\UpsertRequestDocsSchema $body): \InfobipSDK\Responses\People\Resource3\Persons\Upsert\Patch
     {
         /** @var \InfobipSDK\Responses\People\Resource3\Persons\Upsert\Patch $result */
-        $result = $this->executeBody(self::operation(self::PATCH), $payload);
+        $result = $this->executeInputs(self::operation(self::PATCH), body: $body);
         return $result;
     }
 
@@ -139,10 +139,10 @@ final class Upsert extends \InfobipSDK\Client
      *
      * Use this method to create or fully replace person profiles by matching on identifiers such as external ID, email, or phone. If a match is identified, the existing profile is entirely replaced with the provided data; any fields excluded from the request will be cleared. If no match is identified, a new profile is created. The operation returns a status for each profile: CREATED, UPDATED, or NOT_MODIFIED.<br>**Notes:** <br>1. The batch size limit is 1000 persons. <br>2. Contact information (emails and phone numbers) in the request is checked only for formal validity. Ensure accuracy and absence of errors.
      */
-    public function put(\InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\UpsertRequestDocsSchema $payload): \InfobipSDK\Responses\People\Resource3\Persons\Upsert\Put
+    public function put(\InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\UpsertRequestDocsSchema $body): \InfobipSDK\Responses\People\Resource3\Persons\Upsert\Put
     {
         /** @var \InfobipSDK\Responses\People\Resource3\Persons\Upsert\Put $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body);
         return $result;
     }
 }

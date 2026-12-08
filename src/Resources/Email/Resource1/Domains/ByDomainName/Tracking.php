@@ -71,10 +71,10 @@ final class Tracking extends \InfobipSDK\Client
      *
      * API to update tracking events for the provided domain. Tracking events can be updated only for CLICKS, OPENS and UNSUBSCRIBES.
      */
-    public function put(string $domainName, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\TrackingEventRequest $payload): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse
+    public function put(string $domainName, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\TrackingEventRequest $body): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse
     {
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['domainName' => $domainName]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['domainName' => $domainName], body: $body);
         return $result;
     }
 }

@@ -67,9 +67,12 @@ final class TxtRecords extends \InfobipSDK\Client
      *
      * Delete domain verification from your SIP trunk. Use this when you no longer need to verify a specific domain or want to set it up differently.
      */
-    public function delete(string $sipTrunkId, \InfobipSDK\DeleteParams\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords $params): void
+    public function delete(string $sipTrunkId, ?\InfobipSDK\Params\Query\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords\Delete $query = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), path: ['sipTrunkId' => $sipTrunkId], parameters: $params);
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        $this->executeInputs(self::operation(self::DELETE), path: ['sipTrunkId' => $sipTrunkId], query: $query);
         return;
     }
 
@@ -135,7 +138,7 @@ final class TxtRecords extends \InfobipSDK\Client
     public function get(string $sipTrunkId): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
     {
         /** @var \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sipTrunkId' => $sipTrunkId]);
         return $result;
     }
 
@@ -207,10 +210,10 @@ final class TxtRecords extends \InfobipSDK\Client
      *
      * Create domain verification for your SIP trunk. Use this endpoint to verify domain ownership with your service provider. You'll need the verification code provided by your service provider.
      */
-    public function post(string $sipTrunkId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordRequest $payload): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
+    public function post(string $sipTrunkId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordRequest $body): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
     {
         /** @var \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sipTrunkId' => $sipTrunkId], body: $body);
         return $result;
     }
 
@@ -279,10 +282,10 @@ final class TxtRecords extends \InfobipSDK\Client
      *
      * Update the verification code for an existing domain. Use this when your service provider issues a new verification code or you need to update the verification settings for a domain.
      */
-    public function put(string $sipTrunkId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordRequest $payload): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
+    public function put(string $sipTrunkId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordRequest $body): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
     {
         /** @var \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['sipTrunkId' => $sipTrunkId], body: $body);
         return $result;
     }
 }

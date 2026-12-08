@@ -68,7 +68,7 @@ final class RegistrarStatuses extends \InfobipSDK\Client
     public function get(string $brandId): \InfobipSDK\Collections\NumberRegistration\Resource1\Brands\ByBrandId\RegistrarStatuses\Get\ByBrandIdRegistrarStatusesCollection
     {
         /** @var \InfobipSDK\Collections\NumberRegistration\Resource1\Brands\ByBrandId\RegistrarStatuses\Get\ByBrandIdRegistrarStatusesCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['brandId' => $brandId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['brandId' => $brandId]);
         return $result;
     }
 }

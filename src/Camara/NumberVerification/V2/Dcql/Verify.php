@@ -12,8 +12,8 @@ final class Verify extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to generate a credential request structure for the Android CredentialManager for the SIM-based (TS.43) number verification use case. The response must be passed to the device for SIM-based (TS.43) authentication.
      */
-    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\DcqlUseCaseRequestDto $payload): \InfobipSDK\Responses\Camara\NumberVerification\V2\Dcql\Verify\Post\DcqlVerifyResponse
+    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\DcqlUseCaseRequestDto $body): \InfobipSDK\Responses\Camara\NumberVerification\V2\Dcql\Verify\Post\DcqlVerifyResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Camara\NumberVerification\V2\Dcql\Verify::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Camara\NumberVerification\V2\Dcql\Verify::class)->post($body);
     }
 }

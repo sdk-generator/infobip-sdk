@@ -65,10 +65,10 @@ final class Providers extends \InfobipSDK\Client
      *
      * Retrieve a list of RCS available providers specified by countries.
      */
-    public function get(?\InfobipSDK\GetParams\Rcs\Resource1\Senders\Providers $params = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsCountryProvidersPageResponse
+    public function get(?\InfobipSDK\Params\Query\Rcs\Resource1\Senders\Providers\Get $query = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsCountryProvidersPageResponse
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsCountryProvidersPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

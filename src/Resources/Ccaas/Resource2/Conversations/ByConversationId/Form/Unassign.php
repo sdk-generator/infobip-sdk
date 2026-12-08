@@ -63,7 +63,7 @@ final class Unassign extends \InfobipSDK\Client
     public function post(string $conversationId): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['conversationId' => $conversationId]);
         return $result;
     }
 }

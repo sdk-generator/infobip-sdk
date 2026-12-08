@@ -63,7 +63,7 @@ final class History extends \InfobipSDK\Client
     public function get(string $callId): \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\CallLog
     {
         /** @var \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\CallLog $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['callId' => $callId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['callId' => $callId]);
         return $result;
     }
 }

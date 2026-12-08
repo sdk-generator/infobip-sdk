@@ -53,11 +53,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\B41d7b140d24800c94ddcc7df92e32ab37fc7d5f310ce1050b04561c5e59a3b7\\LogsResponse',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'campaignReferenceId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -68,10 +63,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function get(?\InfobipSDK\GetParams\Sms\Resource1\Logs $params = null): \InfobipSDK\DTOs\B41d7b140d24800c94ddcc7df92e32ab37fc7d5f310ce1050b04561c5e59a3b7\LogsResponse
+    public function get(?\InfobipSDK\Params\Query\Sms\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\B41d7b140d24800c94ddcc7df92e32ab37fc7d5f310ce1050b04561c5e59a3b7\LogsResponse
     {
         /** @var \InfobipSDK\DTOs\B41d7b140d24800c94ddcc7df92e32ab37fc7d5f310ce1050b04561c5e59a3b7\LogsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

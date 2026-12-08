@@ -68,7 +68,7 @@ final class Config extends \InfobipSDK\Client
     public function get(): \InfobipSDK\Collections\Voice\Masking\Resource2\Config\Get\Resource2ConfigCollection
     {
         /** @var \InfobipSDK\Collections\Voice\Masking\Resource2\Config\Get\Resource2ConfigCollection $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -132,10 +132,10 @@ final class Config extends \InfobipSDK\Client
      *
      * This method allows you to create a masking configuration.
      */
-    public function post(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupRequest $payload): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
+    public function post(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupRequest $body): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
     {
         /** @var \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -199,7 +199,7 @@ final class Config extends \InfobipSDK\Client
      */
     public function deleteByKey(string $key): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_KEY), path: ['key' => $key]);
+        $this->executeInputs(self::operation(self::DELETE_BY_KEY), path: ['key' => $key]);
         return;
     }
 
@@ -265,7 +265,7 @@ final class Config extends \InfobipSDK\Client
     public function getByKey(string $key): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
     {
         /** @var \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_KEY), path: ['key' => $key]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_KEY), path: ['key' => $key]);
         return $result;
     }
 
@@ -334,10 +334,10 @@ final class Config extends \InfobipSDK\Client
      *
      * This method allows you to update a Voice number masking configuration.
      */
-    public function putByKey(string $key, \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupRequest $payload): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
+    public function putByKey(string $key, \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupRequest $body): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
     {
         /** @var \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_KEY), $payload, path: ['key' => $key]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_KEY), path: ['key' => $key], body: $body);
         return $result;
     }
 }

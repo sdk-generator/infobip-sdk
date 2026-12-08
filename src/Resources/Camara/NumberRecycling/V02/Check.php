@@ -72,10 +72,10 @@ final class Check extends \InfobipSDK\Client
      * Use this method to check whether the subscriber of the specified phone number has changed.
      *
      */
-    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\CamaraNumberRecyclingCheckRequestDto $payload): \InfobipSDK\Responses\Camara\NumberRecycling\V02\Check\Post
+    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\CamaraNumberRecyclingCheckRequestDto $body): \InfobipSDK\Responses\Camara\NumberRecycling\V02\Check\Post
     {
         /** @var \InfobipSDK\Responses\Camara\NumberRecycling\V02\Check\Post $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

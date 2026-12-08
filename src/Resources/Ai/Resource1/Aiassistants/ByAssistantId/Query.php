@@ -71,10 +71,10 @@ final class Query extends \InfobipSDK\Client
      *
      * Forwards a message from a user to a specific AI assistant identified by its unique ID and returns the assistant's response.<br/><br/>This endpoint performs a semantic search over an AI assistant's indexed documents based on configured guidelines. It then generates a response using the LLM connected to the assistant.<br/><br/>The "use shared history" feature allowing an AI assistant to utilize the agent's conversation history, is only available if used together with [Infobip AI agents](https://www.infobip.com/docs/ai-agents).
      */
-    public function post(string $assistantId, \InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e69cc8ad55f34\SimpleAiAssistantQuery $payload): \InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e69cc8ad55f34\QueryAiAssistantApiResponse
+    public function post(string $assistantId, \InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e69cc8ad55f34\SimpleAiAssistantQuery $body): \InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e69cc8ad55f34\QueryAiAssistantApiResponse
     {
         /** @var \InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e69cc8ad55f34\QueryAiAssistantApiResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['assistantId' => $assistantId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['assistantId' => $assistantId], body: $body);
         return $result;
     }
 }

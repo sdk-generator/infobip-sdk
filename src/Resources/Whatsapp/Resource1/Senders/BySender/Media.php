@@ -74,9 +74,9 @@ final class Media extends \InfobipSDK\Client
      * Delete WhatsApp media. May be outbound or inbound media.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function delete(string $sender, \InfobipSDK\DTOs\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\UrlDeletionRequest $payload): void
+    public function delete(string $sender, \InfobipSDK\DTOs\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\UrlDeletionRequest $body): void
     {
-        $this->executeBody(self::operation(self::DELETE), $payload, path: ['sender' => $sender]);
+        $this->executeInputs(self::operation(self::DELETE), path: ['sender' => $sender], body: $body);
         return;
     }
 
@@ -150,7 +150,7 @@ final class Media extends \InfobipSDK\Client
     public function getByMediaId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Media\ByMediaId $identifier): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_MEDIA_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_MEDIA_ID), path: $identifier);
         return $result;
     }
 
@@ -223,7 +223,7 @@ final class Media extends \InfobipSDK\Client
      */
     public function headByMediaId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Media\ByMediaId $identifier): void
     {
-        $this->executeArguments(self::operation(self::HEAD_BY_MEDIA_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::HEAD_BY_MEDIA_ID), path: $identifier);
         return;
     }
 }

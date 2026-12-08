@@ -77,10 +77,10 @@ final class Email extends \InfobipSDK\Client
      * If needed, you can resend the same (previously sent) PIN code over Email.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function post(string $pinId, ?\InfobipSDK\Requests\AllOfResend2faPinCodeOverEmailBody\EmailBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Resend\Email\Post\ResendEmailResponse
+    public function post(string $pinId, \InfobipSDK\Requests\AllOfResend2faPinCodeOverEmailBody\EmailBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Resend\Email\Post\ResendEmailResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Resend\Email\Post\ResendEmailResponse $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['pinId' => $pinId]) : $this->executeArguments(self::operation(self::POST), path: ['pinId' => $pinId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['pinId' => $pinId], body: $body);
         return $result;
     }
 }

@@ -48,9 +48,6 @@ final class Definitions extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\Collections\\Peopleevents\\Resource2\\Definitions\\Get\\Resource2DefinitionsCollection',
-        'querySerialization' => [
-            'category' => 'multi',
-        ],
     ];
 
     /**
@@ -58,10 +55,10 @@ final class Definitions extends \InfobipSDK\Client
      *
      * Retrieve a paginated list of event definitions, including standard, custom, and template definitions. Use query parameters to filter by category (`External`, `Person`, `Channel`, `Product`, `Template`) or search by definition ID, title, or description. Results can be ordered by definition ID or title.
      */
-    public function get(?\InfobipSDK\GetParams\Peopleevents\Resource2\Definitions $params = null): \InfobipSDK\Collections\Peopleevents\Resource2\Definitions\Get\Resource2DefinitionsCollection
+    public function get(?\InfobipSDK\Params\Query\Peopleevents\Resource2\Definitions\Get $query = null): \InfobipSDK\Collections\Peopleevents\Resource2\Definitions\Get\Resource2DefinitionsCollection
     {
         /** @var \InfobipSDK\Collections\Peopleevents\Resource2\Definitions\Get\Resource2DefinitionsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -128,10 +125,10 @@ final class Definitions extends \InfobipSDK\Client
      *
      * Create a new custom event definition either from scratch or from a template. When creating from scratch, specify a unique definition ID (alphanumeric only, max `36` characters), title, description, and up to `120` fields. When using a template, only provide the template ID and optional additional fields—the title, description, and default fields are inherited from the template. Supports various field types including `String`, `Boolean`, `DateTime`, `Numeric`, `Decimal`, and `List` (with nested object schema).
      */
-    public function post(\InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionCreateResource $payload): \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource
+    public function post(\InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionCreateResource $body): \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource
     {
         /** @var \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -187,7 +184,7 @@ final class Definitions extends \InfobipSDK\Client
     public function getByDefinitionId(string $definitionId): \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource
     {
         /** @var \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_DEFINITION_ID), path: ['definitionId' => $definitionId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_DEFINITION_ID), path: ['definitionId' => $definitionId]);
         return $result;
     }
 
@@ -251,10 +248,10 @@ final class Definitions extends \InfobipSDK\Client
      *
      * Update an existing custom event definition by adding new fields or modifying the title and description. Only supports additive changes—you can add new fields but **cannot** remove existing fields or change their types. This ensures backward compatibility with historical events. Standard (internal) definitions and template-inherited properties cannot be modified.
      */
-    public function postByDefinitionId(string $definitionId, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionUpdateResource $payload): \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource
+    public function postByDefinitionId(string $definitionId, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionUpdateResource $body): \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource
     {
         /** @var \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource $result */
-        $result = $this->executeBody(self::operation(self::POST_BY_DEFINITION_ID), $payload, path: ['definitionId' => $definitionId]);
+        $result = $this->executeInputs(self::operation(self::POST_BY_DEFINITION_ID), path: ['definitionId' => $definitionId], body: $body);
         return $result;
     }
 }

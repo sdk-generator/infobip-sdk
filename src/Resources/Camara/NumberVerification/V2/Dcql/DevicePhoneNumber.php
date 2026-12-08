@@ -66,10 +66,10 @@ final class DevicePhoneNumber extends \InfobipSDK\Client
      *
      * Use this method to generate a credential request structure for the Android CredentialManager for the SIM-based (TS.43) number retrieval use case. The response must be passed to the device for SIM-based (TS.43) authentication.
      */
-    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\DcqlUseCaseRequestDto $payload): \InfobipSDK\Responses\Camara\NumberVerification\V2\Dcql\DevicePhoneNumber\Post\DcqlDevicePhoneNumberResponse
+    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\DcqlUseCaseRequestDto $body): \InfobipSDK\Responses\Camara\NumberVerification\V2\Dcql\DevicePhoneNumber\Post\DcqlDevicePhoneNumberResponse
     {
         /** @var \InfobipSDK\Responses\Camara\NumberVerification\V2\Dcql\DevicePhoneNumber\Post\DcqlDevicePhoneNumberResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

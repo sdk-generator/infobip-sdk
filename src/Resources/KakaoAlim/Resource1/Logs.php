@@ -48,11 +48,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\\LogResponseLogKakaoAlimOutboundContent',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'campaignReferenceId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -60,10 +55,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * Use this method for displaying logs for example in the user interface. Available are the logs for the last 48 hours.
      */
-    public function get(?\InfobipSDK\GetParams\KakaoAlim\Resource1\Logs $params = null): \InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\LogResponseLogKakaoAlimOutboundContent
+    public function get(?\InfobipSDK\Params\Query\KakaoAlim\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\LogResponseLogKakaoAlimOutboundContent
     {
         /** @var \InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\LogResponseLogKakaoAlimOutboundContent $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

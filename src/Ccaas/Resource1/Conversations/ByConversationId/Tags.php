@@ -12,9 +12,9 @@ final class Tags extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to add a tag to the conversation. With tag(s) you can categorize conversations for assignment and/or reporting purposes. <a href="https://www.infobip.com/docs/conversations-api/tags" target="_blank">More info</a>
      */
-    public static function post(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AddTagToConversationApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public static function post(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AddTagToConversationApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Conversations\ByConversationId\Tags::class)->post($conversationId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Conversations\ByConversationId\Tags::class)->post($conversationId, $body);
     }
 
     /** DELETE /ccaas/1/conversations/{conversationId}/tags/{tagName} [operationId: delete-conversation-tag] */

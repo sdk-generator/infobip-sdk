@@ -19,8 +19,8 @@ final class Participants extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *                 (<code>identifyBy</code>, <code>externalId</code> and <code>contactInformation</code>) are unique.<br>
      *                 Optional parameter <code>skipMergeDuplicates</code> might be used to prevent merging to single person. Participant won't be added to campaign in this case.
      */
-    public static function post(int $campaignId, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsRequest $payload): \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsResponse
+    public static function post(int $campaignId, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsRequest $body): \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\AddFlowParticipantsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Moments\Resource1\Flows\ByCampaignId\Participants::class)->post($campaignId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Moments\Resource1\Flows\ByCampaignId\Participants::class)->post($campaignId, $body);
     }
 }

@@ -60,10 +60,10 @@ final class Notes extends \InfobipSDK\Client
      *
      * Use this method to get a list of notes from conversation with pagination. <a href="https://www.infobip.com/docs/conversations-api/notes" target="_blank">More info</a>
      */
-    public function get(string $conversationId, ?\InfobipSDK\GetParams\Ccaas\Resource1\Conversations\ByConversationId\Notes $params = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteResultPage
+    public function get(string $conversationId, ?\InfobipSDK\Params\Query\Ccaas\Resource1\Conversations\ByConversationId\Notes\Get $query = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteResultPage
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteResultPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['conversationId' => $conversationId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['conversationId' => $conversationId], query: $query);
         return $result;
     }
 
@@ -127,10 +127,10 @@ final class Notes extends \InfobipSDK\Client
      *
      * Use this method to create a new note. Use notes to notify your team on important matters regarding a conversation with a customer. <a href="https://www.infobip.com/docs/conversations-api/notes" target="_blank">More info</a>
      */
-    public function post(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\CreateNoteApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteApiResponse
+    public function post(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\CreateNoteApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteApiResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteApiResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['conversationId' => $conversationId], body: $body);
         return $result;
     }
 
@@ -196,7 +196,7 @@ final class Notes extends \InfobipSDK\Client
     public function getByNoteId(\InfobipSDK\PathParams\Ccaas\Resource1\Conversations\ByConversationId\Notes\ByNoteId $identifier): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteApiResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_NOTE_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_NOTE_ID), path: $identifier);
         return $result;
     }
 }

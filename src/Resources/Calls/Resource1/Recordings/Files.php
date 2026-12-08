@@ -60,10 +60,10 @@ final class Files extends \InfobipSDK\Client
      *
      * Delete a single file from a call or conference recording. The call or conference recording metadata will still exist after deleting the file, but the file will not show up anymore in the file list of that call or conference recording.
      */
-    public function deleteByFileId(string $fileId, ?\InfobipSDK\DeleteParams\Calls\Resource1\Recordings\Files\ByFileId $params = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicRecordingFile
+    public function deleteByFileId(string $fileId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Files\ByFileId\Delete $query = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicRecordingFile
     {
         /** @var \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicRecordingFile $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_FILE_ID), path: ['fileId' => $fileId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_FILE_ID), path: ['fileId' => $fileId], query: $query);
         return $result;
     }
 
@@ -132,10 +132,10 @@ final class Files extends \InfobipSDK\Client
      *
      * Download a recording file.
      */
-    public function getByFileId(string $fileId, ?\InfobipSDK\GetParams\Calls\Resource1\Recordings\Files\ByFileId $params = null): \Psr\Http\Message\ResponseInterface
+    public function getByFileId(string $fileId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Files\ByFileId\Get $query = null, ?\InfobipSDK\Headers\Calls\Resource1\Recordings\Files\ByFileId\Get $headers = null): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_FILE_ID), path: ['fileId' => $fileId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_FILE_ID), path: ['fileId' => $fileId], query: $query, headers: $headers);
         return $result;
     }
 }

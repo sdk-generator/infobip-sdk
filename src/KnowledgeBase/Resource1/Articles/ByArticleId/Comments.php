@@ -23,9 +23,9 @@ final class Comments extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Adds a new comment to a specific article.
      */
-    public static function post(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentCreateUpdateRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse
+    public static function post(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentCreateUpdateRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Articles\ByArticleId\Comments::class)->post($articleId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Articles\ByArticleId\Comments::class)->post($articleId, $body);
     }
 
     /** DELETE /knowledge-base/1/articles/{articleId}/comments/{commentId} [operationId: delete-article-comment] */
@@ -45,8 +45,8 @@ final class Comments extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Updates the content of a specific comment on an article.
      */
-    public static function putByCommentId(\InfobipSDK\PathParams\KnowledgeBase\Resource1\Articles\ByArticleId\Comments\ByCommentId $identifier, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentCreateUpdateRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse
+    public static function putByCommentId(\InfobipSDK\PathParams\KnowledgeBase\Resource1\Articles\ByArticleId\Comments\ByCommentId $identifier, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentCreateUpdateRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Articles\ByArticleId\Comments::class)->putByCommentId($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Articles\ByArticleId\Comments::class)->putByCommentId($identifier, $body);
     }
 }

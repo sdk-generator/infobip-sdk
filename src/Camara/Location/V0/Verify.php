@@ -14,8 +14,8 @@ final class Verify extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * A circle with a center specified by the latitude and longitude, and a radius specified by the accuracy.
      *
      */
-    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\CamaraDeviceLocationVerifyRequestDto $payload): \InfobipSDK\Responses\Camara\Location\V0\Verify\Post
+    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\CamaraDeviceLocationVerifyRequestDto $body): \InfobipSDK\Responses\Camara\Location\V0\Verify\Post
     {
-        return self::client()->resource(\InfobipSDK\Resources\Camara\Location\V0\Verify::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Camara\Location\V0\Verify::class)->post($body);
     }
 }

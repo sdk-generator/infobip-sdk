@@ -70,10 +70,10 @@ final class DevicePhoneNumber extends \InfobipSDK\Client
      *
      * Use this method to retrieve the phone number associated with the device SIM.
      */
-    public function get(?\InfobipSDK\GetParams\Camara\NumberVerification\V2\DevicePhoneNumber $params = null): \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\DevicePhoneNumberResponseDto
+    public function get(?\InfobipSDK\Headers\Camara\NumberVerification\V2\DevicePhoneNumber\Get $headers = null): \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\DevicePhoneNumberResponseDto
     {
         /** @var \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\DevicePhoneNumberResponseDto $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), headers: $headers);
         return $result;
     }
 }

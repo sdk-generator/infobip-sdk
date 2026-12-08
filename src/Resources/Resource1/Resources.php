@@ -14,8 +14,8 @@ final class Resources extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Pagination is supported; however, if no pagination arguments are supplied, the full unpaginated result set will be returned.
      *
      */
-    public static function post(?\InfobipSDK\PostParams\Resources\Resource1\Resources $params = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\IbResourcesResponse
+    public static function post(\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\IbResourcesFilter|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\Resources\Resource1\Resources\Post $query = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\IbResourcesResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Resources::class)->post($params);
+        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Resources::class)->post($body, $query);
     }
 }

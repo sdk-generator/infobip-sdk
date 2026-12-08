@@ -12,9 +12,9 @@ final class Config extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get existing markup language configurations with pagination.
      */
-    public static function get(?\InfobipSDK\GetParams\Markuplanguage\Resource1\Config $params = null): \InfobipSDK\DTOs\N526c8fd5dbec2ed6659284b76850ff4085b7915f78d3266fedb5e0b5300d882a\MarkupLanguageConfigResponsePage
+    public static function get(?\InfobipSDK\Params\Query\Markuplanguage\Resource1\Config\Get $query = null): \InfobipSDK\DTOs\N526c8fd5dbec2ed6659284b76850ff4085b7915f78d3266fedb5e0b5300d882a\MarkupLanguageConfigResponsePage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Config::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Config::class)->get($query);
     }
 
     /** POST /markuplanguage/1/config [operationId: create-markup-language-config] */
@@ -23,9 +23,9 @@ final class Config extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create a new markup language configuration.
      */
-    public static function post(\InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigRequest $payload): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
+    public static function post(\InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigRequest $body): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Config::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Config::class)->post($body);
     }
 
     /** DELETE /markuplanguage/1/config/{configId} [operationId: delete-markup-language-config] */
@@ -56,8 +56,8 @@ final class Config extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Update an already existing markup language configuration. Fields that are not sent in the request body will take default values and overwrite existing ones.
      */
-    public static function putByConfigId(string $configId, \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigRequest $payload): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
+    public static function putByConfigId(string $configId, \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigRequest $body): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Config::class)->putByConfigId($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Config::class)->putByConfigId($configId, $body);
     }
 }

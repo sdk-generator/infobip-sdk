@@ -53,9 +53,6 @@ final class Quality extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\\WhatsAppSenderQualityResponse',
-        'querySerialization' => [
-            'senders' => 'multi',
-        ],
     ];
 
     /**
@@ -64,10 +61,13 @@ final class Quality extends \InfobipSDK\Client
      * Get WhatsApp sender information, such as quality rating, status, and current limit of given senders. Only senders associated with your account are included in the response.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function get(\InfobipSDK\GetParams\Whatsapp\Resource1\Senders\Quality $params): \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\WhatsAppSenderQualityResponse
+    public function get(?\InfobipSDK\Params\Query\Whatsapp\Resource1\Senders\Quality\Get $query = null): \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\WhatsAppSenderQualityResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\WhatsAppSenderQualityResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

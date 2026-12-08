@@ -25,8 +25,8 @@ final class BusinessInfo extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Update WhatsApp sender business information, such as about, address, description, email, vertical, websites, and logo.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function patch(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessInfoRequest $payload): void
+    public static function patch(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessInfoRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\BusinessInfo::class)->patch($sender, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\BusinessInfo::class)->patch($sender, $body);
     }
 }

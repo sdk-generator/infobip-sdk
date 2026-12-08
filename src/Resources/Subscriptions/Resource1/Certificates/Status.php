@@ -65,10 +65,10 @@ final class Status extends \InfobipSDK\Client
      *
      * Returns a page containing certificates statuses by filtering condition.
      */
-    public function get(?\InfobipSDK\GetParams\Subscriptions\Resource1\Certificates\Status $params = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusPage
+    public function get(?\InfobipSDK\Params\Query\Subscriptions\Resource1\Certificates\Status\Get $query = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusPage
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -140,7 +140,7 @@ final class Status extends \InfobipSDK\Client
     public function getByCertificateId(string $certificateId): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CERTIFICATE_ID), path: ['certificateId' => $certificateId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CERTIFICATE_ID), path: ['certificateId' => $certificateId]);
         return $result;
     }
 }

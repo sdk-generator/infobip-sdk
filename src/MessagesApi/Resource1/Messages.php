@@ -13,8 +13,8 @@ final class Messages extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Send messages at scale through multiple channels, utilizing various message types.
      * Documentation: https://www.infobip.com/docs/messages-api
      */
-    public static function post(\InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiRequest $payload): \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ResponseEnvelopeMessageResponseMessageResponseDetails
+    public static function post(\InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiRequest $body): \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ResponseEnvelopeMessageResponseMessageResponseDetails
     {
-        return self::client()->resource(\InfobipSDK\Resources\MessagesApi\Resource1\Messages::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\MessagesApi\Resource1\Messages::class)->post($body);
     }
 }

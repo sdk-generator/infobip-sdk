@@ -57,10 +57,10 @@ final class Audio extends \InfobipSDK\Client
      *
      * Results are ordered newest first. Use this endpoint to get more information about your uploaded audio files.
      */
-    public function get(?\InfobipSDK\GetParams\Voice\RinglessVoicemail\Resource1\Audio $params = null): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListResponse
+    public function get(?\InfobipSDK\Params\Query\Voice\RinglessVoicemail\Resource1\Audio\Get $query = null): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListResponse
     {
         /** @var \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -132,10 +132,10 @@ final class Audio extends \InfobipSDK\Client
      *
      * The returned audioId can be used when sending a ringless voicemail with content type AUDIO_ID. Audio files are retained indefinitely until explicitly deleted.
      */
-    public function post(\InfobipSDK\Requests\Voice\RinglessVoicemail\Resource1\Audio\Post $payload): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioUploadResponse
+    public function post(\InfobipSDK\DTOs\Voice\RinglessVoicemail\Resource1\Audio\Post $body): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioUploadResponse
     {
         /** @var \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioUploadResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -199,7 +199,7 @@ final class Audio extends \InfobipSDK\Client
      */
     public function deleteByAudioId(string $audioId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_AUDIO_ID), path: ['audioId' => $audioId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_AUDIO_ID), path: ['audioId' => $audioId]);
         return;
     }
 }

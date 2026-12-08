@@ -65,10 +65,13 @@ final class Push extends \InfobipSDK\Client
      *
      * Use this method to get device data
      */
-    public function getByPushRegId(string $pushRegId, \InfobipSDK\GetParams\People\Resource2\ContactInformation\Push\ByPushRegId $params): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance
+    public function getByPushRegId(string $pushRegId, ?\InfobipSDK\Headers\People\Resource2\ContactInformation\Push\ByPushRegId\Get $headers = null): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance
     {
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_PUSH_REG_ID), path: ['pushRegId' => $pushRegId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_PUSH_REG_ID), path: ['pushRegId' => $pushRegId], headers: $headers);
         return $result;
     }
 
@@ -137,10 +140,13 @@ final class Push extends \InfobipSDK\Client
      *
      * Use this method to update device data
      */
-    public function patchByPushRegId(string $pushRegId, \InfobipSDK\PatchParams\People\Resource2\ContactInformation\Push\ByPushRegId $params): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance
+    public function patchByPushRegId(string $pushRegId, \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance $body, ?\InfobipSDK\Headers\People\Resource2\ContactInformation\Push\ByPushRegId\Patch $headers = null): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance
     {
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance $result */
-        $result = $this->executeArguments(self::operation(self::PATCH_BY_PUSH_REG_ID), path: ['pushRegId' => $pushRegId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_PUSH_REG_ID), path: ['pushRegId' => $pushRegId], body: $body, headers: $headers);
         return $result;
     }
 }

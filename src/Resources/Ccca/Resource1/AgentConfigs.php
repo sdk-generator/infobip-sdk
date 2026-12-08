@@ -63,7 +63,7 @@ final class AgentConfigs extends \InfobipSDK\Client
     public function getByAgentId(string $agentId): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentConfigApiModel $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_AGENT_ID), path: ['agentId' => $agentId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_AGENT_ID), path: ['agentId' => $agentId]);
         return $result;
     }
 }

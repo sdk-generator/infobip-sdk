@@ -56,10 +56,10 @@ final class Templates extends \InfobipSDK\Client
      * Get Brand Message templates with an optional time range filter to include only those modified within that period.
      * Documentation: https://www.infobip.com/docs/kakaotalk/message-types#chingu-talk
      */
-    public function get(?\InfobipSDK\GetParams\KakaoBrandMessages\Resource1\Templates $params = null): \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ModifiedTemplateResponse
+    public function get(?\InfobipSDK\Params\Query\KakaoBrandMessages\Resource1\Templates\Get $query = null): \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ModifiedTemplateResponse
     {
         /** @var \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ModifiedTemplateResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -124,10 +124,10 @@ final class Templates extends \InfobipSDK\Client
      * Create Brand Message template.
      * Documentation: https://www.infobip.com/docs/kakaotalk/message-types#chingu-talk
      */
-    public function post(\InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\CreateTemplateRequest $payload): \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\CreateTemplateResponse
+    public function post(\InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\CreateTemplateRequest $body): \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\CreateTemplateResponse
     {
         /** @var \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\CreateTemplateResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -194,9 +194,9 @@ final class Templates extends \InfobipSDK\Client
      * Update an existing Brand Message template by template code.
      * Documentation: https://www.infobip.com/docs/kakaotalk/message-types#chingu-talk
      */
-    public function putByTemplateCode(string $templateCode, \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\CreateTemplateRequest $payload): void
+    public function putByTemplateCode(string $templateCode, \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\CreateTemplateRequest $body): void
     {
-        $this->executeBody(self::operation(self::PUT_BY_TEMPLATE_CODE), $payload, path: ['templateCode' => $templateCode]);
+        $this->executeInputs(self::operation(self::PUT_BY_TEMPLATE_CODE), path: ['templateCode' => $templateCode], body: $body);
         return;
     }
 }

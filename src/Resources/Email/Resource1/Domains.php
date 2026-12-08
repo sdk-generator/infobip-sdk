@@ -60,10 +60,10 @@ final class Domains extends \InfobipSDK\Client
      *
      * This API is to get all domain associated with the account. It also provides details of the retrieved domain like the DNS records, Tracking details, Active/Blocked status,etc.
      */
-    public function get(?\InfobipSDK\GetParams\Email\Resource1\Domains $params = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\AllDomainsResponse
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\Domains\Get $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\AllDomainsResponse
     {
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\AllDomainsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -132,10 +132,10 @@ final class Domains extends \InfobipSDK\Client
      *
      * This method allows you to add new domains with a limit to create a maximum of 1000 domains in a day.
      */
-    public function post(\InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\AddDomainRequest $payload): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse
+    public function post(\InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\AddDomainRequest $body): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse
     {
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -202,7 +202,7 @@ final class Domains extends \InfobipSDK\Client
      */
     public function deleteByDomainName(string $domainName): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_DOMAIN_NAME), path: ['domainName' => $domainName]);
+        $this->executeInputs(self::operation(self::DELETE_BY_DOMAIN_NAME), path: ['domainName' => $domainName]);
         return;
     }
 
@@ -263,7 +263,7 @@ final class Domains extends \InfobipSDK\Client
     public function getByDomainName(string $domainName): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse
     {
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_DOMAIN_NAME), path: ['domainName' => $domainName]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_DOMAIN_NAME), path: ['domainName' => $domainName]);
         return $result;
     }
 }

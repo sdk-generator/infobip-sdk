@@ -76,7 +76,7 @@ final class Calls extends \InfobipSDK\Client
     public function get(string $sender): \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\CallingManagementStatusResponse
     {
         /** @var \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\CallingManagementStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sender' => $sender]);
         return $result;
     }
 }

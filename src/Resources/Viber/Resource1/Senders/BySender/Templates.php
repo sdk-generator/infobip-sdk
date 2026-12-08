@@ -60,10 +60,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * Retrieve Viber templates available for specific sender.
      */
-    public function get(string $sender, ?\InfobipSDK\GetParams\Viber\Resource1\Senders\BySender\Templates $params = null): \InfobipSDK\DTOs\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d05084863a1fb3\GetViberTemplatesResponse
+    public function get(string $sender, ?\InfobipSDK\Params\Query\Viber\Resource1\Senders\BySender\Templates\Get $query = null): \InfobipSDK\DTOs\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d05084863a1fb3\GetViberTemplatesResponse
     {
         /** @var \InfobipSDK\DTOs\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d05084863a1fb3\GetViberTemplatesResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sender' => $sender], query: $query);
         return $result;
     }
 
@@ -135,10 +135,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * Create a new Viber template for a given sender. Templates must be approved by Viber before they can be used for sending messages.
      */
-    public function post(string $sender, \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\TemplateRequest $payload): \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberTemplateResponse
+    public function post(string $sender, \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\TemplateRequest $body): \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberTemplateResponse
     {
         /** @var \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberTemplateResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender], body: $body);
         return $result;
     }
 
@@ -200,7 +200,7 @@ final class Templates extends \InfobipSDK\Client
      */
     public function deleteByTemplateId(\InfobipSDK\PathParams\Viber\Resource1\Senders\BySender\Templates\ByTemplateId $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_TEMPLATE_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_TEMPLATE_ID), path: $identifier);
         return;
     }
 
@@ -261,7 +261,7 @@ final class Templates extends \InfobipSDK\Client
     public function getByTemplateId(\InfobipSDK\PathParams\Viber\Resource1\Senders\BySender\Templates\ByTemplateId $identifier): \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberTemplateResponse
     {
         /** @var \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberTemplateResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TEMPLATE_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TEMPLATE_ID), path: $identifier);
         return $result;
     }
 
@@ -330,10 +330,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * Update the human-readable name of a Viber template. The name is stored on the Infobip side only, not pushed to Viber.
      */
-    public function patchByTemplateId(\InfobipSDK\PathParams\Viber\Resource1\Senders\BySender\Templates\ByTemplateId $identifier, \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\TemplateUpdateRequest $payload): \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberTemplateResponse
+    public function patchByTemplateId(\InfobipSDK\PathParams\Viber\Resource1\Senders\BySender\Templates\ByTemplateId $identifier, \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\TemplateUpdateRequest $body): \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberTemplateResponse
     {
         /** @var \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberTemplateResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_TEMPLATE_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_TEMPLATE_ID), path: $identifier, body: $body);
         return $result;
     }
 }

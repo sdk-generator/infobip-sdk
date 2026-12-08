@@ -12,8 +12,8 @@ final class TemplateProviders extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get list of available template providers. List can be filtered by sender and country code.
      */
-    public static function get(?\InfobipSDK\GetParams\Rcs\Resource1\Templates\TemplateProviders $params = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateProvidersResponse
+    public static function get(?\InfobipSDK\Params\Query\Rcs\Resource1\Templates\TemplateProviders\Get $query = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateProvidersResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Templates\TemplateProviders::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Templates\TemplateProviders::class)->get($query);
     }
 }

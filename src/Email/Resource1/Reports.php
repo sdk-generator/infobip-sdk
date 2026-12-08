@@ -12,8 +12,8 @@ final class Reports extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get one-time delivery reports for all sent emails.
      */
-    public static function get(?\InfobipSDK\GetParams\Email\Resource1\Reports $params = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\ApiReportsResponse
+    public static function get(?\InfobipSDK\Params\Query\Email\Resource1\Reports\Get $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\ApiReportsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Reports::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Reports::class)->get($query);
     }
 }

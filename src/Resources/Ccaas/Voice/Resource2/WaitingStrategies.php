@@ -55,10 +55,10 @@ final class WaitingStrategies extends \InfobipSDK\Client
      *
      * Use this method to retrieve all waiting strategies. <a href="https://www.infobip.com/docs/conversations/supervisor-guide#waiting-strategy-digital-channels" target="_blank">More info</a>.
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Voice\Resource2\WaitingStrategies $params = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Voice\Resource2\WaitingStrategies\Get $query = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -122,10 +122,10 @@ final class WaitingStrategies extends \InfobipSDK\Client
      *
      * Use this method to add a new waiting strategy. To upload an audio file and get value for fileDescriptor field, use <a href="https://www.infobip.com/docs/api#customer-engagement/anonymize/upload-audio-files" target="_blank">Upload audio files endpoint</a>. <a href="https://www.infobip.com/docs/conversations/supervisor-guide#waiting-strategy-digital-channels" target="_blank">More info</a>.
      */
-    public function post(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiRequest $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse
+    public function post(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiRequest $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -186,7 +186,7 @@ final class WaitingStrategies extends \InfobipSDK\Client
     public function deleteById(string $id): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\StatusResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\StatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -247,7 +247,7 @@ final class WaitingStrategies extends \InfobipSDK\Client
     public function getById(string $id): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -316,10 +316,10 @@ final class WaitingStrategies extends \InfobipSDK\Client
      *
      * Use this method to update a waiting strategy. To upload an audio file and get value for fileDescriptor field, use <a href="https://www.infobip.com/docs/api#customer-engagement/anonymize/upload-audio-files" target="_blank">Upload audio files endpoint</a>. <a href="https://www.infobip.com/docs/conversations/supervisor-guide#waiting-strategy-digital-channels" target="_blank">More info</a>.
      */
-    public function putById(string $id, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiRequest $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse
+    public function putById(string $id, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiRequest $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\WaitingStrategyApiResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 }

@@ -12,9 +12,9 @@ final class Bulks extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * See the scheduled time of your Email messages.
      */
-    public static function get(\InfobipSDK\GetParams\Email\Resource1\Bulks $params): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkScheduleResponse
+    public static function get(?\InfobipSDK\Params\Query\Email\Resource1\Bulks\Get $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkScheduleResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Bulks::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Bulks::class)->get($query);
     }
 
     /** PUT /email/1/bulks [operationId: reschedule-emails] */
@@ -25,8 +25,8 @@ final class Bulks extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Before rescheduling, set the bulk status to `PAUSED`. After rescheduling, set the bulk status to `PENDING` to resume sending.
      */
-    public static function put(\InfobipSDK\PutParams\Email\Resource1\Bulks $params): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkRescheduleResponse
+    public static function put(\InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkRescheduleRequest $body, ?\InfobipSDK\Params\Query\Email\Resource1\Bulks\Put $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkRescheduleResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Bulks::class)->put($params);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Bulks::class)->put($body, $query);
     }
 }

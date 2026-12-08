@@ -12,9 +12,9 @@ final class Files extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get audio files with pagination. Maximum number of pages is 100.
      */
-    public static function get(?\InfobipSDK\GetParams\Calls\Resource1\Files $params = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\FilePage
+    public static function get(?\InfobipSDK\Params\Query\Calls\Resource1\Files\Get $query = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\FilePage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Files::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Files::class)->get($query);
     }
 
     /** POST /calls/1/files [operationId: upload-calls-audio-file] */
@@ -23,9 +23,9 @@ final class Files extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Upload an audio file. Uploaded files can be played on calls, dialogs or conferences. The file will be removed if it is not used for 90 days.
      */
-    public static function post(?\InfobipSDK\Requests\Calls\Resource1\Files\Post $payload = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\File
+    public static function post(\InfobipSDK\DTOs\Calls\Resource1\Files\Post|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\File
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Files::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Files::class)->post($body);
     }
 
     /** DELETE /calls/1/files/{fileId} [operationId: delete-calls-file] */

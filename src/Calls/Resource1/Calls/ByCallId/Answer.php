@@ -12,8 +12,8 @@ final class Answer extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Answer a call.
      */
-    public static function post(string $callId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\AnswerRequest $payload): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
+    public static function post(string $callId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\AnswerRequest $body): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Calls\ByCallId\Answer::class)->post($callId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Calls\ByCallId\Answer::class)->post($callId, $body);
     }
 }

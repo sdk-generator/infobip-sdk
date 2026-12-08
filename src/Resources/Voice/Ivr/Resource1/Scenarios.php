@@ -50,10 +50,10 @@ final class Scenarios extends \InfobipSDK\Client
      *
      * This method allows you to search Voice IVR Scenarios by name. To get a list of all IVR Scenarios, make a request without any parameters.
      */
-    public function get(?\InfobipSDK\GetParams\Voice\Ivr\Resource1\Scenarios $params = null): \InfobipSDK\Collections\Voice\Ivr\Resource1\Scenarios\Get\Resource1ScenariosCollection
+    public function get(?\InfobipSDK\Params\Query\Voice\Ivr\Resource1\Scenarios\Get $query = null): \InfobipSDK\Collections\Voice\Ivr\Resource1\Scenarios\Get\Resource1ScenariosCollection
     {
         /** @var \InfobipSDK\Collections\Voice\Ivr\Resource1\Scenarios\Get\Resource1ScenariosCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -112,10 +112,10 @@ final class Scenarios extends \InfobipSDK\Client
      *
      * This method allows you to create a Voice IVR Scenario. The IVR scenario will be removed if not used for more than 1 year.
      */
-    public function post(\InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioRequest $payload): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse
+    public function post(\InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioRequest $body): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse
     {
         /** @var \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -169,7 +169,7 @@ final class Scenarios extends \InfobipSDK\Client
      */
     public function deleteById(string $id): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
+        $this->executeInputs(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
         return;
     }
 
@@ -225,7 +225,7 @@ final class Scenarios extends \InfobipSDK\Client
     public function getById(string $id): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse
     {
         /** @var \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -289,10 +289,10 @@ final class Scenarios extends \InfobipSDK\Client
      *
      * This method allows you to update a Voice IVR Scenario. Changes may take up to 10 minutes to apply.
      */
-    public function putById(string $id, \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioRequest $payload): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse
+    public function putById(string $id, \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioRequest $body): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse
     {
         /** @var \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 }

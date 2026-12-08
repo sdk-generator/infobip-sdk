@@ -12,9 +12,9 @@ final class Recordings extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows deleting call recordings based on correlation ID.
      */
-    public static function delete(\InfobipSDK\DeleteParams\Callrouting\Resource1\Recordings $params): \InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591e\CallRoutingRecordingApiResponse
+    public static function delete(?\InfobipSDK\Params\Query\Callrouting\Resource1\Recordings\Delete $query = null): \InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591e\CallRoutingRecordingApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Callrouting\Resource1\Recordings::class)->delete($params);
+        return self::client()->resource(\InfobipSDK\Resources\Callrouting\Resource1\Recordings::class)->delete($query);
     }
 
     /** GET /callrouting/1/recordings [operationId: search-call-routing-recording] */
@@ -23,8 +23,8 @@ final class Recordings extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows searching and filtering based on various recording data properties.
      */
-    public static function get(?\InfobipSDK\GetParams\Callrouting\Resource1\Recordings $params = null): \InfobipSDK\DTOs\Aa157138bc28697f89db8325cc3d3ce20c0f3c72c30b6831a5435f3f2d211cfe\CallRoutingRecordingPage
+    public static function get(?\InfobipSDK\Params\Query\Callrouting\Resource1\Recordings\Get $query = null): \InfobipSDK\DTOs\Aa157138bc28697f89db8325cc3d3ce20c0f3c72c30b6831a5435f3f2d211cfe\CallRoutingRecordingPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Callrouting\Resource1\Recordings::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Callrouting\Resource1\Recordings::class)->get($query);
     }
 }

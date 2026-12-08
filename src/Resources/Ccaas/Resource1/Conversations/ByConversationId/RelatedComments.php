@@ -65,7 +65,7 @@ final class RelatedComments extends \InfobipSDK\Client
     public function get(string $conversationId): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedCommentsApiResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedCommentsApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['conversationId' => $conversationId]);
         return $result;
     }
 }

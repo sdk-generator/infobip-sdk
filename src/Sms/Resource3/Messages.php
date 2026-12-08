@@ -15,8 +15,8 @@ final class Messages extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * This endpoint is the successor of [Send SMS message](#channels/sms/send-sms-message) and [Send binary SMS message](#channels/sms/send-binary-sms-message).
      * Documentation: https://www.infobip.com/docs/sms
      */
-    public static function post(\InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SmsRequestEnvelope $payload): \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SmsResponseEnvelope
+    public static function post(\InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SmsRequestEnvelope $body): \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SmsResponseEnvelope
     {
-        return self::client()->resource(\InfobipSDK\Resources\Sms\Resource3\Messages::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Sms\Resource3\Messages::class)->post($body);
     }
 }

@@ -57,10 +57,10 @@ final class Sms extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function get(string $numberKey, ?\InfobipSDK\GetParams\Numbers\Resource2\Numbers\ByNumberKey\Sms $params = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurations
+    public function get(string $numberKey, ?\InfobipSDK\Params\Query\Numbers\Resource2\Numbers\ByNumberKey\Sms\Get $query = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurations
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurations $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['numberKey' => $numberKey], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['numberKey' => $numberKey], query: $query);
         return $result;
     }
 
@@ -132,10 +132,10 @@ final class Sms extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function post(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfiguration $payload): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration
+    public function post(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfiguration $body): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 
@@ -207,10 +207,10 @@ final class Sms extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function put(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration $payload): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration
+    public function put(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration $body): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 
@@ -269,7 +269,7 @@ final class Sms extends \InfobipSDK\Client
      */
     public function deleteByConfigurationKey(\InfobipSDK\PathParams\Numbers\Resource2\Numbers\ByNumberKey\Sms\ByConfigurationKey $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_CONFIGURATION_KEY), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_CONFIGURATION_KEY), path: $identifier);
         return;
     }
 
@@ -327,7 +327,7 @@ final class Sms extends \InfobipSDK\Client
     public function getByConfigurationKey(\InfobipSDK\PathParams\Numbers\Resource2\Numbers\ByNumberKey\Sms\ByConfigurationKey $identifier): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\StoredMoConfiguration $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CONFIGURATION_KEY), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CONFIGURATION_KEY), path: $identifier);
         return $result;
     }
 }

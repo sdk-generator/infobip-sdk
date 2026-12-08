@@ -75,9 +75,9 @@ final class Persons extends \InfobipSDK\Client
      *
      * Use this method to remove persons from a company.<br>**NOTE** Array size is limited to `1000` persons.
      */
-    public function delete(?\InfobipSDK\DeleteParams\People\Resource2\Companies\Persons $params = null): void
+    public function delete(\InfobipSDK\Requests\AllOfBatchRemovePersonsFromCompanyBody\CompanyBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Companies\Persons\Delete $query = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), parameters: $params);
+        $this->executeInputs(self::operation(self::DELETE), body: $body, query: $query);
         return;
     }
 
@@ -150,9 +150,9 @@ final class Persons extends \InfobipSDK\Client
      *
      * Use this method to add persons to a company.<br>**NOTE** Array size is limited to `1000` persons.
      */
-    public function patch(?\InfobipSDK\PatchParams\People\Resource2\Companies\Persons $params = null): void
+    public function patch(\InfobipSDK\Requests\AllOfBatchAddPersonsToCompanyBody\CompanyBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Companies\Persons\Patch $query = null): void
     {
-        $this->executeArguments(self::operation(self::PATCH), parameters: $params);
+        $this->executeInputs(self::operation(self::PATCH), body: $body, query: $query);
         return;
     }
 }

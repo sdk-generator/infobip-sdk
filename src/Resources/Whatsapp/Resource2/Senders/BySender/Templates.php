@@ -64,7 +64,7 @@ final class Templates extends \InfobipSDK\Client
     public function get(string $sender): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatesApiResponse
     {
         /** @var \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatesApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sender' => $sender]);
         return $result;
     }
 
@@ -137,10 +137,10 @@ final class Templates extends \InfobipSDK\Client
      * Create a WhatsApp template. Once created, Infobip submits the template for WhatsApp's review and approval. When approved, a template can be sent to end users. Refer to [template guidelines](https://www.infobip.com/docs/whatsapp/remaining-compliant#message-templates) for additional info.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function post(string $sender, \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatePublicApiRequest $payload): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
+    public function post(string $sender, \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatePublicApiRequest $body): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
     {
         /** @var \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender], body: $body);
         return $result;
     }
 
@@ -218,7 +218,7 @@ final class Templates extends \InfobipSDK\Client
      */
     public function deleteById(\InfobipSDK\PathParams\Whatsapp\Resource2\Senders\BySender\Templates\ById $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_ID), path: $identifier);
         return;
     }
 
@@ -285,7 +285,7 @@ final class Templates extends \InfobipSDK\Client
     public function getById(\InfobipSDK\PathParams\Whatsapp\Resource2\Senders\BySender\Templates\ById $identifier): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
     {
         /** @var \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: $identifier);
         return $result;
     }
 
@@ -359,10 +359,10 @@ final class Templates extends \InfobipSDK\Client
      * * Approved templates can be edited up to 10 times in a 30-day window, or 1 time in a 24-hour window. Rejected or paused templates can be edited an unlimited number of times.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function patchById(\InfobipSDK\PathParams\Whatsapp\Resource2\Senders\BySender\Templates\ById $identifier, \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateEditPublicApiRequest $payload): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
+    public function patchById(\InfobipSDK\PathParams\Whatsapp\Resource2\Senders\BySender\Templates\ById $identifier, \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateEditPublicApiRequest $body): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
     {
         /** @var \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_ID), path: $identifier, body: $body);
         return $result;
     }
 }

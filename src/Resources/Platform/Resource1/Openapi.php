@@ -34,7 +34,7 @@ final class Openapi extends \InfobipSDK\Client
     public function get(): \InfobipSDK\DTOs\D2eeca5070e19d116b5e48cb8dbc21132490d09f32a707af8c36324fa50d906d\OpenAPI
     {
         /** @var \InfobipSDK\DTOs\D2eeca5070e19d116b5e48cb8dbc21132490d09f32a707af8c36324fa50d906d\OpenAPI $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -71,7 +71,7 @@ final class Openapi extends \InfobipSDK\Client
     public function getByProduct(string $product): \InfobipSDK\DTOs\D2eeca5070e19d116b5e48cb8dbc21132490d09f32a707af8c36324fa50d906d\OpenAPI
     {
         /** @var \InfobipSDK\DTOs\D2eeca5070e19d116b5e48cb8dbc21132490d09f32a707af8c36324fa50d906d\OpenAPI $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_PRODUCT), path: ['product' => $product]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_PRODUCT), path: ['product' => $product]);
         return $result;
     }
 }

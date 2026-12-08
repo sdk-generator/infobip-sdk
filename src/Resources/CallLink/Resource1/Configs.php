@@ -60,10 +60,10 @@ final class Configs extends \InfobipSDK\Client
      *
      * Use this method to retrieve all call link configurations.
      */
-    public function get(?\InfobipSDK\GetParams\CallLink\Resource1\Configs $params = null): \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\CallLinkConfigPage
+    public function get(?\InfobipSDK\Params\Query\CallLink\Resource1\Configs\Get $query = null): \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\CallLinkConfigPage
     {
         /** @var \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\CallLinkConfigPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class Configs extends \InfobipSDK\Client
      *
      * Use this method to add a new call link configuration.
      */
-    public function post(\InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $payload): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
+    public function post(\InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $body): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
     {
         /** @var \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -194,7 +194,7 @@ final class Configs extends \InfobipSDK\Client
     public function deleteById(string $id): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
     {
         /** @var \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -255,7 +255,7 @@ final class Configs extends \InfobipSDK\Client
     public function getById(string $id): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
     {
         /** @var \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -325,10 +325,10 @@ final class Configs extends \InfobipSDK\Client
      * Use this method to update a call link configuration.
      * New values for configuration attributes replace the existing ones. If no value is passed in the request, the attribute keeps its value.
      */
-    public function patchById(string $id, \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $payload): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
+    public function patchById(string $id, \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $body): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
     {
         /** @var \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 
@@ -399,10 +399,10 @@ final class Configs extends \InfobipSDK\Client
      * New values for configuration attributes replace the existing ones. If no value is passed,
      * the attribute is set to empty or to default, if available.
      */
-    public function putById(string $id, \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $payload): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
+    public function putById(string $id, \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $body): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
     {
         /** @var \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 }

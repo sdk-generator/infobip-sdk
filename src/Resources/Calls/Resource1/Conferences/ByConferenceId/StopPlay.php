@@ -63,7 +63,7 @@ final class StopPlay extends \InfobipSDK\Client
     public function post(string $conferenceId): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
     {
         /** @var \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['conferenceId' => $conferenceId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['conferenceId' => $conferenceId]);
         return $result;
     }
 }

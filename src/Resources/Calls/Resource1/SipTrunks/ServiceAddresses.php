@@ -60,10 +60,10 @@ final class ServiceAddresses extends \InfobipSDK\Client
      *
      * Get SIP trunk service addresses.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\SipTrunks\ServiceAddresses $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\SipTrunkServiceAddressPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\SipTrunks\ServiceAddresses\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\SipTrunkServiceAddressPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\SipTrunkServiceAddressPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class ServiceAddresses extends \InfobipSDK\Client
      *
      * Create a SIP trunk service address.
      */
-    public function post(\InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddressRequest $payload): \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress
+    public function post(\InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddressRequest $body): \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress
     {
         /** @var \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -199,7 +199,7 @@ final class ServiceAddresses extends \InfobipSDK\Client
     public function deleteBySipTrunkServiceAddressId(string $sipTrunkServiceAddressId): \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress
     {
         /** @var \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_SIP_TRUNK_SERVICE_ADDRESS_ID), path: ['sipTrunkServiceAddressId' => $sipTrunkServiceAddressId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_SIP_TRUNK_SERVICE_ADDRESS_ID), path: ['sipTrunkServiceAddressId' => $sipTrunkServiceAddressId]);
         return $result;
     }
 
@@ -265,7 +265,7 @@ final class ServiceAddresses extends \InfobipSDK\Client
     public function getBySipTrunkServiceAddressId(string $sipTrunkServiceAddressId): \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress
     {
         /** @var \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_SIP_TRUNK_SERVICE_ADDRESS_ID), path: ['sipTrunkServiceAddressId' => $sipTrunkServiceAddressId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_SIP_TRUNK_SERVICE_ADDRESS_ID), path: ['sipTrunkServiceAddressId' => $sipTrunkServiceAddressId]);
         return $result;
     }
 
@@ -334,10 +334,10 @@ final class ServiceAddresses extends \InfobipSDK\Client
      *
      * Update SIP trunk service address.
      */
-    public function putBySipTrunkServiceAddressId(string $sipTrunkServiceAddressId, \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddressRequest $payload): \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress
+    public function putBySipTrunkServiceAddressId(string $sipTrunkServiceAddressId, \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddressRequest $body): \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress
     {
         /** @var \InfobipSDK\DTOs\N5cec81334b90b810e64e8923d2a0d906614be46012f19935bf49fd13e921d8b2\PublicSipTrunkServiceAddress $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_SIP_TRUNK_SERVICE_ADDRESS_ID), $payload, path: ['sipTrunkServiceAddressId' => $sipTrunkServiceAddressId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_SIP_TRUNK_SERVICE_ADDRESS_ID), path: ['sipTrunkServiceAddressId' => $sipTrunkServiceAddressId], body: $body);
         return $result;
     }
 }

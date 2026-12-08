@@ -65,10 +65,13 @@ final class Recordings extends \InfobipSDK\Client
      *
      * This method allows deleting Calls Markup Language recordings based on markup recording ID.
      */
-    public function delete(\InfobipSDK\DeleteParams\Markuplanguage\Resource1\Recordings $params): \InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591e\MarkupLanguageRecordingApiResponse
+    public function delete(?\InfobipSDK\Params\Query\Markuplanguage\Resource1\Recordings\Delete $query = null): \InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591e\MarkupLanguageRecordingApiResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591e\MarkupLanguageRecordingApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), query: $query);
         return $result;
     }
 
@@ -126,10 +129,10 @@ final class Recordings extends \InfobipSDK\Client
      *
      * This method allows searching and filtering of Calls Markup Language recordings based on various properties.
      */
-    public function get(?\InfobipSDK\GetParams\Markuplanguage\Resource1\Recordings $params = null): \InfobipSDK\DTOs\Aa157138bc28697f89db8325cc3d3ce20c0f3c72c30b6831a5435f3f2d211cfe\CallsMarkupLanguageRecordingPage
+    public function get(?\InfobipSDK\Params\Query\Markuplanguage\Resource1\Recordings\Get $query = null): \InfobipSDK\DTOs\Aa157138bc28697f89db8325cc3d3ce20c0f3c72c30b6831a5435f3f2d211cfe\CallsMarkupLanguageRecordingPage
     {
         /** @var \InfobipSDK\DTOs\Aa157138bc28697f89db8325cc3d3ce20c0f3c72c30b6831a5435f3f2d211cfe\CallsMarkupLanguageRecordingPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

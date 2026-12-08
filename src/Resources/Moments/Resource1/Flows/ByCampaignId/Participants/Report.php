@@ -61,10 +61,13 @@ final class Report extends \InfobipSDK\Client
      * Use this API endpoint to fetch a report to confirm that all persons have been successfully added to the flow.
      *                 Please note that report is stored for 30 days.
      */
-    public function get(int $campaignId, \InfobipSDK\GetParams\Moments\Resource1\Flows\ByCampaignId\Participants\Report $params): \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowParticipantsReportResponse
+    public function get(int $campaignId, ?\InfobipSDK\Params\Query\Moments\Resource1\Flows\ByCampaignId\Participants\Report\Get $query = null): \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowParticipantsReportResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowParticipantsReportResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['campaignId' => $campaignId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['campaignId' => $campaignId], query: $query);
         return $result;
     }
 }

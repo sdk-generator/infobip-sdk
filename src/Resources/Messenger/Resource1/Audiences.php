@@ -61,10 +61,13 @@ final class Audiences extends \InfobipSDK\Client
      * Retrieve all custom audiences for the given ad account.
      * Documentation: https://www.infobip.com/docs/facebook-messenger
      */
-    public function get(\InfobipSDK\GetParams\Messenger\Resource1\Audiences $params): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\GetAudiencesResponse
+    public function get(?\InfobipSDK\Params\Query\Messenger\Resource1\Audiences\Get $query = null): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\GetAudiencesResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\GetAudiencesResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -132,10 +135,10 @@ final class Audiences extends \InfobipSDK\Client
      * Create a new custom audience for marketing messages. Users can be uploaded to this audience to grow the marketing messages subscriber base.
      * Documentation: https://www.infobip.com/docs/facebook-messenger
      */
-    public function post(\InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceRequest $payload): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceResponse
+    public function post(\InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceRequest $body): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceResponse
     {
         /** @var \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -203,7 +206,7 @@ final class Audiences extends \InfobipSDK\Client
      */
     public function deleteByAudienceId(string $audienceId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_AUDIENCE_ID), path: ['audienceId' => $audienceId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_AUDIENCE_ID), path: ['audienceId' => $audienceId]);
         return;
     }
 }

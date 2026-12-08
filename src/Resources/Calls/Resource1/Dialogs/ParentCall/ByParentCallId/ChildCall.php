@@ -74,10 +74,10 @@ final class ChildCall extends \InfobipSDK\Client
      *
      * Create a dialog with existing calls.
      */
-    public function postByChildCallId(\InfobipSDK\PathParams\Calls\Resource1\Dialogs\ParentCall\ByParentCallId\ChildCall\ByChildCallId $identifier, \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogWithExistingCallsRequest $payload): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
+    public function postByChildCallId(\InfobipSDK\PathParams\Calls\Resource1\Dialogs\ParentCall\ByParentCallId\ChildCall\ByChildCallId $identifier, \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogWithExistingCallsRequest $body): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
     {
         /** @var \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse $result */
-        $result = $this->executeBody(self::operation(self::POST_BY_CHILD_CALL_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST_BY_CHILD_CALL_ID), path: $identifier, body: $body);
         return $result;
     }
 }

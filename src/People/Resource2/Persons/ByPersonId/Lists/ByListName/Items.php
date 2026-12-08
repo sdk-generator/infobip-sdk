@@ -14,9 +14,9 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function delete(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\DeleteParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $params): mixed
+    public static function delete(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\Delete $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->delete($identifier, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->delete($identifier, $query);
     }
 
     /** GET /people/2/persons/{personId}/lists/{listName}/items [operationId: deprecated-get-list-items] */
@@ -27,9 +27,9 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function get(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\GetParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $params): mixed
+    public static function get(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\Get $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->get($identifier, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->get($identifier, $query);
     }
 
     /** POST /people/2/persons/{personId}/lists/{listName}/items [operationId: deprecated-append-list-items] */
@@ -40,9 +40,9 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function post(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\Collections\DeprecatedAppendListItemsBodyArray\ItemsBodyCollection $payload): mixed
+    public static function post(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\Collections\DeprecatedAppendListItemsBodyArray\ItemsBodyCollection $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->post($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->post($identifier, $body);
     }
 
     /** PATCH /people/2/persons/{personId}/lists/{listName}/items/{itemId} [operationId: deprecated-update-list-item] */
@@ -53,9 +53,9 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function patchByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\Requests\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Patch $payload): mixed
+    public static function patchByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Patch $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->patchByItemId($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->patchByItemId($identifier, $body);
     }
 
     /** PUT /people/2/persons/{personId}/lists/{listName}/items/{itemId} [operationId: deprecated-replace-list-item] */
@@ -66,8 +66,8 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function putByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\Requests\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Put $payload): mixed
+    public static function putByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Put $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->putByItemId($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->putByItemId($identifier, $body);
     }
 }

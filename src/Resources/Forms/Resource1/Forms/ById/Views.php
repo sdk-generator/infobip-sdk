@@ -49,7 +49,7 @@ final class Views extends \InfobipSDK\Client
     public function post(string $id): \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ApiStatusResponse
     {
         /** @var \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ApiStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id]);
         return $result;
     }
 }

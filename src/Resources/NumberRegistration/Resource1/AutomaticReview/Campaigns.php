@@ -66,7 +66,7 @@ final class Campaigns extends \InfobipSDK\Client
     public function postByCampaignUuid(string $campaignUuid): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ReviewSubmissionResponse
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ReviewSubmissionResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST_BY_CAMPAIGN_UUID), path: ['campaignUuid' => $campaignUuid]);
+        $result = $this->executeInputs(self::operation(self::POST_BY_CAMPAIGN_UUID), path: ['campaignUuid' => $campaignUuid]);
         return $result;
     }
 }

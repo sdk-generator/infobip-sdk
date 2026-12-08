@@ -14,9 +14,9 @@ final class Audio extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Results are ordered newest first. Use this endpoint to get more information about your uploaded audio files.
      */
-    public static function get(?\InfobipSDK\GetParams\Voice\RinglessVoicemail\Resource1\Audio $params = null): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListResponse
+    public static function get(?\InfobipSDK\Params\Query\Voice\RinglessVoicemail\Resource1\Audio\Get $query = null): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioListResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Voice\RinglessVoicemail\Resource1\Audio::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Voice\RinglessVoicemail\Resource1\Audio::class)->get($query);
     }
 
     /** POST /voice/ringless-voicemail/1/audio [operationId: upload-ringless-audio] */
@@ -29,9 +29,9 @@ final class Audio extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * The returned audioId can be used when sending a ringless voicemail with content type AUDIO_ID. Audio files are retained indefinitely until explicitly deleted.
      */
-    public static function post(\InfobipSDK\Requests\Voice\RinglessVoicemail\Resource1\Audio\Post $payload): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioUploadResponse
+    public static function post(\InfobipSDK\DTOs\Voice\RinglessVoicemail\Resource1\Audio\Post $body): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\AudioUploadResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Voice\RinglessVoicemail\Resource1\Audio::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Voice\RinglessVoicemail\Resource1\Audio::class)->post($body);
     }
 
     /** DELETE /voice/ringless-voicemail/1/audio/{audioId} [operationId: delete-ringless-audio] */

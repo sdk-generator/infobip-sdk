@@ -68,10 +68,13 @@ final class Content extends \InfobipSDK\Client
      *
      * This method allows you to upload binary content that you can reference when sending Email messages.
      */
-    public function post(\InfobipSDK\PostParams\Email\Resource1\Content $params): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\UploadBinaryResult
+    public function post(string|\Psr\Http\Message\StreamInterface|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Headers\Email\Resource1\Content\Post $headers = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\UploadBinaryResult
     {
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\UploadBinaryResult $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, headers: $headers);
         return $result;
     }
 }

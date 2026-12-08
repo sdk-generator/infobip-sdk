@@ -36,8 +36,8 @@ final class CallTimeouts extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update call timeout configuration. Null field will resolve to default value.
      */
-    public static function put(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\CallTimeoutApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\CallTimeoutApiModel
+    public static function put(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\CallTimeoutApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\CallTimeoutApiModel
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\CallTimeouts::class)->put($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\CallTimeouts::class)->put($body);
     }
 }

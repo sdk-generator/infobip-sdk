@@ -16,9 +16,9 @@ final class TrustedMsisdns extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * **Intended for non-CPaaSX accounts.** CPaaSX accounts should use the CPaaSX Signals trusted MSISDNs API.
      *
      */
-    public static function delete(\InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnRequest $payload): mixed
+    public static function delete(\InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnRequest $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource1\TrustedMsisdns::class)->delete($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource1\TrustedMsisdns::class)->delete($body);
     }
 
     /** POST /signals/1/trusted-msisdns [operationId: add-trusted-msisdns] */
@@ -31,8 +31,8 @@ final class TrustedMsisdns extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * **Intended for non-CPaaSX accounts.** CPaaSX accounts should use the CPaaSX Signals trusted MSISDNs API.
      *
      */
-    public static function post(\InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnRequest $payload): mixed
+    public static function post(\InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnRequest $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource1\TrustedMsisdns::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource1\TrustedMsisdns::class)->post($body);
     }
 }

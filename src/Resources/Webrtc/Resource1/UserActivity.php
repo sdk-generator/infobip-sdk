@@ -60,10 +60,13 @@ final class UserActivity extends \InfobipSDK\Client
      *
      * Get a page of a WebRTC user activity matching query criteria.
      */
-    public function get(\InfobipSDK\GetParams\Webrtc\Resource1\UserActivity $params): \InfobipSDK\DTOs\Dc38425c131b95e4c45181495294ce145519edf2a5db70e09ac8bc816d8bceba\UserActivityPageResponse
+    public function get(?\InfobipSDK\Params\Query\Webrtc\Resource1\UserActivity\Get $query = null): \InfobipSDK\DTOs\Dc38425c131b95e4c45181495294ce145519edf2a5db70e09ac8bc816d8bceba\UserActivityPageResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\Dc38425c131b95e4c45181495294ce145519edf2a5db70e09ac8bc816d8bceba\UserActivityPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

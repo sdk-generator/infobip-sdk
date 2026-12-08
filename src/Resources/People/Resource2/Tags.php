@@ -65,10 +65,10 @@ final class Tags extends \InfobipSDK\Client
      *
      * Use this method to get a list of tags with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\People\Resource2\Tags $params = null): \InfobipSDK\Collections\People\Resource2\Tags\Get\Resource2TagsCollection
+    public function get(?\InfobipSDK\Params\Query\People\Resource2\Tags\Get $query = null): \InfobipSDK\Collections\People\Resource2\Tags\Get\Resource2TagsCollection
     {
         /** @var \InfobipSDK\Collections\People\Resource2\Tags\Get\Resource2TagsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -142,10 +142,10 @@ final class Tags extends \InfobipSDK\Client
      *
      * Use this method to create a new tag.
      */
-    public function post(?\InfobipSDK\Requests\TagBodyRequest $payload = null): \InfobipSDK\Responses\People\Resource2\Tags\Post\Resource2TagsResponse
+    public function post(\InfobipSDK\Requests\TagBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\People\Resource2\Tags\Post\Resource2TagsResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Tags\Post\Resource2TagsResponse $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::POST), $payload) : $this->executeArguments(self::operation(self::POST));
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -235,7 +235,7 @@ final class Tags extends \InfobipSDK\Client
     public function deleteByName(string $name): string
     {
         /** @var string $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_NAME), path: ['name' => $name]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_NAME), path: ['name' => $name]);
         return $result;
     }
 
@@ -306,7 +306,7 @@ final class Tags extends \InfobipSDK\Client
     public function getByName(string $name): \InfobipSDK\Responses\People\Resource2\Tags\ByName\Get\TagsByNameResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Tags\ByName\Get\TagsByNameResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_NAME), path: ['name' => $name]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_NAME), path: ['name' => $name]);
         return $result;
     }
 }

@@ -66,7 +66,7 @@ final class Templates extends \InfobipSDK\Client
     public function get(string $sender): \InfobipSDK\DTOs\N18564d7c4791a7efa60d2b6c8cb85f3f93b60abdd39e67aaeb1d653e4aff3ecd\V1TemplatesApiResponse
     {
         /** @var \InfobipSDK\DTOs\N18564d7c4791a7efa60d2b6c8cb85f3f93b60abdd39e67aaeb1d653e4aff3ecd\V1TemplatesApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sender' => $sender]);
         return $result;
     }
 
@@ -141,10 +141,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function post(string $sender, \InfobipSDK\DTOs\N8cb345d2b2e2a0cd5a7383bf2012768938eaa465c6e4f6554958ac7f4a58aa3f\V1TemplatePublicApiRequest $payload): \InfobipSDK\DTOs\N18564d7c4791a7efa60d2b6c8cb85f3f93b60abdd39e67aaeb1d653e4aff3ecd\V1TemplateApiResponse
+    public function post(string $sender, \InfobipSDK\DTOs\N8cb345d2b2e2a0cd5a7383bf2012768938eaa465c6e4f6554958ac7f4a58aa3f\V1TemplatePublicApiRequest $body): \InfobipSDK\DTOs\N18564d7c4791a7efa60d2b6c8cb85f3f93b60abdd39e67aaeb1d653e4aff3ecd\V1TemplateApiResponse
     {
         /** @var \InfobipSDK\DTOs\N18564d7c4791a7efa60d2b6c8cb85f3f93b60abdd39e67aaeb1d653e4aff3ecd\V1TemplateApiResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender], body: $body);
         return $result;
     }
 }

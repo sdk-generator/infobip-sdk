@@ -56,10 +56,13 @@ final class Stats extends \InfobipSDK\Client
      *
      * This endpoint retrieves score statistics for a specific user in a campaign.
      */
-    public function get(\InfobipSDK\GetParams\Vocalize\Resource2\Scores\Stats $params): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\ScoreStatsResponse
+    public function get(?\InfobipSDK\Params\Query\Vocalize\Resource2\Scores\Stats\Get $query = null): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\ScoreStatsResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\ScoreStatsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

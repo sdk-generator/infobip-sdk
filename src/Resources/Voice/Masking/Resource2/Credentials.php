@@ -61,7 +61,7 @@ final class Credentials extends \InfobipSDK\Client
      */
     public function delete(): void
     {
-        $this->executeOperation(self::operation(self::DELETE));
+        $this->executeInputs(self::operation(self::DELETE));
         return;
     }
 
@@ -122,7 +122,7 @@ final class Credentials extends \InfobipSDK\Client
     public function get(): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
     {
         /** @var \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -189,10 +189,10 @@ final class Credentials extends \InfobipSDK\Client
      *
      * This method allows you to create Voice number masking credentials.
      */
-    public function post(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsBody $payload): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
+    public function post(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsBody $body): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
     {
         /** @var \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -261,10 +261,10 @@ final class Credentials extends \InfobipSDK\Client
      *
      * This method allows you to update Voice number masking credentials.
      */
-    public function put(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsBody $payload): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
+    public function put(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsBody $body): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
     {
         /** @var \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body);
         return $result;
     }
 }

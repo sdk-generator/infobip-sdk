@@ -16,9 +16,9 @@ final class DailyLimits extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsResponse
+    public static function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteDailyLimitsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits::class)->delete($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits::class)->delete($configId, $body);
     }
 
     /** GET /signals/2/configs/blocking/{configId}/daily-limits [operationId: get-daily-limits] */
@@ -31,9 +31,9 @@ final class DailyLimits extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function get(string $configId, ?\InfobipSDK\GetParams\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits $params = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitPageResponse
+    public static function get(string $configId, ?\InfobipSDK\Params\Query\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits\Get $query = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitPageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits::class)->get($configId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits::class)->get($configId, $query);
     }
 
     /** PATCH /signals/2/configs/blocking/{configId}/daily-limits [operationId: update-daily-limits] */
@@ -46,9 +46,9 @@ final class DailyLimits extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function patch(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateDailyLimitsRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse
+    public static function patch(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateDailyLimitsRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits::class)->patch($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits::class)->patch($configId, $body);
     }
 
     /** POST /signals/2/configs/blocking/{configId}/daily-limits [operationId: create-daily-limits] */
@@ -61,8 +61,8 @@ final class DailyLimits extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateDailyLimitsRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse
+    public static function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateDailyLimitsRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits::class)->post($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\DailyLimits::class)->post($configId, $body);
     }
 }

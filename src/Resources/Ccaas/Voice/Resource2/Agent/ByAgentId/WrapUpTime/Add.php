@@ -68,7 +68,7 @@ final class Add extends \InfobipSDK\Client
     public function patchBySeconds(\InfobipSDK\PathParams\Ccaas\Voice\Resource2\Agent\ByAgentId\WrapUpTime\Add\BySeconds $identifier): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\StatusResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\StatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::PATCH_BY_SECONDS), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_SECONDS), path: $identifier);
         return $result;
     }
 }

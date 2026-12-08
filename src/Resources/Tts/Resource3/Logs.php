@@ -58,10 +58,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\\LogsResponse',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -69,10 +65,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * This method allows you to get logs of sent Voice messages. Voice logs are available for the last 48 hours!
      */
-    public function get(?\InfobipSDK\GetParams\Tts\Resource3\Logs $params = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\LogsResponse
+    public function get(?\InfobipSDK\Params\Query\Tts\Resource3\Logs\Get $query = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\LogsResponse
     {
         /** @var \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\LogsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

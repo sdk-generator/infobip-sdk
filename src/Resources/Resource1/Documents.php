@@ -12,9 +12,9 @@ final class Documents extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Upload a document prior to providing it as a requirement within a resource request.
      */
-    public static function post(?\InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\UploadDocumentApiDoc $payload = null): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\DocumentIdentifier
+    public static function post(\InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\UploadDocumentApiDoc|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\DocumentIdentifier
     {
-        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Documents::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Documents::class)->post($body);
     }
 
     /** DELETE /resources/1/documents/{documentId} [operationId: delete-document] */

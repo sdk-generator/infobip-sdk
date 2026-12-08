@@ -12,9 +12,9 @@ final class Recordings extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows deleting Calls Markup Language recordings based on markup recording ID.
      */
-    public static function delete(\InfobipSDK\DeleteParams\Markuplanguage\Resource1\Recordings $params): \InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591e\MarkupLanguageRecordingApiResponse
+    public static function delete(?\InfobipSDK\Params\Query\Markuplanguage\Resource1\Recordings\Delete $query = null): \InfobipSDK\DTOs\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591e\MarkupLanguageRecordingApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Recordings::class)->delete($params);
+        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Recordings::class)->delete($query);
     }
 
     /** GET /markuplanguage/1/recordings [operationId: get-markup-recordings] */
@@ -23,8 +23,8 @@ final class Recordings extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows searching and filtering of Calls Markup Language recordings based on various properties.
      */
-    public static function get(?\InfobipSDK\GetParams\Markuplanguage\Resource1\Recordings $params = null): \InfobipSDK\DTOs\Aa157138bc28697f89db8325cc3d3ce20c0f3c72c30b6831a5435f3f2d211cfe\CallsMarkupLanguageRecordingPage
+    public static function get(?\InfobipSDK\Params\Query\Markuplanguage\Resource1\Recordings\Get $query = null): \InfobipSDK\DTOs\Aa157138bc28697f89db8325cc3d3ce20c0f3c72c30b6831a5435f3f2d211cfe\CallsMarkupLanguageRecordingPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Recordings::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Recordings::class)->get($query);
     }
 }

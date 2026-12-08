@@ -55,10 +55,10 @@ final class Reports extends \InfobipSDK\Client
      *
      * Get one-time delivery reports to see which channel was used to deliver the failover message.
      */
-    public function get(?\InfobipSDK\GetParams\Omni\Resource1\Reports $params = null): \InfobipSDK\DTOs\N8a2ea8872469b182f7474a94d4bf931da42a6e2a1d1ba07898b1bc7dcdc85cd2\DeliveryReports
+    public function get(?\InfobipSDK\Params\Query\Omni\Resource1\Reports\Get $query = null): \InfobipSDK\DTOs\N8a2ea8872469b182f7474a94d4bf931da42a6e2a1d1ba07898b1bc7dcdc85cd2\DeliveryReports
     {
         /** @var \InfobipSDK\DTOs\N8a2ea8872469b182f7474a94d4bf931da42a6e2a1d1ba07898b1bc7dcdc85cd2\DeliveryReports $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

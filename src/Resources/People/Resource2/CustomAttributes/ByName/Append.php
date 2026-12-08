@@ -69,7 +69,7 @@ final class Append extends \InfobipSDK\Client
         ],
         'responseType' => 'array',
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Requests\\People\\Resource2\\CustomAttributes\\ByName\\Append\\AppendMapRequest',
+            'type' => '\\InfobipSDK\\DTOs\\People\\Resource2\\CustomAttributes\\ByName\\Append\\ByNameAppendMap',
             'nullable' => false,
             'required' => false,
             'rules' => [],
@@ -83,10 +83,10 @@ final class Append extends \InfobipSDK\Client
      *
      * @return list<mixed>
      */
-    public function post(string $name, ?\InfobipSDK\PostParams\People\Resource2\CustomAttributes\ByName\Append $params = null): array
+    public function post(string $name, \InfobipSDK\DTOs\People\Resource2\CustomAttributes\ByName\Append\ByNameAppendMap|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\CustomAttributes\ByName\Append\Post $query = null): array
     {
         /** @var list<mixed> $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['name' => $name], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['name' => $name], body: $body, query: $query);
         return $result;
     }
 }

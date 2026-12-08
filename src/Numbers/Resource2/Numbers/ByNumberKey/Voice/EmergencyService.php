@@ -40,9 +40,9 @@ final class EmergencyService extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * That address will also appear on the emergency services operator’s screen when you call.
      *
      */
-    public static function post(string $numberKey, \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $payload): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
+    public static function post(string $numberKey, \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $body): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
     {
-        return self::client()->resource(\InfobipSDK\Resources\Numbers\Resource2\Numbers\ByNumberKey\Voice\EmergencyService::class)->post($numberKey, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Numbers\Resource2\Numbers\ByNumberKey\Voice\EmergencyService::class)->post($numberKey, $body);
     }
 
     /** PUT /numbers/2/numbers/{numberKey}/voice/emergency-service [operationId: update-emergency-service] */
@@ -51,8 +51,8 @@ final class EmergencyService extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Update a Emergency Service Address
      */
-    public static function put(string $numberKey, \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $payload): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
+    public static function put(string $numberKey, \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $body): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
     {
-        return self::client()->resource(\InfobipSDK\Resources\Numbers\Resource2\Numbers\ByNumberKey\Voice\EmergencyService::class)->put($numberKey, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Numbers\Resource2\Numbers\ByNumberKey\Voice\EmergencyService::class)->put($numberKey, $body);
     }
 }

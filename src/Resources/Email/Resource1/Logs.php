@@ -55,10 +55,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * This method allows you to get logs for sent emails using their messageId. Email logs are available for the last 48 hours.
      */
-    public function get(?\InfobipSDK\GetParams\Email\Resource1\Logs $params = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailLogResponse
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailLogResponse
     {
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailLogResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

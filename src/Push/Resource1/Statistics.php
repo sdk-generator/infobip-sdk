@@ -12,8 +12,8 @@ final class Statistics extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * The following method allows you to retrieve statistics for a specific bulk of sent Push messages.
      */
-    public static function get(\InfobipSDK\GetParams\Push\Resource1\Statistics $params): \InfobipSDK\DTOs\A381f86553e288851808282b347a5f8bd7ba34b9b6feb33f5946feb4892476be\StatisticsResponse
+    public static function get(?\InfobipSDK\Params\Query\Push\Resource1\Statistics\Get $query = null): \InfobipSDK\DTOs\A381f86553e288851808282b347a5f8bd7ba34b9b6feb33f5946feb4892476be\StatisticsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Push\Resource1\Statistics::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Push\Resource1\Statistics::class)->get($query);
     }
 }

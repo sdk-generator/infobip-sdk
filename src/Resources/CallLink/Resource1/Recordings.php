@@ -60,10 +60,10 @@ final class Recordings extends \InfobipSDK\Client
      *
      * Use this method to filter and retrieve call link recordings.
      */
-    public function get(?\InfobipSDK\GetParams\CallLink\Resource1\Recordings $params = null): \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\RecordingPage
+    public function get(?\InfobipSDK\Params\Query\CallLink\Resource1\Recordings\Get $query = null): \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\RecordingPage
     {
         /** @var \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\RecordingPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -121,10 +121,10 @@ final class Recordings extends \InfobipSDK\Client
      *
      * Use this method to delete a call link recording by its ID.
      */
-    public function deleteById(string $id, ?\InfobipSDK\DeleteParams\CallLink\Resource1\Recordings\ById $params = null): \InfobipSDK\DTOs\N73e6f414ccb2e1e41274c061b50cf5765f69b642a3e0cca54b0248eb3baf086d\RecordingResponse
+    public function deleteById(string $id, ?\InfobipSDK\Params\Query\CallLink\Resource1\Recordings\ById\Delete $query = null): \InfobipSDK\DTOs\N73e6f414ccb2e1e41274c061b50cf5765f69b642a3e0cca54b0248eb3baf086d\RecordingResponse
     {
         /** @var \InfobipSDK\DTOs\N73e6f414ccb2e1e41274c061b50cf5765f69b642a3e0cca54b0248eb3baf086d\RecordingResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ID), path: ['id' => $id], query: $query);
         return $result;
     }
 }

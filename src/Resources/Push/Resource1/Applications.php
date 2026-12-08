@@ -58,7 +58,7 @@ final class Applications extends \InfobipSDK\Client
     public function get(): \InfobipSDK\DTOs\N5c2cf40bcaa0da78551dad80ceca0bb519c9f9fe84d6b1fad64401849b63d9ac\ApplicationResponse
     {
         /** @var \InfobipSDK\DTOs\N5c2cf40bcaa0da78551dad80ceca0bb519c9f9fe84d6b1fad64401849b63d9ac\ApplicationResponse $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -116,10 +116,10 @@ final class Applications extends \InfobipSDK\Client
      *
      * The following method allows you to fetch information about a specific application profile.
      */
-    public function getByApplicationCode(string $applicationCode, ?\InfobipSDK\GetParams\Push\Resource1\Applications\ByApplicationCode $params = null): \InfobipSDK\DTOs\N5c2cf40bcaa0da78551dad80ceca0bb519c9f9fe84d6b1fad64401849b63d9ac\ApplicationsResponse
+    public function getByApplicationCode(string $applicationCode, ?\InfobipSDK\Params\Query\Push\Resource1\Applications\ByApplicationCode\Get $query = null): \InfobipSDK\DTOs\N5c2cf40bcaa0da78551dad80ceca0bb519c9f9fe84d6b1fad64401849b63d9ac\ApplicationsResponse
     {
         /** @var \InfobipSDK\DTOs\N5c2cf40bcaa0da78551dad80ceca0bb519c9f9fe84d6b1fad64401849b63d9ac\ApplicationsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_APPLICATION_CODE), path: ['applicationCode' => $applicationCode], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_APPLICATION_CODE), path: ['applicationCode' => $applicationCode], query: $query);
         return $result;
     }
 }

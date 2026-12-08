@@ -65,10 +65,10 @@ final class Voices extends \InfobipSDK\Client
      *
      * This method allows you to retrieve all voices for the given language
      */
-    public function getByLanguage(string $language, ?\InfobipSDK\GetParams\Tts\Resource3\Voices\ByLanguage $params = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\GetVoicesResponse
+    public function getByLanguage(string $language, ?\InfobipSDK\Params\Query\Tts\Resource3\Voices\ByLanguage\Get $query = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\GetVoicesResponse
     {
         /** @var \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\GetVoicesResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_LANGUAGE), path: ['language' => $language], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_LANGUAGE), path: ['language' => $language], query: $query);
         return $result;
     }
 }

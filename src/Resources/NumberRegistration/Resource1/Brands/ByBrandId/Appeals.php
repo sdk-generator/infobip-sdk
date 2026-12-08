@@ -63,7 +63,7 @@ final class Appeals extends \InfobipSDK\Client
     public function get(string $brandId): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealsResponse
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['brandId' => $brandId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['brandId' => $brandId]);
         return $result;
     }
 }

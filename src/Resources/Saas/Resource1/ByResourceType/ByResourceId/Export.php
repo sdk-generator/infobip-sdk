@@ -69,7 +69,7 @@ final class Export extends \InfobipSDK\Client
     public function get(\InfobipSDK\PathParams\Saas\Resource1\ByResourceType\ByResourceId\Export $identifier): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier);
         return $result;
     }
 }

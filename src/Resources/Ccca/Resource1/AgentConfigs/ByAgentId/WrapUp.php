@@ -71,10 +71,10 @@ final class WrapUp extends \InfobipSDK\Client
      *
      * Use this method to create or update agent wrap up configuration.
      */
-    public function put(string $agentId, ?\InfobipSDK\PutParams\Ccca\Resource1\AgentConfigs\ByAgentId\WrapUp $params = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentConfigApiModel
+    public function put(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentConfigWrapUpApiModel|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\Ccca\Resource1\AgentConfigs\ByAgentId\WrapUp\Put $query = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentConfigApiModel $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['agentId' => $agentId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['agentId' => $agentId], body: $body, query: $query);
         return $result;
     }
 }

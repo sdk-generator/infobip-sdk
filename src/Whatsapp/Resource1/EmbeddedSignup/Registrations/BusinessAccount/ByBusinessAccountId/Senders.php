@@ -13,8 +13,8 @@ final class Senders extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Add a WhatsApp sender to your WhatsApp Business Account and initiate the verification process. If the sender is recognized as already verified, it will be automatically submitted for registration.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function post(int $businessAccountId, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\PhoneNumberRequest $payload): \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\WhatsAppSenderRegistrationResponse
+    public static function post(int $businessAccountId, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\PhoneNumberRequest $body): \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\WhatsAppSenderRegistrationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\EmbeddedSignup\Registrations\BusinessAccount\ByBusinessAccountId\Senders::class)->post($businessAccountId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\EmbeddedSignup\Registrations\BusinessAccount\ByBusinessAccountId\Senders::class)->post($businessAccountId, $body);
     }
 }

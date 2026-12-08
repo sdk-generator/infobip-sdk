@@ -25,9 +25,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Create a WhatsApp template. Once created, Infobip submits the template for WhatsApp's review and approval. When approved, a template can be sent to end users. Refer to [template guidelines](https://www.infobip.com/docs/whatsapp/remaining-compliant#message-templates) for additional info.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function post(string $sender, \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatePublicApiRequest $payload): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
+    public static function post(string $sender, \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatePublicApiRequest $body): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource2\Senders\BySender\Templates::class)->post($sender, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource2\Senders\BySender\Templates::class)->post($sender, $body);
     }
 
     /** DELETE /whatsapp/2/senders/{sender}/templates/{id} [operationId: delete-whatsapp-template] */
@@ -69,8 +69,8 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * * Approved templates can be edited up to 10 times in a 30-day window, or 1 time in a 24-hour window. Rejected or paused templates can be edited an unlimited number of times.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function patchById(\InfobipSDK\PathParams\Whatsapp\Resource2\Senders\BySender\Templates\ById $identifier, \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateEditPublicApiRequest $payload): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
+    public static function patchById(\InfobipSDK\PathParams\Whatsapp\Resource2\Senders\BySender\Templates\ById $identifier, \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateEditPublicApiRequest $body): \InfobipSDK\DTOs\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource2\Senders\BySender\Templates::class)->patchById($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource2\Senders\BySender\Templates::class)->patchById($identifier, $body);
     }
 }

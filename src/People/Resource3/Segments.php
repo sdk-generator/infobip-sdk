@@ -13,9 +13,9 @@ final class Segments extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Use this method to get a list of segments.
      * Documentation: https://www.infobip.com/docs/people/manage-audience#segments
      */
-    public static function get(?\InfobipSDK\GetParams\People\Resource3\Segments $params = null): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PageSegmentResponseDto
+    public static function get(?\InfobipSDK\Params\Query\People\Resource3\Segments\Get $query = null): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PageSegmentResponseDto
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Segments::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Segments::class)->get($query);
     }
 
     /** POST /people/3/segments [operationId: create-segment] */
@@ -25,9 +25,9 @@ final class Segments extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Use this method to create a segment.
      * Documentation: https://www.infobip.com/docs/people/manage-audience#segments
      */
-    public static function post(\InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentCreateDto $payload): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
+    public static function post(\InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentCreateDto $body): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Segments::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Segments::class)->post($body);
     }
 
     /** DELETE /people/3/segments/{segmentId} [operationId: delete-segment] */
@@ -61,8 +61,8 @@ final class Segments extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Use this method to update a segment.
      * Documentation: https://www.infobip.com/docs/people/manage-audience#segments
      */
-    public static function putBySegmentId(int $segmentId, \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentUpdateDto $payload): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
+    public static function putBySegmentId(int $segmentId, \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentUpdateDto $body): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Segments::class)->putBySegmentId($segmentId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Segments::class)->putBySegmentId($segmentId, $body);
     }
 }

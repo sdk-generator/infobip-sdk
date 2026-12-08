@@ -48,15 +48,6 @@ final class Requests extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\\PageResourceOrderApiDoc',
-        'querySerialization' => [
-            'applicationId' => 'multi',
-            'countryCode' => 'multi',
-            'entityId' => 'multi',
-            'id' => 'multi',
-            'sort' => 'multi',
-            'status' => 'multi',
-            'type' => 'multi',
-        ],
     ];
 
     /**
@@ -64,10 +55,10 @@ final class Requests extends \InfobipSDK\Client
      *
      * Gets a page of resource requests, using query parameters to filter results.
      */
-    public function get(?\InfobipSDK\GetParams\Resources\Resource1\Requests $params = null): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\PageResourceOrderApiDoc
+    public function get(?\InfobipSDK\Params\Query\Resources\Resource1\Requests\Get $query = null): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\PageResourceOrderApiDoc
     {
         /** @var \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\PageResourceOrderApiDoc $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -139,10 +130,10 @@ final class Requests extends \InfobipSDK\Client
      *
      * Submits a resource request with Infobip. Please note that costs may apply.
      */
-    public function post(\InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderRequestApiDoc $payload): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderIdentifier
+    public function post(\InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderRequestApiDoc $body): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderIdentifier
     {
         /** @var \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderIdentifier $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -203,7 +194,7 @@ final class Requests extends \InfobipSDK\Client
     public function getById(string $id): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderApiDoc
     {
         /** @var \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderApiDoc $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -276,10 +267,10 @@ final class Requests extends \InfobipSDK\Client
      * If the resource request has `additionalRequirements`, provide them in `requirements` as well.
      *
      */
-    public function patchById(string $id, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\UpdateResourceOrderRequest $payload): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderApiDoc
+    public function patchById(string $id, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\UpdateResourceOrderRequest $body): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderApiDoc
     {
         /** @var \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderApiDoc $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 }

@@ -48,9 +48,6 @@ final class Segments extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\\PageSegmentResponseDto',
-        'querySerialization' => [
-            'sort' => 'multi',
-        ],
     ];
 
     /**
@@ -59,10 +56,10 @@ final class Segments extends \InfobipSDK\Client
      * Use this method to get a list of segments.
      * Documentation: https://www.infobip.com/docs/people/manage-audience#segments
      */
-    public function get(?\InfobipSDK\GetParams\People\Resource3\Segments $params = null): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PageSegmentResponseDto
+    public function get(?\InfobipSDK\Params\Query\People\Resource3\Segments\Get $query = null): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PageSegmentResponseDto
     {
         /** @var \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PageSegmentResponseDto $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +127,10 @@ final class Segments extends \InfobipSDK\Client
      * Use this method to create a segment.
      * Documentation: https://www.infobip.com/docs/people/manage-audience#segments
      */
-    public function post(\InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentCreateDto $payload): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
+    public function post(\InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentCreateDto $body): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
     {
         /** @var \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -196,7 +193,7 @@ final class Segments extends \InfobipSDK\Client
      */
     public function deleteBySegmentId(int $segmentId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_SEGMENT_ID), path: ['segmentId' => $segmentId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_SEGMENT_ID), path: ['segmentId' => $segmentId]);
         return;
     }
 
@@ -258,7 +255,7 @@ final class Segments extends \InfobipSDK\Client
     public function getBySegmentId(int $segmentId): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
     {
         /** @var \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_SEGMENT_ID), path: ['segmentId' => $segmentId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_SEGMENT_ID), path: ['segmentId' => $segmentId]);
         return $result;
     }
 
@@ -328,10 +325,10 @@ final class Segments extends \InfobipSDK\Client
      * Use this method to update a segment.
      * Documentation: https://www.infobip.com/docs/people/manage-audience#segments
      */
-    public function putBySegmentId(int $segmentId, \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentUpdateDto $payload): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
+    public function putBySegmentId(int $segmentId, \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentUpdateDto $body): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto
     {
         /** @var \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentResponseDto $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_SEGMENT_ID), $payload, path: ['segmentId' => $segmentId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_SEGMENT_ID), path: ['segmentId' => $segmentId], body: $body);
         return $result;
     }
 }

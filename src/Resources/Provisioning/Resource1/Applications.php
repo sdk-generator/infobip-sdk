@@ -55,10 +55,10 @@ final class Applications extends \InfobipSDK\Client
      *
      * Get a paginated list of applications.
      */
-    public function get(?\InfobipSDK\GetParams\Provisioning\Resource1\Applications $params = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageApplication
+    public function get(?\InfobipSDK\Params\Query\Provisioning\Resource1\Applications\Get $query = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageApplication
     {
         /** @var \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageApplication $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class Applications extends \InfobipSDK\Client
      *
      * Create an application associated with the specified `applicationId`.
      */
-    public function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Application $payload): mixed
+    public function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Application $body): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -201,10 +201,10 @@ final class Applications extends \InfobipSDK\Client
      *
      * Delete an application associated with the specified `applicationId`. <br>Deleting an application will reset all resources that were linked to that application to application = default and entity = null. You should ensure that any configuration (like resource associations, inbound message configurations, subscriptions, bots, API Keys etc) related to given application are appropriately reassigned to other applications before attempting to delete the application.
      */
-    public function deleteByApplicationId(string $applicationId, ?\InfobipSDK\DeleteParams\Provisioning\Resource1\Applications\ByApplicationId $params = null): mixed
+    public function deleteByApplicationId(string $applicationId, ?\InfobipSDK\Params\Query\Provisioning\Resource1\Applications\ByApplicationId\Delete $query = null): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_APPLICATION_ID), path: ['applicationId' => $applicationId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_APPLICATION_ID), path: ['applicationId' => $applicationId], query: $query);
         return $result;
     }
 
@@ -270,7 +270,7 @@ final class Applications extends \InfobipSDK\Client
     public function getByApplicationId(string $applicationId): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Application
     {
         /** @var \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Application $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_APPLICATION_ID), path: ['applicationId' => $applicationId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_APPLICATION_ID), path: ['applicationId' => $applicationId]);
         return $result;
     }
 
@@ -351,9 +351,9 @@ final class Applications extends \InfobipSDK\Client
      *
      * Modify a resource `name` property.
      */
-    public function putByApplicationId(string $applicationId, \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ModifyApplication $payload): void
+    public function putByApplicationId(string $applicationId, \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ModifyApplication $body): void
     {
-        $this->executeBody(self::operation(self::PUT_BY_APPLICATION_ID), $payload, path: ['applicationId' => $applicationId]);
+        $this->executeInputs(self::operation(self::PUT_BY_APPLICATION_ID), path: ['applicationId' => $applicationId], body: $body);
         return;
     }
 }

@@ -62,9 +62,12 @@ final class Sessions extends \InfobipSDK\Client
      *
      * This function is used to abort the session. Use `sessionId` received in the [Create Extraction Session](#platform-connectivity/biometrics/create-biometrics-extraction-session) response.
      */
-    public function delete(\InfobipSDK\DeleteParams\Biometrics\Resource1\Extraction\Sessions $params): void
+    public function delete(?\InfobipSDK\Headers\Biometrics\Resource1\Extraction\Sessions\Delete $headers = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), parameters: $params);
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
+        $this->executeInputs(self::operation(self::DELETE), headers: $headers);
         return;
     }
 
@@ -122,10 +125,13 @@ final class Sessions extends \InfobipSDK\Client
      *
      * This function is used to retrieve a session by `sessionId` received in [Create Extraction Session](#platform-connectivity/biometrics/create-biometrics-extraction-session) response.
      */
-    public function get(\InfobipSDK\GetParams\Biometrics\Resource1\Extraction\Sessions $params): \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\GetSessionResponse
+    public function get(?\InfobipSDK\Headers\Biometrics\Resource1\Extraction\Sessions\Get $headers = null): \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\GetSessionResponse
     {
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\GetSessionResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), headers: $headers);
         return $result;
     }
 
@@ -189,10 +195,10 @@ final class Sessions extends \InfobipSDK\Client
      *
      * This function is used to initiate a session. It is the very first step for extraction application.
      */
-    public function post(\InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\ExtractionSessionRequest $payload): \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\CreatedSessionResponse
+    public function post(\InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\ExtractionSessionRequest $body): \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\CreatedSessionResponse
     {
         /** @var \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\CreatedSessionResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

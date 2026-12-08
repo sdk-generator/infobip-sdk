@@ -56,10 +56,10 @@ final class Leaderboard extends \InfobipSDK\Client
      *
      * Get leaderboard for a campaign, sorted by score. Additional query parameters can be used to filter and paginate the results. Filter by fromTime and toTime to get scores within a specific time range. Filter by day to get scores for a specific day of the campaign. You cannot use both fromTime/toTime and day together. If no filters are provided, the leaderboard will show all scores for the campaign, paginated. Users who have not provided their name will not be included in the leaderboard.
      */
-    public function get(string $campaignId, ?\InfobipSDK\GetParams\Vocalize\Resource2\Campaigns\ByCampaignId\Leaderboard $params = null): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\LeaderboardResponse
+    public function get(string $campaignId, ?\InfobipSDK\Params\Query\Vocalize\Resource2\Campaigns\ByCampaignId\Leaderboard\Get $query = null): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\LeaderboardResponse
     {
         /** @var \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\LeaderboardResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['campaignId' => $campaignId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['campaignId' => $campaignId], query: $query);
         return $result;
     }
 }

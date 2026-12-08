@@ -100,10 +100,10 @@ final class Persons extends \InfobipSDK\Client
      *
      * This method allows you to remove tag from multiple people.<br>**NOTE** Array size of the batch remove request is limited to `1000` people.
      */
-    public function delete(string $name, ?\InfobipSDK\Requests\BatchBodyRequest $payload = null): string
+    public function delete(string $name, \InfobipSDK\Requests\BatchBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): string
     {
         /** @var string $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::DELETE), $payload, path: ['name' => $name]) : $this->executeArguments(self::operation(self::DELETE), path: ['name' => $name]);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['name' => $name], body: $body);
         return $result;
     }
 
@@ -181,9 +181,9 @@ final class Persons extends \InfobipSDK\Client
      *
      * This method allows you to assign tag to multiple people.<br>**NOTE** Array size of the batch add request is limited to `1000` people.
      */
-    public function patch(string $name, ?\InfobipSDK\Requests\AllOfAddTagToPeopleBatchBody\BatchBodyRequest $payload = null): void
+    public function patch(string $name, \InfobipSDK\Requests\AllOfAddTagToPeopleBatchBody\BatchBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): void
     {
-        func_num_args() > 1 ? $this->executeBody(self::operation(self::PATCH), $payload, path: ['name' => $name]) : $this->executeArguments(self::operation(self::PATCH), path: ['name' => $name]);
+        $this->executeInputs(self::operation(self::PATCH), path: ['name' => $name], body: $body);
         return;
     }
 }

@@ -60,10 +60,10 @@ final class Conferences extends \InfobipSDK\Client
      *
      * Get the recordings of conferences with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\Recordings\Conferences $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\ConferenceRecordingPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Conferences\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\ConferenceRecordingPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\ConferenceRecordingPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -126,10 +126,10 @@ final class Conferences extends \InfobipSDK\Client
      *
      * Delete the recordings for a single conference.
      */
-    public function deleteByConferenceId(string $conferenceId, ?\InfobipSDK\DeleteParams\Calls\Resource1\Recordings\Conferences\ByConferenceId $params = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicConferenceRecording
+    public function deleteByConferenceId(string $conferenceId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Conferences\ByConferenceId\Delete $query = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicConferenceRecording
     {
         /** @var \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicConferenceRecording $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_CONFERENCE_ID), path: ['conferenceId' => $conferenceId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_CONFERENCE_ID), path: ['conferenceId' => $conferenceId], query: $query);
         return $result;
     }
 
@@ -187,10 +187,10 @@ final class Conferences extends \InfobipSDK\Client
      *
      * Get the recordings for a single conference.
      */
-    public function getByConferenceId(string $conferenceId, ?\InfobipSDK\GetParams\Calls\Resource1\Recordings\Conferences\ByConferenceId $params = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicConferenceRecording
+    public function getByConferenceId(string $conferenceId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Conferences\ByConferenceId\Get $query = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicConferenceRecording
     {
         /** @var \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicConferenceRecording $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CONFERENCE_ID), path: ['conferenceId' => $conferenceId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CONFERENCE_ID), path: ['conferenceId' => $conferenceId], query: $query);
         return $result;
     }
 }

@@ -76,10 +76,10 @@ final class ContactInformation extends \InfobipSDK\Client
      *
      * Use this method to delete specified emails and mobile phones from a particular person.
      */
-    public function delete(?\InfobipSDK\DeleteParams\People\Resource2\Persons\ContactInformation $params = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Delete\PersonsContactInformationResponse
+    public function delete(\InfobipSDK\Requests\InformationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ContactInformation\Delete $query = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Delete\PersonsContactInformationResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Delete\PersonsContactInformationResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), body: $body, query: $query);
         return $result;
     }
 
@@ -153,10 +153,10 @@ final class ContactInformation extends \InfobipSDK\Client
      *
      * Use this method to add emails and mobile phones to a particular person.
      */
-    public function patch(?\InfobipSDK\PatchParams\People\Resource2\Persons\ContactInformation $params = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Patch\PersonsContactInformationResponse
+    public function patch(\InfobipSDK\Requests\AllOfAddPersonContactInformationBody\InformationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ContactInformation\Patch $query = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Patch\PersonsContactInformationResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Patch\PersonsContactInformationResponse $result */
-        $result = $this->executeArguments(self::operation(self::PATCH), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PATCH), body: $body, query: $query);
         return $result;
     }
 
@@ -230,10 +230,10 @@ final class ContactInformation extends \InfobipSDK\Client
      *
      * Use this method to replace contact information for a particular person. This methods will replace all existing emails and mobile phones with new contact information.
      */
-    public function put(?\InfobipSDK\PutParams\People\Resource2\Persons\ContactInformation $params = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Put\PersonsContactInformationResponse
+    public function put(\InfobipSDK\Requests\AllOfSetPersonContactInformationBody\InformationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ContactInformation\Put $query = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Put\PersonsContactInformationResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Put\PersonsContactInformationResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body, query: $query);
         return $result;
     }
 }

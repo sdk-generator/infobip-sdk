@@ -14,9 +14,9 @@ final class ApiKeys extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function get(string $accountKey, ?\InfobipSDK\GetParams\Settings\Resource1\Accounts\ByAccountKey\ApiKeys $params = null): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeys
+    public static function get(string $accountKey, ?\InfobipSDK\Params\Query\Settings\Resource1\Accounts\ByAccountKey\ApiKeys\Get $query = null): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeys
     {
-        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts\ByAccountKey\ApiKeys::class)->get($accountKey, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts\ByAccountKey\ApiKeys::class)->get($accountKey, $query);
     }
 
     /** POST /settings/1/accounts/{accountKey}/api-keys [operationId: create-api-key-deprecated] */
@@ -27,9 +27,9 @@ final class ApiKeys extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function post(string $accountKey, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateApiKeyRequestV1 $payload): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
+    public static function post(string $accountKey, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateApiKeyRequestV1 $body): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts\ByAccountKey\ApiKeys::class)->post($accountKey, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts\ByAccountKey\ApiKeys::class)->post($accountKey, $body);
     }
 
     /** GET /settings/1/accounts/{accountKey}/api-keys/{key} [operationId: get-api-key-deprecated] */
@@ -53,8 +53,8 @@ final class ApiKeys extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function putByKey(\InfobipSDK\PathParams\Settings\Resource1\Accounts\ByAccountKey\ApiKeys\ByKey $identifier, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\UpdateApiKeyRequestV1 $payload): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
+    public static function putByKey(\InfobipSDK\PathParams\Settings\Resource1\Accounts\ByAccountKey\ApiKeys\ByKey $identifier, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\UpdateApiKeyRequestV1 $body): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts\ByAccountKey\ApiKeys::class)->putByKey($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts\ByAccountKey\ApiKeys::class)->putByKey($identifier, $body);
     }
 }

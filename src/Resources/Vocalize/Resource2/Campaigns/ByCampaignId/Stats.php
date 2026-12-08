@@ -59,7 +59,7 @@ final class Stats extends \InfobipSDK\Client
     public function get(string $campaignId): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignStatsResponse
     {
         /** @var \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignStatsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['campaignId' => $campaignId]);
         return $result;
     }
 }

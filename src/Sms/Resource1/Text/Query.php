@@ -15,8 +15,8 @@ final class Query extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function get(\InfobipSDK\GetParams\Sms\Resource1\Text\Query $params): \InfobipSDK\DTOs\Cb1ef9a380a46bb9d49281818dd22b206a7f89260670bd103daadd3abc4386a3\QuerySmsResponse
+    public static function get(?\InfobipSDK\Params\Query\Sms\Resource1\Text\Query\Get $query = null): \InfobipSDK\DTOs\Cb1ef9a380a46bb9d49281818dd22b206a7f89260670bd103daadd3abc4386a3\QuerySmsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Sms\Resource1\Text\Query::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Sms\Resource1\Text\Query::class)->get($query);
     }
 }

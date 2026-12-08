@@ -60,10 +60,10 @@ final class History extends \InfobipSDK\Client
      *
      * Get conferences history with pagination. Conferences history retention period is 5 days.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\Conferences\History $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\ConferenceLogPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\Conferences\History\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\ConferenceLogPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\ConferenceLogPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

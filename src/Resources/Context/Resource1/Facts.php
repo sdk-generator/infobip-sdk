@@ -68,9 +68,9 @@ final class Facts extends \InfobipSDK\Client
      *
      * Deletes the fact definitions matching the given ids, scoped to the calling account. Unknown ids are ignored silently.
      */
-    public function delete(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\DeleteFactsApiRequest $payload): void
+    public function delete(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\DeleteFactsApiRequest $body): void
     {
-        $this->executeBody(self::operation(self::DELETE), $payload);
+        $this->executeInputs(self::operation(self::DELETE), body: $body);
         return;
     }
 
@@ -128,10 +128,10 @@ final class Facts extends \InfobipSDK\Client
      *
      * Returns a paginated list of fact definitions for the calling account. Supports sorting via the `orderBy` and `direction` query parameters.
      */
-    public function get(?\InfobipSDK\GetParams\Context\Resource1\Facts $params = null): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactPageApiResponse
+    public function get(?\InfobipSDK\Params\Query\Context\Resource1\Facts\Get $query = null): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactPageApiResponse
     {
         /** @var \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactPageApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -203,10 +203,10 @@ final class Facts extends \InfobipSDK\Client
      *
      * Creates a fact definition for the calling account. The fact name must be unique within the account; the request is rejected if a fact with the same name already exists. Each account can have at most 100 fact definitions.
      */
-    public function post(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\CreateFactApiRequest $payload): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
+    public function post(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\CreateFactApiRequest $body): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
     {
         /** @var \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -267,7 +267,7 @@ final class Facts extends \InfobipSDK\Client
     public function getById(string $id): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
     {
         /** @var \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -336,10 +336,10 @@ final class Facts extends \InfobipSDK\Client
      *
      * Replaces the name and description of the fact with the given id. The new name must still be unique within the account. The value type cannot be changed after creation.
      */
-    public function putById(string $id, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\UpdateFactApiRequest $payload): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
+    public function putById(string $id, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\UpdateFactApiRequest $body): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse
     {
         /** @var \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactApiResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 }

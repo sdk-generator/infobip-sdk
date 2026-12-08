@@ -64,10 +64,10 @@ final class Blocking extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function get(?\InfobipSDK\GetParams\Signals\Resource2\Configs\Blocking $params = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigPageResponse
+    public function get(?\InfobipSDK\Params\Query\Signals\Resource2\Configs\Blocking\Get $query = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigPageResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -140,10 +140,10 @@ final class Blocking extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function patch(\InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateBlockingConfigRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse
+    public function patch(\InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateBlockingConfigRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH), $payload);
+        $result = $this->executeInputs(self::operation(self::PATCH), body: $body);
         return $result;
     }
 
@@ -218,10 +218,10 @@ final class Blocking extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function post(\InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateBlockingConfigRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse
+    public function post(\InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateBlockingConfigRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

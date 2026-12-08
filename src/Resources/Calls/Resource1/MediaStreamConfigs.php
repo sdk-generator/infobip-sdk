@@ -60,10 +60,10 @@ final class MediaStreamConfigs extends \InfobipSDK\Client
      *
      * Get media-stream configs.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\MediaStreamConfigs $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\MediaStreamConfigPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\MediaStreamConfigs\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\MediaStreamConfigPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\MediaStreamConfigPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class MediaStreamConfigs extends \InfobipSDK\Client
      *
      * Create a media-stream configuration. For more details, see [documentation](https://www.infobip.com/docs/voice-and-video/calls#media-streaming-understanding-calls-api).
      */
-    public function post(\InfobipSDK\DTOs\N58f57942de1c194257c321b1824e5d3941d9e9f538a9f08ddcb73e6025439f43\MediaStreamConfigRequest $payload): \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse
+    public function post(\InfobipSDK\DTOs\N58f57942de1c194257c321b1824e5d3941d9e9f538a9f08ddcb73e6025439f43\MediaStreamConfigRequest $body): \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse
     {
         /** @var \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -194,7 +194,7 @@ final class MediaStreamConfigs extends \InfobipSDK\Client
     public function deleteByMediaStreamConfigId(string $mediaStreamConfigId): \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse
     {
         /** @var \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_MEDIA_STREAM_CONFIG_ID), path: ['mediaStreamConfigId' => $mediaStreamConfigId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_MEDIA_STREAM_CONFIG_ID), path: ['mediaStreamConfigId' => $mediaStreamConfigId]);
         return $result;
     }
 
@@ -255,7 +255,7 @@ final class MediaStreamConfigs extends \InfobipSDK\Client
     public function getByMediaStreamConfigId(string $mediaStreamConfigId): \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse
     {
         /** @var \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_MEDIA_STREAM_CONFIG_ID), path: ['mediaStreamConfigId' => $mediaStreamConfigId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_MEDIA_STREAM_CONFIG_ID), path: ['mediaStreamConfigId' => $mediaStreamConfigId]);
         return $result;
     }
 
@@ -324,10 +324,10 @@ final class MediaStreamConfigs extends \InfobipSDK\Client
      *
      * Update a media-stream configuration.
      */
-    public function putByMediaStreamConfigId(string $mediaStreamConfigId, \InfobipSDK\DTOs\N58f57942de1c194257c321b1824e5d3941d9e9f538a9f08ddcb73e6025439f43\MediaStreamConfigRequest $payload): \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse
+    public function putByMediaStreamConfigId(string $mediaStreamConfigId, \InfobipSDK\DTOs\N58f57942de1c194257c321b1824e5d3941d9e9f538a9f08ddcb73e6025439f43\MediaStreamConfigRequest $body): \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse
     {
         /** @var \InfobipSDK\DTOs\N655eaf80f7479f4a18447865649b33bdb754aaa97779726ffb72592cb1ac3ce5\MediaStreamConfigResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_MEDIA_STREAM_CONFIG_ID), $payload, path: ['mediaStreamConfigId' => $mediaStreamConfigId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_MEDIA_STREAM_CONFIG_ID), path: ['mediaStreamConfigId' => $mediaStreamConfigId], body: $body);
         return $result;
     }
 }

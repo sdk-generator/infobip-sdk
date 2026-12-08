@@ -13,9 +13,9 @@ final class Audiences extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Retrieve all custom audiences for the given ad account.
      * Documentation: https://www.infobip.com/docs/facebook-messenger
      */
-    public static function get(\InfobipSDK\GetParams\Messenger\Resource1\Audiences $params): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\GetAudiencesResponse
+    public static function get(?\InfobipSDK\Params\Query\Messenger\Resource1\Audiences\Get $query = null): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\GetAudiencesResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Messenger\Resource1\Audiences::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Messenger\Resource1\Audiences::class)->get($query);
     }
 
     /** POST /messenger/1/audiences [operationId: create-messenger-audience] */
@@ -25,9 +25,9 @@ final class Audiences extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Create a new custom audience for marketing messages. Users can be uploaded to this audience to grow the marketing messages subscriber base.
      * Documentation: https://www.infobip.com/docs/facebook-messenger
      */
-    public static function post(\InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceRequest $payload): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceResponse
+    public static function post(\InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceRequest $body): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CreateAudienceResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Messenger\Resource1\Audiences::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Messenger\Resource1\Audiences::class)->post($body);
     }
 
     /** DELETE /messenger/1/audiences/{audienceId} [operationId: delete-messenger-audience] */

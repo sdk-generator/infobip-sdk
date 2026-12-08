@@ -74,9 +74,9 @@ final class Register extends \InfobipSDK\Client
      * Submits the campaign with the given ID for Infobip review. If a campaign gets approved by Infobip, it will get registered with carriers, and submitted for underlying connectivity provider's review. Each registered campaign incurs a cost, consult your contract for pricing information.
      * Documentation: https://www.infobip.com/docs/10dlc/10dlc-registration
      */
-    public function post(string $campaignId, ?\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\RegisterCampaignRequest $payload = null): void
+    public function post(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\RegisterCampaignRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): void
     {
-        func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['campaignId' => $campaignId]) : $this->executeArguments(self::operation(self::POST), path: ['campaignId' => $campaignId]);
+        $this->executeInputs(self::operation(self::POST), path: ['campaignId' => $campaignId], body: $body);
         return;
     }
 }

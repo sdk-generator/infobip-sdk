@@ -53,10 +53,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N1bf84e5ebfeebf0839825dcb3ba7bdfe29e9008eef02919c0c668629628db19e\\OmniLogsResponse',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -64,10 +60,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * If you need to show message logs in some GUI use this method. For message delivery status use [OMNI failover delivery reports](#programmable-communications/omni-failover/get-omni-failover-delivery-reports).
      */
-    public function get(?\InfobipSDK\GetParams\Omni\Resource1\Logs $params = null): \InfobipSDK\DTOs\N1bf84e5ebfeebf0839825dcb3ba7bdfe29e9008eef02919c0c668629628db19e\OmniLogsResponse
+    public function get(?\InfobipSDK\Params\Query\Omni\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N1bf84e5ebfeebf0839825dcb3ba7bdfe29e9008eef02919c0c668629628db19e\OmniLogsResponse
     {
         /** @var \InfobipSDK\DTOs\N1bf84e5ebfeebf0839825dcb3ba7bdfe29e9008eef02919c0c668629628db19e\OmniLogsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

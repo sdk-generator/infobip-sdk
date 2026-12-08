@@ -60,9 +60,6 @@ final class Numbers extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'querySerialization' => [
-            'phoneNumbers' => 'multi',
-        ],
     ];
 
     /**
@@ -70,9 +67,9 @@ final class Numbers extends \InfobipSDK\Client
      *
      * Remove phone numbers from a business. Provide either phoneNumbers or jobName query parameter (at least one required, cannot provide both).
      */
-    public function delete(string $businessId, ?\InfobipSDK\DeleteParams\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers $params = null): void
+    public function delete(string $businessId, ?\InfobipSDK\Params\Query\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers\Delete $query = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), path: ['businessId' => $businessId], parameters: $params);
+        $this->executeInputs(self::operation(self::DELETE), path: ['businessId' => $businessId], query: $query);
         return;
     }
 
@@ -128,11 +125,6 @@ final class Numbers extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\\HiyaPhoneNumberPage',
-        'querySerialization' => [
-            'phoneNumbers' => 'multi',
-            'reputationAvailable' => 'multi',
-            'status' => 'multi',
-        ],
     ];
 
     /**
@@ -140,10 +132,10 @@ final class Numbers extends \InfobipSDK\Client
      *
      * Get phone numbers registered under a specific business.
      */
-    public function get(string $businessId, ?\InfobipSDK\GetParams\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaPhoneNumberPage
+    public function get(string $businessId, ?\InfobipSDK\Params\Query\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaPhoneNumberPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaPhoneNumberPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['businessId' => $businessId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['businessId' => $businessId], query: $query);
         return $result;
     }
 
@@ -219,9 +211,9 @@ final class Numbers extends \InfobipSDK\Client
      *
      * Register phone numbers against a business. Numbers are submitted in batches identified by a jobName. Business must be in REGISTERED status.
      */
-    public function post(string $businessId, \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicRegisterPhoneNumbersRequest $payload): void
+    public function post(string $businessId, \InfobipSDK\DTOs\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3\PublicRegisterPhoneNumbersRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['businessId' => $businessId]);
+        $this->executeInputs(self::operation(self::POST), path: ['businessId' => $businessId], body: $body);
         return;
     }
 }

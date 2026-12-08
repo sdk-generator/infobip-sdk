@@ -15,8 +15,8 @@ final class Logs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function get(?\InfobipSDK\GetParams\Sms\Resource1\Logs $params = null): \InfobipSDK\DTOs\B41d7b140d24800c94ddcc7df92e32ab37fc7d5f310ce1050b04561c5e59a3b7\LogsResponse
+    public static function get(?\InfobipSDK\Params\Query\Sms\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\B41d7b140d24800c94ddcc7df92e32ab37fc7d5f310ce1050b04561c5e59a3b7\LogsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Sms\Resource1\Logs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Sms\Resource1\Logs::class)->get($query);
     }
 }

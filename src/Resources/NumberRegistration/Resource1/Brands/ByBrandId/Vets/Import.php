@@ -71,10 +71,10 @@ final class Import extends \InfobipSDK\Client
      *
      * Imports Existing Brand Vet provider
      */
-    public function put(string $brandId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\VetImportRequest $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet
+    public function put(string $brandId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\VetImportRequest $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['brandId' => $brandId]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['brandId' => $brandId], body: $body);
         return $result;
     }
 }

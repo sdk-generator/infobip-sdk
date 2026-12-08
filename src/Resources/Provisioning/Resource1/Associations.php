@@ -73,9 +73,9 @@ final class Associations extends \InfobipSDK\Client
      *
      * Delete a resource association.
      */
-    public function delete(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceAssociationRequest $payload): void
+    public function delete(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceAssociationRequest $body): void
     {
-        $this->executeBody(self::operation(self::DELETE), $payload);
+        $this->executeInputs(self::operation(self::DELETE), body: $body);
         return;
     }
 
@@ -128,10 +128,10 @@ final class Associations extends \InfobipSDK\Client
      *
      * Get a paginated list of resource associations.
      */
-    public function get(?\InfobipSDK\GetParams\Provisioning\Resource1\Associations $params = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageResourceAssociation
+    public function get(?\InfobipSDK\Params\Query\Provisioning\Resource1\Associations\Get $query = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageResourceAssociation
     {
         /** @var \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageResourceAssociation $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -208,10 +208,10 @@ final class Associations extends \InfobipSDK\Client
      *
      * Create a resource association.
      */
-    public function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceAssociationRequest $payload): mixed
+    public function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceAssociationRequest $body): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -12,9 +12,9 @@ final class Persons extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to remove persons from a company.<br>**NOTE** Array size is limited to `1000` persons.
      */
-    public static function delete(?\InfobipSDK\DeleteParams\People\Resource2\Companies\Persons $params = null): void
+    public static function delete(\InfobipSDK\Requests\AllOfBatchRemovePersonsFromCompanyBody\CompanyBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Companies\Persons\Delete $query = null): void
     {
-        self::client()->resource(\InfobipSDK\Resources\People\Resource2\Companies\Persons::class)->delete($params);
+        self::client()->resource(\InfobipSDK\Resources\People\Resource2\Companies\Persons::class)->delete($body, $query);
     }
 
     /** PATCH /people/2/companies/persons [operationId: batch-add-persons-to-company] */
@@ -23,8 +23,8 @@ final class Persons extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to add persons to a company.<br>**NOTE** Array size is limited to `1000` persons.
      */
-    public static function patch(?\InfobipSDK\PatchParams\People\Resource2\Companies\Persons $params = null): void
+    public static function patch(\InfobipSDK\Requests\AllOfBatchAddPersonsToCompanyBody\CompanyBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Companies\Persons\Patch $query = null): void
     {
-        self::client()->resource(\InfobipSDK\Resources\People\Resource2\Companies\Persons::class)->patch($params);
+        self::client()->resource(\InfobipSDK\Resources\People\Resource2\Companies\Persons::class)->patch($body, $query);
     }
 }

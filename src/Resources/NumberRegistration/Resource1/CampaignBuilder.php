@@ -70,10 +70,10 @@ final class CampaignBuilder extends \InfobipSDK\Client
      * Submits a request to build a campaign based on the provided brand and campaign information.
      * Returns a request UUID that can be used to track the job status.
      */
-    public function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderRequest $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResponse
+    public function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderRequest $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResponse
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -135,7 +135,7 @@ final class CampaignBuilder extends \InfobipSDK\Client
     public function getByRequestUuid(string $requestUuid): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResult
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResult $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_REQUEST_UUID), path: ['requestUuid' => $requestUuid]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_REQUEST_UUID), path: ['requestUuid' => $requestUuid]);
         return $result;
     }
 }

@@ -55,10 +55,10 @@ final class NetworkReports extends \InfobipSDK\Client
      *
      * Get a paginated list of Network Reports metadata.
      */
-    public function get(?\InfobipSDK\GetParams\NumberActivationState\Resource1\NetworkReports $params = null): \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReportMetadata
+    public function get(?\InfobipSDK\Params\Query\NumberActivationState\Resource1\NetworkReports\Get $query = null): \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReportMetadata
     {
         /** @var \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReportMetadata $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

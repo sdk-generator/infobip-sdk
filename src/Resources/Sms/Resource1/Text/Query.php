@@ -24,9 +24,6 @@ final class Query extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\Cb1ef9a380a46bb9d49281818dd22b206a7f89260670bd103daadd3abc4386a3\\QuerySmsResponse',
-        'querySerialization' => [
-            'to' => 'multi',
-        ],
     ];
 
     /**
@@ -37,10 +34,13 @@ final class Query extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function get(\InfobipSDK\GetParams\Sms\Resource1\Text\Query $params): \InfobipSDK\DTOs\Cb1ef9a380a46bb9d49281818dd22b206a7f89260670bd103daadd3abc4386a3\QuerySmsResponse
+    public function get(?\InfobipSDK\Params\Query\Sms\Resource1\Text\Query\Get $query = null): \InfobipSDK\DTOs\Cb1ef9a380a46bb9d49281818dd22b206a7f89260670bd103daadd3abc4386a3\QuerySmsResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\Cb1ef9a380a46bb9d49281818dd22b206a7f89260670bd103daadd3abc4386a3\QuerySmsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

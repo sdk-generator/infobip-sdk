@@ -60,10 +60,10 @@ final class Queues extends \InfobipSDK\Client
      *
      * This method retrieves a list of all queues and returns them along with their current activity status. The activity status indicates whether or not a queue is currently inside of working hours. The list of queues and their activity can be used to determine which queues are currently able to receive incoming transfer requests. <a href="https://www.infobip.com/docs/conversations/calls#transfer-to-queue-agent-guide" target="_blank">More info</a>.
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Voice\Resource2\Transfer\Queues $params = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\PageResponse
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Voice\Resource2\Transfer\Queues\Get $query = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\PageResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\PageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

@@ -76,10 +76,10 @@ final class Verify extends \InfobipSDK\Client
      *
      * Use this method to verify possession of the end-user's mobile phone number with the phone SIM card.
      */
-    public function post(\InfobipSDK\PostParams\Camara\NumberVerification\V2\Verify $params): \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NumberVerifyResponseDto
+    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NumberVerifyV2RequestDto $body, ?\InfobipSDK\Headers\Camara\NumberVerification\V2\Verify\Post $headers = null): \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NumberVerifyResponseDto
     {
         /** @var \InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NumberVerifyResponseDto $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, headers: $headers);
         return $result;
     }
 }

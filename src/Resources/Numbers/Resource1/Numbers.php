@@ -60,10 +60,10 @@ final class Numbers extends \InfobipSDK\Client
      *
      * Use this method to get all the owned numbers for this account.
      */
-    public function get(?\InfobipSDK\GetParams\Numbers\Resource1\Numbers $params = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumbersResponse
+    public function get(?\InfobipSDK\Params\Query\Numbers\Resource1\Numbers\Get $query = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumbersResponse
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumbersResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -146,10 +146,10 @@ final class Numbers extends \InfobipSDK\Client
      * Using the number ID or number, this method enables you to buy a new number. For buying a US number, only the number should be provided. For all other purchases, only the numberKey must be provided.
      * Documentation: https://www.infobip.com/docs/numbers/buy
      */
-    public function post(\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\PurchaseNumberRequest $payload): ?\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse
+    public function post(\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\PurchaseNumberRequest $body): ?\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse
     {
         /** @var ?\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -212,7 +212,7 @@ final class Numbers extends \InfobipSDK\Client
      */
     public function deleteByNumberKey(string $numberKey): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_NUMBER_KEY), path: ['numberKey' => $numberKey]);
+        $this->executeInputs(self::operation(self::DELETE_BY_NUMBER_KEY), path: ['numberKey' => $numberKey]);
         return;
     }
 
@@ -273,7 +273,7 @@ final class Numbers extends \InfobipSDK\Client
     public function getByNumberKey(string $numberKey): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_NUMBER_KEY), path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_NUMBER_KEY), path: ['numberKey' => $numberKey]);
         return $result;
     }
 
@@ -342,10 +342,10 @@ final class Numbers extends \InfobipSDK\Client
      *
      * Use this method to update the application and the entity, if required, that is linked to a number.
      */
-    public function putByNumberKey(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\UpdateOwnedNumberRequest $payload): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse
+    public function putByNumberKey(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\UpdateOwnedNumberRequest $body): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_NUMBER_KEY), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_NUMBER_KEY), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 }

@@ -12,9 +12,9 @@ final class Forms extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get a list of forms with pagination and filtering options. Using a filter is optional. The result can be filtered by one or many optional filters described in the parameters.
      */
-    public static function get(?\InfobipSDK\GetParams\Ccaas\Resource2\ConversationForms\Forms $params = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormApiResultPage
+    public static function get(?\InfobipSDK\Params\Query\Ccaas\Resource2\ConversationForms\Forms\Get $query = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormApiResultPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Forms::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Forms::class)->get($query);
     }
 
     /** POST /ccaas/2/conversation-forms/forms [operationId: create-conversation-form] */
@@ -23,9 +23,9 @@ final class Forms extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to create a form.
      */
-    public static function post(\InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\CreateFormApiRequest $payload): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormApiResponse
+    public static function post(\InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\CreateFormApiRequest $body): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Forms::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Forms::class)->post($body);
     }
 
     /** DELETE /ccaas/2/conversation-forms/forms/{id} [operationId: delete-conversation-form] */
@@ -56,8 +56,8 @@ final class Forms extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update a form.
      */
-    public static function putById(string $id, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpdateFormApiRequest $payload): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormApiResponse
+    public static function putById(string $id, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpdateFormApiRequest $body): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FormApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Forms::class)->putById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Forms::class)->putById($id, $body);
     }
 }

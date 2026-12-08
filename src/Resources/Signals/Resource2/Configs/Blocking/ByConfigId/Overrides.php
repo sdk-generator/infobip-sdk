@@ -81,10 +81,10 @@ final class Overrides extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideResponse
+    public function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteOverrideResponse $result */
-        $result = $this->executeBody(self::operation(self::DELETE), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['configId' => $configId], body: $body);
         return $result;
     }
 
@@ -157,10 +157,10 @@ final class Overrides extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function get(string $configId, ?\InfobipSDK\GetParams\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides $params = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverridePageResponse
+    public function get(string $configId, ?\InfobipSDK\Params\Query\Signals\Resource2\Configs\Blocking\ByConfigId\Overrides\Get $query = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverridePageResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverridePageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['configId' => $configId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['configId' => $configId], query: $query);
         return $result;
     }
 
@@ -239,10 +239,10 @@ final class Overrides extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function patch(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateOverrideRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse
+    public function patch(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateOverrideRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::PATCH), path: ['configId' => $configId], body: $body);
         return $result;
     }
 
@@ -324,10 +324,10 @@ final class Overrides extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateOverrideRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse
+    public function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateOverrideRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\OverrideListResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['configId' => $configId], body: $body);
         return $result;
     }
 }

@@ -73,9 +73,9 @@ final class Appeal extends \InfobipSDK\Client
      *
      * Appeals a rejected 10DLC campaign within the Infobip platform. Campaigns are eligible for appeal if they were rejected within the past 3 months and can be appealed up to five times.
      */
-    public function post(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AppealRequest $payload): void
+    public function post(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AppealRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['campaignId' => $campaignId]);
+        $this->executeInputs(self::operation(self::POST), path: ['campaignId' => $campaignId], body: $body);
         return;
     }
 }

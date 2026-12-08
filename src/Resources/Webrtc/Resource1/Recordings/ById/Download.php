@@ -71,10 +71,10 @@ final class Download extends \InfobipSDK\Client
      *
      * This method allows downloading a WebRTC recording file based on its ID.
      */
-    public function get(string $id, ?\InfobipSDK\GetParams\Webrtc\Resource1\Recordings\ById\Download $params = null): \Psr\Http\Message\ResponseInterface
+    public function get(string $id, ?\InfobipSDK\Params\Query\Webrtc\Resource1\Recordings\ById\Download\Get $query = null, ?\InfobipSDK\Headers\Webrtc\Resource1\Recordings\ById\Download\Get $headers = null): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id], query: $query, headers: $headers);
         return $result;
     }
 }

@@ -14,8 +14,8 @@ final class Advanced extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * In light of improved features, this endpoint has been superseded. Please visit [Send SMS message](#channels/sms/send-sms-messages) for the next version.
      * Documentation: https://www.infobip.com/docs/sms
      */
-    public static function post(\InfobipSDK\DTOs\N7b23cc7ec456214e90b61e3d5abd3aaf7422ea4b20f1cdd2d4e9c44fbceaf035\SMSAdvancedBinaryRequest $payload): \InfobipSDK\DTOs\N33e5f9b198702dad16ca1f81c1bb567a11b08d145013a25f78031b56a52d656b\SMSResponse
+    public static function post(\InfobipSDK\DTOs\N7b23cc7ec456214e90b61e3d5abd3aaf7422ea4b20f1cdd2d4e9c44fbceaf035\SMSAdvancedBinaryRequest $body): \InfobipSDK\DTOs\N33e5f9b198702dad16ca1f81c1bb567a11b08d145013a25f78031b56a52d656b\SMSResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Sms\Resource2\Binary\Advanced::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Sms\Resource2\Binary\Advanced::class)->post($body);
     }
 }

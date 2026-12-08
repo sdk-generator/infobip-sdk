@@ -15,9 +15,9 @@ final class Holiday extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * or a holiday is set for the enabled working hours and a new conversation is created during the holiday.
      * This method will return a full working hours object with a created holiday in it.
      */
-    public static function post(string $workingHoursId, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\HolidaysApiModel $payload): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
+    public static function post(string $workingHoursId, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\HolidaysApiModel $body): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours\ByWorkingHoursId\Holiday::class)->post($workingHoursId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours\ByWorkingHoursId\Holiday::class)->post($workingHoursId, $body);
     }
 
     /** DELETE /ccaas/1/working-hours/{workingHoursId}/holiday/{id} [operationId: delete-working-hours-holiday] */

@@ -12,9 +12,9 @@ final class Campaigns extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Gets a page of campaigns, using query parameters to filter results.
      */
-    public static function get(?\InfobipSDK\GetParams\NumberRegistration\Resource1\Campaigns $params = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseCampaign
+    public static function get(?\InfobipSDK\Params\Query\NumberRegistration\Resource1\Campaigns\Get $query = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseCampaign
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Campaigns::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Campaigns::class)->get($query);
     }
 
     /** POST /number-registration/1/campaigns [operationId: create-campaign] */
@@ -23,9 +23,9 @@ final class Campaigns extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Creates a campaign within the Infobip platform. This operation does not register the campaign with any networks. Registration can be done using created campaign's ID with the 'Register Campaign' endpoint.
      */
-    public static function post(\InfobipSDK\PostParams\NumberRegistration\Resource1\Campaigns $params): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
+    public static function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $body, ?\InfobipSDK\Headers\NumberRegistration\Resource1\Campaigns\Post $headers = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Campaigns::class)->post($params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Campaigns::class)->post($body, $headers);
     }
 
     /** DELETE /number-registration/1/campaigns/{campaignId} [operationId: delete-campaign] */
@@ -58,8 +58,8 @@ final class Campaigns extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Updates a campaign that has not yet been registered within the Infobip platform or has been rejected by Infobip. This operation is only supported for campaigns that are in DRAFT or REJECTED stage.
      */
-    public static function putByCampaignId(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
+    public static function putByCampaignId(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Campaigns::class)->putByCampaignId($campaignId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Campaigns::class)->putByCampaignId($campaignId, $body);
     }
 }

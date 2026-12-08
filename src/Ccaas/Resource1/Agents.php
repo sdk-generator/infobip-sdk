@@ -12,9 +12,9 @@ final class Agents extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get a list of agents with pagination and filtering options. Using a filter is optional. The result can be filtered by one or many optional filters described in parameters. <a href="https://www.infobip.com/docs/conversations/get-started" target="_blank">More info</a>
      */
-    public static function get(?\InfobipSDK\GetParams\Ccaas\Resource1\Agents $params = null): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponseResultPage
+    public static function get(?\InfobipSDK\Params\Query\Ccaas\Resource1\Agents\Get $query = null): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponseResultPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Agents::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Agents::class)->get($query);
     }
 
     /** POST /ccaas/1/agents [operationId: create-agent] */
@@ -23,9 +23,9 @@ final class Agents extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to add a new agent. <a href="https://www.infobip.com/docs/conversations/get-started" target="_blank">More info</a>
      */
-    public static function post(\InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentRequest $payload): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse
+    public static function post(\InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentRequest $body): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Agents::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Agents::class)->post($body);
     }
 
     /** GET /ccaas/1/agents/{agentId} [operationId: get-agent] */
@@ -45,8 +45,8 @@ final class Agents extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update an agent. <a href="https://www.infobip.com/docs/conversations/get-started" target="_blank">More info</a>
      */
-    public static function putByAgentId(string $agentId, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentRequest $payload): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse
+    public static function putByAgentId(string $agentId, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentRequest $body): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Agents::class)->putByAgentId($agentId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Agents::class)->putByAgentId($agentId, $body);
     }
 }

@@ -12,9 +12,9 @@ final class Entities extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get a paginated list of entities.
      */
-    public static function get(?\InfobipSDK\GetParams\Provisioning\Resource1\Entities $params = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageEntity
+    public static function get(?\InfobipSDK\Params\Query\Provisioning\Resource1\Entities\Get $query = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageEntity
     {
-        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Entities::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Entities::class)->get($query);
     }
 
     /** POST /provisioning/1/entities [operationId: create-entity] */
@@ -23,9 +23,9 @@ final class Entities extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create an entity associated with the specified `entityId`. <br>An entity attached to a submitted message will get auto created if it doesn't exit yet. It will get the entityId and entityName being the value passed on a message.
      */
-    public static function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Entity $payload): mixed
+    public static function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Entity $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Entities::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Entities::class)->post($body);
     }
 
     /** DELETE /provisioning/1/entities/{entityId} [operationId: delete-entity] */
@@ -34,9 +34,9 @@ final class Entities extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Delete an entity associated with the specified `entityId`. <br> Deleting an entity will reset all resources that were linked to that entity to application = default and entity = null. You should ensure that any configuration (like resource associations, inbound message configurations, subscriptions, bots, API Keys etc) related to given entity are appropriately reassigned to other entities before attempting to delete the entity.
      */
-    public static function deleteByEntityId(string $entityId, ?\InfobipSDK\DeleteParams\Provisioning\Resource1\Entities\ByEntityId $params = null): mixed
+    public static function deleteByEntityId(string $entityId, ?\InfobipSDK\Params\Query\Provisioning\Resource1\Entities\ByEntityId\Delete $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Entities::class)->deleteByEntityId($entityId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Entities::class)->deleteByEntityId($entityId, $query);
     }
 
     /** GET /provisioning/1/entities/{entityId} [operationId: get-entity] */
@@ -56,8 +56,8 @@ final class Entities extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Modify a resource `name` property.
      */
-    public static function putByEntityId(string $entityId, \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ModifyEntity $payload): void
+    public static function putByEntityId(string $entityId, \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ModifyEntity $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Entities::class)->putByEntityId($entityId, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Entities::class)->putByEntityId($entityId, $body);
     }
 }

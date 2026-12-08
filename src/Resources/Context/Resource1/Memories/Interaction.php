@@ -63,7 +63,7 @@ final class Interaction extends \InfobipSDK\Client
     public function getByInteractionId(string $interactionId): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\InteractionMemoryApiResponse
     {
         /** @var \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\InteractionMemoryApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_INTERACTION_ID), path: ['interactionId' => $interactionId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_INTERACTION_ID), path: ['interactionId' => $interactionId]);
         return $result;
     }
 }

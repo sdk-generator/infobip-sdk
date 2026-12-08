@@ -66,10 +66,10 @@ final class Reports extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function get(?\InfobipSDK\GetParams\Tts\Resource3\Reports $params = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\VoiceReportResponse
+    public function get(?\InfobipSDK\Params\Query\Tts\Resource3\Reports\Get $query = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\VoiceReportResponse
     {
         /** @var \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\VoiceReportResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

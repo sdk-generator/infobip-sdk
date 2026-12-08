@@ -80,10 +80,10 @@ final class Media extends \InfobipSDK\Client
      *
      * Uploads an image file to Zalo and returns the media ID that can be referenced in template content.
      */
-    public function post(string $sender, ?\InfobipSDK\Requests\Zalo\Resource1\Sender\BySender\Media\Post $payload = null): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\MediaUploadResponse
+    public function post(string $sender, \InfobipSDK\DTOs\Zalo\Resource1\Sender\BySender\Media\Post|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\MediaUploadResponse
     {
         /** @var \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\MediaUploadResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['sender' => $sender], body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender], body: $body);
         return $result;
     }
 
@@ -180,7 +180,7 @@ final class Media extends \InfobipSDK\Client
     public function getByMediaId(\InfobipSDK\PathParams\Zalo\Resource1\Sender\BySender\Media\ByMediaId $identifier): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_MEDIA_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_MEDIA_ID), path: $identifier);
         return $result;
     }
 }

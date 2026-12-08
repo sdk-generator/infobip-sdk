@@ -72,10 +72,10 @@ final class Users extends \InfobipSDK\Client
      * Remove users from a custom audience. Accepts the same hashed user data as the upload endpoint. Maximum 10,000 users per request.
      * Documentation: https://www.infobip.com/docs/facebook-messenger
      */
-    public function delete(string $audienceId, \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersRequest $payload): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersResponse
+    public function delete(string $audienceId, \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersRequest $body): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersResponse
     {
         /** @var \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersResponse $result */
-        $result = $this->executeBody(self::operation(self::DELETE), $payload, path: ['audienceId' => $audienceId]);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['audienceId' => $audienceId], body: $body);
         return $result;
     }
 
@@ -145,10 +145,10 @@ final class Users extends \InfobipSDK\Client
      * Upload hashed user data (SHA-256) to a custom audience. Meta matches this data against its user database to grow your marketing messages subscriber base. Each user can be identified by a hashed phone number, a hashed email address, or both. Maximum 10,000 users per request.
      * Documentation: https://www.infobip.com/docs/facebook-messenger
      */
-    public function post(string $audienceId, \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersRequest $payload): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersResponse
+    public function post(string $audienceId, \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersRequest $body): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersResponse
     {
         /** @var \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\AudienceUsersResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['audienceId' => $audienceId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['audienceId' => $audienceId], body: $body);
         return $result;
     }
 }

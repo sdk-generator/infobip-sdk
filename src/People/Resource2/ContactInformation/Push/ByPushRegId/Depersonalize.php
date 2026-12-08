@@ -12,8 +12,8 @@ final class Depersonalize extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * You can depersonalize a device to detach it from a current person profile so that the device won’t receive messages when targeted by any of the person attributes
      */
-    public static function post(string $pushRegId, \InfobipSDK\PostParams\People\Resource2\ContactInformation\Push\ByPushRegId\Depersonalize $params): void
+    public static function post(string $pushRegId, ?\InfobipSDK\Headers\People\Resource2\ContactInformation\Push\ByPushRegId\Depersonalize\Post $headers = null): void
     {
-        self::client()->resource(\InfobipSDK\Resources\People\Resource2\ContactInformation\Push\ByPushRegId\Depersonalize::class)->post($pushRegId, $params);
+        self::client()->resource(\InfobipSDK\Resources\People\Resource2\ContactInformation\Push\ByPushRegId\Depersonalize::class)->post($pushRegId, $headers);
     }
 }

@@ -23,8 +23,8 @@ final class Applications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * The following method allows you to fetch information about a specific application profile.
      */
-    public static function getByApplicationCode(string $applicationCode, ?\InfobipSDK\GetParams\Push\Resource1\Applications\ByApplicationCode $params = null): \InfobipSDK\DTOs\N5c2cf40bcaa0da78551dad80ceca0bb519c9f9fe84d6b1fad64401849b63d9ac\ApplicationsResponse
+    public static function getByApplicationCode(string $applicationCode, ?\InfobipSDK\Params\Query\Push\Resource1\Applications\ByApplicationCode\Get $query = null): \InfobipSDK\DTOs\N5c2cf40bcaa0da78551dad80ceca0bb519c9f9fe84d6b1fad64401849b63d9ac\ApplicationsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Push\Resource1\Applications::class)->getByApplicationCode($applicationCode, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Push\Resource1\Applications::class)->getByApplicationCode($applicationCode, $query);
     }
 }

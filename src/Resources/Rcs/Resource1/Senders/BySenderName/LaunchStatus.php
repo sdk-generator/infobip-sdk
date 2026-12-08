@@ -68,7 +68,7 @@ final class LaunchStatus extends \InfobipSDK\Client
     public function get(string $senderName): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderLaunchStatusEvent
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderLaunchStatusEvent $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['senderName' => $senderName]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['senderName' => $senderName]);
         return $result;
     }
 }

@@ -12,9 +12,9 @@ final class Tags extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns a paginated list of tags. Optionally filter by tag name. Results are sorted by last updated date in descending order by default.
      */
-    public static function get(?\InfobipSDK\GetParams\KnowledgeBase\Resource1\Tags $params = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTagListItemResponse
+    public static function get(?\InfobipSDK\Params\Query\KnowledgeBase\Resource1\Tags\Get $query = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTagListItemResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Tags::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Tags::class)->get($query);
     }
 
     /** POST /knowledge-base/1/tags [operationId: create-knowledge-base-tag] */
@@ -23,9 +23,9 @@ final class Tags extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Creates a new tag with the given name. Tag name must not contain comma characters.
      */
-    public static function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagCreateRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse
+    public static function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagCreateRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Tags::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Tags::class)->post($body);
     }
 
     /** GET /knowledge-base/1/tags/{tagId} [operationId: get-knowledge-base-tag] */
@@ -45,8 +45,8 @@ final class Tags extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Renames an existing tag.
      */
-    public static function putByTagId(string $tagId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagUpdateRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse
+    public static function putByTagId(string $tagId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagUpdateRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Tags::class)->putByTagId($tagId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Tags::class)->putByTagId($tagId, $body);
     }
 }

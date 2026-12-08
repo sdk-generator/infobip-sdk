@@ -55,10 +55,10 @@ final class Domains extends \InfobipSDK\Client
      *
      * This method allows you to get domains that can be managed for suppressions and are either owned or have granted permissions.
      */
-    public function get(?\InfobipSDK\GetParams\Email\Resource1\Suppressions\Domains $params = null): \InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\DomainInfoPageResponse
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\Suppressions\Domains\Get $query = null): \InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\DomainInfoPageResponse
     {
         /** @var \InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\DomainInfoPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

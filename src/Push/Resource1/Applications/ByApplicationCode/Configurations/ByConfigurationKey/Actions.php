@@ -23,9 +23,9 @@ final class Actions extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create a new action for an MO (Mobile Originated) message configuration. Supported action types are HTTP_FORWARD and PULL.
      */
-    public static function post(\InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey\Actions $identifier, \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionRequest $payload): \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionResponse
+    public static function post(\InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey\Actions $identifier, \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionRequest $body): \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey\Actions::class)->post($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey\Actions::class)->post($identifier, $body);
     }
 
     /** DELETE /push/1/applications/{applicationCode}/configurations/{configurationKey}/actions/{actionKey} [operationId: delete-action] */

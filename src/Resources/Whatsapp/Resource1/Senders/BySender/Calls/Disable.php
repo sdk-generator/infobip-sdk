@@ -77,7 +77,7 @@ final class Disable extends \InfobipSDK\Client
      */
     public function post(string $sender): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['sender' => $sender]);
+        $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender]);
         return;
     }
 }

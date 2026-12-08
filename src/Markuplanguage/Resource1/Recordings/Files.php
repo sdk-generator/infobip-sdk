@@ -12,8 +12,8 @@ final class Files extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Download a Calls Markup Language recording file.
      */
-    public static function getByFileId(string $fileId, ?\InfobipSDK\GetParams\Markuplanguage\Resource1\Recordings\Files\ByFileId $params = null): \Psr\Http\Message\ResponseInterface
+    public static function getByFileId(string $fileId, ?\InfobipSDK\Params\Query\Markuplanguage\Resource1\Recordings\Files\ByFileId\Get $query = null, ?\InfobipSDK\Headers\Markuplanguage\Resource1\Recordings\Files\ByFileId\Get $headers = null): \Psr\Http\Message\ResponseInterface
     {
-        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Recordings\Files::class)->getByFileId($fileId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Recordings\Files::class)->getByFileId($fileId, $query, $headers);
     }
 }

@@ -60,10 +60,10 @@ final class Senders extends \InfobipSDK\Client
      *
      * Retrieve list of RCS senders.
      */
-    public function get(?\InfobipSDK\GetParams\Rcs\Resource1\Senders $params = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderPageResponse
+    public function get(?\InfobipSDK\Params\Query\Rcs\Resource1\Senders\Get $query = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderPageResponse
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -138,10 +138,10 @@ final class Senders extends \InfobipSDK\Client
      *
      * Please contact your account manager if you need to add more senders.
      */
-    public function post(\InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse
+    public function post(\InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -207,7 +207,7 @@ final class Senders extends \InfobipSDK\Client
     public function getBySenderName(string $senderName): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSender
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSender $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_SENDER_NAME), path: ['senderName' => $senderName]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_SENDER_NAME), path: ['senderName' => $senderName]);
         return $result;
     }
 
@@ -284,10 +284,10 @@ final class Senders extends \InfobipSDK\Client
      *
      * Update an RCS sender. Please note that once sender is locked, it's not possible to update sender data anymore.
      */
-    public function putBySenderName(string $senderName, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\EditRcsSenderApiRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse
+    public function putBySenderName(string $senderName, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\EditRcsSenderApiRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_SENDER_NAME), $payload, path: ['senderName' => $senderName]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_SENDER_NAME), path: ['senderName' => $senderName], body: $body);
         return $result;
     }
 }

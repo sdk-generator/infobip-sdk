@@ -70,7 +70,7 @@ final class Read extends \InfobipSDK\Client
      */
     public function post(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Message\ByMessageId\Read $identifier): void
     {
-        $this->executeArguments(self::operation(self::POST), path: $identifier);
+        $this->executeInputs(self::operation(self::POST), path: $identifier);
         return;
     }
 }

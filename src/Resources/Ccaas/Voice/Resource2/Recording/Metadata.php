@@ -60,10 +60,10 @@ final class Metadata extends \InfobipSDK\Client
      *
      * Use this method to retrieve a pageable list of recording metadata based on parameters.
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Voice\Resource2\Recording\Metadata $params = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\RecordingMetadataApiModel
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Voice\Resource2\Recording\Metadata\Get $query = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\RecordingMetadataApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\RecordingMetadataApiModel $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

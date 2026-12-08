@@ -82,10 +82,10 @@ final class Export extends \InfobipSDK\Client
      *
      *
      */
-    public function post(\InfobipSDK\DTOs\A1a8ff0e2d4e8815c87f131be18d5198cdc635a778df6b963f0f0a4b59822f94\ExportRequestBody $payload): \InfobipSDK\DTOs\A389f65d9a8b852c007cdb5a24c983f5c2dc5fa67bb655d3284926dc5c3ce095\ExportResponseBody
+    public function post(\InfobipSDK\DTOs\A1a8ff0e2d4e8815c87f131be18d5198cdc635a778df6b963f0f0a4b59822f94\ExportRequestBody $body): \InfobipSDK\DTOs\A389f65d9a8b852c007cdb5a24c983f5c2dc5fa67bb655d3284926dc5c3ce095\ExportResponseBody
     {
         /** @var \InfobipSDK\DTOs\A389f65d9a8b852c007cdb5a24c983f5c2dc5fa67bb655d3284926dc5c3ce095\ExportResponseBody $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -159,7 +159,7 @@ final class Export extends \InfobipSDK\Client
     public function deleteByRequestId(string $requestId): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_REQUEST_ID), path: ['requestId' => $requestId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_REQUEST_ID), path: ['requestId' => $requestId]);
         return $result;
     }
 }

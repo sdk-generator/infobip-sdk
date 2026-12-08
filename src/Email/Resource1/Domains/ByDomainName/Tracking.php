@@ -12,8 +12,8 @@ final class Tracking extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * API to update tracking events for the provided domain. Tracking events can be updated only for CLICKS, OPENS and UNSUBSCRIBES.
      */
-    public static function put(string $domainName, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\TrackingEventRequest $payload): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse
+    public static function put(string $domainName, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\TrackingEventRequest $body): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Domains\ByDomainName\Tracking::class)->put($domainName, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Domains\ByDomainName\Tracking::class)->put($domainName, $body);
     }
 }

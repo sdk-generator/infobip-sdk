@@ -63,7 +63,7 @@ final class History extends \InfobipSDK\Client
     public function get(string $dialogId): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogLogResponse
     {
         /** @var \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogLogResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['dialogId' => $dialogId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['dialogId' => $dialogId]);
         return $result;
     }
 }

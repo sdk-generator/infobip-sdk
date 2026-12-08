@@ -65,10 +65,10 @@ final class Profiles extends \InfobipSDK\Client
      *
      * Returns a list of all notification profiles for your account with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Subscriptions\Resource1\Profiles $params = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfilePage
+    public function get(?\InfobipSDK\Params\Query\Subscriptions\Resource1\Profiles\Get $query = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfilePage
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfilePage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -147,10 +147,10 @@ final class Profiles extends \InfobipSDK\Client
      *
      * This method will create a new notification profile. You can provide an ID of existing security settings if you wish to reuse them or submit full definition, if you want to create a new one.
      */
-    public function post(\InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfileRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyProfileResponse
+    public function post(\InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfileRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyProfileResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyProfileResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -216,7 +216,7 @@ final class Profiles extends \InfobipSDK\Client
     public function deleteByProfileId(string $profileId): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyProfileResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyProfileResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_PROFILE_ID), path: ['profileId' => $profileId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_PROFILE_ID), path: ['profileId' => $profileId]);
         return $result;
     }
 
@@ -282,7 +282,7 @@ final class Profiles extends \InfobipSDK\Client
     public function getByProfileId(string $profileId): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfileResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfileResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_PROFILE_ID), path: ['profileId' => $profileId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_PROFILE_ID), path: ['profileId' => $profileId]);
         return $result;
     }
 
@@ -351,10 +351,10 @@ final class Profiles extends \InfobipSDK\Client
      *
      * This method allows you to update a notification profile. You can change its properties and provide an ID of security settings if you wish to change them.
      */
-    public function putByProfileId(string $profileId, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\NoIdProfileRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyProfileResponse
+    public function putByProfileId(string $profileId, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\NoIdProfileRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyProfileResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyProfileResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_PROFILE_ID), $payload, path: ['profileId' => $profileId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_PROFILE_ID), path: ['profileId' => $profileId], body: $body);
         return $result;
     }
 }

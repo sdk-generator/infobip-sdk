@@ -77,10 +77,10 @@ final class Register extends \InfobipSDK\Client
      *
      * Registers an RCS template with additional providers. Available only for senders that support templates.
      */
-    public function patch(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates\ByTemplateName\Register $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsRegisterTemplateRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate
+    public function patch(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates\ByTemplateName\Register $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsRegisterTemplateRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate $result */
-        $result = $this->executeBody(self::operation(self::PATCH), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PATCH), path: $identifier, body: $body);
         return $result;
     }
 }

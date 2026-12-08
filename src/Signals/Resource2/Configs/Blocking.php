@@ -16,9 +16,9 @@ final class Blocking extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function get(?\InfobipSDK\GetParams\Signals\Resource2\Configs\Blocking $params = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigPageResponse
+    public static function get(?\InfobipSDK\Params\Query\Signals\Resource2\Configs\Blocking\Get $query = null): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigPageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking::class)->get($query);
     }
 
     /** PATCH /signals/2/configs/blocking [operationId: update-blocking-config] */
@@ -31,9 +31,9 @@ final class Blocking extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function patch(\InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateBlockingConfigRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse
+    public static function patch(\InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\UpdateBlockingConfigRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking::class)->patch($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking::class)->patch($body);
     }
 
     /** POST /signals/2/configs/blocking [operationId: create-blocking-config] */
@@ -50,8 +50,8 @@ final class Blocking extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function post(\InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateBlockingConfigRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse
+    public static function post(\InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateBlockingConfigRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfigListResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking::class)->post($body);
     }
 }

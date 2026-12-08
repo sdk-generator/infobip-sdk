@@ -73,9 +73,9 @@ final class SendMessage extends \InfobipSDK\Client
      *
      * Send inbound message to active test scenario.
      */
-    public function post(int $testId, \InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\InboundTestingRequest $payload): void
+    public function post(int $testId, \InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\InboundTestingRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['testId' => $testId]);
+        $this->executeInputs(self::operation(self::POST), path: ['testId' => $testId], body: $body);
         return;
     }
 }

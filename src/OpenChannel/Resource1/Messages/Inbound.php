@@ -12,8 +12,8 @@ final class Inbound extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Sends a message to Open Channel destination registered on Infobip platform.
      */
-    public static function post(\InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23e5b0f5e47e8\OpenChannelMessageRequest $payload): \InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23e5b0f5e47e8\OpenChannelMessageResponse
+    public static function post(\InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23e5b0f5e47e8\OpenChannelMessageRequest $body): \InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23e5b0f5e47e8\OpenChannelMessageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\OpenChannel\Resource1\Messages\Inbound::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\OpenChannel\Resource1\Messages\Inbound::class)->post($body);
     }
 }

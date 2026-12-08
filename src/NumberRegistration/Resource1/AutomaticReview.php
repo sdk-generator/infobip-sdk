@@ -12,9 +12,9 @@ final class AutomaticReview extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Submits new campaign information for automatic AI compliance review. Returns a request UUID that can be used to fetch the review results. Contact your account manager to learn more.
      */
-    public static function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignInfoReviewRequest $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ReviewSubmissionResponse
+    public static function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignInfoReviewRequest $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ReviewSubmissionResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\AutomaticReview::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\AutomaticReview::class)->post($body);
     }
 
     /** GET /number-registration/1/automatic-review/{requestUuid} [operationId: get-ai-review-results] */

@@ -63,7 +63,7 @@ final class Hangup extends \InfobipSDK\Client
     public function post(string $dialogId): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
     {
         /** @var \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['dialogId' => $dialogId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['dialogId' => $dialogId]);
         return $result;
     }
 }

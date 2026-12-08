@@ -55,10 +55,10 @@ final class Form extends \InfobipSDK\Client
      *
      * Use this method to get a conversation form with attached fields and values.
      */
-    public function get(string $conversationId, ?\InfobipSDK\GetParams\Ccaas\Resource2\Conversations\ByConversationId\Form $params = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\DispositionBasicInfoApiResponse
+    public function get(string $conversationId, ?\InfobipSDK\Params\Query\Ccaas\Resource2\Conversations\ByConversationId\Form\Get $query = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\DispositionBasicInfoApiResponse
     {
         /** @var \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\DispositionBasicInfoApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['conversationId' => $conversationId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['conversationId' => $conversationId], query: $query);
         return $result;
     }
 
@@ -122,10 +122,10 @@ final class Form extends \InfobipSDK\Client
      *
      * Use this method to create or update field value for a conversation. Method overwrites old dispositions.
      */
-    public function put(string $conversationId, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionApiRequest $payload): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse
+    public function put(string $conversationId, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionApiRequest $body): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['conversationId' => $conversationId], body: $body);
         return $result;
     }
 
@@ -186,7 +186,7 @@ final class Form extends \InfobipSDK\Client
     public function deleteById(\InfobipSDK\PathParams\Ccaas\Resource2\Conversations\ByConversationId\Form\ById $identifier): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ID), path: $identifier);
         return $result;
     }
 }

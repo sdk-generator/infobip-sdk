@@ -37,8 +37,8 @@ final class Identity extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Confirm end user's identity. Feature is not enabled by default.
      * Documentation: https://www.infobip.com/docs/whatsapp/manage-integration/additional-functionalities#detect-identity-changes
      */
-    public static function put(\InfobipSDK\PathParams\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier\Identity $identifier, \InfobipSDK\DTOs\Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07\IdentityConfirmation $payload): void
+    public static function put(\InfobipSDK\PathParams\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier\Identity $identifier, \InfobipSDK\DTOs\Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07\IdentityConfirmation $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier\Identity::class)->put($identifier, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier\Identity::class)->put($identifier, $body);
     }
 }

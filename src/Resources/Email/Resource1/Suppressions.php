@@ -68,9 +68,9 @@ final class Suppressions extends \InfobipSDK\Client
      *
      * This method allows you to delete email addresses from the suppression list. It accepts delete suppression requests and asynchronously deletes them.
      */
-    public function delete(\InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\DeleteSuppressionRequest $payload): void
+    public function delete(\InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\DeleteSuppressionRequest $body): void
     {
-        $this->executeBody(self::operation(self::DELETE), $payload);
+        $this->executeInputs(self::operation(self::DELETE), body: $body);
         return;
     }
 
@@ -128,10 +128,13 @@ final class Suppressions extends \InfobipSDK\Client
      *
      * This method retrieves the suppressions for domains that are owned or have permissions granted.
      */
-    public function get(\InfobipSDK\GetParams\Email\Resource1\Suppressions $params): \InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\SuppressionInfoPageResponse
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\Suppressions\Get $query = null): \InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\SuppressionInfoPageResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\SuppressionInfoPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -197,9 +200,9 @@ final class Suppressions extends \InfobipSDK\Client
      *
      * This method allows you to add email addresses to the suppression list. It accepts suppression requests, saves them asynchronously, and automatically ignores any duplicate entries.
      */
-    public function post(\InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\AddSuppressionRequest $payload): void
+    public function post(\InfobipSDK\DTOs\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\AddSuppressionRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload);
+        $this->executeInputs(self::operation(self::POST), body: $body);
         return;
     }
 }

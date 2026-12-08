@@ -12,9 +12,9 @@ final class Status extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns a page containing certificates statuses by filtering condition.
      */
-    public static function get(?\InfobipSDK\GetParams\Subscriptions\Resource1\Certificates\Status $params = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusPage
+    public static function get(?\InfobipSDK\Params\Query\Subscriptions\Resource1\Certificates\Status\Get $query = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Certificates\Status::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Certificates\Status::class)->get($query);
     }
 
     /** GET /subscriptions/1/certificates/status/{certificateId} [operationId: get-certificate-status] */

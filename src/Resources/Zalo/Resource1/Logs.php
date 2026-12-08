@@ -53,9 +53,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\\LogsResponse',
-        'querySerialization' => [
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -63,10 +60,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * You should use this method for displaying logs in the user interface or for some other less frequent usage.
      */
-    public function get(?\InfobipSDK\GetParams\Zalo\Resource1\Logs $params = null): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\LogsResponse
+    public function get(?\InfobipSDK\Params\Query\Zalo\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\LogsResponse
     {
         /** @var \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\LogsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

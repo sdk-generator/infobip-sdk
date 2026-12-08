@@ -63,7 +63,7 @@ final class Cnam extends \InfobipSDK\Client
     public function delete(string $numberKey): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
     {
         /** @var \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['numberKey' => $numberKey]);
         return $result;
     }
 
@@ -124,7 +124,7 @@ final class Cnam extends \InfobipSDK\Client
     public function get(string $numberKey): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
     {
         /** @var \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['numberKey' => $numberKey]);
         return $result;
     }
 
@@ -191,10 +191,10 @@ final class Cnam extends \InfobipSDK\Client
      * This is currently available only for United States and Canada numbers.
      *
      */
-    public function post(string $numberKey, \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $payload): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
+    public function post(string $numberKey, \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $body): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
     {
         /** @var \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 
@@ -258,10 +258,10 @@ final class Cnam extends \InfobipSDK\Client
      *
      * Update a CNAM configuration.
      */
-    public function put(string $numberKey, \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $payload): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
+    public function put(string $numberKey, \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $body): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
     {
         /** @var \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 }

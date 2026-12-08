@@ -77,10 +77,10 @@ final class Documents extends \InfobipSDK\Client
      *
      * Upload a document prior to providing it as a requirement within a resource request.
      */
-    public function post(?\InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\UploadDocumentApiDoc $payload = null): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\DocumentIdentifier
+    public function post(\InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\UploadDocumentApiDoc|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\DocumentIdentifier
     {
         /** @var \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\DocumentIdentifier $result */
-        $result = $this->executeArguments(self::operation(self::POST), body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -142,7 +142,7 @@ final class Documents extends \InfobipSDK\Client
      */
     public function deleteByDocumentId(string $documentId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_DOCUMENT_ID), path: ['documentId' => $documentId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_DOCUMENT_ID), path: ['documentId' => $documentId]);
         return;
     }
 
@@ -215,7 +215,7 @@ final class Documents extends \InfobipSDK\Client
     public function getByDocumentId(string $documentId): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_DOCUMENT_ID), path: ['documentId' => $documentId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_DOCUMENT_ID), path: ['documentId' => $documentId]);
         return $result;
     }
 }

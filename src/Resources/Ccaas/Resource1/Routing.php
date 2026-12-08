@@ -56,7 +56,7 @@ final class Routing extends \InfobipSDK\Client
     public function delete(): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeOperation(self::operation(self::DELETE));
+        $result = $this->executeInputs(self::operation(self::DELETE));
         return $result;
     }
 
@@ -102,9 +102,6 @@ final class Routing extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\RoutingRulesResultPage',
-        'querySerialization' => [
-            'ruleIds' => 'multi',
-        ],
     ];
 
     /**
@@ -112,10 +109,10 @@ final class Routing extends \InfobipSDK\Client
      *
      * Use this method to get a list of rules within the routing. Pagination is set to single page result with a maximum of 999 items ordered by "order". As rules inside routing are stored, executed and retrieved in provided order with the SET method, that order can't be changed. <a href="https://www.infobip.com/docs/conversations/supervisor-guide#queues-and-routing" target="_blank">More info</a>
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Resource1\Routing $params = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RoutingRulesResultPage
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Resource1\Routing\Get $query = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RoutingRulesResultPage
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RoutingRulesResultPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -177,10 +174,10 @@ final class Routing extends \InfobipSDK\Client
      * The order of rules inside routing is essential for proper routing, as rules match in the provided order. The first rule matching the message will be used.
      * <a href="https://www.infobip.com/docs/conversations/supervisor-guide#queues-and-routing" target="_blank">More info</a>
      */
-    public function put(\InfobipSDK\Collections\RoutingBodyCollection $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public function put(\InfobipSDK\Collections\RoutingBodyCollection $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload);
+        $result = $this->executeInputs(self::operation(self::PUT), body: $body);
         return $result;
     }
 }

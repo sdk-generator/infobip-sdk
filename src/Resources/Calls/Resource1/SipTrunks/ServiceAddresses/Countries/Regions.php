@@ -60,10 +60,13 @@ final class Regions extends \InfobipSDK\Client
      *
      * Get regions with shortcodes you'd need for a SIP trunk address.
      */
-    public function get(\InfobipSDK\GetParams\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions $params): \InfobipSDK\Collections\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions\Get\CountriesRegionsCollection
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions\Get $query = null): \InfobipSDK\Collections\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions\Get\CountriesRegionsCollection
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\Collections\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions\Get\CountriesRegionsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

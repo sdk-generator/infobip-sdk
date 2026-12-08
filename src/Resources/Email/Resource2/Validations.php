@@ -48,9 +48,6 @@ final class Validations extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\\GetValidationPageResponse',
-        'querySerialization' => [
-            'destination' => 'multi',
-        ],
     ];
 
     /**
@@ -60,10 +57,10 @@ final class Validations extends \InfobipSDK\Client
      * submitted bulk email validations to gain insights into the quality of your email list.
      *
      */
-    public function get(?\InfobipSDK\GetParams\Email\Resource2\Validations $params = null): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\GetValidationPageResponse
+    public function get(?\InfobipSDK\Params\Query\Email\Resource2\Validations\Get $query = null): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\GetValidationPageResponse
     {
         /** @var \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\GetValidationPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -132,10 +129,10 @@ final class Validations extends \InfobipSDK\Client
      * helping you to detect low-quality emails and tidy up your recipient list.
      *
      */
-    public function post(\InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ApiBulkRequest $payload): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\BulkResponse
+    public function post(\InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ApiBulkRequest $body): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\BulkResponse
     {
         /** @var \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\BulkResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -69,9 +69,9 @@ final class Conversions extends \InfobipSDK\Client
      * Submit WhatsApp conversion events. Events are indivisible, either all are submitted or none.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function post(\InfobipSDK\DTOs\D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc0942f51132c33\ConversionEventRequest $payload): void
+    public function post(\InfobipSDK\DTOs\D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc0942f51132c33\ConversionEventRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload);
+        $this->executeInputs(self::operation(self::POST), body: $body);
         return;
     }
 }

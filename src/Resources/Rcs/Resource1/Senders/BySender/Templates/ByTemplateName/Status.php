@@ -68,7 +68,7 @@ final class Status extends \InfobipSDK\Client
     public function get(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates\ByTemplateName\Status $identifier): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateApiDetailedStatusResponse
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateApiDetailedStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier);
         return $result;
     }
 }

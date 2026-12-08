@@ -23,9 +23,9 @@ final class Subdomains extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to add a new call link subdomain. Maximum number of domains is 3. Cannot contain ".".
      */
-    public static function post(\InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\SubdomainRequest $payload): \InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\Subdomain
+    public static function post(\InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\SubdomainRequest $body): \InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\Subdomain
     {
-        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Subdomains::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Subdomains::class)->post($body);
     }
 
     /** DELETE /call-link/1/subdomains/{id} [operationId: delete-subdomain] */
