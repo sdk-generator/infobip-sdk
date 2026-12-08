@@ -13,8 +13,8 @@ final class Messages extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Send one or more messages to multiple recipients.
      * Documentation: https://www.infobip.com/docs/viber
      */
-    public static function post(\InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotRequest $payload): \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ResponseEnvelopeMessageResponseMessageResponseDetails
+    public static function post(\InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotRequest $body): \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ResponseEnvelopeMessageResponseMessageResponseDetails
     {
-        return self::client()->resource(\InfobipSDK\Resources\ViberBot\Resource1\Messages::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\ViberBot\Resource1\Messages::class)->post($body);
     }
 }

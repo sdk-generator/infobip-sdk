@@ -63,7 +63,7 @@ final class Status extends \InfobipSDK\Client
     public function get(string $numberKey): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddressStatus
     {
         /** @var \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddressStatus $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['numberKey' => $numberKey]);
         return $result;
     }
 }

@@ -80,7 +80,7 @@ final class Report extends \InfobipSDK\Client
     public function get(\InfobipSDK\PathParams\NumberRegistration\Resource1\Brands\ByBrandId\Vets\ByVetId\Report $identifier): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier);
         return $result;
     }
 }

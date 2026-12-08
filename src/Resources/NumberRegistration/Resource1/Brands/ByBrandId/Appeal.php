@@ -76,10 +76,10 @@ final class Appeal extends \InfobipSDK\Client
      * Only one pending appeal per brand is allowed at a time.
      * Charges apply only if the appeal is processed by TCR. Appeals rejected internally are not charged and can be resubmitted.
      */
-    public function post(string $brandId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealRequest $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealResponse
+    public function post(string $brandId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealRequest $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealResponse
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['brandId' => $brandId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['brandId' => $brandId], body: $body);
         return $result;
     }
 }

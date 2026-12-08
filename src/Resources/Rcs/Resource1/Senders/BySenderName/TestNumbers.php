@@ -65,10 +65,10 @@ final class TestNumbers extends \InfobipSDK\Client
      *
      * Get RCS test numbers for given sender. Please note that information about status of test number was correct at the moment when test number was last time updated. If latest status for some test number is needed, [Get RCS test number](#channels/rcs/get-rcs-test-number) operation can be used.
      */
-    public function get(string $senderName, ?\InfobipSDK\GetParams\Rcs\Resource1\Senders\BySenderName\TestNumbers $params = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberPageResponse
+    public function get(string $senderName, ?\InfobipSDK\Params\Query\Rcs\Resource1\Senders\BySenderName\TestNumbers\Get $query = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberPageResponse
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['senderName' => $senderName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['senderName' => $senderName], query: $query);
         return $result;
     }
 
@@ -147,10 +147,10 @@ final class TestNumbers extends \InfobipSDK\Client
      * * It is allowed to add up to 20 test numbers per sender per day.
      * * It is allowed to add up to 200 test number per sender in total.
      */
-    public function post(string $senderName, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsTestNumberApiRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberRequestAcceptedResponse
+    public function post(string $senderName, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsTestNumberApiRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberRequestAcceptedResponse
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberRequestAcceptedResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['senderName' => $senderName]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['senderName' => $senderName], body: $body);
         return $result;
     }
 
@@ -216,7 +216,7 @@ final class TestNumbers extends \InfobipSDK\Client
     public function getByTestNumber(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySenderName\TestNumbers\ByTestNumber $identifier): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumber
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumber $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TEST_NUMBER), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TEST_NUMBER), path: $identifier);
         return $result;
     }
 
@@ -288,10 +288,10 @@ final class TestNumbers extends \InfobipSDK\Client
      *
      * Update primary flag of RCS test number.
      */
-    public function patchByTestNumber(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySenderName\TestNumbers\ByTestNumber $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\UpdateRcsTestNumberPrimaryApiRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumber
+    public function patchByTestNumber(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySenderName\TestNumbers\ByTestNumber $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\UpdateRcsTestNumberPrimaryApiRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumber
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumber $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_TEST_NUMBER), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_TEST_NUMBER), path: $identifier, body: $body);
         return $result;
     }
 }

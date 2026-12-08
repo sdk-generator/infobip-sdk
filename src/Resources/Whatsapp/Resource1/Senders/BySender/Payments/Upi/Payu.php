@@ -78,7 +78,7 @@ final class Payu extends \InfobipSDK\Client
     public function getByPaymentId(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Payments\Upi\Payu\ByPaymentId $identifier): \InfobipSDK\DTOs\N3c57fc8acf96933d1896c672a41450fccb946974464fd5e3ce94ed2b207c06af\Payment
     {
         /** @var \InfobipSDK\DTOs\N3c57fc8acf96933d1896c672a41450fccb946974464fd5e3ce94ed2b207c06af\Payment $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_PAYMENT_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_PAYMENT_ID), path: $identifier);
         return $result;
     }
 }

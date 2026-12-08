@@ -14,9 +14,9 @@ final class Validations extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * submitted bulk email validations to gain insights into the quality of your email list.
      *
      */
-    public static function get(?\InfobipSDK\GetParams\Email\Resource2\Validations $params = null): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\GetValidationPageResponse
+    public static function get(?\InfobipSDK\Params\Query\Email\Resource2\Validations\Get $query = null): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\GetValidationPageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource2\Validations::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource2\Validations::class)->get($query);
     }
 
     /** POST /email/2/validations [operationId: request-validations] */
@@ -27,8 +27,8 @@ final class Validations extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * helping you to detect low-quality emails and tidy up your recipient list.
      *
      */
-    public static function post(\InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ApiBulkRequest $payload): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\BulkResponse
+    public static function post(\InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ApiBulkRequest $body): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\BulkResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource2\Validations::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource2\Validations::class)->post($body);
     }
 }

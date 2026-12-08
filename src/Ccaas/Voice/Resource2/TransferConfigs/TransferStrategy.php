@@ -23,8 +23,8 @@ final class TransferStrategy extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this endpoint to update an already existing Transfer Strategy. <a href="https://www.infobip.com/docs/conversations/calls#custom-transfer-music-and-message-set-up-calls" target="_blank">More info</a>.
      */
-    public static function put(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TransferStrategyApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TransferStrategyApiModel
+    public static function put(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TransferStrategyApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TransferStrategyApiModel
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\TransferConfigs\TransferStrategy::class)->put($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\TransferConfigs\TransferStrategy::class)->put($body);
     }
 }

@@ -62,10 +62,10 @@ final class Data extends \InfobipSDK\Client
      *
      * Use this method to submit form data.
      */
-    public function post(string $id, \InfobipSDK\PostParams\Forms\Resource1\Forms\ById\Data $params): \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ApiStatusResponse
+    public function post(string $id, \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormDataPayloadMap $body, ?\InfobipSDK\Headers\Forms\Resource1\Forms\ById\Data\Post $headers = null): \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ApiStatusResponse
     {
         /** @var \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ApiStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['id' => $id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['id' => $id], body: $body, headers: $headers);
         return $result;
     }
 }

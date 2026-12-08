@@ -74,10 +74,10 @@ final class Preview extends \InfobipSDK\Client
      *
      * Generates a rendered preview of an email template by replacing placeholders with the provided key-value data.
      */
-    public function post(int $templateId, ?\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplatePreviewRequest $payload = null): string
+    public function post(int $templateId, \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplatePreviewRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): string
     {
         /** @var string $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['templateId' => $templateId], body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['templateId' => $templateId], body: $body);
         return $result;
     }
 }

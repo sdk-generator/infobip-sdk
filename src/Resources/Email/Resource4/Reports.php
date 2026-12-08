@@ -56,10 +56,10 @@ final class Reports extends \InfobipSDK\Client
      * Get one-time delivery reports for all sent emails.
      * Documentation: https://www.infobip.com/docs/email
      */
-    public function get(?\InfobipSDK\GetParams\Email\Resource4\Reports $params = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailDeliveryReports
+    public function get(?\InfobipSDK\Params\Query\Email\Resource4\Reports\Get $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailDeliveryReports
     {
         /** @var \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailDeliveryReports $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

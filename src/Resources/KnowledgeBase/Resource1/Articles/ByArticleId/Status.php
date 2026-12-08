@@ -71,10 +71,10 @@ final class Status extends \InfobipSDK\Client
      *
      * Changes the workflow status of an article to PUBLISHED or DRAFT.
      */
-    public function patch(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\UpdateArticleStatusRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse
+    public function patch(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\UpdateArticleStatusRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH), $payload, path: ['articleId' => $articleId]);
+        $result = $this->executeInputs(self::operation(self::PATCH), path: ['articleId' => $articleId], body: $body);
         return $result;
     }
 }

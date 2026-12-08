@@ -54,10 +54,10 @@ final class ApiKeys extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function get(string $accountKey, ?\InfobipSDK\GetParams\Settings\Resource1\Accounts\ByAccountKey\ApiKeys $params = null): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeys
+    public function get(string $accountKey, ?\InfobipSDK\Params\Query\Settings\Resource1\Accounts\ByAccountKey\ApiKeys\Get $query = null): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeys
     {
         /** @var \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeys $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['accountKey' => $accountKey], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['accountKey' => $accountKey], query: $query);
         return $result;
     }
 
@@ -128,10 +128,10 @@ final class ApiKeys extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function post(string $accountKey, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateApiKeyRequestV1 $payload): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
+    public function post(string $accountKey, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateApiKeyRequestV1 $body): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
     {
         /** @var \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['accountKey' => $accountKey]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['accountKey' => $accountKey], body: $body);
         return $result;
     }
 
@@ -186,7 +186,7 @@ final class ApiKeys extends \InfobipSDK\Client
     public function getByKey(\InfobipSDK\PathParams\Settings\Resource1\Accounts\ByAccountKey\ApiKeys\ByKey $identifier): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
     {
         /** @var \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_KEY), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_KEY), path: $identifier);
         return $result;
     }
 
@@ -249,10 +249,10 @@ final class ApiKeys extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function putByKey(\InfobipSDK\PathParams\Settings\Resource1\Accounts\ByAccountKey\ApiKeys\ByKey $identifier, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\UpdateApiKeyRequestV1 $payload): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
+    public function putByKey(\InfobipSDK\PathParams\Settings\Resource1\Accounts\ByAccountKey\ApiKeys\ByKey $identifier, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\UpdateApiKeyRequestV1 $body): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse
     {
         /** @var \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_KEY), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_KEY), path: $identifier, body: $body);
         return $result;
     }
 }

@@ -67,10 +67,10 @@ final class Events extends \InfobipSDK\Client
      * Send WhatsApp events to multiple recipients.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function post(\InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppEventRequest $payload): \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ResponseEnvelopeMessageResponseMessageResponseDetails
+    public function post(\InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppEventRequest $body): \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ResponseEnvelopeMessageResponseMessageResponseDetails
     {
         /** @var \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ResponseEnvelopeMessageResponseMessageResponseDetails $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

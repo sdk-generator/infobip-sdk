@@ -14,8 +14,8 @@ final class Reports extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Reports can be filtered by a single messageId or bulkId, or fetched in bulk up to the given limit. If both are given, messageId takes priority. You can only access reports for the last 48h.
      */
-    public static function get(?\InfobipSDK\GetParams\Voice\RinglessVoicemail\Resource1\Reports $params = null): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\DeliveryReports
+    public static function get(?\InfobipSDK\Params\Query\Voice\RinglessVoicemail\Resource1\Reports\Get $query = null): \InfobipSDK\DTOs\C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7\DeliveryReports
     {
-        return self::client()->resource(\InfobipSDK\Resources\Voice\RinglessVoicemail\Resource1\Reports::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Voice\RinglessVoicemail\Resource1\Reports::class)->get($query);
     }
 }

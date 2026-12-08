@@ -23,9 +23,9 @@ final class Config extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to create a masking configuration.
      */
-    public static function post(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupRequest $payload): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
+    public static function post(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupRequest $body): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Config::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Config::class)->post($body);
     }
 
     /** DELETE /voice/masking/2/config/{key} [operationId: delete-number-masking-configuration] */
@@ -56,8 +56,8 @@ final class Config extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to update a Voice number masking configuration.
      */
-    public static function putByKey(string $key, \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupRequest $payload): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
+    public static function putByKey(string $key, \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupRequest $body): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Config::class)->putByKey($key, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Config::class)->putByKey($key, $body);
     }
 }

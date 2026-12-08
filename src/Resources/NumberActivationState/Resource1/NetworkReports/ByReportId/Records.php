@@ -60,10 +60,10 @@ final class Records extends \InfobipSDK\Client
      *
      * Get a paginated list of destination number activation state changes from a given Report.
      */
-    public function get(string $reportId, ?\InfobipSDK\GetParams\NumberActivationState\Resource1\NetworkReports\ByReportId\Records $params = null): \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReports
+    public function get(string $reportId, ?\InfobipSDK\Params\Query\NumberActivationState\Resource1\NetworkReports\ByReportId\Records\Get $query = null): \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReports
     {
         /** @var \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReports $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['reportId' => $reportId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['reportId' => $reportId], query: $query);
         return $result;
     }
 }

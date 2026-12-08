@@ -72,10 +72,10 @@ final class Email extends \InfobipSDK\Client
      * Send a PIN code over Email using previously created [Email message template](#channels/sms/2fa/2fa-configuration/create-2fa-email-message-template).
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function post(?\InfobipSDK\Requests\EmailBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Pin\Email\Post\PinEmailResponse
+    public function post(\InfobipSDK\Requests\EmailBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Pin\Email\Post\PinEmailResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Pin\Email\Post\PinEmailResponse $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::POST), $payload) : $this->executeArguments(self::operation(self::POST));
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

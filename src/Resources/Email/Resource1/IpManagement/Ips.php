@@ -58,7 +58,7 @@ final class Ips extends \InfobipSDK\Client
     public function get(): \InfobipSDK\Collections\Email\Resource1\IpManagement\Ips\Get\IpManagementIpsCollection
     {
         /** @var \InfobipSDK\Collections\Email\Resource1\IpManagement\Ips\Get\IpManagementIpsCollection $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -122,7 +122,7 @@ final class Ips extends \InfobipSDK\Client
      */
     public function deleteByIpId(string $ipId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_IP_ID), path: ['ipId' => $ipId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_IP_ID), path: ['ipId' => $ipId]);
         return;
     }
 
@@ -188,7 +188,7 @@ final class Ips extends \InfobipSDK\Client
     public function getByIpId(string $ipId): \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpDetailResponse
     {
         /** @var \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpDetailResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_IP_ID), path: ['ipId' => $ipId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_IP_ID), path: ['ipId' => $ipId]);
         return $result;
     }
 }

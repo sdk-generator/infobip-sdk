@@ -62,10 +62,10 @@ final class Mms extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function get(string $numberKey, ?\InfobipSDK\GetParams\Numbers\Resource2\Numbers\ByNumberKey\Mms $params = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfigurations
+    public function get(string $numberKey, ?\InfobipSDK\Params\Query\Numbers\Resource2\Numbers\ByNumberKey\Mms\Get $query = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfigurations
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfigurations $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['numberKey' => $numberKey], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['numberKey' => $numberKey], query: $query);
         return $result;
     }
 
@@ -137,10 +137,10 @@ final class Mms extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function post(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration $payload): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration
+    public function post(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration $body): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 
@@ -204,7 +204,7 @@ final class Mms extends \InfobipSDK\Client
      */
     public function deleteByConfigurationKey(\InfobipSDK\PathParams\Numbers\Resource2\Numbers\ByNumberKey\Mms\ByConfigurationKey $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_CONFIGURATION_KEY), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_CONFIGURATION_KEY), path: $identifier);
         return;
     }
 
@@ -267,7 +267,7 @@ final class Mms extends \InfobipSDK\Client
     public function getByConfigurationKey(\InfobipSDK\PathParams\Numbers\Resource2\Numbers\ByNumberKey\Mms\ByConfigurationKey $identifier): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CONFIGURATION_KEY), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CONFIGURATION_KEY), path: $identifier);
         return $result;
     }
 
@@ -339,10 +339,10 @@ final class Mms extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function putByConfigurationKey(\InfobipSDK\PathParams\Numbers\Resource2\Numbers\ByNumberKey\Mms\ByConfigurationKey $identifier, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration $payload): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration
+    public function putByConfigurationKey(\InfobipSDK\PathParams\Numbers\Resource2\Numbers\ByNumberKey\Mms\ByConfigurationKey $identifier, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration $body): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MmsConfiguration $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_CONFIGURATION_KEY), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_CONFIGURATION_KEY), path: $identifier, body: $body);
         return $result;
     }
 }

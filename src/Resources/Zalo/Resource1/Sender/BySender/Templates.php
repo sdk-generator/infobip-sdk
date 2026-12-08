@@ -70,10 +70,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * Returns all templates for a given sender filtered by status.
      */
-    public function get(string $sender, ?\InfobipSDK\GetParams\Zalo\Resource1\Sender\BySender\Templates $params = null): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\PageTemplate
+    public function get(string $sender, ?\InfobipSDK\Params\Query\Zalo\Resource1\Sender\BySender\Templates\Get $query = null): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\PageTemplate
     {
         /** @var \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\PageTemplate $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sender' => $sender], query: $query);
         return $result;
     }
 
@@ -144,7 +144,7 @@ final class Templates extends \InfobipSDK\Client
     public function getByTemplateName(\InfobipSDK\PathParams\Zalo\Resource1\Sender\BySender\Templates\ByTemplateName $identifier): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\TemplateInfo
     {
         /** @var \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\TemplateInfo $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TEMPLATE_NAME), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TEMPLATE_NAME), path: $identifier);
         return $result;
     }
 }

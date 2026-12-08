@@ -23,8 +23,8 @@ final class Status extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Set a SIP trunk's status.
      */
-    public static function post(string $sipTrunkId, \InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3fb475a5e829\SipTrunkStatusRequest $payload): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkStatusResponse
+    public static function post(string $sipTrunkId, \InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3fb475a5e829\SipTrunkStatusRequest $body): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkStatusResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\BySipTrunkId\Status::class)->post($sipTrunkId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\BySipTrunkId\Status::class)->post($sipTrunkId, $body);
     }
 }

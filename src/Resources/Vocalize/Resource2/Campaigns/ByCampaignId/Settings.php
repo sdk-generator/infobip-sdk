@@ -62,10 +62,10 @@ final class Settings extends \InfobipSDK\Client
      *
      * Update the settings of a campaign with the specified ID.
      */
-    public function patch(string $campaignId, \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignSettings $payload): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignResponse
+    public function patch(string $campaignId, \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignSettings $body): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignResponse
     {
         /** @var \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH), $payload, path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::PATCH), path: ['campaignId' => $campaignId], body: $body);
         return $result;
     }
 }

@@ -51,4 +51,13 @@ final class OneOfPlayContent extends \SDKGenerator\Runtime\OneOf
             ],
         ],
     ];
+    protected const array MAP = [
+        'object' => [
+            'type' => [
+                'FILE' => 'InfobipSDK\\DTOs\\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\\FilePlayContent',
+                'URL' => 'InfobipSDK\\DTOs\\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\\UrlPlayContent',
+                'RECORDING' => 'InfobipSDK\\DTOs\\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\\RecordingPlayContent',
+            ],
+        ],
+    ];
 }

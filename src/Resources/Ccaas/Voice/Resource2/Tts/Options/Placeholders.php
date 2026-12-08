@@ -63,7 +63,7 @@ final class Placeholders extends \InfobipSDK\Client
     public function getByTtsPurpose(\InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TtsPurposeApiModel $ttsPurpose): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\GetPlaceholdersApiResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\GetPlaceholdersApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TTS_PURPOSE), path: ['ttsPurpose' => $ttsPurpose]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TTS_PURPOSE), path: ['ttsPurpose' => $ttsPurpose]);
         return $result;
     }
 }

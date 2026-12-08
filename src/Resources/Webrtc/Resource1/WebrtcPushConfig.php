@@ -60,10 +60,13 @@ final class WebrtcPushConfig extends \InfobipSDK\Client
      *
      * Get a page of WebRTC push configurations matching the query criteria.
      */
-    public function get(\InfobipSDK\GetParams\Webrtc\Resource1\WebrtcPushConfig $params): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationPageResponse
+    public function get(?\InfobipSDK\Params\Query\Webrtc\Resource1\WebrtcPushConfig\Get $query = null): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationPageResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationPageResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -127,10 +130,10 @@ final class WebrtcPushConfig extends \InfobipSDK\Client
      *
      * Create and configure a new WebRTC push configuration.
      */
-    public function post(\InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $payload): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
+    public function post(\InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $body): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -193,7 +196,7 @@ final class WebrtcPushConfig extends \InfobipSDK\Client
      */
     public function deleteById(string $id): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
+        $this->executeInputs(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
         return;
     }
 
@@ -259,7 +262,7 @@ final class WebrtcPushConfig extends \InfobipSDK\Client
     public function getById(string $id): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -328,10 +331,10 @@ final class WebrtcPushConfig extends \InfobipSDK\Client
      *
      * Change only specific fields of the WebRTC push configuration. Fields left out of the request will remain unchanged.
      */
-    public function patchById(string $id, \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $payload): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
+    public function patchById(string $id, \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $body): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 
@@ -400,10 +403,10 @@ final class WebrtcPushConfig extends \InfobipSDK\Client
      *
      * Change details of an existing WebRTC push configuration.
      */
-    public function putById(string $id, \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $payload): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
+    public function putById(string $id, \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $body): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 }

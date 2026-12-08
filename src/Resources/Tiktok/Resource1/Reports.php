@@ -51,10 +51,10 @@ final class Reports extends \InfobipSDK\Client
      * Use this endpoint to pull delivery reports when your endpoint does not receive real-time delivery reports. Each request returns the latest batch of delivery reports from the last 48 hours. Each report is returned only once.
      * Documentation: https://www.infobip.com/docs/tiktok
      */
-    public function get(?\InfobipSDK\GetParams\Tiktok\Resource1\Reports $params = null): \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\DeliveryReports
+    public function get(?\InfobipSDK\Params\Query\Tiktok\Resource1\Reports\Get $query = null): \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\DeliveryReports
     {
         /** @var \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\DeliveryReports $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

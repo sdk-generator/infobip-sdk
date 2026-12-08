@@ -76,7 +76,7 @@ final class Refresh extends \InfobipSDK\Client
     public function put(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySenderName\TestNumbers\ByTestNumber\Refresh $identifier): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberRequestAcceptedResponse
     {
         /** @var \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberRequestAcceptedResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PUT), path: $identifier);
         return $result;
     }
 }

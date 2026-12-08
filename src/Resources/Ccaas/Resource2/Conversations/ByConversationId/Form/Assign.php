@@ -60,10 +60,13 @@ final class Assign extends \InfobipSDK\Client
      *
      * Use this method to assign form to a conversation.
      */
-    public function post(string $conversationId, \InfobipSDK\PostParams\Ccaas\Resource2\Conversations\ByConversationId\Form\Assign $params): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse
+    public function post(string $conversationId, ?\InfobipSDK\Params\Query\Ccaas\Resource2\Conversations\ByConversationId\Form\Assign\Post $query = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['conversationId' => $conversationId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['conversationId' => $conversationId], query: $query);
         return $result;
     }
 }

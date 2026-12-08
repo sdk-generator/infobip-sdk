@@ -60,10 +60,10 @@ final class Calls extends \InfobipSDK\Client
      *
      * Get the recordings of calls with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\Recordings\Calls $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\CallRecordingPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Calls\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\CallRecordingPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\CallRecordingPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -121,10 +121,10 @@ final class Calls extends \InfobipSDK\Client
      *
      * Delete the recordings for a single call.
      */
-    public function deleteByCallId(string $callId, ?\InfobipSDK\DeleteParams\Calls\Resource1\Recordings\Calls\ByCallId $params = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicCallRecording
+    public function deleteByCallId(string $callId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Calls\ByCallId\Delete $query = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicCallRecording
     {
         /** @var \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicCallRecording $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_CALL_ID), path: ['callId' => $callId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_CALL_ID), path: ['callId' => $callId], query: $query);
         return $result;
     }
 
@@ -182,10 +182,10 @@ final class Calls extends \InfobipSDK\Client
      *
      * Get the recordings for a single call.
      */
-    public function getByCallId(string $callId, ?\InfobipSDK\GetParams\Calls\Resource1\Recordings\Calls\ByCallId $params = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicCallRecording
+    public function getByCallId(string $callId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Calls\ByCallId\Get $query = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicCallRecording
     {
         /** @var \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicCallRecording $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CALL_ID), path: ['callId' => $callId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CALL_ID), path: ['callId' => $callId], query: $query);
         return $result;
     }
 }

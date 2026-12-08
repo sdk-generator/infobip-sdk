@@ -12,9 +12,9 @@ final class WebForms extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to create a new web form.
      */
-    public static function post(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiResponse
+    public static function post(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WebForms::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WebForms::class)->post($body);
     }
 
     /** DELETE /ccaas/1/web-forms/{id} [operationId: delete-webform] */
@@ -45,9 +45,9 @@ final class WebForms extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to patch an existing web form.
      */
-    public static function patchById(string $id, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiResponse
+    public static function patchById(string $id, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WebForms::class)->patchById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WebForms::class)->patchById($id, $body);
     }
 
     /** PUT /ccaas/1/web-forms/{id} [operationId: update-webform] */
@@ -56,8 +56,8 @@ final class WebForms extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update an existing web form.
      */
-    public static function putById(string $id, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiResponse
+    public static function putById(string $id, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\WebFormApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WebForms::class)->putById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WebForms::class)->putById($id, $body);
     }
 }

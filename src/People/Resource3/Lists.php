@@ -12,9 +12,9 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Deletes a single or multiple list attributes of a profile.
      */
-    public static function delete(\InfobipSDK\DeleteParams\People\Resource3\Lists $params): void
+    public static function delete(?\InfobipSDK\Params\Query\People\Resource3\Lists\Delete $query = null): void
     {
-        self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->delete($params);
+        self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->delete($query);
     }
 
     /** GET /people/3/lists [operationId: get-lists] */
@@ -23,9 +23,9 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns all items of a single or multiple list attributes.
      */
-    public static function get(\InfobipSDK\GetParams\People\Resource3\Lists $params): mixed
+    public static function get(?\InfobipSDK\Params\Query\People\Resource3\Lists\Get $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->get($query);
     }
 
     /** PATCH /people/3/lists/{listName} [operationId: update-list] */
@@ -36,9 +36,9 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Missing items and fields will keep their values.
      * Returns all items of the updated list.
      */
-    public static function patchByListName(string $listName, \InfobipSDK\PatchParams\People\Resource3\Lists\ByListName $params): mixed
+    public static function patchByListName(string $listName, \InfobipSDK\Collections\UpdateListBodyArray\ListBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Patch $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->patchByListName($listName, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->patchByListName($listName, $body, $query);
     }
 
     /** PUT /people/3/lists/{listName} [operationId: replace-list] */
@@ -47,8 +47,8 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Replaces all items in a list attribute and returns all items of the updated list.
      */
-    public static function putByListName(string $listName, \InfobipSDK\PutParams\People\Resource3\Lists\ByListName $params): mixed
+    public static function putByListName(string $listName, \InfobipSDK\Collections\ReplaceListBodyArray\ListBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Put $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->putByListName($listName, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->putByListName($listName, $body, $query);
     }
 }

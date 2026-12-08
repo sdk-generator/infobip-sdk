@@ -60,10 +60,10 @@ final class Scenarios extends \InfobipSDK\Client
      *
      * See all failover scenarios that you have created.
      */
-    public function get(?\InfobipSDK\GetParams\Omni\Resource1\Scenarios $params = null): \InfobipSDK\DTOs\N17bf4973053f0fd3d8ac737d4e4f0aca51beba611d8f8dda63e2fbc35b478ef9\ScenariosResponse
+    public function get(?\InfobipSDK\Params\Query\Omni\Resource1\Scenarios\Get $query = null): \InfobipSDK\DTOs\N17bf4973053f0fd3d8ac737d4e4f0aca51beba611d8f8dda63e2fbc35b478ef9\ScenariosResponse
     {
         /** @var \InfobipSDK\DTOs\N17bf4973053f0fd3d8ac737d4e4f0aca51beba611d8f8dda63e2fbc35b478ef9\ScenariosResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -135,10 +135,10 @@ final class Scenarios extends \InfobipSDK\Client
      *
      * Define which channels, and in which order, would you like to use in your message failover scenario. If the delivery of the message fails for the first channel, we will use the next channel in your scenario, and so on.
      */
-    public function post(\InfobipSDK\DTOs\N04790a6ae08cb63186016b6e4b8eb1c003a31d6a3227220686470a5721dc2d02\CreateOrUpdateScenarioRequest $payload): \InfobipSDK\DTOs\N9ac20aaa973a4193ff0ca88a25f8778624dcef15967a470e5d05a9222eb15517\Scenario
+    public function post(\InfobipSDK\DTOs\N04790a6ae08cb63186016b6e4b8eb1c003a31d6a3227220686470a5721dc2d02\CreateOrUpdateScenarioRequest $body): \InfobipSDK\DTOs\N9ac20aaa973a4193ff0ca88a25f8778624dcef15967a470e5d05a9222eb15517\Scenario
     {
         /** @var \InfobipSDK\DTOs\N9ac20aaa973a4193ff0ca88a25f8778624dcef15967a470e5d05a9222eb15517\Scenario $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -204,7 +204,7 @@ final class Scenarios extends \InfobipSDK\Client
     public function getByScenarioKey(string $scenarioKey): \InfobipSDK\DTOs\N9ac20aaa973a4193ff0ca88a25f8778624dcef15967a470e5d05a9222eb15517\Scenario
     {
         /** @var \InfobipSDK\DTOs\N9ac20aaa973a4193ff0ca88a25f8778624dcef15967a470e5d05a9222eb15517\Scenario $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_SCENARIO_KEY), path: ['scenarioKey' => $scenarioKey]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_SCENARIO_KEY), path: ['scenarioKey' => $scenarioKey]);
         return $result;
     }
 
@@ -278,10 +278,10 @@ final class Scenarios extends \InfobipSDK\Client
      *
      * Change configuration of a specific failover scenario.
      */
-    public function putByScenarioKey(string $scenarioKey, \InfobipSDK\DTOs\N04790a6ae08cb63186016b6e4b8eb1c003a31d6a3227220686470a5721dc2d02\CreateOrUpdateScenarioRequest $payload): \InfobipSDK\DTOs\N9ac20aaa973a4193ff0ca88a25f8778624dcef15967a470e5d05a9222eb15517\Scenario
+    public function putByScenarioKey(string $scenarioKey, \InfobipSDK\DTOs\N04790a6ae08cb63186016b6e4b8eb1c003a31d6a3227220686470a5721dc2d02\CreateOrUpdateScenarioRequest $body): \InfobipSDK\DTOs\N9ac20aaa973a4193ff0ca88a25f8778624dcef15967a470e5d05a9222eb15517\Scenario
     {
         /** @var \InfobipSDK\DTOs\N9ac20aaa973a4193ff0ca88a25f8778624dcef15967a470e5d05a9222eb15517\Scenario $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_SCENARIO_KEY), $payload, path: ['scenarioKey' => $scenarioKey]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_SCENARIO_KEY), path: ['scenarioKey' => $scenarioKey], body: $body);
         return $result;
     }
 }

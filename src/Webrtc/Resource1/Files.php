@@ -12,9 +12,9 @@ final class Files extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get files with pagination.
      */
-    public static function get(?\InfobipSDK\GetParams\Webrtc\Resource1\Files $params = null): \InfobipSDK\DTOs\Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fc\FilePageResponse
+    public static function get(?\InfobipSDK\Params\Query\Webrtc\Resource1\Files\Get $query = null): \InfobipSDK\DTOs\Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fc\FilePageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\Files::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\Files::class)->get($query);
     }
 
     /** DELETE /webrtc/1/files/{id} [operationId: delete-file] */

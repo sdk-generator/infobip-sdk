@@ -65,7 +65,7 @@ final class Identity extends \InfobipSDK\Client
      */
     public function delete(\InfobipSDK\PathParams\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier\Identity $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE), path: $identifier);
         return;
     }
 
@@ -127,7 +127,7 @@ final class Identity extends \InfobipSDK\Client
     public function get(\InfobipSDK\PathParams\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier\Identity $identifier): \InfobipSDK\DTOs\Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07\IdentityInfo
     {
         /** @var \InfobipSDK\DTOs\Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07\IdentityInfo $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier);
         return $result;
     }
 
@@ -204,9 +204,9 @@ final class Identity extends \InfobipSDK\Client
      * Confirm end user's identity. Feature is not enabled by default.
      * Documentation: https://www.infobip.com/docs/whatsapp/manage-integration/additional-functionalities#detect-identity-changes
      */
-    public function put(\InfobipSDK\PathParams\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier\Identity $identifier, \InfobipSDK\DTOs\Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07\IdentityConfirmation $payload): void
+    public function put(\InfobipSDK\PathParams\Whatsapp\Resource1\BySender\Contacts\ByUserIdentifier\Identity $identifier, \InfobipSDK\DTOs\Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07\IdentityConfirmation $body): void
     {
-        $this->executeBody(self::operation(self::PUT), $payload, path: $identifier);
+        $this->executeInputs(self::operation(self::PUT), path: $identifier, body: $body);
         return;
     }
 }

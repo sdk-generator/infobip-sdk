@@ -53,15 +53,6 @@ final class Campaigns extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\\PageResponseCampaign',
-        'querySerialization' => [
-            'brandId' => 'multi',
-            'id' => 'multi',
-            'number' => 'multi',
-            'referenceId' => 'multi',
-            'sort' => 'multi',
-            'stage' => 'multi',
-            'type' => 'multi',
-        ],
     ];
 
     /**
@@ -69,10 +60,10 @@ final class Campaigns extends \InfobipSDK\Client
      *
      * Gets a page of campaigns, using query parameters to filter results.
      */
-    public function get(?\InfobipSDK\GetParams\NumberRegistration\Resource1\Campaigns $params = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseCampaign
+    public function get(?\InfobipSDK\Params\Query\NumberRegistration\Resource1\Campaigns\Get $query = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseCampaign
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseCampaign $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -146,10 +137,10 @@ final class Campaigns extends \InfobipSDK\Client
      *
      * Creates a campaign within the Infobip platform. This operation does not register the campaign with any networks. Registration can be done using created campaign's ID with the 'Register Campaign' endpoint.
      */
-    public function post(\InfobipSDK\PostParams\NumberRegistration\Resource1\Campaigns $params): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
+    public function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $body, ?\InfobipSDK\Headers\NumberRegistration\Resource1\Campaigns\Post $headers = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, headers: $headers);
         return $result;
     }
 
@@ -218,7 +209,7 @@ final class Campaigns extends \InfobipSDK\Client
      */
     public function deleteByCampaignId(string $campaignId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_CAMPAIGN_ID), path: ['campaignId' => $campaignId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_CAMPAIGN_ID), path: ['campaignId' => $campaignId]);
         return;
     }
 
@@ -284,7 +275,7 @@ final class Campaigns extends \InfobipSDK\Client
     public function getByCampaignId(string $campaignId): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CAMPAIGN_ID), path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CAMPAIGN_ID), path: ['campaignId' => $campaignId]);
         return $result;
     }
 
@@ -360,10 +351,10 @@ final class Campaigns extends \InfobipSDK\Client
      *
      * Updates a campaign that has not yet been registered within the Infobip platform or has been rejected by Infobip. This operation is only supported for campaigns that are in DRAFT or REJECTED stage.
      */
-    public function putByCampaignId(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
+    public function putByCampaignId(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Campaign $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_CAMPAIGN_ID), $payload, path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_CAMPAIGN_ID), path: ['campaignId' => $campaignId], body: $body);
         return $result;
     }
 }

@@ -24,9 +24,9 @@ final class Fields extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Use this method to add catalog fields to a specific catalog.<br><br>
      * <strong>NOTE</strong><br><ul><li>Maximum of <code>100</code> catalog fields are allowed.</li></ul>
      */
-    public static function post(int $catalogId, \InfobipSDK\Collections\FieldsBodyCollection $payload): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection
+    public static function post(int $catalogId, \InfobipSDK\Collections\FieldsBodyCollection $body): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection
     {
-        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Fields::class)->post($catalogId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Fields::class)->post($catalogId, $body);
     }
 
     /** DELETE /catalogs/1/catalogs/{catalogId}/fields/{fieldId} [operationId: delete-catalog-field] */
@@ -57,8 +57,8 @@ final class Fields extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update a catalog field.
      */
-    public static function patchByFieldId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\ByFieldId $identifier, \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogFieldDto $payload): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDto
+    public static function patchByFieldId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\ByFieldId $identifier, \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogFieldDto $body): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDto
     {
-        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Fields::class)->patchByFieldId($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Fields::class)->patchByFieldId($identifier, $body);
     }
 }

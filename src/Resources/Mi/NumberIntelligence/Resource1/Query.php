@@ -67,10 +67,10 @@ final class Query extends \InfobipSDK\Client
      * Use this method to perform a query by a mobile phone number (MSISDN) for a given attribute name.
      * API and URL may vary per country. Contact your Account Manager for implementation details.
      */
-    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NiQueryRequestDto $payload): \InfobipSDK\Responses\Mi\NumberIntelligence\Resource1\Query\Post
+    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NiQueryRequestDto $body): \InfobipSDK\Responses\Mi\NumberIntelligence\Resource1\Query\Post
     {
         /** @var \InfobipSDK\Responses\Mi\NumberIntelligence\Resource1\Query\Post $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

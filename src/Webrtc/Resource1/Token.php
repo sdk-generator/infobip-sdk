@@ -12,8 +12,8 @@ final class Token extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This endpoint allows you to generate token for WebRTC channel.
      */
-    public static function post(\InfobipSDK\DTOs\A012797e45a148c14a09b350fd3670874eb3f365931c630a0c2efc32c7293ff3\TokenRequestModel $payload): \InfobipSDK\DTOs\A012797e45a148c14a09b350fd3670874eb3f365931c630a0c2efc32c7293ff3\TokenResponseModel
+    public static function post(\InfobipSDK\DTOs\A012797e45a148c14a09b350fd3670874eb3f365931c630a0c2efc32c7293ff3\TokenRequestModel $body): \InfobipSDK\DTOs\A012797e45a148c14a09b350fd3670874eb3f365931c630a0c2efc32c7293ff3\TokenResponseModel
     {
-        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\Token::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\Token::class)->post($body);
     }
 }

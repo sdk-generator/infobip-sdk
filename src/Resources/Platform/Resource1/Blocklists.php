@@ -78,9 +78,9 @@ final class Blocklists extends \InfobipSDK\Client
      *
      * Only when all properties are listed will the blocklist be removed.
      */
-    public function delete(\InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistDeleteRequest $payload): void
+    public function delete(\InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistDeleteRequest $body): void
     {
-        $this->executeBody(self::operation(self::DELETE), $payload);
+        $this->executeInputs(self::operation(self::DELETE), body: $body);
         return;
     }
 
@@ -138,10 +138,10 @@ final class Blocklists extends \InfobipSDK\Client
      *
      * This method allows you to get all blocklist records or filter them based on specific parameters.
      */
-    public function get(?\InfobipSDK\GetParams\Platform\Resource1\Blocklists $params = null): \InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistGetResponse
+    public function get(?\InfobipSDK\Params\Query\Platform\Resource1\Blocklists\Get $query = null): \InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistGetResponse
     {
         /** @var \InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistGetResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -207,9 +207,9 @@ final class Blocklists extends \InfobipSDK\Client
      *
      * This method allows you to add someone to blocklist. It accepts create request with blocklists and asynchronously saves them, leaving out duplicate entries.
      */
-    public function post(\InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistCreateRequest $payload): void
+    public function post(\InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistCreateRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload);
+        $this->executeInputs(self::operation(self::POST), body: $body);
         return;
     }
 }

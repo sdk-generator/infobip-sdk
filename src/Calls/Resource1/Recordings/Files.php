@@ -12,9 +12,9 @@ final class Files extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Delete a single file from a call or conference recording. The call or conference recording metadata will still exist after deleting the file, but the file will not show up anymore in the file list of that call or conference recording.
      */
-    public static function deleteByFileId(string $fileId, ?\InfobipSDK\DeleteParams\Calls\Resource1\Recordings\Files\ByFileId $params = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicRecordingFile
+    public static function deleteByFileId(string $fileId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Files\ByFileId\Delete $query = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicRecordingFile
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Recordings\Files::class)->deleteByFileId($fileId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Recordings\Files::class)->deleteByFileId($fileId, $query);
     }
 
     /** GET /calls/1/recordings/files/{fileId} [operationId: download-recording-file] */
@@ -23,8 +23,8 @@ final class Files extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Download a recording file.
      */
-    public static function getByFileId(string $fileId, ?\InfobipSDK\GetParams\Calls\Resource1\Recordings\Files\ByFileId $params = null): \Psr\Http\Message\ResponseInterface
+    public static function getByFileId(string $fileId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Files\ByFileId\Get $query = null, ?\InfobipSDK\Headers\Calls\Resource1\Recordings\Files\ByFileId\Get $headers = null): \Psr\Http\Message\ResponseInterface
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Recordings\Files::class)->getByFileId($fileId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Recordings\Files::class)->getByFileId($fileId, $query, $headers);
     }
 }

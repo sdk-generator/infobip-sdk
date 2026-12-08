@@ -63,7 +63,7 @@ final class AwayAudioMessage extends \InfobipSDK\Client
     public function deleteByWorkingHoursConfigId(string $workingHoursConfigId): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\StatusResponse
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\StatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_WORKING_HOURS_CONFIG_ID), path: ['workingHoursConfigId' => $workingHoursConfigId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_WORKING_HOURS_CONFIG_ID), path: ['workingHoursConfigId' => $workingHoursConfigId]);
         return $result;
     }
 
@@ -124,7 +124,7 @@ final class AwayAudioMessage extends \InfobipSDK\Client
     public function getByWorkingHoursConfigId(string $workingHoursConfigId): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AwayAudioMessageApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AwayAudioMessageApiModel $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_WORKING_HOURS_CONFIG_ID), path: ['workingHoursConfigId' => $workingHoursConfigId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_WORKING_HOURS_CONFIG_ID), path: ['workingHoursConfigId' => $workingHoursConfigId]);
         return $result;
     }
 }

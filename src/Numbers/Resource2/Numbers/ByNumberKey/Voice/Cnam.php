@@ -37,9 +37,9 @@ final class Cnam extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * This is currently available only for United States and Canada numbers.
      *
      */
-    public static function post(string $numberKey, \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $payload): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
+    public static function post(string $numberKey, \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $body): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
     {
-        return self::client()->resource(\InfobipSDK\Resources\Numbers\Resource2\Numbers\ByNumberKey\Voice\Cnam::class)->post($numberKey, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Numbers\Resource2\Numbers\ByNumberKey\Voice\Cnam::class)->post($numberKey, $body);
     }
 
     /** PUT /numbers/2/numbers/{numberKey}/voice/cnam [operationId: update-cnam] */
@@ -48,8 +48,8 @@ final class Cnam extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Update a CNAM configuration.
      */
-    public static function put(string $numberKey, \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $payload): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
+    public static function put(string $numberKey, \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam $body): \InfobipSDK\DTOs\C477cb65646267e3f350bce7b433e9b56e5c28aa9ef21a75500a1337942923ba\Cnam
     {
-        return self::client()->resource(\InfobipSDK\Resources\Numbers\Resource2\Numbers\ByNumberKey\Voice\Cnam::class)->put($numberKey, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Numbers\Resource2\Numbers\ByNumberKey\Voice\Cnam::class)->put($numberKey, $body);
     }
 }

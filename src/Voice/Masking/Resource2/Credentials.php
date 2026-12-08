@@ -34,9 +34,9 @@ final class Credentials extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to create Voice number masking credentials.
      */
-    public static function post(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsBody $payload): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
+    public static function post(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsBody $body): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Credentials::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Credentials::class)->post($body);
     }
 
     /** PUT /voice/masking/2/credentials [operationId: update-number-masking-credentials] */
@@ -45,8 +45,8 @@ final class Credentials extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to update Voice number masking credentials.
      */
-    public static function put(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsBody $payload): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
+    public static function put(\InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsBody $body): \InfobipSDK\DTOs\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\CredentialsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Credentials::class)->put($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Credentials::class)->put($body);
     }
 }

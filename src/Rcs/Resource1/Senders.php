@@ -12,9 +12,9 @@ final class Senders extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Retrieve list of RCS senders.
      */
-    public static function get(?\InfobipSDK\GetParams\Rcs\Resource1\Senders $params = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderPageResponse
+    public static function get(?\InfobipSDK\Params\Query\Rcs\Resource1\Senders\Get $query = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderPageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders::class)->get($query);
     }
 
     /** POST /rcs/1/senders [operationId: create-rcs-sender] */
@@ -26,9 +26,9 @@ final class Senders extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Please contact your account manager if you need to add more senders.
      */
-    public static function post(\InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse
+    public static function post(\InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders::class)->post($body);
     }
 
     /** GET /rcs/1/senders/{senderName} [operationId: get-rcs-sender] */
@@ -48,8 +48,8 @@ final class Senders extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Update an RCS sender. Please note that once sender is locked, it's not possible to update sender data anymore.
      */
-    public static function putBySenderName(string $senderName, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\EditRcsSenderApiRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse
+    public static function putBySenderName(string $senderName, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\EditRcsSenderApiRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderRequestAcceptedResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders::class)->putBySenderName($senderName, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders::class)->putBySenderName($senderName, $body);
     }
 }

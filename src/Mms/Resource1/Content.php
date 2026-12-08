@@ -12,8 +12,8 @@ final class Content extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to upload binary content that you can reference when sending MMS messages.
      */
-    public static function post(\InfobipSDK\PostParams\Mms\Resource1\Content $params): \InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\UploadBinaryResult
+    public static function post(string|\Psr\Http\Message\StreamInterface $body, ?\InfobipSDK\Headers\Mms\Resource1\Content\Post $headers = null): \InfobipSDK\DTOs\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\UploadBinaryResult
     {
-        return self::client()->resource(\InfobipSDK\Resources\Mms\Resource1\Content::class)->post($params);
+        return self::client()->resource(\InfobipSDK\Resources\Mms\Resource1\Content::class)->post($body, $headers);
     }
 }

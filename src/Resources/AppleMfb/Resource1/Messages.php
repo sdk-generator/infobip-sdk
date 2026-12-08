@@ -62,10 +62,10 @@ final class Messages extends \InfobipSDK\Client
      * Send one or more messages to multiple recipients.
      * Documentation: https://www.infobip.com/docs/apple-messages-for-business
      */
-    public function post(\InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbRequest $payload): \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\ResponseEnvelopeMessageResponseMessageResponseDetails
+    public function post(\InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbRequest $body): \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\ResponseEnvelopeMessageResponseMessageResponseDetails
     {
         /** @var \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\ResponseEnvelopeMessageResponseMessageResponseDetails $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -77,10 +77,10 @@ final class Resend extends \InfobipSDK\Client
      * If needed, you can resend the same (previously sent) PIN code over SMS.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function post(string $pinId, ?\InfobipSDK\Requests\AllOfResend2faPinCodeOverSmsBody\SmsBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Resend\Post\ByPinIdResendResponse
+    public function post(string $pinId, \InfobipSDK\Requests\AllOfResend2faPinCodeOverSmsBody\SmsBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Resend\Post\ByPinIdResendResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Resend\Post\ByPinIdResendResponse $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['pinId' => $pinId]) : $this->executeArguments(self::operation(self::POST), path: ['pinId' => $pinId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['pinId' => $pinId], body: $body);
         return $result;
     }
 }

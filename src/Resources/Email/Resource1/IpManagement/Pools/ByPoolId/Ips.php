@@ -73,9 +73,9 @@ final class Ips extends \InfobipSDK\Client
      *
      * Assign provided dedicated IP to the provided IP pool.
      */
-    public function post(string $poolId, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolAssignIpApiRequest $payload): void
+    public function post(string $poolId, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolAssignIpApiRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['poolId' => $poolId]);
+        $this->executeInputs(self::operation(self::POST), path: ['poolId' => $poolId], body: $body);
         return;
     }
 
@@ -137,7 +137,7 @@ final class Ips extends \InfobipSDK\Client
      */
     public function deleteByIpId(\InfobipSDK\PathParams\Email\Resource1\IpManagement\Pools\ByPoolId\Ips\ByIpId $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_IP_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_IP_ID), path: $identifier);
         return;
     }
 }

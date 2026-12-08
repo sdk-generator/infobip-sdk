@@ -55,10 +55,10 @@ final class AgentRecordingConfigs extends \InfobipSDK\Client
      *
      * Use this method to retrieve agent recording configurations. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Voice\Resource2\AgentRecordingConfigs $params = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Voice\Resource2\AgentRecordingConfigs\Get $query = null): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -119,7 +119,7 @@ final class AgentRecordingConfigs extends \InfobipSDK\Client
     public function getByAgentId(string $agentId): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_AGENT_ID), path: ['agentId' => $agentId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_AGENT_ID), path: ['agentId' => $agentId]);
         return $result;
     }
 
@@ -188,10 +188,10 @@ final class AgentRecordingConfigs extends \InfobipSDK\Client
      *
      * Use this method to create an agent recording configuration. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public function postByAgentId(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
+    public function postByAgentId(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $result */
-        $result = $this->executeBody(self::operation(self::POST_BY_AGENT_ID), $payload, path: ['agentId' => $agentId]);
+        $result = $this->executeInputs(self::operation(self::POST_BY_AGENT_ID), path: ['agentId' => $agentId], body: $body);
         return $result;
     }
 
@@ -260,10 +260,10 @@ final class AgentRecordingConfigs extends \InfobipSDK\Client
      *
      * Use this method to create or update an agent recording configuration. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public function putByAgentId(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
+    public function putByAgentId(string $agentId, \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel
     {
         /** @var \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AgentRecordingConfigApiModel $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_AGENT_ID), $payload, path: ['agentId' => $agentId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_AGENT_ID), path: ['agentId' => $agentId], body: $body);
         return $result;
     }
 }

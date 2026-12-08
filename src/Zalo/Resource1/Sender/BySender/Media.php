@@ -12,9 +12,9 @@ final class Media extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Uploads an image file to Zalo and returns the media ID that can be referenced in template content.
      */
-    public static function post(string $sender, ?\InfobipSDK\Requests\Zalo\Resource1\Sender\BySender\Media\Post $payload = null): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\MediaUploadResponse
+    public static function post(string $sender, \InfobipSDK\DTOs\Zalo\Resource1\Sender\BySender\Media\Post|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\MediaUploadResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Zalo\Resource1\Sender\BySender\Media::class)->post($sender, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Zalo\Resource1\Sender\BySender\Media::class)->post($sender, $body);
     }
 
     /** GET /zalo/1/sender/{sender}/media/{mediaId} [operationId: get-zalo-media] */

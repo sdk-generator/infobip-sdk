@@ -12,9 +12,9 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Deletes items in a list attribute and returns all items of the updated list.
      */
-    public static function delete(string $listName, \InfobipSDK\DeleteParams\People\Resource3\Lists\ByListName\Items $params): mixed
+    public static function delete(string $listName, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\Delete $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->delete($listName, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->delete($listName, $query);
     }
 
     /** GET /people/3/lists/{listName}/items [operationId: get-list-items] */
@@ -23,9 +23,9 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get a single item or a list of items of a list attribute.
      */
-    public static function get(string $listName, \InfobipSDK\GetParams\People\Resource3\Lists\ByListName\Items $params): mixed
+    public static function get(string $listName, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\Get $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->get($listName, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->get($listName, $query);
     }
 
     /** POST /people/3/lists/{listName}/items [operationId: append-list-items] */
@@ -34,9 +34,9 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Adds new items to a list attribute and returns all items of the updated list.
      */
-    public static function post(string $listName, \InfobipSDK\PostParams\People\Resource3\Lists\ByListName\Items $params): mixed
+    public static function post(string $listName, \InfobipSDK\Collections\AppendListItemsBodyArray\ItemsBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\Post $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->post($listName, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->post($listName, $body, $query);
     }
 
     /** PATCH /people/3/lists/{listName}/items/{itemId} [operationId: update-list-item] */
@@ -47,9 +47,9 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Missing fields will keep their values.
      * Returns all items of the updated list attribute.
      */
-    public static function patchByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\PatchParams\People\Resource3\Lists\ByListName\Items\ByItemId $params): mixed
+    public static function patchByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource3\Lists\ByListName\Items\ByItemId\Patch $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\ByItemId\Patch $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->patchByItemId($identifier, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->patchByItemId($identifier, $body, $query);
     }
 
     /** PUT /people/3/lists/{listName}/items/{itemId} [operationId: replace-list-item] */
@@ -58,8 +58,8 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Replaces an item of a list attribute and returns all items of the updated list.
      */
-    public static function putByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\PutParams\People\Resource3\Lists\ByListName\Items\ByItemId $params): mixed
+    public static function putByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource3\Lists\ByListName\Items\ByItemId\Put $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\ByItemId\Put $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->putByItemId($identifier, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists\ByListName\Items::class)->putByItemId($identifier, $body, $query);
     }
 }

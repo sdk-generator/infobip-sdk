@@ -58,9 +58,6 @@ final class Catalogs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\\PageResponseDto',
-        'querySerialization' => [
-            'ids' => 'multi',
-        ],
     ];
 
     /**
@@ -68,10 +65,10 @@ final class Catalogs extends \InfobipSDK\Client
      *
      * Use this method to get a list of catalogs with pagination. Query parameters are optional and can be used to narrow down the results.
      */
-    public function get(?\InfobipSDK\GetParams\Catalogs\Resource1\Catalogs $params = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto
+    public function get(?\InfobipSDK\Params\Query\Catalogs\Resource1\Catalogs\Get $query = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -135,10 +132,10 @@ final class Catalogs extends \InfobipSDK\Client
      *
      * Use this method to create a catalog.
      */
-    public function post(\InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CreateCatalogDto $payload): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
+    public function post(\InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CreateCatalogDto $body): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -204,7 +201,7 @@ final class Catalogs extends \InfobipSDK\Client
     public function deleteById(int $id): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -270,7 +267,7 @@ final class Catalogs extends \InfobipSDK\Client
     public function getById(int $id): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 
@@ -341,10 +338,10 @@ final class Catalogs extends \InfobipSDK\Client
      * New values replace the existing values from the catalog. If no value is passed in the request,
      * the parameter keeps its value.
      */
-    public function patchById(int $id, \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogDto $payload): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
+    public function patchById(int $id, \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogDto $body): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_ID), $payload, path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_ID), path: ['id' => $id], body: $body);
         return $result;
     }
 }

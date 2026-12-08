@@ -73,9 +73,9 @@ final class UpdateRegistration extends \InfobipSDK\Client
      *
      * Updates a campaign that has already been registered. If the campaign registration has not been completed, attempting to update via this api will result in a 400 Bad Request. Numbers which require OSR to be updated in advance could be identified by using Numbers API's "List owned number" GET endpoint.
      */
-    public function post(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\UpdateCampaignRegistrationRequest $payload): void
+    public function post(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\UpdateCampaignRegistrationRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['campaignId' => $campaignId]);
+        $this->executeInputs(self::operation(self::POST), path: ['campaignId' => $campaignId], body: $body);
         return;
     }
 }

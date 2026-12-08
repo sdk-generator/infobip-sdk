@@ -60,9 +60,6 @@ final class Lists extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'querySerialization' => [
-            'listNames' => 'multi',
-        ],
     ];
 
     /**
@@ -70,9 +67,12 @@ final class Lists extends \InfobipSDK\Client
      *
      * Deletes a single or multiple list attributes of a profile.
      */
-    public function delete(\InfobipSDK\DeleteParams\People\Resource3\Lists $params): void
+    public function delete(?\InfobipSDK\Params\Query\People\Resource3\Lists\Delete $query = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), parameters: $params);
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        $this->executeInputs(self::operation(self::DELETE), query: $query);
         return;
     }
 
@@ -128,9 +128,6 @@ final class Lists extends \InfobipSDK\Client
             ],
         ],
         'responseType' => 'mixed',
-        'querySerialization' => [
-            'listNames' => 'multi',
-        ],
     ];
 
     /**
@@ -138,10 +135,13 @@ final class Lists extends \InfobipSDK\Client
      *
      * Returns all items of a single or multiple list attributes.
      */
-    public function get(\InfobipSDK\GetParams\People\Resource3\Lists $params): mixed
+    public function get(?\InfobipSDK\Params\Query\People\Resource3\Lists\Get $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -217,10 +217,13 @@ final class Lists extends \InfobipSDK\Client
      * Missing items and fields will keep their values.
      * Returns all items of the updated list.
      */
-    public function patchByListName(string $listName, \InfobipSDK\PatchParams\People\Resource3\Lists\ByListName $params): mixed
+    public function patchByListName(string $listName, \InfobipSDK\Collections\UpdateListBodyArray\ListBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Patch $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::PATCH_BY_LIST_NAME), path: ['listName' => $listName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_LIST_NAME), path: ['listName' => $listName], body: $body, query: $query);
         return $result;
     }
 
@@ -294,10 +297,13 @@ final class Lists extends \InfobipSDK\Client
      *
      * Replaces all items in a list attribute and returns all items of the updated list.
      */
-    public function putByListName(string $listName, \InfobipSDK\PutParams\People\Resource3\Lists\ByListName $params): mixed
+    public function putByListName(string $listName, \InfobipSDK\Collections\ReplaceListBodyArray\ListBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Put $query = null): mixed
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var mixed $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_LIST_NAME), path: ['listName' => $listName], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_LIST_NAME), path: ['listName' => $listName], body: $body, query: $query);
         return $result;
     }
 }

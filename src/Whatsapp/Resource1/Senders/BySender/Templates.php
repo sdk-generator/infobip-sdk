@@ -29,8 +29,8 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function post(string $sender, \InfobipSDK\DTOs\N8cb345d2b2e2a0cd5a7383bf2012768938eaa465c6e4f6554958ac7f4a58aa3f\V1TemplatePublicApiRequest $payload): \InfobipSDK\DTOs\N18564d7c4791a7efa60d2b6c8cb85f3f93b60abdd39e67aaeb1d653e4aff3ecd\V1TemplateApiResponse
+    public static function post(string $sender, \InfobipSDK\DTOs\N8cb345d2b2e2a0cd5a7383bf2012768938eaa465c6e4f6554958ac7f4a58aa3f\V1TemplatePublicApiRequest $body): \InfobipSDK\DTOs\N18564d7c4791a7efa60d2b6c8cb85f3f93b60abdd39e67aaeb1d653e4aff3ecd\V1TemplateApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\Templates::class)->post($sender, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\Templates::class)->post($sender, $body);
     }
 }

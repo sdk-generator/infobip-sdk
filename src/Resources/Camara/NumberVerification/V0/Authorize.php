@@ -61,9 +61,12 @@ final class Authorize extends \InfobipSDK\Client
      * - When `redirectUrl` parameter **is NOT provided**: A JSON response is returned (see below).
      *
      */
-    public function get(\InfobipSDK\GetParams\Camara\NumberVerification\V0\Authorize $params): void
+    public function get(?\InfobipSDK\Params\Query\Camara\NumberVerification\V0\Authorize\Get $query = null): void
     {
-        $this->executeArguments(self::operation(self::GET), parameters: $params);
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
+        $this->executeInputs(self::operation(self::GET), query: $query);
         return;
     }
 }

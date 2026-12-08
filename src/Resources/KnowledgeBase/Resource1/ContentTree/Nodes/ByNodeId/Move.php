@@ -73,9 +73,9 @@ final class Move extends \InfobipSDK\Client
      *
      * Moves a content tree node to a new position relative to a target node.
      */
-    public function post(string $nodeId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\MoveTreeNodeRequest $payload): void
+    public function post(string $nodeId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\MoveTreeNodeRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['nodeId' => $nodeId]);
+        $this->executeInputs(self::operation(self::POST), path: ['nodeId' => $nodeId], body: $body);
         return;
     }
 }

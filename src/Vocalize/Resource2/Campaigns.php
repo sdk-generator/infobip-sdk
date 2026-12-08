@@ -12,9 +12,9 @@ final class Campaigns extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create a new campaign with the specified parameters.
      */
-    public static function post(\InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignCreatePayload $payload): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignResponse
+    public static function post(\InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignCreatePayload $body): \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Vocalize\Resource2\Campaigns::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Vocalize\Resource2\Campaigns::class)->post($body);
     }
 
     /** DELETE /vocalize/2/campaigns/{campaignId} [operationId: vocalize-delete-campaign] */

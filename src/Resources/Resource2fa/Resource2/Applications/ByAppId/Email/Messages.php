@@ -82,10 +82,10 @@ final class Messages extends \InfobipSDK\Client
      * Once you have your [2FA application](#channels/sms/create-2fa-application), create one or more [Email message templates](https://www.infobip.com/docs/email/templates) where your PIN will be dynamically included when you send the PIN message over Email.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function post(string $appId, ?\InfobipSDK\Requests\TemplateBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\Post\EmailMessagesResponse
+    public function post(string $appId, \InfobipSDK\Requests\TemplateBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\Post\EmailMessagesResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\Post\EmailMessagesResponse $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['appId' => $appId]) : $this->executeArguments(self::operation(self::POST), path: ['appId' => $appId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['appId' => $appId], body: $body);
         return $result;
     }
 
@@ -165,10 +165,10 @@ final class Messages extends \InfobipSDK\Client
      * Change configuration options for your existing 2FA application Email message template.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function putByMsgId(\InfobipSDK\PathParams\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId $identifier, ?\InfobipSDK\Requests\AllOfUpdate2faEmailMessageTemplateBody\TemplateBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId\Put\MessagesByMsgIdResponse
+    public function putByMsgId(\InfobipSDK\PathParams\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId $identifier, \InfobipSDK\Requests\AllOfUpdate2faEmailMessageTemplateBody\TemplateBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId\Put\MessagesByMsgIdResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId\Put\MessagesByMsgIdResponse $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::PUT_BY_MSG_ID), $payload, path: $identifier) : $this->executeArguments(self::operation(self::PUT_BY_MSG_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_MSG_ID), path: $identifier, body: $body);
         return $result;
     }
 }

@@ -12,8 +12,8 @@ final class Logs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method for displaying logs for example in the user interface. Available are the logs for the last 48 hours.
      */
-    public static function get(?\InfobipSDK\GetParams\ViberBot\Resource1\Logs $params = null): \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\LogResponseLogViberBotOutboundContent
+    public static function get(?\InfobipSDK\Params\Query\ViberBot\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\LogResponseLogViberBotOutboundContent
     {
-        return self::client()->resource(\InfobipSDK\Resources\ViberBot\Resource1\Logs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\ViberBot\Resource1\Logs::class)->get($query);
     }
 }

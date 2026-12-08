@@ -12,8 +12,8 @@ final class Status extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Changes the workflow status of an article to PUBLISHED or DRAFT.
      */
-    public static function patch(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\UpdateArticleStatusRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse
+    public static function patch(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\UpdateArticleStatusRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ArticleRefResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Articles\ByArticleId\Status::class)->patch($articleId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Articles\ByArticleId\Status::class)->patch($articleId, $body);
     }
 }

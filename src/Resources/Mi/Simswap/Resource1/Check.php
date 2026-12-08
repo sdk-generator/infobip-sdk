@@ -67,10 +67,10 @@ final class Check extends \InfobipSDK\Client
      * Verify if there was a SIM swap event for a given mobile phone number and period.<br/>
      * API and URL may vary per country. Contact your Account Manager for implementation details.
      */
-    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SimSwapCheckRequestDto $payload): \InfobipSDK\Responses\Mi\Simswap\Resource1\Check\Post
+    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SimSwapCheckRequestDto $body): \InfobipSDK\Responses\Mi\Simswap\Resource1\Check\Post
     {
         /** @var \InfobipSDK\Responses\Mi\Simswap\Resource1\Check\Post $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

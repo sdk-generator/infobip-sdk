@@ -18,8 +18,8 @@ final class Reports extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function get(?\InfobipSDK\GetParams\Tts\Resource3\Reports $params = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\VoiceReportResponse
+    public static function get(?\InfobipSDK\Params\Query\Tts\Resource3\Reports\Get $query = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\VoiceReportResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Tts\Resource3\Reports::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Tts\Resource3\Reports::class)->get($query);
     }
 }

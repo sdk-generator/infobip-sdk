@@ -55,10 +55,10 @@ final class Reports extends \InfobipSDK\Client
      *
      * This method allows you to get one-time delivery reports for sent Push messages. You can only fetch reports that are no older than 48 hours.
      */
-    public function get(?\InfobipSDK\GetParams\Push\Resource1\Reports $params = null): \InfobipSDK\DTOs\Fccfa6f52b47dd30d36e2c1fad9bb5d494251b453352b21aeb7a407c6f1eeb5c\ApiReportsResponse
+    public function get(?\InfobipSDK\Params\Query\Push\Resource1\Reports\Get $query = null): \InfobipSDK\DTOs\Fccfa6f52b47dd30d36e2c1fad9bb5d494251b453352b21aeb7a407c6f1eeb5c\ApiReportsResponse
     {
         /** @var \InfobipSDK\DTOs\Fccfa6f52b47dd30d36e2c1fad9bb5d494251b453352b21aeb7a407c6f1eeb5c\ApiReportsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

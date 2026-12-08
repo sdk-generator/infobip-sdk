@@ -14,8 +14,8 @@ final class Download extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function getByRecordingId(string $recordingId, ?\InfobipSDK\GetParams\Ccaas\Voice\Resource2\Recording\Download\ByRecordingId $params = null): \Psr\Http\Message\ResponseInterface
+    public static function getByRecordingId(string $recordingId, ?\InfobipSDK\Headers\Ccaas\Voice\Resource2\Recording\Download\ByRecordingId\Get $headers = null): \Psr\Http\Message\ResponseInterface
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\Recording\Download::class)->getByRecordingId($recordingId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\Recording\Download::class)->getByRecordingId($recordingId, $headers);
     }
 }

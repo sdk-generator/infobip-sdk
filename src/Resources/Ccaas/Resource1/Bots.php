@@ -55,10 +55,10 @@ final class Bots extends \InfobipSDK\Client
      *
      * Use this method to get bots with pagination. <a href="https://www.infobip.com/docs/conversations/supervisor-guide#connect-external-bots-self-service-automation" target="_blank">More info</a>
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Resource1\Bots $params = null): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\BotResultPage
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Resource1\Bots\Get $query = null): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\BotResultPage
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\BotResultPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -117,10 +117,10 @@ final class Bots extends \InfobipSDK\Client
      *
      * Use this method to create a bot. <a href="https://www.infobip.com/docs/conversations/supervisor-guide#connect-external-bots-self-service-automation" target="_blank">More info</a>
      */
-    public function post(\InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\BotApiModel $payload): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot
+    public function post(\InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\BotApiModel $body): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -182,7 +182,7 @@ final class Bots extends \InfobipSDK\Client
     public function deleteByBotId(string $botId): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_BOT_ID), path: ['botId' => $botId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_BOT_ID), path: ['botId' => $botId]);
         return $result;
     }
 
@@ -243,7 +243,7 @@ final class Bots extends \InfobipSDK\Client
     public function getByBotId(string $botId): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_BOT_ID), path: ['botId' => $botId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_BOT_ID), path: ['botId' => $botId]);
         return $result;
     }
 
@@ -307,10 +307,10 @@ final class Bots extends \InfobipSDK\Client
      *
      * Use this method to update a bot. <a href="https://www.infobip.com/docs/conversations/supervisor-guide#connect-external-bots-self-service-automation" target="_blank">More info</a>
      */
-    public function putByBotId(string $botId, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\BotApiModel $payload): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot
+    public function putByBotId(string $botId, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\BotApiModel $body): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_BOT_ID), $payload, path: ['botId' => $botId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_BOT_ID), path: ['botId' => $botId], body: $body);
         return $result;
     }
 }

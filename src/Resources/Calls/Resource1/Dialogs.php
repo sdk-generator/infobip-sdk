@@ -60,10 +60,10 @@ final class Dialogs extends \InfobipSDK\Client
      *
      * Get dialogs with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\Dialogs $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\Dialogs\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -135,10 +135,10 @@ final class Dialogs extends \InfobipSDK\Client
      *
      * Create a dialog.
      */
-    public function post(\InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogRequest $payload): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
+    public function post(\InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogRequest $body): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
     {
         /** @var \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -199,7 +199,7 @@ final class Dialogs extends \InfobipSDK\Client
     public function getByDialogId(string $dialogId): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
     {
         /** @var \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_DIALOG_ID), path: ['dialogId' => $dialogId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_DIALOG_ID), path: ['dialogId' => $dialogId]);
         return $result;
     }
 }

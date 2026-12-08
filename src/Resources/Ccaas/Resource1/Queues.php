@@ -48,9 +48,6 @@ final class Queues extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\QueueResultPage',
-        'querySerialization' => [
-            'queueIds' => 'multi',
-        ],
     ];
 
     /**
@@ -60,10 +57,10 @@ final class Queues extends \InfobipSDK\Client
      * The result can be filtered by one or many optional filters described in the parameters.
      * <a href="https://www.infobip.com/docs/conversations/supervisor-guide#queues-and-routing" target="_blank">More info</a>
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Resource1\Queues $params = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueResultPage
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Resource1\Queues\Get $query = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueResultPage
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueResultPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -124,10 +121,10 @@ final class Queues extends \InfobipSDK\Client
      * Queues help manage conversations in a timely manner by organizing the team based on workload and knowledge.
      * <a href="https://www.infobip.com/docs/conversations/supervisor-guide#queues-and-routing" target="_blank">More info</a>
      */
-    public function post(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\CreateQueueApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueApiModel
+    public function post(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\CreateQueueApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueApiModel
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueApiModel $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -188,7 +185,7 @@ final class Queues extends \InfobipSDK\Client
     public function deleteByQueueId(string $queueId): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_QUEUE_ID), path: ['queueId' => $queueId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_QUEUE_ID), path: ['queueId' => $queueId]);
         return $result;
     }
 
@@ -252,10 +249,10 @@ final class Queues extends \InfobipSDK\Client
      *
      * Use this method to update the queue. <a href="https://www.infobip.com/docs/conversations/supervisor-guide#queues-and-routing" target="_blank">More info</a>
      */
-    public function putByQueueId(string $queueId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\UpdateQueueApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueApiModel
+    public function putByQueueId(string $queueId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\UpdateQueueApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueApiModel
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\QueueApiModel $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_QUEUE_ID), $payload, path: ['queueId' => $queueId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_QUEUE_ID), path: ['queueId' => $queueId], body: $body);
         return $result;
     }
 }

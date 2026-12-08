@@ -20,8 +20,8 @@ final class Authorize extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * - When `redirectUrl` parameter **is NOT provided**: A JSON response is returned (see below).
      *
      */
-    public static function get(\InfobipSDK\GetParams\Camara\NumberVerification\V0\Authorize $params): void
+    public static function get(?\InfobipSDK\Params\Query\Camara\NumberVerification\V0\Authorize\Get $query = null): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Camara\NumberVerification\V0\Authorize::class)->get($params);
+        self::client()->resource(\InfobipSDK\Resources\Camara\NumberVerification\V0\Authorize::class)->get($query);
     }
 }

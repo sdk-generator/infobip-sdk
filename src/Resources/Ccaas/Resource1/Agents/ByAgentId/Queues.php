@@ -66,10 +66,10 @@ final class Queues extends \InfobipSDK\Client
      *
      * Use this method to add an agent to a queue.
      */
-    public function post(string $agentId, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\QueueAssignRequest $payload): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse
+    public function post(string $agentId, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\QueueAssignRequest $body): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['agentId' => $agentId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['agentId' => $agentId], body: $body);
         return $result;
     }
 
@@ -131,7 +131,7 @@ final class Queues extends \InfobipSDK\Client
     public function deleteByQueueId(\InfobipSDK\PathParams\Ccaas\Resource1\Agents\ByAgentId\Queues\ByQueueId $identifier): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_QUEUE_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_QUEUE_ID), path: $identifier);
         return $result;
     }
 }

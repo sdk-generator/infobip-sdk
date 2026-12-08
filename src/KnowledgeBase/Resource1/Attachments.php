@@ -12,9 +12,9 @@ final class Attachments extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Uploads a file as a new knowledge base attachment. The file is validated and stored.
      */
-    public static function post(?\InfobipSDK\Requests\KnowledgeBase\Resource1\Attachments\Post $payload = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\AttachmentDetailResponse
+    public static function post(\InfobipSDK\DTOs\KnowledgeBase\Resource1\Attachments\Post|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\AttachmentDetailResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Attachments::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\Attachments::class)->post($body);
     }
 
     /** DELETE /knowledge-base/1/attachments/{attachmentId} [operationId: delete-attachment] */

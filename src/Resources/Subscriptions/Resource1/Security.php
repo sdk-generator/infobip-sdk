@@ -65,10 +65,10 @@ final class Security extends \InfobipSDK\Client
      *
      * Returns a list of security settings for your account with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Subscriptions\Resource1\Security $params = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityPage
+    public function get(?\InfobipSDK\Params\Query\Subscriptions\Resource1\Security\Get $query = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityPage
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -147,10 +147,10 @@ final class Security extends \InfobipSDK\Client
      *
      * This method will create new security settings.
      */
-    public function post(\InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
+    public function post(\InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -216,7 +216,7 @@ final class Security extends \InfobipSDK\Client
     public function deleteByAuthId(string $authId): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_AUTH_ID), path: ['authId' => $authId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_AUTH_ID), path: ['authId' => $authId]);
         return $result;
     }
 
@@ -282,7 +282,7 @@ final class Security extends \InfobipSDK\Client
     public function getByAuthId(string $authId): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_AUTH_ID), path: ['authId' => $authId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_AUTH_ID), path: ['authId' => $authId]);
         return $result;
     }
 
@@ -351,10 +351,10 @@ final class Security extends \InfobipSDK\Client
      *
      * This method allows you to update the security settings.
      */
-    public function putByAuthId(string $authId, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\NoIdSecurityRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
+    public function putByAuthId(string $authId, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\NoIdSecurityRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_AUTH_ID), $payload, path: ['authId' => $authId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_AUTH_ID), path: ['authId' => $authId], body: $body);
         return $result;
     }
 }

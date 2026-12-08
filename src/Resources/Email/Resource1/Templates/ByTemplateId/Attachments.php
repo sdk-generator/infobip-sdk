@@ -68,7 +68,7 @@ final class Attachments extends \InfobipSDK\Client
     public function get(int $templateId): \InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate\AttachmentsCollection
     {
         /** @var \InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate\AttachmentsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['templateId' => $templateId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['templateId' => $templateId]);
         return $result;
     }
 
@@ -146,10 +146,10 @@ final class Attachments extends \InfobipSDK\Client
      *
      * Uploads an attachment to a specific email template.
      */
-    public function post(int $templateId, ?\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\Base64EncodedFile $payload = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\Attachment
+    public function post(int $templateId, \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\Base64EncodedFile|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\Attachment
     {
         /** @var \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\Attachment $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['templateId' => $templateId], body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['templateId' => $templateId], body: $body);
         return $result;
     }
 
@@ -216,7 +216,7 @@ final class Attachments extends \InfobipSDK\Client
      */
     public function deleteByAttachmentId(\InfobipSDK\PathParams\Email\Resource1\Templates\ByTemplateId\Attachments\ByAttachmentId $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_ATTACHMENT_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_ATTACHMENT_ID), path: $identifier);
         return;
     }
 }

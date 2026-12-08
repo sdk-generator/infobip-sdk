@@ -76,7 +76,7 @@ final class BusinessInfo extends \InfobipSDK\Client
     public function get(string $sender): \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessInfoResponse
     {
         /** @var \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessInfoResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sender' => $sender]);
         return $result;
     }
 
@@ -155,9 +155,9 @@ final class BusinessInfo extends \InfobipSDK\Client
      * Update WhatsApp sender business information, such as about, address, description, email, vertical, websites, and logo.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function patch(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessInfoRequest $payload): void
+    public function patch(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessInfoRequest $body): void
     {
-        $this->executeBody(self::operation(self::PATCH), $payload, path: ['sender' => $sender]);
+        $this->executeInputs(self::operation(self::PATCH), path: ['sender' => $sender], body: $body);
         return;
     }
 }

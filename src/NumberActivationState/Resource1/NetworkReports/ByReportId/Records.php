@@ -12,8 +12,8 @@ final class Records extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get a paginated list of destination number activation state changes from a given Report.
      */
-    public static function get(string $reportId, ?\InfobipSDK\GetParams\NumberActivationState\Resource1\NetworkReports\ByReportId\Records $params = null): \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReports
+    public static function get(string $reportId, ?\InfobipSDK\Params\Query\NumberActivationState\Resource1\NetworkReports\ByReportId\Records\Get $query = null): \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReports
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberActivationState\Resource1\NetworkReports\ByReportId\Records::class)->get($reportId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberActivationState\Resource1\NetworkReports\ByReportId\Records::class)->get($reportId, $query);
     }
 }

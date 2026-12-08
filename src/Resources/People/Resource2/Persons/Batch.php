@@ -89,10 +89,10 @@ final class Batch extends \InfobipSDK\Client
      *
      * Use this method to delete multiple persons.<br>**NOTE** Array size of the batch delete request is limited to `1000` persons.
      */
-    public function delete(?\InfobipSDK\Requests\PeopleBodyRequest $payload = null): \InfobipSDK\Responses\People\Resource2\Persons\Batch\DeleteStatus200\BatchDeleteStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\DeleteStatus207\BatchDeleteStatus207Response
+    public function delete(\InfobipSDK\Requests\PeopleBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\People\Resource2\Persons\Batch\DeleteStatus200\BatchDeleteStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\DeleteStatus207\BatchDeleteStatus207Response
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\Batch\DeleteStatus200\BatchDeleteStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\DeleteStatus207\BatchDeleteStatus207Response $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::DELETE), $payload) : $this->executeArguments(self::operation(self::DELETE));
+        $result = $this->executeInputs(self::operation(self::DELETE), body: $body);
         return $result;
     }
 
@@ -179,10 +179,10 @@ final class Batch extends \InfobipSDK\Client
      *
      * Use this method to update multiple person profiles with the data passed in the request body as follows:<br>1. New values for standard and custom profile attributes replace existing values on the profile. If no value is passed in the request, the attribute keeps its value.<br>2. Tags in the request are appended to the profile tag list.<br>3. New contact information (email addresses and phone numbers) in the request is appended to the contact list of the profile.<br>**NOTE** Array size of the batch update request is limited to `1000` persons.
      */
-    public function patch(?\InfobipSDK\Requests\AllOfBatchPeopleUpdateBody\UpdateBodyRequest $payload = null): \InfobipSDK\Responses\People\Resource2\Persons\Batch\PatchStatus200\BatchPatchStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\PatchStatus207\BatchPatchStatus207Response
+    public function patch(\InfobipSDK\Requests\AllOfBatchPeopleUpdateBody\UpdateBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\People\Resource2\Persons\Batch\PatchStatus200\BatchPatchStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\PatchStatus207\BatchPatchStatus207Response
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\Batch\PatchStatus200\BatchPatchStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\PatchStatus207\BatchPatchStatus207Response $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::PATCH), $payload) : $this->executeArguments(self::operation(self::PATCH));
+        $result = $this->executeInputs(self::operation(self::PATCH), body: $body);
         return $result;
     }
 
@@ -269,10 +269,10 @@ final class Batch extends \InfobipSDK\Client
      *
      * Use this method to create multiple persons.<br>**NOTE** Array size of the batch create request is limited to `1000` persons.
      */
-    public function post(?\InfobipSDK\Requests\CreateBodyRequest $payload = null): \InfobipSDK\Responses\People\Resource2\Persons\Batch\PostStatus200\BatchPostStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\PostStatus207\BatchPostStatus207Response
+    public function post(\InfobipSDK\Requests\CreateBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\People\Resource2\Persons\Batch\PostStatus200\BatchPostStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\PostStatus207\BatchPostStatus207Response
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Persons\Batch\PostStatus200\BatchPostStatus200Response|\InfobipSDK\Responses\People\Resource2\Persons\Batch\PostStatus207\BatchPostStatus207Response $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::POST), $payload) : $this->executeArguments(self::operation(self::POST));
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

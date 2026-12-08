@@ -12,9 +12,9 @@ final class Configs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to retrieve all call link configurations.
      */
-    public static function get(?\InfobipSDK\GetParams\CallLink\Resource1\Configs $params = null): \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\CallLinkConfigPage
+    public static function get(?\InfobipSDK\Params\Query\CallLink\Resource1\Configs\Get $query = null): \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\CallLinkConfigPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Configs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Configs::class)->get($query);
     }
 
     /** POST /call-link/1/configs [operationId: create-config] */
@@ -23,9 +23,9 @@ final class Configs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to add a new call link configuration.
      */
-    public static function post(\InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $payload): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
+    public static function post(\InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $body): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
     {
-        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Configs::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Configs::class)->post($body);
     }
 
     /** DELETE /call-link/1/configs/{id} [operationId: delete-config] */
@@ -57,9 +57,9 @@ final class Configs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Use this method to update a call link configuration.
      * New values for configuration attributes replace the existing ones. If no value is passed in the request, the attribute keeps its value.
      */
-    public static function patchById(string $id, \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $payload): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
+    public static function patchById(string $id, \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $body): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
     {
-        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Configs::class)->patchById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Configs::class)->patchById($id, $body);
     }
 
     /** PUT /call-link/1/configs/{id} [operationId: update-config] */
@@ -70,8 +70,8 @@ final class Configs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * New values for configuration attributes replace the existing ones. If no value is passed,
      * the attribute is set to empty or to default, if available.
      */
-    public static function putById(string $id, \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $payload): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
+    public static function putById(string $id, \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfigRequest $body): \InfobipSDK\DTOs\B2a108c706e7d46b95495b161a8c99f5751c046c5e419f6f0780788488a1af14\CallLinkConfig
     {
-        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Configs::class)->putById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Configs::class)->putById($id, $body);
     }
 }

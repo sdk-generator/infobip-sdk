@@ -48,11 +48,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\\LogResponseLogRcsOutboundMessageContent',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'campaignReferenceId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -60,10 +55,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * Use this method for displaying logs for example in the user interface. Available are the logs for the last 48 hours.
      */
-    public function get(?\InfobipSDK\GetParams\Rcs\Resource2\Logs $params = null): \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\LogResponseLogRcsOutboundMessageContent
+    public function get(?\InfobipSDK\Params\Query\Rcs\Resource2\Logs\Get $query = null): \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\LogResponseLogRcsOutboundMessageContent
     {
         /** @var \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\LogResponseLogRcsOutboundMessageContent $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

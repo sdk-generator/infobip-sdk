@@ -12,9 +12,9 @@ final class Links extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to retrieve all call links.
      */
-    public static function get(?\InfobipSDK\GetParams\CallLink\Resource1\Links $params = null): \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\CallLinkPage
+    public static function get(?\InfobipSDK\Params\Query\CallLink\Resource1\Links\Get $query = null): \InfobipSDK\DTOs\D32f709b8e696d073f5212b1e1d90721a8fd1118bf2c8abce078bf2baf7d1707\CallLinkPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Links::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Links::class)->get($query);
     }
 
     /** POST /call-link/1/links [operationId: create-call-link] */
@@ -23,9 +23,9 @@ final class Links extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create a link to send to someone who will then initiate a call.
      */
-    public static function post(\InfobipSDK\DTOs\Ae8a6eecccfb565f1840ac10e7bfb960a35d1e256ae31abf1bdea45a1d2f5557\CallLinkRequest $payload): \InfobipSDK\DTOs\Ae8a6eecccfb565f1840ac10e7bfb960a35d1e256ae31abf1bdea45a1d2f5557\CallLinkResponse
+    public static function post(\InfobipSDK\DTOs\Ae8a6eecccfb565f1840ac10e7bfb960a35d1e256ae31abf1bdea45a1d2f5557\CallLinkRequest $body): \InfobipSDK\DTOs\Ae8a6eecccfb565f1840ac10e7bfb960a35d1e256ae31abf1bdea45a1d2f5557\CallLinkResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Links::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Links::class)->post($body);
     }
 
     /** DELETE /call-link/1/links/{id} [operationId: delete-call-link] */

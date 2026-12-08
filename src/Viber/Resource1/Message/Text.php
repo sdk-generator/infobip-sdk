@@ -15,8 +15,8 @@ final class Text extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function post(\InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\BulkTextMessage $payload): \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\BulkMessageInfo
+    public static function post(\InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\BulkTextMessage $body): \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\BulkMessageInfo
     {
-        return self::client()->resource(\InfobipSDK\Resources\Viber\Resource1\Message\Text::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Viber\Resource1\Message\Text::class)->post($body);
     }
 }

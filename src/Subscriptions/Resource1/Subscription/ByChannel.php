@@ -34,8 +34,8 @@ final class ByChannel extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to update the subscription. You can change its properties and provide an ID of a profile if you wish to change it.
      */
-    public static function putBySubscriptionId(\InfobipSDK\PathParams\Subscriptions\Resource1\Subscription\ByChannel\BySubscriptionId $identifier, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\OneOfNoIdSubscriptionRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySubscriptionResponse
+    public static function putBySubscriptionId(\InfobipSDK\PathParams\Subscriptions\Resource1\Subscription\ByChannel\BySubscriptionId $identifier, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\OneOfNoIdSubscriptionRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySubscriptionResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Subscription\ByChannel::class)->putBySubscriptionId($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Subscription\ByChannel::class)->putBySubscriptionId($identifier, $body);
     }
 }

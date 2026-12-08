@@ -58,10 +58,10 @@ final class Templates extends \InfobipSDK\Client
      * Results are ordered by creation in descending order by default, meaning the newest template will be returned first.
      * <a href="https://www.infobip.com/docs/conversations-api/templates" target="_blank">More info</a>
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Resource1\Templates $params = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateResultPage
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Resource1\Templates\Get $query = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateResultPage
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateResultPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -122,7 +122,7 @@ final class Templates extends \InfobipSDK\Client
     public function getByTemplateId(string $templateId): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateApiResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TEMPLATE_ID), path: ['templateId' => $templateId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TEMPLATE_ID), path: ['templateId' => $templateId]);
         return $result;
     }
 }

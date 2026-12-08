@@ -68,7 +68,7 @@ final class Comments extends \InfobipSDK\Client
     public function get(string $articleId): \InfobipSDK\Collections\KnowledgeBase\Resource1\Articles\ByArticleId\Comments\Get\ByArticleIdCommentsCollection
     {
         /** @var \InfobipSDK\Collections\KnowledgeBase\Resource1\Articles\ByArticleId\Comments\Get\ByArticleIdCommentsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['articleId' => $articleId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['articleId' => $articleId]);
         return $result;
     }
 
@@ -140,10 +140,10 @@ final class Comments extends \InfobipSDK\Client
      *
      * Adds a new comment to a specific article.
      */
-    public function post(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentCreateUpdateRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse
+    public function post(string $articleId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentCreateUpdateRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['articleId' => $articleId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['articleId' => $articleId], body: $body);
         return $result;
     }
 
@@ -210,7 +210,7 @@ final class Comments extends \InfobipSDK\Client
      */
     public function deleteByCommentId(\InfobipSDK\PathParams\KnowledgeBase\Resource1\Articles\ByArticleId\Comments\ByCommentId $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_COMMENT_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_COMMENT_ID), path: $identifier);
         return;
     }
 
@@ -279,10 +279,10 @@ final class Comments extends \InfobipSDK\Client
      *
      * Updates the content of a specific comment on an article.
      */
-    public function putByCommentId(\InfobipSDK\PathParams\KnowledgeBase\Resource1\Articles\ByArticleId\Comments\ByCommentId $identifier, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentCreateUpdateRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse
+    public function putByCommentId(\InfobipSDK\PathParams\KnowledgeBase\Resource1\Articles\ByArticleId\Comments\ByCommentId $identifier, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentCreateUpdateRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CommentRefResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_COMMENT_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_COMMENT_ID), path: $identifier, body: $body);
         return $result;
     }
 }

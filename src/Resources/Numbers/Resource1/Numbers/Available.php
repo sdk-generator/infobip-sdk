@@ -53,9 +53,6 @@ final class Available extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\\NumbersResponse',
-        'querySerialization' => [
-            'capabilities' => 'multi',
-        ],
     ];
 
     /**
@@ -64,10 +61,10 @@ final class Available extends \InfobipSDK\Client
      * Use this method to get all the numbers available to buy. Use the query parameters to filter the returned numbers for specific details.
      * Documentation: https://www.infobip.com/docs/numbers/types
      */
-    public function get(?\InfobipSDK\GetParams\Numbers\Resource1\Numbers\Available $params = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumbersResponse
+    public function get(?\InfobipSDK\Params\Query\Numbers\Resource1\Numbers\Available\Get $query = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumbersResponse
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumbersResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

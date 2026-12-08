@@ -12,9 +12,9 @@ final class TestNumbers extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get RCS test numbers for given sender. Please note that information about status of test number was correct at the moment when test number was last time updated. If latest status for some test number is needed, [Get RCS test number](#channels/rcs/get-rcs-test-number) operation can be used.
      */
-    public static function get(string $senderName, ?\InfobipSDK\GetParams\Rcs\Resource1\Senders\BySenderName\TestNumbers $params = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberPageResponse
+    public static function get(string $senderName, ?\InfobipSDK\Params\Query\Rcs\Resource1\Senders\BySenderName\TestNumbers\Get $query = null): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberPageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySenderName\TestNumbers::class)->get($senderName, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySenderName\TestNumbers::class)->get($senderName, $query);
     }
 
     /** POST /rcs/1/senders/{senderName}/test-numbers [operationId: add-rcs-test-number] */
@@ -25,9 +25,9 @@ final class TestNumbers extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * * It is allowed to add up to 20 test numbers per sender per day.
      * * It is allowed to add up to 200 test number per sender in total.
      */
-    public static function post(string $senderName, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsTestNumberApiRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberRequestAcceptedResponse
+    public static function post(string $senderName, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsTestNumberApiRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumberRequestAcceptedResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySenderName\TestNumbers::class)->post($senderName, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySenderName\TestNumbers::class)->post($senderName, $body);
     }
 
     /** GET /rcs/1/senders/{senderName}/test-numbers/{testNumber} [operationId: get-rcs-test-number] */
@@ -47,8 +47,8 @@ final class TestNumbers extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Update primary flag of RCS test number.
      */
-    public static function patchByTestNumber(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySenderName\TestNumbers\ByTestNumber $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\UpdateRcsTestNumberPrimaryApiRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumber
+    public static function patchByTestNumber(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySenderName\TestNumbers\ByTestNumber $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\UpdateRcsTestNumberPrimaryApiRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTestNumber
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySenderName\TestNumbers::class)->patchByTestNumber($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySenderName\TestNumbers::class)->patchByTestNumber($identifier, $body);
     }
 }

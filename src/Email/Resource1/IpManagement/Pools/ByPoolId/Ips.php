@@ -12,9 +12,9 @@ final class Ips extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Assign provided dedicated IP to the provided IP pool.
      */
-    public static function post(string $poolId, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolAssignIpApiRequest $payload): void
+    public static function post(string $poolId, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolAssignIpApiRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Email\Resource1\IpManagement\Pools\ByPoolId\Ips::class)->post($poolId, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Email\Resource1\IpManagement\Pools\ByPoolId\Ips::class)->post($poolId, $body);
     }
 
     /** DELETE /email/1/ip-management/pools/{poolId}/ips/{ipId} [operationId: remove-ip-from-pool] */

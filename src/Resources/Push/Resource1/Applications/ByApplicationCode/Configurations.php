@@ -63,7 +63,7 @@ final class Configurations extends \InfobipSDK\Client
     public function get(string $applicationCode): \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ConfigurationsResponse
     {
         /** @var \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ConfigurationsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['applicationCode' => $applicationCode]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['applicationCode' => $applicationCode]);
         return $result;
     }
 
@@ -129,7 +129,7 @@ final class Configurations extends \InfobipSDK\Client
     public function post(string $applicationCode): \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ConfigurationResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['applicationCode' => $applicationCode]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['applicationCode' => $applicationCode]);
         return $result;
     }
 
@@ -191,7 +191,7 @@ final class Configurations extends \InfobipSDK\Client
      */
     public function deleteByConfigurationKey(\InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_CONFIGURATION_KEY), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_CONFIGURATION_KEY), path: $identifier);
         return;
     }
 
@@ -252,7 +252,7 @@ final class Configurations extends \InfobipSDK\Client
     public function getByConfigurationKey(\InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey $identifier): \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ConfigurationResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CONFIGURATION_KEY), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CONFIGURATION_KEY), path: $identifier);
         return $result;
     }
 }

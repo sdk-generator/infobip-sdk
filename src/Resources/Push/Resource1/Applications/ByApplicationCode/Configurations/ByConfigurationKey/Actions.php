@@ -63,7 +63,7 @@ final class Actions extends \InfobipSDK\Client
     public function get(\InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey\Actions $identifier): \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionsResponse
     {
         /** @var \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier);
         return $result;
     }
 
@@ -132,10 +132,10 @@ final class Actions extends \InfobipSDK\Client
      *
      * Create a new action for an MO (Mobile Originated) message configuration. Supported action types are HTTP_FORWARD and PULL.
      */
-    public function post(\InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey\Actions $identifier, \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionRequest $payload): \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionResponse
+    public function post(\InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey\Actions $identifier, \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionRequest $body): \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionResponse
     {
         /** @var \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\ActionResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
         return $result;
     }
 
@@ -197,7 +197,7 @@ final class Actions extends \InfobipSDK\Client
      */
     public function deleteByActionKey(\InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations\ByConfigurationKey\Actions\ByActionKey $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_ACTION_KEY), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_ACTION_KEY), path: $identifier);
         return;
     }
 }

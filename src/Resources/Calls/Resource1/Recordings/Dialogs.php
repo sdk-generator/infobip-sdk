@@ -60,10 +60,10 @@ final class Dialogs extends \InfobipSDK\Client
      *
      * Get the recordings of dialogs with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\Recordings\Dialogs $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogRecordingPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Dialogs\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogRecordingPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogRecordingPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -121,10 +121,10 @@ final class Dialogs extends \InfobipSDK\Client
      *
      * Delete the recordings for a single dialog.
      */
-    public function deleteByDialogId(string $dialogId, ?\InfobipSDK\DeleteParams\Calls\Resource1\Recordings\Dialogs\ByDialogId $params = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicDialogRecording
+    public function deleteByDialogId(string $dialogId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Dialogs\ByDialogId\Delete $query = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicDialogRecording
     {
         /** @var \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicDialogRecording $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_DIALOG_ID), path: ['dialogId' => $dialogId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_DIALOG_ID), path: ['dialogId' => $dialogId], query: $query);
         return $result;
     }
 
@@ -182,10 +182,10 @@ final class Dialogs extends \InfobipSDK\Client
      *
      * Get the recordings for a single dialog.
      */
-    public function getByDialogId(string $dialogId, ?\InfobipSDK\GetParams\Calls\Resource1\Recordings\Dialogs\ByDialogId $params = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicDialogRecording
+    public function getByDialogId(string $dialogId, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Dialogs\ByDialogId\Get $query = null): \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicDialogRecording
     {
         /** @var \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicDialogRecording $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_DIALOG_ID), path: ['dialogId' => $dialogId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_DIALOG_ID), path: ['dialogId' => $dialogId], query: $query);
         return $result;
     }
 }

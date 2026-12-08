@@ -60,10 +60,10 @@ final class Calls extends \InfobipSDK\Client
      *
      * Get calls with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\Calls $params = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\Calls\Get $query = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallPage
     {
         /** @var \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -135,10 +135,10 @@ final class Calls extends \InfobipSDK\Client
      *
      * Create an outbound call to a given endpoint.
      */
-    public function post(\InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\CallRequest $payload): \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\Call
+    public function post(\InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\CallRequest $body): \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\Call
     {
         /** @var \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\Call $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -199,7 +199,7 @@ final class Calls extends \InfobipSDK\Client
     public function getByCallId(string $callId): \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\Call
     {
         /** @var \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\Call $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CALL_ID), path: ['callId' => $callId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CALL_ID), path: ['callId' => $callId]);
         return $result;
     }
 }

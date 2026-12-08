@@ -51,10 +51,10 @@ final class Reports extends \InfobipSDK\Client
      * If you are unable to receive real-time delivery reports towards your endpoint for various reasons, we offer you an API method to fetch batches of delivery reports to confirm whether specific messages have been delivered. Each request towards this endpoint will return batches of the latest delivery reports. Please note they will be returned only once.
      * Documentation: https://www.infobip.com/docs/rcs
      */
-    public function get(?\InfobipSDK\GetParams\Rcs\Resource2\Reports $params = null): \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\DeliveryReports
+    public function get(?\InfobipSDK\Params\Query\Rcs\Resource2\Reports\Get $query = null): \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\DeliveryReports
     {
         /** @var \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\DeliveryReports $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

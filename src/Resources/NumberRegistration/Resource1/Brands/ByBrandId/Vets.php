@@ -58,9 +58,6 @@ final class Vets extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\\PageResponseBrandVet',
-        'querySerialization' => [
-            'sort' => 'multi',
-        ],
     ];
 
     /**
@@ -68,10 +65,10 @@ final class Vets extends \InfobipSDK\Client
      *
      * Retrieves all vets done for the brand with the given ID.
      */
-    public function get(string $brandId, ?\InfobipSDK\GetParams\NumberRegistration\Resource1\Brands\ByBrandId\Vets $params = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrandVet
+    public function get(string $brandId, ?\InfobipSDK\Params\Query\NumberRegistration\Resource1\Brands\ByBrandId\Vets\Get $query = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrandVet
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrandVet $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['brandId' => $brandId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['brandId' => $brandId], query: $query);
         return $result;
     }
 
@@ -145,10 +142,10 @@ final class Vets extends \InfobipSDK\Client
      * Can be created as vet type standard or enhanced.
      * Each vet of a brand incurs a cost, consult your contract for pricing information.
      */
-    public function post(string $brandId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet
+    public function post(string $brandId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['brandId' => $brandId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['brandId' => $brandId], body: $body);
         return $result;
     }
 
@@ -214,7 +211,7 @@ final class Vets extends \InfobipSDK\Client
     public function getByVetId(\InfobipSDK\PathParams\NumberRegistration\Resource1\Brands\ByBrandId\Vets\ByVetId $identifier): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_VET_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_VET_ID), path: $identifier);
         return $result;
     }
 
@@ -285,10 +282,10 @@ final class Vets extends \InfobipSDK\Client
      * Provided vet must be current active standard vet and it may only be updated to an enhanced vet if it was performed within the last 30 days.
      * All other attempts to update a vet are considered an error.
      */
-    public function putByVetId(\InfobipSDK\PathParams\NumberRegistration\Resource1\Brands\ByBrandId\Vets\ByVetId $identifier, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet
+    public function putByVetId(\InfobipSDK\PathParams\NumberRegistration\Resource1\Brands\ByBrandId\Vets\ByVetId $identifier, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandVet $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_VET_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_VET_ID), path: $identifier, body: $body);
         return $result;
     }
 }

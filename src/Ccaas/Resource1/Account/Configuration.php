@@ -14,8 +14,8 @@ final class Configuration extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function put(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AccountConfigurationRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public static function put(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AccountConfigurationRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Account\Configuration::class)->put($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Account\Configuration::class)->put($body);
     }
 }

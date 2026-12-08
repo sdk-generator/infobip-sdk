@@ -12,8 +12,8 @@ final class Ips extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns paginated dedicated IP addresses owned by this account.
      */
-    public static function get(?\InfobipSDK\GetParams\Email\Resource1\IpManagement\Paginated\Ips $params = null): \InfobipSDK\Responses\Email\Resource1\IpManagement\Paginated\Ips\Get
+    public static function get(?\InfobipSDK\Params\Query\Email\Resource1\IpManagement\Paginated\Ips\Get $query = null): \InfobipSDK\Responses\Email\Resource1\IpManagement\Paginated\Ips\Get
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\IpManagement\Paginated\Ips::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\IpManagement\Paginated\Ips::class)->get($query);
     }
 }

@@ -58,9 +58,6 @@ final class Messages extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\MessageResultPage',
-        'querySerialization' => [
-            'messageIds' => 'multi',
-        ],
     ];
 
     /**
@@ -68,10 +65,10 @@ final class Messages extends \InfobipSDK\Client
      *
      * Use this method to get a list of messages from a conversation with pagination and filtering option. Using a filter is optional. The result can be filtered by one or many optional filters described in the parameters.
      */
-    public function get(string $conversationId, ?\InfobipSDK\GetParams\Ccaas\Resource1\Conversations\ByConversationId\Messages $params = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\MessageResultPage
+    public function get(string $conversationId, ?\InfobipSDK\Params\Query\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get $query = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\MessageResultPage
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\MessageResultPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['conversationId' => $conversationId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['conversationId' => $conversationId], query: $query);
         return $result;
     }
 
@@ -141,10 +138,10 @@ final class Messages extends \InfobipSDK\Client
      * Also, HTTP header should contain parameter "x-agent-id" as agent identifier,
      * but only in case conversations are assigned to agents. <a href="https://www.infobip.com/docs/conversations-api/messages" target="_blank">More info</a>
      */
-    public function post(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\CreateMessageApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\MessageApiResponse
+    public function post(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\CreateMessageApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\MessageApiResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\MessageApiResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['conversationId' => $conversationId], body: $body);
         return $result;
     }
 }

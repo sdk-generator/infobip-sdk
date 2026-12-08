@@ -12,9 +12,9 @@ final class Applications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get a paginated list of applications.
      */
-    public static function get(?\InfobipSDK\GetParams\Provisioning\Resource1\Applications $params = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageApplication
+    public static function get(?\InfobipSDK\Params\Query\Provisioning\Resource1\Applications\Get $query = null): \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\PageApplication
     {
-        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Applications::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Applications::class)->get($query);
     }
 
     /** POST /provisioning/1/applications [operationId: create-application] */
@@ -23,9 +23,9 @@ final class Applications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create an application associated with the specified `applicationId`.
      */
-    public static function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Application $payload): mixed
+    public static function post(\InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\Application $body): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Applications::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Applications::class)->post($body);
     }
 
     /** DELETE /provisioning/1/applications/{applicationId} [operationId: delete-application] */
@@ -34,9 +34,9 @@ final class Applications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Delete an application associated with the specified `applicationId`. <br>Deleting an application will reset all resources that were linked to that application to application = default and entity = null. You should ensure that any configuration (like resource associations, inbound message configurations, subscriptions, bots, API Keys etc) related to given application are appropriately reassigned to other applications before attempting to delete the application.
      */
-    public static function deleteByApplicationId(string $applicationId, ?\InfobipSDK\DeleteParams\Provisioning\Resource1\Applications\ByApplicationId $params = null): mixed
+    public static function deleteByApplicationId(string $applicationId, ?\InfobipSDK\Params\Query\Provisioning\Resource1\Applications\ByApplicationId\Delete $query = null): mixed
     {
-        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Applications::class)->deleteByApplicationId($applicationId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Applications::class)->deleteByApplicationId($applicationId, $query);
     }
 
     /** GET /provisioning/1/applications/{applicationId} [operationId: get-application] */
@@ -56,8 +56,8 @@ final class Applications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Modify a resource `name` property.
      */
-    public static function putByApplicationId(string $applicationId, \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ModifyApplication $payload): void
+    public static function putByApplicationId(string $applicationId, \InfobipSDK\DTOs\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ModifyApplication $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Applications::class)->putByApplicationId($applicationId, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Provisioning\Resource1\Applications::class)->putByApplicationId($applicationId, $body);
     }
 }

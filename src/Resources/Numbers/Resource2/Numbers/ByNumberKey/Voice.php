@@ -57,9 +57,9 @@ final class Voice extends \InfobipSDK\Client
      *
      * This method removes voice setup from a number. Use the `channel` parameter to remove the setup on a specific channel.
      */
-    public function delete(string $numberKey, ?\InfobipSDK\DeleteParams\Numbers\Resource2\Numbers\ByNumberKey\Voice $params = null): void
+    public function delete(string $numberKey, ?\InfobipSDK\Params\Query\Numbers\Resource2\Numbers\ByNumberKey\Voice\Delete $query = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), path: ['numberKey' => $numberKey], parameters: $params);
+        $this->executeInputs(self::operation(self::DELETE), path: ['numberKey' => $numberKey], query: $query);
         return;
     }
 
@@ -112,10 +112,10 @@ final class Voice extends \InfobipSDK\Client
      *
      * This method fetches the voice setup on a number. Use the `channel` parameter to fetch the setup for a specific channel.
      */
-    public function get(string $numberKey, ?\InfobipSDK\GetParams\Numbers\Resource2\Numbers\ByNumberKey\Voice $params = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup
+    public function get(string $numberKey, ?\InfobipSDK\Params\Query\Numbers\Resource2\Numbers\ByNumberKey\Voice\Get $query = null): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['numberKey' => $numberKey], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['numberKey' => $numberKey], query: $query);
         return $result;
     }
 
@@ -197,10 +197,10 @@ final class Voice extends \InfobipSDK\Client
      *
      * This method will create a new voice setup on a number. There can be only one voice action set per channel. The available action types depend on `channel`. Check the schema and examples for more details.
      */
-    public function post(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ChannelVoiceSetup $payload): ?\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup
+    public function post(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ChannelVoiceSetup $body): ?\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup
     {
         /** @var ?\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 
@@ -269,10 +269,10 @@ final class Voice extends \InfobipSDK\Client
      *
      * This method updates voice setup previously created on a number. The available action types depend on `channel`. Check the schema and examples for more details.
      */
-    public function put(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ChannelVoiceSetup $payload): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup
+    public function put(string $numberKey, \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ChannelVoiceSetup $body): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 }

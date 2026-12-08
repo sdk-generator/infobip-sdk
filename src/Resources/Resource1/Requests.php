@@ -12,9 +12,9 @@ final class Requests extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Gets a page of resource requests, using query parameters to filter results.
      */
-    public static function get(?\InfobipSDK\GetParams\Resources\Resource1\Requests $params = null): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\PageResourceOrderApiDoc
+    public static function get(?\InfobipSDK\Params\Query\Resources\Resource1\Requests\Get $query = null): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\PageResourceOrderApiDoc
     {
-        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Requests::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Requests::class)->get($query);
     }
 
     /** POST /resources/1/requests [operationId: submit-resource-request] */
@@ -23,9 +23,9 @@ final class Requests extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Submits a resource request with Infobip. Please note that costs may apply.
      */
-    public static function post(\InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderRequestApiDoc $payload): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderIdentifier
+    public static function post(\InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderRequestApiDoc $body): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderIdentifier
     {
-        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Requests::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Requests::class)->post($body);
     }
 
     /** GET /resources/1/requests/{id} [operationId: get-resource-request] */
@@ -49,8 +49,8 @@ final class Requests extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * If the resource request has `additionalRequirements`, provide them in `requirements` as well.
      *
      */
-    public static function patchById(string $id, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\UpdateResourceOrderRequest $payload): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderApiDoc
+    public static function patchById(string $id, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\UpdateResourceOrderRequest $body): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\OneOfResourceOrderApiDoc
     {
-        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Requests::class)->patchById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Resources\Resource1\Requests::class)->patchById($id, $body);
     }
 }

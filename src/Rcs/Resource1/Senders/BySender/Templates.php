@@ -12,9 +12,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Retrieve all RCS templates and their statuses for a specified sender. Available only for senders that support templates.
      */
-    public static function get(string $sender, ?\InfobipSDK\GetParams\Rcs\Resource1\Senders\BySender\Templates $params = null): \InfobipSDK\Collections\Rcs\Resource1\Senders\BySender\Templates\Get\BySenderTemplatesCollection
+    public static function get(string $sender, ?\InfobipSDK\Params\Query\Rcs\Resource1\Senders\BySender\Templates\Get $query = null): \InfobipSDK\Collections\Rcs\Resource1\Senders\BySender\Templates\Get\BySenderTemplatesCollection
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->get($sender, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->get($sender, $query);
     }
 
     /** POST /rcs/1/senders/{sender}/templates [operationId: rcs-template-create-v2] */
@@ -23,9 +23,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create an RCS template for a specified sender. The template will be submitted for review and approval. Once approved, the template can be used for messaging. Available only for senders that support templates.
      */
-    public static function post(string $sender, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsTemplateRequest $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate
+    public static function post(string $sender, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsTemplateRequest $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->post($sender, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->post($sender, $body);
     }
 
     /** DELETE /rcs/1/senders/{sender}/templates/{templateName} [operationId: rcs-template-delete] */
@@ -59,9 +59,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function postByTemplateName(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates\ByTemplateName $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateContent $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate
+    public static function postByTemplateName(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates\ByTemplateName $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateContent $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->postByTemplateName($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->postByTemplateName($identifier, $body);
     }
 
     /** PUT /rcs/1/senders/{sender}/templates/{templateName} [operationId: rcs-template-update] */
@@ -70,8 +70,8 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Edit an RCS template. Only PENDING, SUSPENDED or REJECTED templates can be edited. APPROVED templates cannot be modified. Available only for senders that support templates..
      */
-    public static function putByTemplateName(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates\ByTemplateName $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateContent $payload): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate
+    public static function putByTemplateName(\InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates\ByTemplateName $identifier, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateContent $body): \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplate
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->putByTemplateName($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->putByTemplateName($identifier, $body);
     }
 }

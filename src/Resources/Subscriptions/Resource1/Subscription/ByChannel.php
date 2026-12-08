@@ -68,7 +68,7 @@ final class ByChannel extends \InfobipSDK\Client
     public function deleteBySubscriptionId(\InfobipSDK\PathParams\Subscriptions\Resource1\Subscription\ByChannel\BySubscriptionId $identifier): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySubscriptionResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySubscriptionResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_SUBSCRIPTION_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_SUBSCRIPTION_ID), path: $identifier);
         return $result;
     }
 
@@ -134,7 +134,7 @@ final class ByChannel extends \InfobipSDK\Client
     public function getBySubscriptionId(\InfobipSDK\PathParams\Subscriptions\Resource1\Subscription\ByChannel\BySubscriptionId $identifier): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SubscriptionResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SubscriptionResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_SUBSCRIPTION_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_SUBSCRIPTION_ID), path: $identifier);
         return $result;
     }
 
@@ -203,10 +203,10 @@ final class ByChannel extends \InfobipSDK\Client
      *
      * This method allows you to update the subscription. You can change its properties and provide an ID of a profile if you wish to change it.
      */
-    public function putBySubscriptionId(\InfobipSDK\PathParams\Subscriptions\Resource1\Subscription\ByChannel\BySubscriptionId $identifier, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\OneOfNoIdSubscriptionRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySubscriptionResponse
+    public function putBySubscriptionId(\InfobipSDK\PathParams\Subscriptions\Resource1\Subscription\ByChannel\BySubscriptionId $identifier, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\OneOfNoIdSubscriptionRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySubscriptionResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySubscriptionResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_SUBSCRIPTION_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_SUBSCRIPTION_ID), path: $identifier, body: $body);
         return $result;
     }
 }

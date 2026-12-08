@@ -12,8 +12,8 @@ final class Logs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method for displaying logs for example in the user interface. Available are the logs for the last 48 hours.
      */
-    public static function get(?\InfobipSDK\GetParams\KakaoAlim\Resource1\Logs $params = null): \InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\LogResponseLogKakaoAlimOutboundContent
+    public static function get(?\InfobipSDK\Params\Query\KakaoAlim\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\LogResponseLogKakaoAlimOutboundContent
     {
-        return self::client()->resource(\InfobipSDK\Resources\KakaoAlim\Resource1\Logs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\KakaoAlim\Resource1\Logs::class)->get($query);
     }
 }

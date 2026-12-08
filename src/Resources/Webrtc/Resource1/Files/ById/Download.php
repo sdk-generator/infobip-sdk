@@ -65,7 +65,7 @@ final class Download extends \InfobipSDK\Client
     public function get(string $id): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id]);
         return $result;
     }
 }

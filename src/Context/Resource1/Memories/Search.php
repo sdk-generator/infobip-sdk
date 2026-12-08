@@ -21,8 +21,8 @@ final class Search extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * To restrict the search to a time window, use either `relativeTimeRange` or both `from` and `to`, not both. If the window contains no matches, it is widened step by step, `expandedSearch` is set to `true`, and `searchedTimeRange` shows the window that was actually searched.
      * An empty `results` list means no relevant memories were found; it is not an error.
      */
-    public static function post(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\SearchPersonMemoriesApiRequest $payload): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonMemorySearchApiResponse
+    public static function post(\InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\SearchPersonMemoriesApiRequest $body): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonMemorySearchApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Memories\Search::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Context\Resource1\Memories\Search::class)->post($body);
     }
 }

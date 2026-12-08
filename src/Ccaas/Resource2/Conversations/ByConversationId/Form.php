@@ -12,9 +12,9 @@ final class Form extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get a conversation form with attached fields and values.
      */
-    public static function get(string $conversationId, ?\InfobipSDK\GetParams\Ccaas\Resource2\Conversations\ByConversationId\Form $params = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\DispositionBasicInfoApiResponse
+    public static function get(string $conversationId, ?\InfobipSDK\Params\Query\Ccaas\Resource2\Conversations\ByConversationId\Form\Get $query = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\DispositionBasicInfoApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\Conversations\ByConversationId\Form::class)->get($conversationId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\Conversations\ByConversationId\Form::class)->get($conversationId, $query);
     }
 
     /** PUT /ccaas/2/conversations/{conversationId}/form [operationId: upsert-conversation-form-dispositions] */
@@ -23,9 +23,9 @@ final class Form extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to create or update field value for a conversation. Method overwrites old dispositions.
      */
-    public static function put(string $conversationId, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionApiRequest $payload): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse
+    public static function put(string $conversationId, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionApiRequest $body): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\StatusCodeResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\Conversations\ByConversationId\Form::class)->put($conversationId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\Conversations\ByConversationId\Form::class)->put($conversationId, $body);
     }
 
     /** DELETE /ccaas/2/conversations/{conversationId}/form/{id} [operationId: delete-conversation-form-disposition] */

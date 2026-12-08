@@ -79,9 +79,9 @@ final class Verification extends \InfobipSDK\Client
      * Verify your WhatsApp sender and submit it for registration.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function post(string $sender, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\VerifyCodeRequest $payload): void
+    public function post(string $sender, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\VerifyCodeRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['sender' => $sender]);
+        $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender], body: $body);
         return;
     }
 
@@ -158,9 +158,9 @@ final class Verification extends \InfobipSDK\Client
      * Retry the WhatsApp sender verification process in the event of a non-delivered verification code.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function put(string $sender, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\OtpRequest $payload): void
+    public function put(string $sender, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\OtpRequest $body): void
     {
-        $this->executeBody(self::operation(self::PUT), $payload, path: ['sender' => $sender]);
+        $this->executeInputs(self::operation(self::PUT), path: ['sender' => $sender], body: $body);
         return;
     }
 }

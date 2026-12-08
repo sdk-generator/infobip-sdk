@@ -12,8 +12,8 @@ final class Simulate extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Simulates which route will be selected upon predefined request.
      */
-    public static function post(\InfobipSDK\DTOs\C5d63eb36983d8ea1e54e74166c0e08ea636cff38a55aa9570bd7ba615a520a0\RouteSimulatorRequest $payload): \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse
+    public static function post(\InfobipSDK\DTOs\C5d63eb36983d8ea1e54e74166c0e08ea636cff38a55aa9570bd7ba615a520a0\RouteSimulatorRequest $body): \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Callrouting\Resource1\Routes\Simulate::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Callrouting\Resource1\Routes\Simulate::class)->post($body);
     }
 }

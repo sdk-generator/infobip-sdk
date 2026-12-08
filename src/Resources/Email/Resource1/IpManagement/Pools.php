@@ -55,10 +55,10 @@ final class Pools extends \InfobipSDK\Client
      *
      * Returns all the pools that are owned (created) by this account.
      */
-    public function get(?\InfobipSDK\GetParams\Email\Resource1\IpManagement\Pools $params = null): \InfobipSDK\Collections\Email\Resource1\IpManagement\Paginated\Pools\Get\PoolsResultsCollection
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\IpManagement\Pools\Get $query = null): \InfobipSDK\Collections\Email\Resource1\IpManagement\Paginated\Pools\Get\PoolsResultsCollection
     {
         /** @var \InfobipSDK\Collections\Email\Resource1\IpManagement\Paginated\Pools\Get\PoolsResultsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -125,10 +125,10 @@ final class Pools extends \InfobipSDK\Client
      *
      * Create a new IP pool.
      */
-    public function post(\InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolCreateApiRequest $payload): \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponse
+    public function post(\InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolCreateApiRequest $body): \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponse
     {
         /** @var \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -190,7 +190,7 @@ final class Pools extends \InfobipSDK\Client
      */
     public function deleteByPoolId(string $poolId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_POOL_ID), path: ['poolId' => $poolId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_POOL_ID), path: ['poolId' => $poolId]);
         return;
     }
 
@@ -251,7 +251,7 @@ final class Pools extends \InfobipSDK\Client
     public function getByPoolId(string $poolId): \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolDetailResponse
     {
         /** @var \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolDetailResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_POOL_ID), path: ['poolId' => $poolId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_POOL_ID), path: ['poolId' => $poolId]);
         return $result;
     }
 
@@ -320,10 +320,10 @@ final class Pools extends \InfobipSDK\Client
      *
      * Update a provided IP pool.
      */
-    public function putByPoolId(string $poolId, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolCreateApiRequest $payload): \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponse
+    public function putByPoolId(string $poolId, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolCreateApiRequest $body): \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponse
     {
         /** @var \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_POOL_ID), $payload, path: ['poolId' => $poolId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_POOL_ID), path: ['poolId' => $poolId], body: $body);
         return $result;
     }
 }

@@ -68,7 +68,7 @@ final class NetworkStatuses extends \InfobipSDK\Client
     public function get(string $campaignId): \InfobipSDK\Collections\NumberRegistration\Resource1\Campaigns\ByCampaignId\NetworkStatuses\Get\ByCampaignIdNetworkStatusesCollection
     {
         /** @var \InfobipSDK\Collections\NumberRegistration\Resource1\Campaigns\ByCampaignId\NetworkStatuses\Get\ByCampaignIdNetworkStatusesCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['campaignId' => $campaignId]);
         return $result;
     }
 }

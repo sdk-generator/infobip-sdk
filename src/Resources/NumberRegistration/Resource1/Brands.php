@@ -53,12 +53,6 @@ final class Brands extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\\PageResponseBrand',
-        'querySerialization' => [
-            'id' => 'multi',
-            'referenceId' => 'multi',
-            'sort' => 'multi',
-            'type' => 'multi',
-        ],
     ];
 
     /**
@@ -66,10 +60,10 @@ final class Brands extends \InfobipSDK\Client
      *
      * Get a page of brands, using query parameters to filter results.
      */
-    public function get(?\InfobipSDK\GetParams\NumberRegistration\Resource1\Brands $params = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrand
+    public function get(?\InfobipSDK\Params\Query\NumberRegistration\Resource1\Brands\Get $query = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrand
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrand $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -143,10 +137,10 @@ final class Brands extends \InfobipSDK\Client
      *
      * Creates a brand within the Infobip platform. This operation does not register the brand with any registrars. Registration can be done using created brand's ID with the 'Register Brand' endpoint.
      */
-    public function post(\InfobipSDK\PostParams\NumberRegistration\Resource1\Brands $params): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
+    public function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand $body, ?\InfobipSDK\Headers\NumberRegistration\Resource1\Brands\Post $headers = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, headers: $headers);
         return $result;
     }
 
@@ -215,7 +209,7 @@ final class Brands extends \InfobipSDK\Client
      */
     public function deleteByBrandId(string $brandId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_BRAND_ID), path: ['brandId' => $brandId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_BRAND_ID), path: ['brandId' => $brandId]);
         return;
     }
 
@@ -281,7 +275,7 @@ final class Brands extends \InfobipSDK\Client
     public function getByBrandId(string $brandId): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_BRAND_ID), path: ['brandId' => $brandId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_BRAND_ID), path: ['brandId' => $brandId]);
         return $result;
     }
 
@@ -366,10 +360,10 @@ final class Brands extends \InfobipSDK\Client
      * Also for successfully registered brands, updates to the legalName, type, taxId, and taxIdIssuingCountry are restricted
      * and will also return a 400 Bad Request.
      */
-    public function putByBrandId(string $brandId, \InfobipSDK\PutParams\NumberRegistration\Resource1\Brands\ByBrandId $params): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
+    public function putByBrandId(string $brandId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand $body, ?\InfobipSDK\Headers\NumberRegistration\Resource1\Brands\ByBrandId\Put $headers = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_BRAND_ID), path: ['brandId' => $brandId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_BRAND_ID), path: ['brandId' => $brandId], body: $body, headers: $headers);
         return $result;
     }
 }

@@ -63,7 +63,7 @@ final class Subdomains extends \InfobipSDK\Client
     public function get(): \InfobipSDK\Collections\CallLink\Resource1\Subdomains\Get\Resource1SubdomainsCollection
     {
         /** @var \InfobipSDK\Collections\CallLink\Resource1\Subdomains\Get\Resource1SubdomainsCollection $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 
@@ -132,10 +132,10 @@ final class Subdomains extends \InfobipSDK\Client
      *
      * Use this method to add a new call link subdomain. Maximum number of domains is 3. Cannot contain ".".
      */
-    public function post(\InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\SubdomainRequest $payload): \InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\Subdomain
+    public function post(\InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\SubdomainRequest $body): \InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\Subdomain
     {
         /** @var \InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\Subdomain $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -196,7 +196,7 @@ final class Subdomains extends \InfobipSDK\Client
     public function deleteById(string $id): \InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\Subdomain
     {
         /** @var \InfobipSDK\DTOs\Febbeec59369f28c0a6e3ddd1a2666aea9869953e0893914d340d35c6901410c\Subdomain $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ID), path: ['id' => $id]);
         return $result;
     }
 }

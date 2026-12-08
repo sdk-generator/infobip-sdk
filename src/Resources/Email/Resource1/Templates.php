@@ -60,10 +60,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * Retrieves a list of available email templates.
      */
-    public function get(?\InfobipSDK\GetParams\Email\Resource1\Templates $params = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplateListPage
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\Templates\Get $query = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplateListPage
     {
         /** @var \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplateListPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -151,10 +151,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * Creates a new email template with the provided details.
      */
-    public function post(?\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest $payload = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
+    public function post(\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
     {
         /** @var \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate $result */
-        $result = $this->executeArguments(self::operation(self::POST), body: $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -221,7 +221,7 @@ final class Templates extends \InfobipSDK\Client
      */
     public function deleteByTemplateId(int $templateId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_TEMPLATE_ID), path: ['templateId' => $templateId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_TEMPLATE_ID), path: ['templateId' => $templateId]);
         return;
     }
 
@@ -287,7 +287,7 @@ final class Templates extends \InfobipSDK\Client
     public function getByTemplateId(int $templateId): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
     {
         /** @var \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TEMPLATE_ID), path: ['templateId' => $templateId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TEMPLATE_ID), path: ['templateId' => $templateId]);
         return $result;
     }
 
@@ -377,10 +377,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * Partially updates an existing email template with the provided changes.
      */
-    public function patchByTemplateId(int $templateId, ?\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest $payload = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
+    public function patchByTemplateId(int $templateId, \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
     {
         /** @var \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate $result */
-        $result = $this->executeArguments(self::operation(self::PATCH_BY_TEMPLATE_ID), path: ['templateId' => $templateId], body: $payload);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_TEMPLATE_ID), path: ['templateId' => $templateId], body: $body);
         return $result;
     }
 
@@ -470,10 +470,10 @@ final class Templates extends \InfobipSDK\Client
      *
      * Updates an existing email template with new data.
      */
-    public function putByTemplateId(int $templateId, ?\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest $payload = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
+    public function putByTemplateId(int $templateId, \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
     {
         /** @var \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_TEMPLATE_ID), path: ['templateId' => $templateId], body: $payload);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_TEMPLATE_ID), path: ['templateId' => $templateId], body: $body);
         return $result;
     }
 }

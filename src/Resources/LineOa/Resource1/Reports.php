@@ -51,10 +51,10 @@ final class Reports extends \InfobipSDK\Client
      * Pull the latest delivery reports when real-time webhooks are unavailable. Each report is returned only once.
      * Documentation: https://www.infobip.com/docs/line
      */
-    public function get(?\InfobipSDK\GetParams\LineOa\Resource1\Reports $params = null): \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\DeliveryReports
+    public function get(?\InfobipSDK\Params\Query\LineOa\Resource1\Reports\Get $query = null): \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\DeliveryReports
     {
         /** @var \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\DeliveryReports $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

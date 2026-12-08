@@ -12,9 +12,9 @@ final class Status extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * See the status of scheduled email messages.
      */
-    public static function get(\InfobipSDK\GetParams\Email\Resource1\Bulks\Status $params): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkStatusResponse
+    public static function get(?\InfobipSDK\Params\Query\Email\Resource1\Bulks\Status\Get $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkStatusResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Bulks\Status::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Bulks\Status::class)->get($query);
     }
 
     /** PUT /email/1/bulks/status [operationId: update-scheduled-email-statuses] */
@@ -23,8 +23,8 @@ final class Status extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Change status or completely cancel sending of scheduled messages.
      */
-    public static function put(\InfobipSDK\PutParams\Email\Resource1\Bulks\Status $params): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkUpdateStatusResponse
+    public static function put(\InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkUpdateStatusRequest $body, ?\InfobipSDK\Params\Query\Email\Resource1\Bulks\Status\Put $query = null): \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BulkUpdateStatusResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Bulks\Status::class)->put($params);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Bulks\Status::class)->put($body, $query);
     }
 }

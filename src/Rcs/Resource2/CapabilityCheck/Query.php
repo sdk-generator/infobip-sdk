@@ -14,8 +14,8 @@ final class Query extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * The response will provide the list of capability statuses for each phone number individually. Ensure the sender is configured and launched on the mobile network/carrier that manages the phone numbers being tested for RCS capability. If the sender is not launched on the network, the capability check request will always return a negative status for the tested phone numbers.
      */
-    public static function post(\InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckSyncRequest $payload): \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckSyncResponse
+    public static function post(\InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckSyncRequest $body): \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckSyncResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource2\CapabilityCheck\Query::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource2\CapabilityCheck\Query::class)->post($body);
     }
 }

@@ -14,11 +14,8 @@ final class Validation extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * helping you to identify and remove poor-quality emails from your list.
      *
      */
-    public static function post(?\InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ValidationRequest $payload = null): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ValidationResponse
+    public static function post(\InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ValidationRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ValidationResponse
     {
-        if (func_num_args() <= 0) {
-            return self::client()->resource(\InfobipSDK\Resources\Email\Resource2\Validation::class)->post();
-        }
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource2\Validation::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource2\Validation::class)->post($body);
     }
 }

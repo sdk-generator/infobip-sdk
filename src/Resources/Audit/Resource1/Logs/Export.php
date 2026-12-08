@@ -57,10 +57,10 @@ final class Export extends \InfobipSDK\Client
      *
      * This method allows you to search and export users' activities on the web interface.
      */
-    public function get(?\InfobipSDK\GetParams\Audit\Resource1\Logs\Export $params = null): string
+    public function get(?\InfobipSDK\Params\Query\Audit\Resource1\Logs\Export\Get $query = null): string
     {
         /** @var string $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

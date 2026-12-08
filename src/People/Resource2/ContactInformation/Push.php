@@ -12,9 +12,9 @@ final class Push extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get device data
      */
-    public static function getByPushRegId(string $pushRegId, \InfobipSDK\GetParams\People\Resource2\ContactInformation\Push\ByPushRegId $params): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance
+    public static function getByPushRegId(string $pushRegId, ?\InfobipSDK\Headers\People\Resource2\ContactInformation\Push\ByPushRegId\Get $headers = null): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\ContactInformation\Push::class)->getByPushRegId($pushRegId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\ContactInformation\Push::class)->getByPushRegId($pushRegId, $headers);
     }
 
     /** PATCH /people/2/contactInformation/push/{pushRegId} [operationId: update-push-device-registration] */
@@ -23,8 +23,8 @@ final class Push extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update device data
      */
-    public static function patchByPushRegId(string $pushRegId, \InfobipSDK\PatchParams\People\Resource2\ContactInformation\Push\ByPushRegId $params): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance
+    public static function patchByPushRegId(string $pushRegId, \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance $body, ?\InfobipSDK\Headers\People\Resource2\ContactInformation\Push\ByPushRegId\Patch $headers = null): \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\ContactInformation\Push::class)->patchByPushRegId($pushRegId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\ContactInformation\Push::class)->patchByPushRegId($pushRegId, $body, $headers);
     }
 }

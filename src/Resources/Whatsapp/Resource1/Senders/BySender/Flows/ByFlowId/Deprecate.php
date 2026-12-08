@@ -78,7 +78,7 @@ final class Deprecate extends \InfobipSDK\Client
      */
     public function post(\InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Flows\ByFlowId\Deprecate $identifier): void
     {
-        $this->executeArguments(self::operation(self::POST), path: $identifier);
+        $this->executeInputs(self::operation(self::POST), path: $identifier);
         return;
     }
 }

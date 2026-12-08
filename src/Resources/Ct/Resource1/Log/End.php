@@ -69,7 +69,7 @@ final class End extends \InfobipSDK\Client
     public function postByMessageId(string $messageId): \InfobipSDK\Responses\Ct\Resource1\Log\End\ByMessageId\Post\EndByMessageIdResponse
     {
         /** @var \InfobipSDK\Responses\Ct\Resource1\Log\End\ByMessageId\Post\EndByMessageIdResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST_BY_MESSAGE_ID), path: ['messageId' => $messageId]);
+        $result = $this->executeInputs(self::operation(self::POST_BY_MESSAGE_ID), path: ['messageId' => $messageId]);
         return $result;
     }
 }

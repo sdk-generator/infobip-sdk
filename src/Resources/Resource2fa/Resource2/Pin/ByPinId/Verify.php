@@ -77,10 +77,10 @@ final class Verify extends \InfobipSDK\Client
      * Verify OTP to confirm successful phone number verification. pinId is received in the response after [sending the OTP message](#channels/sms/2fa/pin-sending-and-verification/send-2fa-pin-code-over-voice).
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function post(string $pinId, ?\InfobipSDK\Requests\NumberBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Verify\Post\ByPinIdVerifyResponse
+    public function post(string $pinId, \InfobipSDK\Requests\NumberBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Verify\Post\ByPinIdVerifyResponse
     {
         /** @var \InfobipSDK\Responses\Resource2fa\Resource2\Pin\ByPinId\Verify\Post\ByPinIdVerifyResponse $result */
-        $result = func_num_args() > 1 ? $this->executeBody(self::operation(self::POST), $payload, path: ['pinId' => $pinId]) : $this->executeArguments(self::operation(self::POST), path: ['pinId' => $pinId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['pinId' => $pinId], body: $body);
         return $result;
     }
 }

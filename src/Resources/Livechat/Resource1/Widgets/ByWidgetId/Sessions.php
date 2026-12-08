@@ -59,7 +59,7 @@ final class Sessions extends \InfobipSDK\Client
      */
     public function deleteBySessionId(\InfobipSDK\PathParams\Livechat\Resource1\Widgets\ByWidgetId\Sessions\BySessionId $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_SESSION_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_SESSION_ID), path: $identifier);
         return;
     }
 }

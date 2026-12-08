@@ -71,10 +71,10 @@ final class SendMessage extends \InfobipSDK\Client
      *
      * Send a message to all WebRTC participants in a conference.
      */
-    public function post(string $conferenceId, \InfobipSDK\DTOs\N4811a3a9108d5f90b8934012403f954f20270c436bdecbc318a80214cf54fc02\ConferenceSendMessageRequest $payload): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
+    public function post(string $conferenceId, \InfobipSDK\DTOs\N4811a3a9108d5f90b8934012403f954f20270c436bdecbc318a80214cf54fc02\ConferenceSendMessageRequest $body): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
     {
         /** @var \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['conferenceId' => $conferenceId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['conferenceId' => $conferenceId], body: $body);
         return $result;
     }
 }

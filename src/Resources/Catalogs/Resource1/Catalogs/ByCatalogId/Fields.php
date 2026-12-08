@@ -68,7 +68,7 @@ final class Fields extends \InfobipSDK\Client
     public function get(int $catalogId): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection
     {
         /** @var \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['catalogId' => $catalogId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['catalogId' => $catalogId]);
         return $result;
     }
 
@@ -138,10 +138,10 @@ final class Fields extends \InfobipSDK\Client
      * Use this method to add catalog fields to a specific catalog.<br><br>
      * <strong>NOTE</strong><br><ul><li>Maximum of <code>100</code> catalog fields are allowed.</li></ul>
      */
-    public function post(int $catalogId, \InfobipSDK\Collections\FieldsBodyCollection $payload): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection
+    public function post(int $catalogId, \InfobipSDK\Collections\FieldsBodyCollection $body): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection
     {
         /** @var \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['catalogId' => $catalogId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['catalogId' => $catalogId], body: $body);
         return $result;
     }
 
@@ -207,7 +207,7 @@ final class Fields extends \InfobipSDK\Client
     public function deleteByFieldId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\ByFieldId $identifier): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_FIELD_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_FIELD_ID), path: $identifier);
         return $result;
     }
 
@@ -273,7 +273,7 @@ final class Fields extends \InfobipSDK\Client
     public function getByFieldId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\ByFieldId $identifier): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDto
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDto $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_FIELD_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_FIELD_ID), path: $identifier);
         return $result;
     }
 
@@ -342,10 +342,10 @@ final class Fields extends \InfobipSDK\Client
      *
      * Use this method to update a catalog field.
      */
-    public function patchByFieldId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\ByFieldId $identifier, \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogFieldDto $payload): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDto
+    public function patchByFieldId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\ByFieldId $identifier, \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogFieldDto $body): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDto
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDto $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_FIELD_ID), $payload, path: $identifier);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_FIELD_ID), path: $identifier, body: $body);
         return $result;
     }
 }

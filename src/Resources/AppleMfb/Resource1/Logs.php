@@ -48,11 +48,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\\LogResponseLogAppleMfbOutboundContent',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'campaignReferenceId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -60,10 +55,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * Use this method for displaying logs for example in the user interface. Available are the logs for the last 48 hours.
      */
-    public function get(?\InfobipSDK\GetParams\AppleMfb\Resource1\Logs $params = null): \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\LogResponseLogAppleMfbOutboundContent
+    public function get(?\InfobipSDK\Params\Query\AppleMfb\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\LogResponseLogAppleMfbOutboundContent
     {
         /** @var \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\LogResponseLogAppleMfbOutboundContent $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

@@ -60,10 +60,10 @@ final class SipTrunks extends \InfobipSDK\Client
      *
      * Get SIP trunks with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\SipTrunks $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\SipTrunkPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\SipTrunks\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\SipTrunkPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\SipTrunkPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class SipTrunks extends \InfobipSDK\Client
      *
      * Create a SIP trunk. Fields not sent in request body will take default values. This operation is asynchronous. The SIP trunk will be created in the background.
      */
-    public function post(\InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3fb475a5e829\SipTrunkRequest $payload): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\CreateSipTrunkResponse
+    public function post(\InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3fb475a5e829\SipTrunkRequest $body): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\CreateSipTrunkResponse
     {
         /** @var \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\CreateSipTrunkResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -197,7 +197,7 @@ final class SipTrunks extends \InfobipSDK\Client
     public function deleteBySipTrunkId(string $sipTrunkId): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResponse
     {
         /** @var \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_SIP_TRUNK_ID), path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_SIP_TRUNK_ID), path: ['sipTrunkId' => $sipTrunkId]);
         return $result;
     }
 
@@ -258,7 +258,7 @@ final class SipTrunks extends \InfobipSDK\Client
     public function getBySipTrunkId(string $sipTrunkId): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResponse
     {
         /** @var \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_SIP_TRUNK_ID), path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_SIP_TRUNK_ID), path: ['sipTrunkId' => $sipTrunkId]);
         return $result;
     }
 
@@ -330,10 +330,10 @@ final class SipTrunks extends \InfobipSDK\Client
      *
      * Update a SIP trunk. Fields not sent in request body will take default values and overwrite the existing ones. This operation is asynchronous. The SIP trunk will be updated in the background.
      */
-    public function putBySipTrunkId(string $sipTrunkId, \InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3fb475a5e829\SipTrunkUpdateRequest $payload): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResponse
+    public function putBySipTrunkId(string $sipTrunkId, \InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3fb475a5e829\SipTrunkUpdateRequest $body): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResponse
     {
         /** @var \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_SIP_TRUNK_ID), $payload, path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_SIP_TRUNK_ID), path: ['sipTrunkId' => $sipTrunkId], body: $body);
         return $result;
     }
 }

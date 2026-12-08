@@ -23,8 +23,8 @@ final class Session extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to <a href="https://www.infobip.com/docs/essentials/api-authentication#ibsso-token-header">create a session (login)</a> which by default will expire after 60 minutes. If you want to create a new token before the session expires, you'll need to <a href="#platform-connectivity/account-management/destroy-session">destroy it</a> first.
      */
-    public static function post(\InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateSessionRequest $payload): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\Session
+    public static function post(\InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateSessionRequest $body): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\Session
     {
-        return self::client()->resource(\InfobipSDK\Resources\Auth\Resource1\Session::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Auth\Resource1\Session::class)->post($body);
     }
 }

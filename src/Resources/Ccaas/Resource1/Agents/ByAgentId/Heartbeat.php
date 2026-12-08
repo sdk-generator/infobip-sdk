@@ -63,7 +63,7 @@ final class Heartbeat extends \InfobipSDK\Client
     public function put(string $agentId): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['agentId' => $agentId]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['agentId' => $agentId]);
         return $result;
     }
 }

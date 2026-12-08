@@ -53,10 +53,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N4033c81feb806caaa02f9cef553f79f0137a7aaa85d200d9d5e6449874c43c3d\\NcLogResponse',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -64,10 +60,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * This method allows you to get logs of sent Number Context requests.
      */
-    public function get(?\InfobipSDK\GetParams\Number\Resource1\Logs $params = null): \InfobipSDK\DTOs\N4033c81feb806caaa02f9cef553f79f0137a7aaa85d200d9d5e6449874c43c3d\NcLogResponse
+    public function get(?\InfobipSDK\Params\Query\Number\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\N4033c81feb806caaa02f9cef553f79f0137a7aaa85d200d9d5e6449874c43c3d\NcLogResponse
     {
         /** @var \InfobipSDK\DTOs\N4033c81feb806caaa02f9cef553f79f0137a7aaa85d200d9d5e6449874c43c3d\NcLogResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

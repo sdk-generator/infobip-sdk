@@ -65,10 +65,10 @@ final class CustomAttributes extends \InfobipSDK\Client
      *
      * Get a list of custom attributes using this method.
      */
-    public function get(?\InfobipSDK\GetParams\People\Resource2\CustomAttributes $params = null): \InfobipSDK\Responses\People\Resource2\CustomAttributes\Get\Resource2CustomAttributesResponse
+    public function get(?\InfobipSDK\Params\Query\People\Resource2\CustomAttributes\Get $query = null): \InfobipSDK\Responses\People\Resource2\CustomAttributes\Get\Resource2CustomAttributesResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\CustomAttributes\Get\Resource2CustomAttributesResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -142,10 +142,10 @@ final class CustomAttributes extends \InfobipSDK\Client
      *
      * Create a new custom attribute by using this method.
      */
-    public function post(?\InfobipSDK\Requests\AttributeBodyRequest $payload = null): \InfobipSDK\Responses\People\Resource2\CustomAttributes\Post\Resource2CustomAttributesResponse
+    public function post(\InfobipSDK\Requests\AttributeBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\People\Resource2\CustomAttributes\Post\Resource2CustomAttributesResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\CustomAttributes\Post\Resource2CustomAttributesResponse $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::POST), $payload) : $this->executeArguments(self::operation(self::POST));
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -235,7 +235,7 @@ final class CustomAttributes extends \InfobipSDK\Client
     public function deleteByName(string $name): string
     {
         /** @var string $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_NAME), path: ['name' => $name]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_NAME), path: ['name' => $name]);
         return $result;
     }
 
@@ -306,7 +306,7 @@ final class CustomAttributes extends \InfobipSDK\Client
     public function getByName(string $name): \InfobipSDK\Responses\People\Resource2\CustomAttributes\ByName\Get\CustomAttributesByNameResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\CustomAttributes\ByName\Get\CustomAttributesByNameResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_NAME), path: ['name' => $name]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_NAME), path: ['name' => $name]);
         return $result;
     }
 }

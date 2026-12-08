@@ -25,9 +25,9 @@ final class Campaigns extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Create a new Facebook Messenger marketing campaign to send marketing messages to opted-in users. The campaign is associated with your ad account and Facebook page.
      * Documentation: https://www.infobip.com/docs/facebook-messenger
      */
-    public static function post(\InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CampaignRequest $payload): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CampaignResponse
+    public static function post(\InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CampaignRequest $body): \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\CampaignResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Messenger\Resource1\Campaigns::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Messenger\Resource1\Campaigns::class)->post($body);
     }
 
     /** DELETE /messenger/1/campaigns/{campaignId} [operationId: delete-messenger-campaign] */

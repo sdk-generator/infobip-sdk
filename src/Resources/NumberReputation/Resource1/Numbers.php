@@ -53,11 +53,6 @@ final class Numbers extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\\HiyaPhoneNumberCrossBusinessPage',
-        'querySerialization' => [
-            'phoneNumbers' => 'multi',
-            'reputationAvailable' => 'multi',
-            'status' => 'multi',
-        ],
     ];
 
     /**
@@ -65,10 +60,10 @@ final class Numbers extends \InfobipSDK\Client
      *
      * Returns phone numbers across all businesses for this account.
      */
-    public function get(?\InfobipSDK\GetParams\NumberReputation\Resource1\Numbers $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaPhoneNumberCrossBusinessPage
+    public function get(?\InfobipSDK\Params\Query\NumberReputation\Resource1\Numbers\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaPhoneNumberCrossBusinessPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\HiyaPhoneNumberCrossBusinessPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

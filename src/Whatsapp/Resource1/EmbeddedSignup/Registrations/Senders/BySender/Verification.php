@@ -13,9 +13,9 @@ final class Verification extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Verify your WhatsApp sender and submit it for registration.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function post(string $sender, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\VerifyCodeRequest $payload): void
+    public static function post(string $sender, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\VerifyCodeRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\EmbeddedSignup\Registrations\Senders\BySender\Verification::class)->post($sender, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\EmbeddedSignup\Registrations\Senders\BySender\Verification::class)->post($sender, $body);
     }
 
     /** PUT /whatsapp/1/embedded-signup/registrations/senders/{sender}/verification [operationId: retry-whatsapp-sender-verification] */
@@ -25,8 +25,8 @@ final class Verification extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Retry the WhatsApp sender verification process in the event of a non-delivered verification code.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function put(string $sender, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\OtpRequest $payload): void
+    public static function put(string $sender, \InfobipSDK\DTOs\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\OtpRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\EmbeddedSignup\Registrations\Senders\BySender\Verification::class)->put($sender, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\EmbeddedSignup\Registrations\Senders\BySender\Verification::class)->put($sender, $body);
     }
 }

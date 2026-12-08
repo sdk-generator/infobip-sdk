@@ -12,9 +12,9 @@ final class ContactInformation extends \InfobipSDK\InfobipOpenAPISpecificationSD
      *
      * Use this method to delete specified emails and mobile phones from a particular person.
      */
-    public static function delete(?\InfobipSDK\DeleteParams\People\Resource2\Persons\ContactInformation $params = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Delete\PersonsContactInformationResponse
+    public static function delete(\InfobipSDK\Requests\InformationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ContactInformation\Delete $query = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Delete\PersonsContactInformationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ContactInformation::class)->delete($params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ContactInformation::class)->delete($body, $query);
     }
 
     /** PATCH /people/2/persons/contactInformation [operationId: add-person-contact-information] */
@@ -23,9 +23,9 @@ final class ContactInformation extends \InfobipSDK\InfobipOpenAPISpecificationSD
      *
      * Use this method to add emails and mobile phones to a particular person.
      */
-    public static function patch(?\InfobipSDK\PatchParams\People\Resource2\Persons\ContactInformation $params = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Patch\PersonsContactInformationResponse
+    public static function patch(\InfobipSDK\Requests\AllOfAddPersonContactInformationBody\InformationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ContactInformation\Patch $query = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Patch\PersonsContactInformationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ContactInformation::class)->patch($params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ContactInformation::class)->patch($body, $query);
     }
 
     /** PUT /people/2/persons/contactInformation [operationId: set-person-contact-information] */
@@ -34,8 +34,8 @@ final class ContactInformation extends \InfobipSDK\InfobipOpenAPISpecificationSD
      *
      * Use this method to replace contact information for a particular person. This methods will replace all existing emails and mobile phones with new contact information.
      */
-    public static function put(?\InfobipSDK\PutParams\People\Resource2\Persons\ContactInformation $params = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Put\PersonsContactInformationResponse
+    public static function put(\InfobipSDK\Requests\AllOfSetPersonContactInformationBody\InformationBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Persons\ContactInformation\Put $query = null): \InfobipSDK\Responses\People\Resource2\Persons\ContactInformation\Put\PersonsContactInformationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ContactInformation::class)->put($params);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ContactInformation::class)->put($body, $query);
     }
 }

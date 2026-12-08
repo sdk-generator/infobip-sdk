@@ -78,9 +78,9 @@ final class Pools extends \InfobipSDK\Client
      *
      * Assign an IP pool to the provided domain.
      */
-    public function post(int $domainId, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\DomainIpPoolAssignApiRequest $payload): void
+    public function post(int $domainId, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\DomainIpPoolAssignApiRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['domainId' => $domainId]);
+        $this->executeInputs(self::operation(self::POST), path: ['domainId' => $domainId], body: $body);
         return;
     }
 
@@ -147,7 +147,7 @@ final class Pools extends \InfobipSDK\Client
      */
     public function deleteByPoolId(\InfobipSDK\PathParams\Email\Resource1\IpManagement\Domains\ByDomainId\Pools\ByPoolId $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_POOL_ID), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_POOL_ID), path: $identifier);
         return;
     }
 
@@ -223,9 +223,9 @@ final class Pools extends \InfobipSDK\Client
      *
      * Update specified pool's sending priority for the provided domain.
      */
-    public function putByPoolId(\InfobipSDK\PathParams\Email\Resource1\IpManagement\Domains\ByDomainId\Pools\ByPoolId $identifier, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\DomainIpPoolUpdateApiRequest $payload): void
+    public function putByPoolId(\InfobipSDK\PathParams\Email\Resource1\IpManagement\Domains\ByDomainId\Pools\ByPoolId $identifier, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\DomainIpPoolUpdateApiRequest $body): void
     {
-        $this->executeBody(self::operation(self::PUT_BY_POOL_ID), $payload, path: $identifier);
+        $this->executeInputs(self::operation(self::PUT_BY_POOL_ID), path: $identifier, body: $body);
         return;
     }
 }

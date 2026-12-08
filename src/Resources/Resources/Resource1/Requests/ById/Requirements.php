@@ -64,7 +64,7 @@ final class Requirements extends \InfobipSDK\Client
     public function get(string $id): \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RequirementSpecs
     {
         /** @var \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RequirementSpecs $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['id' => $id]);
         return $result;
     }
 }

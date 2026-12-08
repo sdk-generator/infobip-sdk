@@ -14,9 +14,9 @@ final class Bulks extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * When retry options are specified, bulk calls are retried if they meet internal or client retry criteria.
      * Client retry criteria are met when call reaches the end device and fails. Internal retry criteria are met when call fails before reaching the end device.
      */
-    public static function post(\InfobipSDK\DTOs\N2f1f086f3fbc952749e03dadc7759cfc932ca2898a0c5e5b77a8bc2d84bd5c48\BulkRequest $payload): \InfobipSDK\DTOs\N2f1f086f3fbc952749e03dadc7759cfc932ca2898a0c5e5b77a8bc2d84bd5c48\BulkResponse
+    public static function post(\InfobipSDK\DTOs\N2f1f086f3fbc952749e03dadc7759cfc932ca2898a0c5e5b77a8bc2d84bd5c48\BulkRequest $body): \InfobipSDK\DTOs\N2f1f086f3fbc952749e03dadc7759cfc932ca2898a0c5e5b77a8bc2d84bd5c48\BulkResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Bulks::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Bulks::class)->post($body);
     }
 
     /** GET /calls/1/bulks/{bulkId} [operationId: get-bulk-status] */

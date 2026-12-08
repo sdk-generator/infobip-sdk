@@ -67,7 +67,7 @@ final class Commission extends \InfobipSDK\Client
     public function post(): \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpResponse
     {
         /** @var \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpResponse $result */
-        $result = $this->executeOperation(self::operation(self::POST));
+        $result = $this->executeInputs(self::operation(self::POST));
         return $result;
     }
 }

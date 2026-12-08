@@ -60,10 +60,10 @@ final class History extends \InfobipSDK\Client
      *
      * Get dialogs history with pagination. Dialogs history retention period is 5 days.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\Dialogs\History $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogLogPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\Dialogs\History\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogLogPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogLogPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

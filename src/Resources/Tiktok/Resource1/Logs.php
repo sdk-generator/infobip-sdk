@@ -48,11 +48,6 @@ final class Logs extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\\LogResponseLogTikTokOutboundMessageContent',
-        'querySerialization' => [
-            'bulkId' => 'multi',
-            'campaignReferenceId' => 'multi',
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -60,10 +55,10 @@ final class Logs extends \InfobipSDK\Client
      *
      * Use this endpoint to retrieve outbound TikTok message logs for display in a user interface. Logs are available for the last 48 hours.
      */
-    public function get(?\InfobipSDK\GetParams\Tiktok\Resource1\Logs $params = null): \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\LogResponseLogTikTokOutboundMessageContent
+    public function get(?\InfobipSDK\Params\Query\Tiktok\Resource1\Logs\Get $query = null): \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\LogResponseLogTikTokOutboundMessageContent
     {
         /** @var \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\LogResponseLogTikTokOutboundMessageContent $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

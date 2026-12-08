@@ -56,9 +56,6 @@ final class Messages extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\\DeletionAcceptedResponse',
-        'querySerialization' => [
-            'messageId' => 'multi',
-        ],
     ];
 
     /**
@@ -66,10 +63,10 @@ final class Messages extends \InfobipSDK\Client
      *
      * Deletes Push Inbox messages from devices that have a mobile application integrated with the 'Push Inbox'. Beware, this action cannot be undone.
      */
-    public function delete(?\InfobipSDK\DeleteParams\Push\Resource1\Inbox\Messages $params = null): \InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\DeletionAcceptedResponse
+    public function delete(?\InfobipSDK\Params\Query\Push\Resource1\Inbox\Messages\Delete $query = null): \InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\DeletionAcceptedResponse
     {
         /** @var \InfobipSDK\DTOs\N1fab3d191d736425211a5879d4b2241fa0e80b8ab68239ab74531b9b6408a7a8\DeletionAcceptedResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), query: $query);
         return $result;
     }
 }

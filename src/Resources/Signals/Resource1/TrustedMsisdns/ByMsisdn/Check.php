@@ -72,7 +72,7 @@ final class Check extends \InfobipSDK\Client
     public function get(string $msisdn): \InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnCheckResponse
     {
         /** @var \InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnCheckResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['msisdn' => $msisdn]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['msisdn' => $msisdn]);
         return $result;
     }
 }

@@ -63,7 +63,7 @@ final class Metadata extends \InfobipSDK\Client
     public function delete(string $conversationId): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['conversationId' => $conversationId]);
         return $result;
     }
 
@@ -124,7 +124,7 @@ final class Metadata extends \InfobipSDK\Client
     public function get(string $conversationId): string
     {
         /** @var string $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['conversationId' => $conversationId]);
         return $result;
     }
 
@@ -176,7 +176,7 @@ final class Metadata extends \InfobipSDK\Client
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Requests\\Ccaas\\Resource1\\Conversations\\ByConversationId\\Metadata\\Patch',
+            'type' => '\\InfobipSDK\\DTOs\\Ccaas\\Resource1\\Conversations\\ByConversationId\\Metadata\\Patch',
             'nullable' => false,
             'required' => true,
             'rules' => [
@@ -190,10 +190,10 @@ final class Metadata extends \InfobipSDK\Client
      *
      * Use this method for metadata partial updating. If there is no present metadata, one will be created from request. <a href="https://www.infobip.com/docs/conversations-api" target="_blank">More info</a>
      */
-    public function patch(string $conversationId, \InfobipSDK\Requests\Ccaas\Resource1\Conversations\ByConversationId\Metadata\Patch $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public function patch(string $conversationId, \InfobipSDK\DTOs\Ccaas\Resource1\Conversations\ByConversationId\Metadata\Patch $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeBody(self::operation(self::PATCH), $payload, path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::PATCH), path: ['conversationId' => $conversationId], body: $body);
         return $result;
     }
 
@@ -245,7 +245,7 @@ final class Metadata extends \InfobipSDK\Client
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Requests\\Ccaas\\Resource1\\Conversations\\ByConversationId\\Metadata\\Put',
+            'type' => '\\InfobipSDK\\DTOs\\Ccaas\\Resource1\\Conversations\\ByConversationId\\Metadata\\Put',
             'nullable' => false,
             'required' => true,
             'rules' => [
@@ -259,10 +259,10 @@ final class Metadata extends \InfobipSDK\Client
      *
      * Use this method to create or update conversation metadata. Method overwrites old metadata. <a href="https://www.infobip.com/docs/conversations-api" target="_blank">More info</a>
      */
-    public function put(string $conversationId, \InfobipSDK\Requests\Ccaas\Resource1\Conversations\ByConversationId\Metadata\Put $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public function put(string $conversationId, \InfobipSDK\DTOs\Ccaas\Resource1\Conversations\ByConversationId\Metadata\Put $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['conversationId' => $conversationId], body: $body);
         return $result;
     }
 }

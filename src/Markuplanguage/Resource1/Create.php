@@ -12,8 +12,8 @@ final class Create extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create a new markup language call which will be processed according to provided markup instructions.
      */
-    public static function post(\InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupRequest $payload): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupResponse
+    public static function post(\InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupRequest $body): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Create::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Markuplanguage\Resource1\Create::class)->post($body);
     }
 }

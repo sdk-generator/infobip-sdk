@@ -67,10 +67,10 @@ final class Multi extends \InfobipSDK\Client
      * This method allows you to send multiple voice messages to one or more destination addresses.
      * Documentation: https://www.infobip.com/docs/voice-and-video/voice-messages
      */
-    public function post(\InfobipSDK\DTOs\Faa1195a85d1a730663c8d9058f7685a3760136466d26134605b0efcc286bec7\MultiTtsApiRequest $payload): \InfobipSDK\DTOs\N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8\StandardVoiceResponse
+    public function post(\InfobipSDK\DTOs\Faa1195a85d1a730663c8d9058f7685a3760136466d26134605b0efcc286bec7\MultiTtsApiRequest $body): \InfobipSDK\DTOs\N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8\StandardVoiceResponse
     {
         /** @var \InfobipSDK\DTOs\N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8\StandardVoiceResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

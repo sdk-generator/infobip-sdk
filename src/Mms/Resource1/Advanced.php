@@ -15,8 +15,8 @@ final class Advanced extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function post(\InfobipSDK\DTOs\Ce93fb2fe51c89086b5064c5562c417f51be44b14f40606d3932f527a3fd02d9\MmsAdvancedRequest $payload): \InfobipSDK\DTOs\Ce93fb2fe51c89086b5064c5562c417f51be44b14f40606d3932f527a3fd02d9\SendResult
+    public static function post(\InfobipSDK\DTOs\Ce93fb2fe51c89086b5064c5562c417f51be44b14f40606d3932f527a3fd02d9\MmsAdvancedRequest $body): \InfobipSDK\DTOs\Ce93fb2fe51c89086b5064c5562c417f51be44b14f40606d3932f527a3fd02d9\SendResult
     {
-        return self::client()->resource(\InfobipSDK\Resources\Mms\Resource1\Advanced::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Mms\Resource1\Advanced::class)->post($body);
     }
 }

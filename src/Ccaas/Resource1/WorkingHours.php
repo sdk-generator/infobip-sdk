@@ -13,9 +13,9 @@ final class WorkingHours extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Use this method to get a list of working hours with pagination and filtering options. Using filter is optional.
      * The result can be filtered by one or many optional filters described in the parameters.
      */
-    public static function get(?\InfobipSDK\GetParams\Ccaas\Resource1\WorkingHours $params = null): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursResultPageApiResponse
+    public static function get(?\InfobipSDK\Params\Query\Ccaas\Resource1\WorkingHours\Get $query = null): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursResultPageApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours::class)->get($query);
     }
 
     /** POST /ccaas/1/working-hours [operationId: create-working-hours] */
@@ -26,9 +26,9 @@ final class WorkingHours extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * An auto-reply message will be sent to the customer when working hours are set and enabled and a new conversation is created outside of working hours,
      * or a holiday is set for the enabled working hours and a new conversation is created during the holiday.
      */
-    public static function post(\InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiRequest $payload): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
+    public static function post(\InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiRequest $body): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours::class)->post($body);
     }
 
     /** DELETE /ccaas/1/working-hours/{id} [operationId: delete-working-hours] */
@@ -59,9 +59,9 @@ final class WorkingHours extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method for working hours partial updating.
      */
-    public static function patchById(string $id, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiRequest $payload): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
+    public static function patchById(string $id, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiRequest $body): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours::class)->patchById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours::class)->patchById($id, $body);
     }
 
     /** PUT /ccaas/1/working-hours/{id} [operationId: update-working-hours] */
@@ -70,8 +70,8 @@ final class WorkingHours extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update working hours.
      */
-    public static function putById(string $id, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiRequest $payload): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
+    public static function putById(string $id, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiRequest $body): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours::class)->putById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\WorkingHours::class)->putById($id, $body);
     }
 }

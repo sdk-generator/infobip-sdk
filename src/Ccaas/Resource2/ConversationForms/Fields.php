@@ -12,9 +12,9 @@ final class Fields extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get a list of fields with pagination and filtering options. Using a filter is optional. The result can be filtered by one or many optional filters described in the parameters.
      */
-    public static function get(?\InfobipSDK\GetParams\Ccaas\Resource2\ConversationForms\Fields $params = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldResultPageApiResponse
+    public static function get(?\InfobipSDK\Params\Query\Ccaas\Resource2\ConversationForms\Fields\Get $query = null): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldResultPageApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Fields::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Fields::class)->get($query);
     }
 
     /** POST /ccaas/2/conversation-forms/fields [operationId: create-conversation-form-field] */
@@ -23,9 +23,9 @@ final class Fields extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to create a field.
      */
-    public static function post(\InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\CreateFieldApiRequest $payload): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldApiResponse
+    public static function post(\InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\CreateFieldApiRequest $body): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Fields::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Fields::class)->post($body);
     }
 
     /** DELETE /ccaas/2/conversation-forms/fields/{id} [operationId: delete-conversation-form-field] */
@@ -57,8 +57,8 @@ final class Fields extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update a field.
      */
-    public static function putById(string $id, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpdateFieldApiRequest $payload): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldApiResponse
+    public static function putById(string $id, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpdateFieldApiRequest $body): \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Fields::class)->putById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource2\ConversationForms\Fields::class)->putById($id, $body);
     }
 }

@@ -13,8 +13,8 @@ final class Verifications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Check if a phone number (or email) is already verified for a specific 2FA application.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public static function get(string $appId, \InfobipSDK\GetParams\Resource2fa\Resource2\Applications\ByAppId\Verifications $params): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Verifications\Get\ByAppIdVerificationsResponse
+    public static function get(string $appId, ?\InfobipSDK\Params\Query\Resource2fa\Resource2\Applications\ByAppId\Verifications\Get $query = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Verifications\Get\ByAppIdVerificationsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Verifications::class)->get($appId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Verifications::class)->get($appId, $query);
     }
 }

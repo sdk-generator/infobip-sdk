@@ -12,9 +12,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Retrieves a list of available email templates.
      */
-    public static function get(?\InfobipSDK\GetParams\Email\Resource1\Templates $params = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplateListPage
+    public static function get(?\InfobipSDK\Params\Query\Email\Resource1\Templates\Get $query = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplateListPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates::class)->get($query);
     }
 
     /** POST /email/1/templates [operationId: create-email-template] */
@@ -23,9 +23,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Creates a new email template with the provided details.
      */
-    public static function post(?\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest $payload = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
+    public static function post(\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates::class)->post($body);
     }
 
     /** DELETE /email/1/templates/{templateId} [operationId: delete-email-template] */
@@ -56,9 +56,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Partially updates an existing email template with the provided changes.
      */
-    public static function patchByTemplateId(int $templateId, ?\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest $payload = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
+    public static function patchByTemplateId(int $templateId, \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates::class)->patchByTemplateId($templateId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates::class)->patchByTemplateId($templateId, $body);
     }
 
     /** PUT /email/1/templates/{templateId} [operationId: update-email-template] */
@@ -67,8 +67,8 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Updates an existing email template with new data.
      */
-    public static function putByTemplateId(int $templateId, ?\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest $payload = null): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
+    public static function putByTemplateId(int $templateId, \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\CreateEmailTemplateRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate
     {
-        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates::class)->putByTemplateId($templateId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates::class)->putByTemplateId($templateId, $body);
     }
 }

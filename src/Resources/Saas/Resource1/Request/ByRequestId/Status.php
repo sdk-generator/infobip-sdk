@@ -60,7 +60,7 @@ final class Status extends \InfobipSDK\Client
     public function get(string $requestId): \InfobipSDK\DTOs\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\RequestStatusResponse
     {
         /** @var \InfobipSDK\DTOs\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\RequestStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['requestId' => $requestId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['requestId' => $requestId]);
         return $result;
     }
 }

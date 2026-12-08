@@ -66,10 +66,10 @@ final class Search extends \InfobipSDK\Client
      *
      * Performs a full-text search across indexed, published knowledge base content using filter criteria provided in the request body. Draft content is not indexed. Results are paginated.
      */
-    public function post(\InfobipSDK\PostParams\KnowledgeBase\Resource1\Search $params): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageCatalogRecordListItemResponse
+    public function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\SearchCriteria $body, ?\InfobipSDK\Params\Query\KnowledgeBase\Resource1\Search\Post $query = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageCatalogRecordListItemResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageCatalogRecordListItemResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, query: $query);
         return $result;
     }
 }

@@ -12,9 +12,9 @@ final class Accounts extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to get all sub accounts with custom filter
      */
-    public static function get(?\InfobipSDK\GetParams\Settings\Resource1\Accounts $params = null): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\AccountsResponse
+    public static function get(?\InfobipSDK\Params\Query\Settings\Resource1\Accounts\Get $query = null): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\AccountsResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts::class)->get($query);
     }
 
     /** PUT /settings/1/accounts/{accountKey} [operationId: update-account] */
@@ -23,8 +23,8 @@ final class Accounts extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to update account. You can only update sub accounts
      */
-    public static function putByAccountKey(string $accountKey, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\UpdateAccountRequest $payload): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\Account
+    public static function putByAccountKey(string $accountKey, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\UpdateAccountRequest $body): \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\Account
     {
-        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts::class)->putByAccountKey($accountKey, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Settings\Resource1\Accounts::class)->putByAccountKey($accountKey, $body);
     }
 }

@@ -12,9 +12,9 @@ final class Security extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns a list of security settings for your account with pagination.
      */
-    public static function get(?\InfobipSDK\GetParams\Subscriptions\Resource1\Security $params = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityPage
+    public static function get(?\InfobipSDK\Params\Query\Subscriptions\Resource1\Security\Get $query = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Security::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Security::class)->get($query);
     }
 
     /** POST /subscriptions/1/security [operationId: create-security-settings] */
@@ -23,9 +23,9 @@ final class Security extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method will create new security settings.
      */
-    public static function post(\InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
+    public static function post(\InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SecurityRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Security::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Security::class)->post($body);
     }
 
     /** DELETE /subscriptions/1/security/{authId} [operationId: delete-security-settings] */
@@ -56,8 +56,8 @@ final class Security extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to update the security settings.
      */
-    public static function putByAuthId(string $authId, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\NoIdSecurityRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
+    public static function putByAuthId(string $authId, \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\NoIdSecurityRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlySecurityResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Security::class)->putByAuthId($authId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Subscriptions\Resource1\Security::class)->putByAuthId($authId, $body);
     }
 }

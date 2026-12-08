@@ -53,9 +53,6 @@ final class Persons extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\\PagePersonV3',
-        'querySerialization' => [
-            'sort' => 'multi',
-        ],
     ];
 
     /**
@@ -64,10 +61,10 @@ final class Persons extends \InfobipSDK\Client
      * Use this method to get persons in a segment by ID.
      * Documentation: https://www.infobip.com/docs/people/manage-audience#segments
      */
-    public function get(int $segmentId, ?\InfobipSDK\GetParams\People\Resource3\Segments\BySegmentId\Persons $params = null): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PagePersonV3
+    public function get(int $segmentId, ?\InfobipSDK\Params\Query\People\Resource3\Segments\BySegmentId\Persons\Get $query = null): \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PagePersonV3
     {
         /** @var \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PagePersonV3 $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['segmentId' => $segmentId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['segmentId' => $segmentId], query: $query);
         return $result;
     }
 }

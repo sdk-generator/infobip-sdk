@@ -12,9 +12,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns all templates for a given sender filtered by status.
      */
-    public static function get(string $sender, ?\InfobipSDK\GetParams\Zalo\Resource1\Sender\BySender\Templates $params = null): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\PageTemplate
+    public static function get(string $sender, ?\InfobipSDK\Params\Query\Zalo\Resource1\Sender\BySender\Templates\Get $query = null): \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\PageTemplate
     {
-        return self::client()->resource(\InfobipSDK\Resources\Zalo\Resource1\Sender\BySender\Templates::class)->get($sender, $params);
+        return self::client()->resource(\InfobipSDK\Resources\Zalo\Resource1\Sender\BySender\Templates::class)->get($sender, $query);
     }
 
     /** GET /zalo/1/sender/{sender}/templates/{templateName} [operationId: get-zalo-template] */

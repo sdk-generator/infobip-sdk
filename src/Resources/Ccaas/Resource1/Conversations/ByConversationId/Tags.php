@@ -66,10 +66,10 @@ final class Tags extends \InfobipSDK\Client
      *
      * Use this method to add a tag to the conversation. With tag(s) you can categorize conversations for assignment and/or reporting purposes. <a href="https://www.infobip.com/docs/conversations-api/tags" target="_blank">More info</a>
      */
-    public function post(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AddTagToConversationApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public function post(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AddTagToConversationApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['conversationId' => $conversationId], body: $body);
         return $result;
     }
 
@@ -130,7 +130,7 @@ final class Tags extends \InfobipSDK\Client
     public function deleteByTagName(\InfobipSDK\PathParams\Ccaas\Resource1\Conversations\ByConversationId\Tags\ByTagName $identifier): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_TAG_NAME), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_TAG_NAME), path: $identifier);
         return $result;
     }
 }

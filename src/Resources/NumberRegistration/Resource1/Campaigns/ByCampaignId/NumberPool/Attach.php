@@ -73,9 +73,9 @@ final class Attach extends \InfobipSDK\Client
      *
      * Associates an existing number pool with a campaign. Number pooling is required when a campaign utilizes more than 49 numbers. This is common in high-throughput environments such as call centers. Attaching a number pool ensures proper provisioning and compliance with carrier requirements.
      */
-    public function post(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AttachNumberPoolRequest $payload): void
+    public function post(string $campaignId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AttachNumberPoolRequest $body): void
     {
-        $this->executeBody(self::operation(self::POST), $payload, path: ['campaignId' => $campaignId]);
+        $this->executeInputs(self::operation(self::POST), path: ['campaignId' => $campaignId], body: $body);
         return;
     }
 }

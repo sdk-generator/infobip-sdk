@@ -63,7 +63,7 @@ final class EmergencyService extends \InfobipSDK\Client
     public function delete(string $numberKey): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
     {
         /** @var \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['numberKey' => $numberKey]);
         return $result;
     }
 
@@ -124,7 +124,7 @@ final class EmergencyService extends \InfobipSDK\Client
     public function get(string $numberKey): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
     {
         /** @var \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['numberKey' => $numberKey]);
         return $result;
     }
 
@@ -194,10 +194,10 @@ final class EmergencyService extends \InfobipSDK\Client
      * That address will also appear on the emergency services operator’s screen when you call.
      *
      */
-    public function post(string $numberKey, \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $payload): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
+    public function post(string $numberKey, \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $body): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
     {
         /** @var \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 
@@ -261,10 +261,10 @@ final class EmergencyService extends \InfobipSDK\Client
      *
      * Update a Emergency Service Address
      */
-    public function put(string $numberKey, \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $payload): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
+    public function put(string $numberKey, \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $body): \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress
     {
         /** @var \InfobipSDK\DTOs\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadf\EmergencyAddress $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['numberKey' => $numberKey]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['numberKey' => $numberKey], body: $body);
         return $result;
     }
 }

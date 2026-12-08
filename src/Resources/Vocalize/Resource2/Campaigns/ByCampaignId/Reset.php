@@ -60,7 +60,7 @@ final class Reset extends \InfobipSDK\Client
      */
     public function delete(string $campaignId): void
     {
-        $this->executeArguments(self::operation(self::DELETE), path: ['campaignId' => $campaignId]);
+        $this->executeInputs(self::operation(self::DELETE), path: ['campaignId' => $campaignId]);
         return;
     }
 }

@@ -68,7 +68,7 @@ final class Domains extends \InfobipSDK\Client
     public function getByDomainId(int $domainId): \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpDomainResponse
     {
         /** @var \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpDomainResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_DOMAIN_ID), path: ['domainId' => $domainId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_DOMAIN_ID), path: ['domainId' => $domainId]);
         return $result;
     }
 }

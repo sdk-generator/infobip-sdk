@@ -12,9 +12,9 @@ final class Files extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to search Voice IVR Recorded Audio Files.
      */
-    public static function get(?\InfobipSDK\GetParams\Voice\Ivr\Resource1\Files $params = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\RecordedAudioFilesResponse
+    public static function get(?\InfobipSDK\Params\Query\Voice\Ivr\Resource1\Files\Get $query = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\RecordedAudioFilesResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Voice\Ivr\Resource1\Files::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Voice\Ivr\Resource1\Files::class)->get($query);
     }
 
     /** GET /voice/ivr/1/files/{id} [operationId: search-voice-ivr-recorded-file] */

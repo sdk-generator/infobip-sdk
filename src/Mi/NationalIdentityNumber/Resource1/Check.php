@@ -13,8 +13,8 @@ final class Check extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Check if provided mobile phone number (MSISDN) belongs to user with provided national identity number.
      *
      */
-    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NinCheckRequestDto $payload): \InfobipSDK\Responses\Mi\NationalIdentityNumber\Resource1\Check\Post
+    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\NinCheckRequestDto $body): \InfobipSDK\Responses\Mi\NationalIdentityNumber\Resource1\Check\Post
     {
-        return self::client()->resource(\InfobipSDK\Resources\Mi\NationalIdentityNumber\Resource1\Check::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Mi\NationalIdentityNumber\Resource1\Check::class)->post($body);
     }
 }

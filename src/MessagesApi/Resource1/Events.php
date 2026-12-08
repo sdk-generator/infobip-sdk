@@ -17,8 +17,8 @@ final class Events extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Examples of events are: TYPING_STARTED, TYPING_STOPPED.
      * Documentation: https://www.infobip.com/docs/messages-api
      */
-    public static function post(\InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiEventRequest $payload): \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ResponseEnvelopeMessageResponseMessageResponseDetails
+    public static function post(\InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiEventRequest $body): \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ResponseEnvelopeMessageResponseMessageResponseDetails
     {
-        return self::client()->resource(\InfobipSDK\Resources\MessagesApi\Resource1\Events::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\MessagesApi\Resource1\Events::class)->post($body);
     }
 }

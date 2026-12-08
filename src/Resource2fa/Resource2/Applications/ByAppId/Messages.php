@@ -25,12 +25,9 @@ final class Messages extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Once you have your [2FA application](#channels/sms/2fa/2fa-configuration/create-2fa-application), create one or more [message templates](#channels/sms/2fa/2fa-configuration/create-2fa-message-template) where your PIN will be dynamically included when you send the PIN message over SMS or Voice.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public static function post(string $appId, ?\InfobipSDK\Requests\AllOfCreate2faMessageTemplateBody\TemplateBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Messages\Post\ByAppIdMessagesResponse
+    public static function post(string $appId, \InfobipSDK\Requests\AllOfCreate2faMessageTemplateBody\TemplateBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Messages\Post\ByAppIdMessagesResponse
     {
-        if (func_num_args() <= 1) {
-            return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Messages::class)->post($appId);
-        }
-        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Messages::class)->post($appId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Messages::class)->post($appId, $body);
     }
 
     /** GET /2fa/2/applications/{appId}/messages/{msgId} [operationId: get-2fa-message-template] */
@@ -52,11 +49,8 @@ final class Messages extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Change configuration options for your existing 2FA application SMS or Voice message template.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public static function putByMsgId(\InfobipSDK\PathParams\Resource2fa\Resource2\Applications\ByAppId\Messages\ByMsgId $identifier, ?\InfobipSDK\Requests\AllOfUpdate2faMessageTemplateBody\TemplateBodyRequest $payload = null): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Messages\ByMsgId\Put\MessagesByMsgIdResponse
+    public static function putByMsgId(\InfobipSDK\PathParams\Resource2fa\Resource2\Applications\ByAppId\Messages\ByMsgId $identifier, \InfobipSDK\Requests\AllOfUpdate2faMessageTemplateBody\TemplateBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\Resource2fa\Resource2\Applications\ByAppId\Messages\ByMsgId\Put\MessagesByMsgIdResponse
     {
-        if (func_num_args() <= 1) {
-            return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Messages::class)->putByMsgId($identifier);
-        }
-        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Messages::class)->putByMsgId($identifier, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Messages::class)->putByMsgId($identifier, $body);
     }
 }

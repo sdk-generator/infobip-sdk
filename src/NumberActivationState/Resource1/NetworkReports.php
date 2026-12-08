@@ -12,8 +12,8 @@ final class NetworkReports extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get a paginated list of Network Reports metadata.
      */
-    public static function get(?\InfobipSDK\GetParams\NumberActivationState\Resource1\NetworkReports $params = null): \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReportMetadata
+    public static function get(?\InfobipSDK\Params\Query\NumberActivationState\Resource1\NetworkReports\Get $query = null): \InfobipSDK\DTOs\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\PageReportMetadata
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberActivationState\Resource1\NetworkReports::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberActivationState\Resource1\NetworkReports::class)->get($query);
     }
 }

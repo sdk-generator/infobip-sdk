@@ -68,7 +68,7 @@ final class ResetPassword extends \InfobipSDK\Client
     public function post(string $sipTrunkId): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResetPasswordResponse
     {
         /** @var \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResetPasswordResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sipTrunkId' => $sipTrunkId]);
         return $result;
     }
 }

@@ -74,10 +74,10 @@ final class Nodes extends \InfobipSDK\Client
      *
      * Creates a new node in the content tree.
      */
-    public function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateTreeNodeRequest $payload): \InfobipSDK\Responses\KnowledgeBase\Resource1\ContentTree\Nodes\Post\ContentTreeNodesResponse
+    public function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateTreeNodeRequest $body): \InfobipSDK\Responses\KnowledgeBase\Resource1\ContentTree\Nodes\Post\ContentTreeNodesResponse
     {
         /** @var \InfobipSDK\Responses\KnowledgeBase\Resource1\ContentTree\Nodes\Post\ContentTreeNodesResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -144,7 +144,7 @@ final class Nodes extends \InfobipSDK\Client
      */
     public function deleteByNodeId(string $nodeId): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_NODE_ID), path: ['nodeId' => $nodeId]);
+        $this->executeInputs(self::operation(self::DELETE_BY_NODE_ID), path: ['nodeId' => $nodeId]);
         return;
     }
 
@@ -210,7 +210,7 @@ final class Nodes extends \InfobipSDK\Client
     public function getByNodeId(string $nodeId): \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTreeNodeResponse\ResultsCollection
     {
         /** @var \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTreeNodeResponse\ResultsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_NODE_ID), path: ['nodeId' => $nodeId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_NODE_ID), path: ['nodeId' => $nodeId]);
         return $result;
     }
 
@@ -279,10 +279,10 @@ final class Nodes extends \InfobipSDK\Client
      *
      * Updates an existing content tree node.
      */
-    public function putByNodeId(string $nodeId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\UpdateTreeNodeRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponse
+    public function putByNodeId(string $nodeId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\UpdateTreeNodeRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_NODE_ID), $payload, path: ['nodeId' => $nodeId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_NODE_ID), path: ['nodeId' => $nodeId], body: $body);
         return $result;
     }
 }

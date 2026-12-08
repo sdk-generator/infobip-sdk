@@ -93,7 +93,7 @@ try {
 
 - Infobip's document has several defects that the generator repaired so the SDK could be built; the generation report lists each (see NOTICE.md).
 - Infobip also publishes official libraries; this one is generated and unofficial.
-- Version `0.1.0` is a first release: the API of the SDK follows the contract, and a regenerated contract can rename classes. Pin a version.
+- The public SDK follows the API contract. Pin a compatible version and review the changelog before upgrading.
 - The SDK has been checked against its contract (generation, static analysis, serialization of requests); it has not been run against the live service unless the section above says so. Use test credentials first.
 
 ## Documentation

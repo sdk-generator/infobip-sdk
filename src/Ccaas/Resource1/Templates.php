@@ -15,9 +15,9 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Results are ordered by creation in descending order by default, meaning the newest template will be returned first.
      * <a href="https://www.infobip.com/docs/conversations-api/templates" target="_blank">More info</a>
      */
-    public static function get(?\InfobipSDK\GetParams\Ccaas\Resource1\Templates $params = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateResultPage
+    public static function get(?\InfobipSDK\Params\Query\Ccaas\Resource1\Templates\Get $query = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\TemplateResultPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Templates::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Templates::class)->get($query);
     }
 
     /** GET /ccaas/1/templates/{templateId} [operationId: get-template] */

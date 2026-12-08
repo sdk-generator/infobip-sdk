@@ -12,8 +12,8 @@ final class MatchResource extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to match a list of identities against existing person profiles in People. For each successfully matched identity the internal ID of the person profile will be returned.  Duplicate identities will fetch a single profile reference.
      */
-    public static function post(\InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MatchRequest $payload): \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MatchResponse
+    public static function post(\InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MatchRequest $body): \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MatchResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\MatchResource::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\MatchResource::class)->post($body);
     }
 }

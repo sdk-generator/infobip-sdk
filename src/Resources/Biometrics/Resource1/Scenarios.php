@@ -53,9 +53,6 @@ final class Scenarios extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\\ScenarioResponse',
-        'querySerialization' => [
-            'applicationTypes' => 'multi',
-        ],
     ];
 
     /**
@@ -63,10 +60,10 @@ final class Scenarios extends \InfobipSDK\Client
      *
      * This function is used to retrieve all scenarios enabled for your account.
      */
-    public function get(?\InfobipSDK\GetParams\Biometrics\Resource1\Scenarios $params = null): \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\ScenarioResponse
+    public function get(?\InfobipSDK\Params\Query\Biometrics\Resource1\Scenarios\Get $query = null): \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\ScenarioResponse
     {
         /** @var \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\ScenarioResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

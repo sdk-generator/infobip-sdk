@@ -60,10 +60,10 @@ final class Config extends \InfobipSDK\Client
      *
      * Get existing markup language configurations with pagination.
      */
-    public function get(?\InfobipSDK\GetParams\Markuplanguage\Resource1\Config $params = null): \InfobipSDK\DTOs\N526c8fd5dbec2ed6659284b76850ff4085b7915f78d3266fedb5e0b5300d882a\MarkupLanguageConfigResponsePage
+    public function get(?\InfobipSDK\Params\Query\Markuplanguage\Resource1\Config\Get $query = null): \InfobipSDK\DTOs\N526c8fd5dbec2ed6659284b76850ff4085b7915f78d3266fedb5e0b5300d882a\MarkupLanguageConfigResponsePage
     {
         /** @var \InfobipSDK\DTOs\N526c8fd5dbec2ed6659284b76850ff4085b7915f78d3266fedb5e0b5300d882a\MarkupLanguageConfigResponsePage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class Config extends \InfobipSDK\Client
      *
      * Create a new markup language configuration.
      */
-    public function post(\InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigRequest $payload): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
+    public function post(\InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigRequest $body): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
     {
         /** @var \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -194,7 +194,7 @@ final class Config extends \InfobipSDK\Client
     public function deleteByConfigId(string $configId): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
     {
         /** @var \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_CONFIG_ID), path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_CONFIG_ID), path: ['configId' => $configId]);
         return $result;
     }
 
@@ -255,7 +255,7 @@ final class Config extends \InfobipSDK\Client
     public function getByConfigId(string $configId): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
     {
         /** @var \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CONFIG_ID), path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CONFIG_ID), path: ['configId' => $configId]);
         return $result;
     }
 
@@ -324,10 +324,10 @@ final class Config extends \InfobipSDK\Client
      *
      * Update an already existing markup language configuration. Fields that are not sent in the request body will take default values and overwrite existing ones.
      */
-    public function putByConfigId(string $configId, \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigRequest $payload): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
+    public function putByConfigId(string $configId, \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigRequest $body): \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse
     {
         /** @var \InfobipSDK\DTOs\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\MarkupLanguageConfigResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_CONFIG_ID), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_CONFIG_ID), path: ['configId' => $configId], body: $body);
         return $result;
     }
 }

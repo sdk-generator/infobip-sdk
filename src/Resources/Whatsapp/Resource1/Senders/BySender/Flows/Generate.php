@@ -77,10 +77,10 @@ final class Generate extends \InfobipSDK\Client
      * Use this endpoint to automatically generate a WhatsApp Flow definition  using AI, based on a natural language prompt. Provide a descriptive prompt (e.g., "Create a Static WhatsApp Flow to collect details like Name, Surname and email for our global event next week."). The AI will generate a flow configuration designed to match your intent. If you include a responseId from an earlier request, the prompt will be used to modify or refine the flow that was previously generated, so you can adjust and improve it step by step.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public function post(string $sender, \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GenerateFlowRequestApiData $payload): \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GenerateFlowResponseApiData
+    public function post(string $sender, \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GenerateFlowRequestApiData $body): \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GenerateFlowResponseApiData
     {
         /** @var \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GenerateFlowResponseApiData $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['sender' => $sender]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sender' => $sender], body: $body);
         return $result;
     }
 }

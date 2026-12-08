@@ -15,8 +15,8 @@ final class Synchronous extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SmvVerifySynchronousRequestDto $payload): \InfobipSDK\Responses\Mi\Verification\Resource1\Verify\Synchronous\Post
+    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SmvVerifySynchronousRequestDto $body): \InfobipSDK\Responses\Mi\Verification\Resource1\Verify\Synchronous\Post
     {
-        return self::client()->resource(\InfobipSDK\Resources\Mi\Verification\Resource1\Verify\Synchronous::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Mi\Verification\Resource1\Verify\Synchronous::class)->post($body);
     }
 }

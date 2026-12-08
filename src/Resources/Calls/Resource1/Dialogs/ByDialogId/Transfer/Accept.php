@@ -71,10 +71,10 @@ final class Accept extends \InfobipSDK\Client
      *
      * Accepts a dialog transfer request received in a `DIALOG_TRANSFER_REQUESTED` event.
      */
-    public function post(string $dialogId, \InfobipSDK\DTOs\N14b5f31f4f292db4a32c4e61928f9a47f8ff4c0a1c06a38af2c29ef9ca05095d\DialogAcceptTransferRequest $payload): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
+    public function post(string $dialogId, \InfobipSDK\DTOs\N14b5f31f4f292db4a32c4e61928f9a47f8ff4c0a1c06a38af2c29ef9ca05095d\DialogAcceptTransferRequest $body): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
     {
         /** @var \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['dialogId' => $dialogId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['dialogId' => $dialogId], body: $body);
         return $result;
     }
 }

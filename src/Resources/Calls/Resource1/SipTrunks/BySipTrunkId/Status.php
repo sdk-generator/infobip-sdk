@@ -68,7 +68,7 @@ final class Status extends \InfobipSDK\Client
     public function get(string $sipTrunkId): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\ExtendedSipTrunkStatusResponse
     {
         /** @var \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\ExtendedSipTrunkStatusResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['sipTrunkId' => $sipTrunkId]);
         return $result;
     }
 
@@ -137,10 +137,10 @@ final class Status extends \InfobipSDK\Client
      *
      * Set a SIP trunk's status.
      */
-    public function post(string $sipTrunkId, \InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3fb475a5e829\SipTrunkStatusRequest $payload): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkStatusResponse
+    public function post(string $sipTrunkId, \InfobipSDK\DTOs\N6423f137d264daaaab4ca521d6dfeb19cab29b6b25c3d2da0c1c3fb475a5e829\SipTrunkStatusRequest $body): \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkStatusResponse
     {
         /** @var \InfobipSDK\DTOs\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkStatusResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['sipTrunkId' => $sipTrunkId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['sipTrunkId' => $sipTrunkId], body: $body);
         return $result;
     }
 }

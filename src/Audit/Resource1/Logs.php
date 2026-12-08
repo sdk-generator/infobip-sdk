@@ -12,8 +12,8 @@ final class Logs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to track and search through users' activities on the web interface.
      */
-    public static function get(?\InfobipSDK\GetParams\Audit\Resource1\Logs $params = null): \InfobipSDK\Collections\Audit\Resource1\Logs\Get\Resource1LogsCollection
+    public static function get(?\InfobipSDK\Params\Query\Audit\Resource1\Logs\Get $query = null): \InfobipSDK\Collections\Audit\Resource1\Logs\Get\Resource1LogsCollection
     {
-        return self::client()->resource(\InfobipSDK\Resources\Audit\Resource1\Logs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Audit\Resource1\Logs::class)->get($query);
     }
 }

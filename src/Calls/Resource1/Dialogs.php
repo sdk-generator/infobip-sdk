@@ -12,9 +12,9 @@ final class Dialogs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get dialogs with pagination.
      */
-    public static function get(?\InfobipSDK\GetParams\Calls\Resource1\Dialogs $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogPage
+    public static function get(?\InfobipSDK\Params\Query\Calls\Resource1\Dialogs\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\DialogPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Dialogs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Dialogs::class)->get($query);
     }
 
     /** POST /calls/1/dialogs [operationId: create-dialog] */
@@ -23,9 +23,9 @@ final class Dialogs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create a dialog.
      */
-    public static function post(\InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogRequest $payload): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
+    public static function post(\InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogRequest $body): \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Dialogs::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Dialogs::class)->post($body);
     }
 
     /** GET /calls/1/dialogs/{dialogId} [operationId: get-dialog] */

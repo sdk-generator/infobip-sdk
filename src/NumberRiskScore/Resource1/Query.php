@@ -14,8 +14,8 @@ final class Query extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * An empty object is returned for any attributes that have no information.
      * Only the attributes enabled for the account are returned.
      */
-    public static function post(\InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc114307487c2bbc\NrsApiRequest $payload): \InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc114307487c2bbc\NrsApiResponse
+    public static function post(\InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc114307487c2bbc\NrsApiRequest $body): \InfobipSDK\DTOs\Af9b8d75feb9ef8fdc8a04b912e3888bebe39d66ecc19747cc114307487c2bbc\NrsApiResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRiskScore\Resource1\Query::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRiskScore\Resource1\Query::class)->post($body);
     }
 }

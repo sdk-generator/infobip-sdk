@@ -71,7 +71,7 @@ final class Resend2fa extends \InfobipSDK\Client
      */
     public function post(string $brandId): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['brandId' => $brandId]);
+        $this->executeInputs(self::operation(self::POST), path: ['brandId' => $brandId]);
         return;
     }
 }

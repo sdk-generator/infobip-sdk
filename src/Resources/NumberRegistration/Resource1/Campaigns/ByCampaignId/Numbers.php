@@ -68,7 +68,7 @@ final class Numbers extends \InfobipSDK\Client
     public function get(string $campaignId): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreviews
     {
         /** @var \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreviews $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['campaignId' => $campaignId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['campaignId' => $campaignId]);
         return $result;
     }
 }

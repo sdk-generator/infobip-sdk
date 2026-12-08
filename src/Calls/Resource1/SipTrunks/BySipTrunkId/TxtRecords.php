@@ -12,9 +12,9 @@ final class TxtRecords extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Delete domain verification from your SIP trunk. Use this when you no longer need to verify a specific domain or want to set it up differently.
      */
-    public static function delete(string $sipTrunkId, \InfobipSDK\DeleteParams\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords $params): void
+    public static function delete(string $sipTrunkId, ?\InfobipSDK\Params\Query\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords\Delete $query = null): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords::class)->delete($sipTrunkId, $params);
+        self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords::class)->delete($sipTrunkId, $query);
     }
 
     /** GET /calls/1/sip-trunks/{sipTrunkId}/txt-records [operationId: get-txt-records] */
@@ -34,9 +34,9 @@ final class TxtRecords extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create domain verification for your SIP trunk. Use this endpoint to verify domain ownership with your service provider. You'll need the verification code provided by your service provider.
      */
-    public static function post(string $sipTrunkId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordRequest $payload): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
+    public static function post(string $sipTrunkId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordRequest $body): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords::class)->post($sipTrunkId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords::class)->post($sipTrunkId, $body);
     }
 
     /** PUT /calls/1/sip-trunks/{sipTrunkId}/txt-records [operationId: update-txt-record] */
@@ -45,8 +45,8 @@ final class TxtRecords extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Update the verification code for an existing domain. Use this when your service provider issues a new verification code or you need to update the verification settings for a domain.
      */
-    public static function put(string $sipTrunkId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordRequest $payload): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
+    public static function put(string $sipTrunkId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordRequest $body): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\TxtRecordResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords::class)->put($sipTrunkId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\BySipTrunkId\TxtRecords::class)->put($sipTrunkId, $body);
     }
 }

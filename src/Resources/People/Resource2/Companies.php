@@ -64,9 +64,9 @@ final class Companies extends \InfobipSDK\Client
      *
      * Use this method with a query parameter to delete a company. Exactly one of the query parameters must be included in the query.
      */
-    public function delete(?\InfobipSDK\DeleteParams\People\Resource2\Companies $params = null): void
+    public function delete(?\InfobipSDK\Params\Query\People\Resource2\Companies\Delete $query = null): void
     {
-        $this->executeArguments(self::operation(self::DELETE), parameters: $params);
+        $this->executeInputs(self::operation(self::DELETE), query: $query);
         return;
     }
 
@@ -129,10 +129,10 @@ final class Companies extends \InfobipSDK\Client
      *
      * Use this method with a query parameter to get a single company. If the query parameter is not specified, this method will return a list of companies.
      */
-    public function get(?\InfobipSDK\GetParams\People\Resource2\Companies $params = null): \InfobipSDK\Responses\People\Resource2\Companies\Get\Resource2CompaniesResponse
+    public function get(?\InfobipSDK\Params\Query\People\Resource2\Companies\Get $query = null): \InfobipSDK\Responses\People\Resource2\Companies\Get\Resource2CompaniesResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Companies\Get\Resource2CompaniesResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -206,10 +206,10 @@ final class Companies extends \InfobipSDK\Client
      *
      * Partial company update method is used for updating a part of the company information. Exactly one of the query parameters must be included in the query.
      */
-    public function patch(?\InfobipSDK\PatchParams\People\Resource2\Companies $params = null): \InfobipSDK\Responses\People\Resource2\Companies\Patch\Resource2CompaniesResponse
+    public function patch(\InfobipSDK\Requests\CompanyBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\Companies\Patch $query = null): \InfobipSDK\Responses\People\Resource2\Companies\Patch\Resource2CompaniesResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Companies\Patch\Resource2CompaniesResponse $result */
-        $result = $this->executeArguments(self::operation(self::PATCH), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PATCH), body: $body, query: $query);
         return $result;
     }
 
@@ -283,10 +283,10 @@ final class Companies extends \InfobipSDK\Client
      *
      * Use this method to create a new company.
      */
-    public function post(?\InfobipSDK\Requests\AllOfCreateCompanyBody\CompanyBodyRequest $payload = null): \InfobipSDK\Responses\People\Resource2\Companies\Post\Resource2CompaniesResponse
+    public function post(\InfobipSDK\Requests\AllOfCreateCompanyBody\CompanyBodyRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\Responses\People\Resource2\Companies\Post\Resource2CompaniesResponse
     {
         /** @var \InfobipSDK\Responses\People\Resource2\Companies\Post\Resource2CompaniesResponse $result */
-        $result = func_num_args() > 0 ? $this->executeBody(self::operation(self::POST), $payload) : $this->executeArguments(self::operation(self::POST));
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

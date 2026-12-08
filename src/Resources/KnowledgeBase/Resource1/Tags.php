@@ -60,10 +60,10 @@ final class Tags extends \InfobipSDK\Client
      *
      * Returns a paginated list of tags. Optionally filter by tag name. Results are sorted by last updated date in descending order by default.
      */
-    public function get(?\InfobipSDK\GetParams\KnowledgeBase\Resource1\Tags $params = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTagListItemResponse
+    public function get(?\InfobipSDK\Params\Query\KnowledgeBase\Resource1\Tags\Get $query = null): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTagListItemResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTagListItemResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class Tags extends \InfobipSDK\Client
      *
      * Creates a new tag with the given name. Tag name must not contain comma characters.
      */
-    public function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagCreateRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse
+    public function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagCreateRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -199,7 +199,7 @@ final class Tags extends \InfobipSDK\Client
     public function getByTagId(string $tagId): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagListItemResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagListItemResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TAG_ID), path: ['tagId' => $tagId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TAG_ID), path: ['tagId' => $tagId]);
         return $result;
     }
 
@@ -268,10 +268,10 @@ final class Tags extends \InfobipSDK\Client
      *
      * Renames an existing tag.
      */
-    public function putByTagId(string $tagId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagUpdateRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse
+    public function putByTagId(string $tagId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagUpdateRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse
     {
         /** @var \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TagRefResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_TAG_ID), $payload, path: ['tagId' => $tagId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_TAG_ID), path: ['tagId' => $tagId], body: $body);
         return $result;
     }
 }

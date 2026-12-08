@@ -12,9 +12,9 @@ final class Nodes extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Creates a new node in the content tree.
      */
-    public static function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateTreeNodeRequest $payload): \InfobipSDK\Responses\KnowledgeBase\Resource1\ContentTree\Nodes\Post\ContentTreeNodesResponse
+    public static function post(\InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateTreeNodeRequest $body): \InfobipSDK\Responses\KnowledgeBase\Resource1\ContentTree\Nodes\Post\ContentTreeNodesResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\ContentTree\Nodes::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\ContentTree\Nodes::class)->post($body);
     }
 
     /** DELETE /knowledge-base/1/content-tree/nodes/{nodeId} [operationId: delete-content-tree-node] */
@@ -45,8 +45,8 @@ final class Nodes extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Updates an existing content tree node.
      */
-    public static function putByNodeId(string $nodeId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\UpdateTreeNodeRequest $payload): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponse
+    public static function putByNodeId(string $nodeId, \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\UpdateTreeNodeRequest $body): \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\ContentTree\Nodes::class)->putByNodeId($nodeId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\KnowledgeBase\Resource1\ContentTree\Nodes::class)->putByNodeId($nodeId, $body);
     }
 }

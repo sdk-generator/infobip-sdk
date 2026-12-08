@@ -71,10 +71,10 @@ final class Compose extends \InfobipSDK\Client
      *
      * Compose conference recording on calls. All calls will be merged into a single audio or video file.
      */
-    public function post(string $conferenceId, ?\InfobipSDK\PostParams\Calls\Resource1\Recordings\Conferences\ByConferenceId\Compose $params = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
+    public function post(string $conferenceId, \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\OnDemandComposition|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\Calls\Resource1\Recordings\Conferences\ByConferenceId\Compose\Post $query = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
     {
         /** @var \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['conferenceId' => $conferenceId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['conferenceId' => $conferenceId], body: $body, query: $query);
         return $result;
     }
 }

@@ -81,10 +81,10 @@ final class TrustedNumbers extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteTrustedNumbersRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse
+    public function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteTrustedNumbersRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse $result */
-        $result = $this->executeBody(self::operation(self::DELETE), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['configId' => $configId], body: $body);
         return $result;
     }
 
@@ -166,10 +166,10 @@ final class TrustedNumbers extends \InfobipSDK\Client
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\AddTrustedNumbersRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse
+    public function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\AddTrustedNumbersRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['configId' => $configId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['configId' => $configId], body: $body);
         return $result;
     }
 
@@ -245,7 +245,7 @@ final class TrustedNumbers extends \InfobipSDK\Client
     public function getByPhoneNumber(\InfobipSDK\PathParams\Signals\Resource2\Configs\Blocking\ByConfigId\TrustedNumbers\ByPhoneNumber $identifier): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumberCheckResponse
     {
         /** @var \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumberCheckResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_PHONE_NUMBER), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::GET_BY_PHONE_NUMBER), path: $identifier);
         return $result;
     }
 }

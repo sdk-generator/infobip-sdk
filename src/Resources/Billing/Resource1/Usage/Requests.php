@@ -63,7 +63,7 @@ final class Requests extends \InfobipSDK\Client
     public function getByRequestId(string $requestId): \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\RequestInfo
     {
         /** @var \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\RequestInfo $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_REQUEST_ID), path: ['requestId' => $requestId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_REQUEST_ID), path: ['requestId' => $requestId]);
         return $result;
     }
 }

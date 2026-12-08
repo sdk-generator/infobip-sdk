@@ -12,8 +12,8 @@ final class Regions extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get regions with shortcodes you'd need for a SIP trunk address.
      */
-    public static function get(\InfobipSDK\GetParams\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions $params): \InfobipSDK\Collections\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions\Get\CountriesRegionsCollection
+    public static function get(?\InfobipSDK\Params\Query\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions\Get $query = null): \InfobipSDK\Collections\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions\Get\CountriesRegionsCollection
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Regions::class)->get($query);
     }
 }

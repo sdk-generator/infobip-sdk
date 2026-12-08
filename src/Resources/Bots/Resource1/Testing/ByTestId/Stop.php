@@ -64,7 +64,7 @@ final class Stop extends \InfobipSDK\Client
      */
     public function post(int $testId): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['testId' => $testId]);
+        $this->executeInputs(self::operation(self::POST), path: ['testId' => $testId]);
         return;
     }
 }

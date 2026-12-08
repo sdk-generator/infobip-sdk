@@ -12,9 +12,9 @@ final class WebrtcPushConfig extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get a page of WebRTC push configurations matching the query criteria.
      */
-    public static function get(\InfobipSDK\GetParams\Webrtc\Resource1\WebrtcPushConfig $params): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationPageResponse
+    public static function get(?\InfobipSDK\Params\Query\Webrtc\Resource1\WebrtcPushConfig\Get $query = null): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationPageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\WebrtcPushConfig::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\WebrtcPushConfig::class)->get($query);
     }
 
     /** POST /webrtc/1/webrtc-push-config [operationId: save-push-configuration] */
@@ -23,9 +23,9 @@ final class WebrtcPushConfig extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create and configure a new WebRTC push configuration.
      */
-    public static function post(\InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $payload): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
+    public static function post(\InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $body): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\WebrtcPushConfig::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\WebrtcPushConfig::class)->post($body);
     }
 
     /** DELETE /webrtc/1/webrtc-push-config/{id} [operationId: delete-push-configuration] */
@@ -56,9 +56,9 @@ final class WebrtcPushConfig extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Change only specific fields of the WebRTC push configuration. Fields left out of the request will remain unchanged.
      */
-    public static function patchById(string $id, \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $payload): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
+    public static function patchById(string $id, \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $body): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\WebrtcPushConfig::class)->patchById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\WebrtcPushConfig::class)->patchById($id, $body);
     }
 
     /** PUT /webrtc/1/webrtc-push-config/{id} [operationId: update-push-configuration] */
@@ -67,8 +67,8 @@ final class WebrtcPushConfig extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Change details of an existing WebRTC push configuration.
      */
-    public static function putById(string $id, \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $payload): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
+    public static function putById(string $id, \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationRequest $body): \InfobipSDK\DTOs\N4f883ab7a2c1db442b6865996e0e9f08b46ee1927d7a2c7d45b090008604a1ec\PushConfigurationResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\WebrtcPushConfig::class)->putById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Webrtc\Resource1\WebrtcPushConfig::class)->putById($id, $body);
     }
 }

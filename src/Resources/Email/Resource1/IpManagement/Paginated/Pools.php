@@ -55,10 +55,10 @@ final class Pools extends \InfobipSDK\Client
      *
      * Returns paginated IP pools owned by this account.
      */
-    public function get(?\InfobipSDK\GetParams\Email\Resource1\IpManagement\Paginated\Pools $params = null): \InfobipSDK\Responses\Email\Resource1\IpManagement\Paginated\Pools\Get
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\IpManagement\Paginated\Pools\Get $query = null): \InfobipSDK\Responses\Email\Resource1\IpManagement\Paginated\Pools\Get
     {
         /** @var \InfobipSDK\Responses\Email\Resource1\IpManagement\Paginated\Pools\Get $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 }

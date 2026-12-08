@@ -12,8 +12,8 @@ final class Speech extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Capture speech on a call.
      */
-    public static function post(string $callId, \InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\SpeechCaptureRequest $payload): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
+    public static function post(string $callId, \InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\SpeechCaptureRequest $body): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ActionResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Calls\ByCallId\Capture\Speech::class)->post($callId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Calls\ByCallId\Capture\Speech::class)->post($callId, $body);
     }
 }

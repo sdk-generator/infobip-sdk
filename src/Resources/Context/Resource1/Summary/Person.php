@@ -68,7 +68,7 @@ final class Person extends \InfobipSDK\Client
     public function getByPersonId(int $personId): \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryApiResponse
     {
         /** @var \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryApiResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_PERSON_ID), path: ['personId' => $personId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_PERSON_ID), path: ['personId' => $personId]);
         return $result;
     }
 }

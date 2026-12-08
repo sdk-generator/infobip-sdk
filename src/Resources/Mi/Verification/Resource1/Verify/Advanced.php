@@ -73,10 +73,10 @@ final class Advanced extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SmvVerifyAdvancedRequestDto $payload): \InfobipSDK\Responses\Mi\Verification\Resource1\Verify\Advanced\Post
+    public function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SmvVerifyAdvancedRequestDto $body): \InfobipSDK\Responses\Mi\Verification\Resource1\Verify\Advanced\Post
     {
         /** @var \InfobipSDK\Responses\Mi\Verification\Resource1\Verify\Advanced\Post $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

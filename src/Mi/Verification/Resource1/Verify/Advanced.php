@@ -19,8 +19,8 @@ final class Advanced extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SmvVerifyAdvancedRequestDto $payload): \InfobipSDK\Responses\Mi\Verification\Resource1\Verify\Advanced\Post
+    public static function post(\InfobipSDK\DTOs\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SmvVerifyAdvancedRequestDto $body): \InfobipSDK\Responses\Mi\Verification\Resource1\Verify\Advanced\Post
     {
-        return self::client()->resource(\InfobipSDK\Resources\Mi\Verification\Resource1\Verify\Advanced::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Mi\Verification\Resource1\Verify\Advanced::class)->post($body);
     }
 }

@@ -63,7 +63,7 @@ final class Countries extends \InfobipSDK\Client
     public function get(): \InfobipSDK\Collections\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Get\ServiceAddressesCountriesCollection
     {
         /** @var \InfobipSDK\Collections\Calls\Resource1\SipTrunks\ServiceAddresses\Countries\Get\ServiceAddressesCountriesCollection $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

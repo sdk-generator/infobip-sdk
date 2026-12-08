@@ -13,8 +13,8 @@ final class Enable extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Enables WhatsApp Voice for the specified sender.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function post(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\EnableWhatsAppVoiceRequest $payload): void
+    public static function post(string $sender, \InfobipSDK\DTOs\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\EnableWhatsAppVoiceRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\Calls\Enable::class)->post($sender, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\Calls\Enable::class)->post($sender, $body);
     }
 }

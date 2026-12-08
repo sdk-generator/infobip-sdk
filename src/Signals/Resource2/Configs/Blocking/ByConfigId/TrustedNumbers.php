@@ -16,9 +16,9 @@ final class TrustedNumbers extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteTrustedNumbersRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse
+    public static function delete(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DeleteTrustedNumbersRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\TrustedNumbers::class)->delete($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\TrustedNumbers::class)->delete($configId, $body);
     }
 
     /** POST /signals/2/configs/blocking/{configId}/trusted-numbers [operationId: create-trusted-msisdns] */
@@ -31,9 +31,9 @@ final class TrustedNumbers extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * [Learn more about Signals product.](https://www.infobip.com/docs/signals)
      */
-    public static function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\AddTrustedNumbersRequest $payload): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse
+    public static function post(string $configId, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\AddTrustedNumbersRequest $body): \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\TrustedNumbersResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\TrustedNumbers::class)->post($configId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Signals\Resource2\Configs\Blocking\ByConfigId\TrustedNumbers::class)->post($configId, $body);
     }
 
     /** GET /signals/2/configs/blocking/{configId}/trusted-numbers/{phoneNumber} [operationId: get-trusted-msisdns] */

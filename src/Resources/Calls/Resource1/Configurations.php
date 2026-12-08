@@ -60,10 +60,10 @@ final class Configurations extends \InfobipSDK\Client
      *
      * Get calls configurations.
      */
-    public function get(?\InfobipSDK\GetParams\Calls\Resource1\Configurations $params = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\CallsConfigurationPage
+    public function get(?\InfobipSDK\Params\Query\Calls\Resource1\Configurations\Get $query = null): \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\CallsConfigurationPage
     {
         /** @var \InfobipSDK\DTOs\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\CallsConfigurationPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class Configurations extends \InfobipSDK\Client
      *
      * Create calls configuration.
      */
-    public function post(\InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationCreateRequest $payload): \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse
+    public function post(\InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationCreateRequest $body): \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -194,7 +194,7 @@ final class Configurations extends \InfobipSDK\Client
     public function deleteByCallsConfigurationId(string $callsConfigurationId): \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_CALLS_CONFIGURATION_ID), path: ['callsConfigurationId' => $callsConfigurationId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_CALLS_CONFIGURATION_ID), path: ['callsConfigurationId' => $callsConfigurationId]);
         return $result;
     }
 
@@ -255,7 +255,7 @@ final class Configurations extends \InfobipSDK\Client
     public function getByCallsConfigurationId(string $callsConfigurationId): \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CALLS_CONFIGURATION_ID), path: ['callsConfigurationId' => $callsConfigurationId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CALLS_CONFIGURATION_ID), path: ['callsConfigurationId' => $callsConfigurationId]);
         return $result;
     }
 
@@ -324,10 +324,10 @@ final class Configurations extends \InfobipSDK\Client
      *
      * Update calls configuration.
      */
-    public function putByCallsConfigurationId(string $callsConfigurationId, \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationUpdateRequest $payload): \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse
+    public function putByCallsConfigurationId(string $callsConfigurationId, \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationUpdateRequest $body): \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N87fdb606ad2c440ed89e04f515deb90150ccd79b7e43f8b50549f5895d6c3429\CallsConfigurationResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_CALLS_CONFIGURATION_ID), $payload, path: ['callsConfigurationId' => $callsConfigurationId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_CALLS_CONFIGURATION_ID), path: ['callsConfigurationId' => $callsConfigurationId], body: $body);
         return $result;
     }
 }

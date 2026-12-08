@@ -58,9 +58,6 @@ final class Subscriptions extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\Responses\\Messenger\\Resource1\\Pages\\ByPageId\\Subscriptions\\Get\\ByPageIdSubscriptionsResponse',
-        'querySerialization' => [
-            'customAudienceIds' => 'multi',
-        ],
     ];
 
     /**
@@ -69,10 +66,10 @@ final class Subscriptions extends \InfobipSDK\Client
      * Get all messenger marketing subscriptions for single page. For pages with many subscriptions, set `useCursor=true` and follow `nextCursor` to fetch them page by page. <br/> Collecting subscription tokens still works on the Messenger platform. However, marketing messages on Messenger are no longer available for new users. For existing users, this feature will be deprecated on January 12, 2026. After this date, marketing messages will no longer be supported.
      * Documentation: https://www.infobip.com/docs/facebook-messenger
      */
-    public function get(string $pageId, ?\InfobipSDK\GetParams\Messenger\Resource1\Pages\ByPageId\Subscriptions $params = null): \InfobipSDK\Responses\Messenger\Resource1\Pages\ByPageId\Subscriptions\Get\ByPageIdSubscriptionsResponse
+    public function get(string $pageId, ?\InfobipSDK\Params\Query\Messenger\Resource1\Pages\ByPageId\Subscriptions\Get $query = null): \InfobipSDK\Responses\Messenger\Resource1\Pages\ByPageId\Subscriptions\Get\ByPageIdSubscriptionsResponse
     {
         /** @var \InfobipSDK\Responses\Messenger\Resource1\Pages\ByPageId\Subscriptions\Get\ByPageIdSubscriptionsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['pageId' => $pageId], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['pageId' => $pageId], query: $query);
         return $result;
     }
 
@@ -140,7 +137,7 @@ final class Subscriptions extends \InfobipSDK\Client
      */
     public function deleteByNotificationMessagesToken(\InfobipSDK\PathParams\Messenger\Resource1\Pages\ByPageId\Subscriptions\ByNotificationMessagesToken $identifier): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_NOTIFICATION_MESSAGES_TOKEN), path: $identifier);
+        $this->executeInputs(self::operation(self::DELETE_BY_NOTIFICATION_MESSAGES_TOKEN), path: $identifier);
         return;
     }
 }

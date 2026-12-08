@@ -13,9 +13,9 @@ final class Media extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Delete WhatsApp media. May be outbound or inbound media.
      * Documentation: https://www.infobip.com/docs/whatsapp
      */
-    public static function delete(string $sender, \InfobipSDK\DTOs\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\UrlDeletionRequest $payload): void
+    public static function delete(string $sender, \InfobipSDK\DTOs\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\UrlDeletionRequest $body): void
     {
-        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\Media::class)->delete($sender, $payload);
+        self::client()->resource(\InfobipSDK\Resources\Whatsapp\Resource1\Senders\BySender\Media::class)->delete($sender, $body);
     }
 
     /** GET /whatsapp/1/senders/{sender}/media/{mediaId} [operationId: download-whatsapp-inbound-media] */

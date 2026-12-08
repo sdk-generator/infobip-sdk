@@ -50,10 +50,10 @@ final class Files extends \InfobipSDK\Client
      *
      * This method allows you to search Voice IVR Recorded Audio Files.
      */
-    public function get(?\InfobipSDK\GetParams\Voice\Ivr\Resource1\Files $params = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\RecordedAudioFilesResponse
+    public function get(?\InfobipSDK\Params\Query\Voice\Ivr\Resource1\Files\Get $query = null): \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\RecordedAudioFilesResponse
     {
         /** @var \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\RecordedAudioFilesResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -111,7 +111,7 @@ final class Files extends \InfobipSDK\Client
     public function getById(string $id): \Psr\Http\Message\ResponseInterface
     {
         /** @var \Psr\Http\Message\ResponseInterface $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 }

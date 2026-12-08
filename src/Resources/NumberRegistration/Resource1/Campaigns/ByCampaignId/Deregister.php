@@ -70,7 +70,7 @@ final class Deregister extends \InfobipSDK\Client
      */
     public function post(string $campaignId): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['campaignId' => $campaignId]);
+        $this->executeInputs(self::operation(self::POST), path: ['campaignId' => $campaignId]);
         return;
     }
 }

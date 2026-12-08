@@ -12,9 +12,9 @@ final class Catalogs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get a list of catalogs with pagination. Query parameters are optional and can be used to narrow down the results.
      */
-    public static function get(?\InfobipSDK\GetParams\Catalogs\Resource1\Catalogs $params = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto
+    public static function get(?\InfobipSDK\Params\Query\Catalogs\Resource1\Catalogs\Get $query = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto
     {
-        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs::class)->get($query);
     }
 
     /** POST /catalogs/1/catalogs [operationId: create-catalog] */
@@ -23,9 +23,9 @@ final class Catalogs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to create a catalog.
      */
-    public static function post(\InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CreateCatalogDto $payload): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
+    public static function post(\InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CreateCatalogDto $body): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
     {
-        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs::class)->post($body);
     }
 
     /** DELETE /catalogs/1/catalogs/{id} [operationId: delete-catalog] */
@@ -58,8 +58,8 @@ final class Catalogs extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * New values replace the existing values from the catalog. If no value is passed in the request,
      * the parameter keeps its value.
      */
-    public static function patchById(int $id, \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogDto $payload): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
+    public static function patchById(int $id, \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogDto $body): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogDto
     {
-        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs::class)->patchById($id, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs::class)->patchById($id, $body);
     }
 }

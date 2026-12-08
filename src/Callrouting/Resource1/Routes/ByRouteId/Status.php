@@ -12,8 +12,8 @@ final class Status extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Update status of existing call route.
      */
-    public static function post(string $routeId, \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteStatusRequest $payload): \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse
+    public static function post(string $routeId, \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteStatusRequest $body): \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\Callrouting\Resource1\Routes\ByRouteId\Status::class)->post($routeId, $payload);
+        return self::client()->resource(\InfobipSDK\Resources\Callrouting\Resource1\Routes\ByRouteId\Status::class)->post($routeId, $body);
     }
 }

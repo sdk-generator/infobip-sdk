@@ -58,10 +58,13 @@ final class InboundMessageConfigurations extends \InfobipSDK\Client
      * If you are using <code>configurationKey</code> none of previously mentioned parameters are needed.
      * Documentation: https://www.infobip.com/docs/numbers/keywords-and-actions
      */
-    public function get(\InfobipSDK\GetParams\ResourceManagement\Resource1\InboundMessageConfigurations $params): \InfobipSDK\Collections\ResourceManagement\Resource1\InboundMessageConfigurations\Get\Resource1InboundMessageConfigurationsCollection
+    public function get(?\InfobipSDK\Params\Query\ResourceManagement\Resource1\InboundMessageConfigurations\Get $query = null): \InfobipSDK\Collections\ResourceManagement\Resource1\InboundMessageConfigurations\Get\Resource1InboundMessageConfigurationsCollection
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \InfobipSDK\Collections\ResourceManagement\Resource1\InboundMessageConfigurations\Get\Resource1InboundMessageConfigurationsCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -131,10 +134,10 @@ final class InboundMessageConfigurations extends \InfobipSDK\Client
      * Create and update configuration details for incoming messages. Each action type and channel will require different parameters.
      * Documentation: https://www.infobip.com/docs/numbers/keywords-and-actions
      */
-    public function post(\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationRequest $payload): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationResponse
+    public function post(\InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationRequest $body): \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationResponse
     {
         /** @var \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -197,7 +200,7 @@ final class InboundMessageConfigurations extends \InfobipSDK\Client
      */
     public function deleteByConfigurationKey(string $configurationKey): void
     {
-        $this->executeArguments(self::operation(self::DELETE_BY_CONFIGURATION_KEY), path: ['configurationKey' => $configurationKey]);
+        $this->executeInputs(self::operation(self::DELETE_BY_CONFIGURATION_KEY), path: ['configurationKey' => $configurationKey]);
         return;
     }
 }

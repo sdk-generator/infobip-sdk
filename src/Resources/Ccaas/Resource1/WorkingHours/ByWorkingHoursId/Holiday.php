@@ -74,10 +74,10 @@ final class Holiday extends \InfobipSDK\Client
      * or a holiday is set for the enabled working hours and a new conversation is created during the holiday.
      * This method will return a full working hours object with a created holiday in it.
      */
-    public function post(string $workingHoursId, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\HolidaysApiModel $payload): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
+    public function post(string $workingHoursId, \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\HolidaysApiModel $body): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse
     {
         /** @var \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\WorkingHoursApiResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['workingHoursId' => $workingHoursId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['workingHoursId' => $workingHoursId], body: $body);
         return $result;
     }
 
@@ -141,7 +141,7 @@ final class Holiday extends \InfobipSDK\Client
     public function deleteById(\InfobipSDK\PathParams\Ccaas\Resource1\WorkingHours\ByWorkingHoursId\Holiday\ById $identifier): \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\StatusCodeResponse
     {
         /** @var \InfobipSDK\DTOs\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\StatusCodeResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_ID), path: $identifier);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_ID), path: $identifier);
         return $result;
     }
 }

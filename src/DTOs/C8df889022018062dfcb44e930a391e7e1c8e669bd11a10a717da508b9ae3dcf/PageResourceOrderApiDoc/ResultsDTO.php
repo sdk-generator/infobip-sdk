@@ -95,4 +95,13 @@ final class ResultsDTO extends \SDKGenerator\Runtime\OneOf
             ],
         ],
     ];
+    protected const array MAP = [
+        'object' => [
+            'type' => [
+                'ALPHANUMERIC_REGISTRATION' => 'InfobipSDK\\DTOs\\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\\AlphaResourceOrderApiDoc',
+                'NUMBER_PURCHASE' => 'InfobipSDK\\DTOs\\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\\NumberResourceOrderApiDoc',
+                'RCS_SENDER_LAUNCH' => 'InfobipSDK\\DTOs\\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\\RcsSenderResourceOrderApiDoc',
+            ],
+        ],
+    ];
 }

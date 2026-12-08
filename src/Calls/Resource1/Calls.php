@@ -12,9 +12,9 @@ final class Calls extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get calls with pagination.
      */
-    public static function get(?\InfobipSDK\GetParams\Calls\Resource1\Calls $params = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallPage
+    public static function get(?\InfobipSDK\Params\Query\Calls\Resource1\Calls\Get $query = null): \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallPage
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Calls::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Calls::class)->get($query);
     }
 
     /** POST /calls/1/calls [operationId: create-call] */
@@ -23,9 +23,9 @@ final class Calls extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Create an outbound call to a given endpoint.
      */
-    public static function post(\InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\CallRequest $payload): \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\Call
+    public static function post(\InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\CallRequest $body): \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\Call
     {
-        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Calls::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Calls\Resource1\Calls::class)->post($body);
     }
 
     /** GET /calls/1/calls/{callId} [operationId: get-call] */

@@ -48,11 +48,6 @@ final class Conversations extends \InfobipSDK\Client
             ],
         ],
         'responseType' => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\ConversationResultPage',
-        'querySerialization' => [
-            'conversationIds' => 'multi',
-            'queueIds' => 'multi',
-            'tagNames' => 'multi',
-        ],
     ];
 
     /**
@@ -60,10 +55,10 @@ final class Conversations extends \InfobipSDK\Client
      *
      * Use this method to get a list of conversations with pagination and filtering option. Using the filter is optional. The result can be filtered by one or many optional filters described in parameters. <a href="https://www.infobip.com/docs/conversations-api" target="_blank">More info</a>
      */
-    public function get(?\InfobipSDK\GetParams\Ccaas\Resource1\Conversations $params = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationResultPage
+    public function get(?\InfobipSDK\Params\Query\Ccaas\Resource1\Conversations\Get $query = null): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationResultPage
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationResultPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -122,10 +117,10 @@ final class Conversations extends \InfobipSDK\Client
      *
      * Use this method to create a new conversation. All conversation parameters are optional. <a href="https://www.infobip.com/docs/conversations-api" target="_blank">More info</a>
      */
-    public function post(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel
+    public function post(\InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -186,7 +181,7 @@ final class Conversations extends \InfobipSDK\Client
     public function getByConversationId(string $conversationId): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CONVERSATION_ID), path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CONVERSATION_ID), path: ['conversationId' => $conversationId]);
         return $result;
     }
 
@@ -250,10 +245,10 @@ final class Conversations extends \InfobipSDK\Client
      *
      * Use this method to patch a conversation. Closed conversations cannot be changed. To change an assignment to another agent or a bot, use [Change conversation assignment](https://www.infobip.com/docs/api/customer-engagement/conversations/change-conversation-assignment).<a href="https://www.infobip.com/docs/conversations-api" target="_blank">More info</a>
      */
-    public function patchByConversationId(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\PatchConversationApiRequest $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel
+    public function patchByConversationId(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\PatchConversationApiRequest $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel $result */
-        $result = $this->executeBody(self::operation(self::PATCH_BY_CONVERSATION_ID), $payload, path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::PATCH_BY_CONVERSATION_ID), path: ['conversationId' => $conversationId], body: $body);
         return $result;
     }
 
@@ -317,10 +312,10 @@ final class Conversations extends \InfobipSDK\Client
      *
      * Use this method to update a conversation. Closed conversations cannot be changed. To change an assignment to another agent or a bot, use [Change conversation assignment](https://www.infobip.com/docs/api/customer-engagement/conversations/change-conversation-assignment).<a href="https://www.infobip.com/docs/conversations-api" target="_blank">More info</a>
      */
-    public function putByConversationId(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel $payload): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel
+    public function putByConversationId(string $conversationId, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel
     {
         /** @var \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationApiModel $result */
-        $result = $this->executeBody(self::operation(self::PUT_BY_CONVERSATION_ID), $payload, path: ['conversationId' => $conversationId]);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_CONVERSATION_ID), path: ['conversationId' => $conversationId], body: $body);
         return $result;
     }
 }

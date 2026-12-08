@@ -69,7 +69,7 @@ final class Verify extends \InfobipSDK\Client
      */
     public function post(string $domainName): void
     {
-        $this->executeArguments(self::operation(self::POST), path: ['domainName' => $domainName]);
+        $this->executeInputs(self::operation(self::POST), path: ['domainName' => $domainName]);
         return;
     }
 }

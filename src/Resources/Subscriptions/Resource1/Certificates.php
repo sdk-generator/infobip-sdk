@@ -65,10 +65,10 @@ final class Certificates extends \InfobipSDK\Client
      *
      * Returns a page containing certificates details by filtering condition.
      */
-    public function get(?\InfobipSDK\GetParams\Subscriptions\Resource1\Certificates $params = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateDetailsPage
+    public function get(?\InfobipSDK\Params\Query\Subscriptions\Resource1\Certificates\Get $query = null): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateDetailsPage
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateDetailsPage $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -147,10 +147,10 @@ final class Certificates extends \InfobipSDK\Client
      *
      * Upload the certificate Infobip will present for your webhook to verify Infobip when sending notification events.
      */
-    public function post(\InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateUploadRequest $payload): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusResponse
+    public function post(\InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateUploadRequest $body): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatusResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 
@@ -222,7 +222,7 @@ final class Certificates extends \InfobipSDK\Client
     public function deleteByCertificateId(string $certificateId): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyCertificateResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\IdOnlyCertificateResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_CERTIFICATE_ID), path: ['certificateId' => $certificateId]);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_CERTIFICATE_ID), path: ['certificateId' => $certificateId]);
         return $result;
     }
 
@@ -294,7 +294,7 @@ final class Certificates extends \InfobipSDK\Client
     public function getByCertificateId(string $certificateId): \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateDetailsResponse
     {
         /** @var \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateDetailsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CERTIFICATE_ID), path: ['certificateId' => $certificateId]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CERTIFICATE_ID), path: ['certificateId' => $certificateId]);
         return $result;
     }
 }

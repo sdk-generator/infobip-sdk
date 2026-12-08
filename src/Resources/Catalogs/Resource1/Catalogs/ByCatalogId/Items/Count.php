@@ -68,7 +68,7 @@ final class Count extends \InfobipSDK\Client
     public function get(int $catalogId): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
     {
         /** @var \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['catalogId' => $catalogId]);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['catalogId' => $catalogId]);
         return $result;
     }
 }

@@ -12,9 +12,9 @@ final class Brands extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Get a page of brands, using query parameters to filter results.
      */
-    public static function get(?\InfobipSDK\GetParams\NumberRegistration\Resource1\Brands $params = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrand
+    public static function get(?\InfobipSDK\Params\Query\NumberRegistration\Resource1\Brands\Get $query = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrand
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Brands::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Brands::class)->get($query);
     }
 
     /** POST /number-registration/1/brands [operationId: create-brand] */
@@ -23,9 +23,9 @@ final class Brands extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Creates a brand within the Infobip platform. This operation does not register the brand with any registrars. Registration can be done using created brand's ID with the 'Register Brand' endpoint.
      */
-    public static function post(\InfobipSDK\PostParams\NumberRegistration\Resource1\Brands $params): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
+    public static function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand $body, ?\InfobipSDK\Headers\NumberRegistration\Resource1\Brands\Post $headers = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Brands::class)->post($params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Brands::class)->post($body, $headers);
     }
 
     /** DELETE /number-registration/1/brands/{brandId} [operationId: delete-brand] */
@@ -61,8 +61,8 @@ final class Brands extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Also for successfully registered brands, updates to the legalName, type, taxId, and taxIdIssuingCountry are restricted
      * and will also return a 400 Bad Request.
      */
-    public static function putByBrandId(string $brandId, \InfobipSDK\PutParams\NumberRegistration\Resource1\Brands\ByBrandId $params): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
+    public static function putByBrandId(string $brandId, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand $body, ?\InfobipSDK\Headers\NumberRegistration\Resource1\Brands\ByBrandId\Put $headers = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Brand
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Brands::class)->putByBrandId($brandId, $params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Brands::class)->putByBrandId($brandId, $body, $headers);
     }
 }

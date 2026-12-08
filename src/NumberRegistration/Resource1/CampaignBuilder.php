@@ -13,9 +13,9 @@ final class CampaignBuilder extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Submits a request to build a campaign based on the provided brand and campaign information.
      * Returns a request UUID that can be used to track the job status.
      */
-    public static function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderRequest $payload): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResponse
+    public static function post(\InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderRequest $body): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\CampaignBuilder::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\CampaignBuilder::class)->post($body);
     }
 
     /** GET /number-registration/1/campaign-builder/{requestUuid} [operationId: get-campaign-builder-results] */

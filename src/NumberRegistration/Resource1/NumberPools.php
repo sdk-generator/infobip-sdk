@@ -12,8 +12,8 @@ final class NumberPools extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns a paginated list of number pools owned by the authenticated account.
      */
-    public static function get(?\InfobipSDK\GetParams\NumberRegistration\Resource1\NumberPools $params = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPoolUsageApiPageResponse
+    public static function get(?\InfobipSDK\Params\Query\NumberRegistration\Resource1\NumberPools\Get $query = null): \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPoolUsageApiPageResponse
     {
-        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\NumberPools::class)->get($params);
+        return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\NumberPools::class)->get($query);
     }
 }

@@ -23,9 +23,9 @@ final class AccountRecordingConfig extends \InfobipSDK\InfobipOpenAPISpecificati
      *
      * Use this method to create an account recording configuration. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public static function post(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
+    public static function post(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AccountRecordingConfig::class)->post($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AccountRecordingConfig::class)->post($body);
     }
 
     /** PUT /ccaas/voice/2/account-recording-config [operationId: update-conversations-account-recording-config] */
@@ -34,8 +34,8 @@ final class AccountRecordingConfig extends \InfobipSDK\InfobipOpenAPISpecificati
      *
      * Use this method to create or update an account recording configuration. <a href="https://www.infobip.com/docs/conversations/calls#recording-set-up-calls" target="_blank">More info</a>.
      */
-    public static function put(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $payload): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
+    public static function put(\InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel $body): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\AccountRecordingConfigApiModel
     {
-        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AccountRecordingConfig::class)->put($payload);
+        return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\AccountRecordingConfig::class)->put($body);
     }
 }

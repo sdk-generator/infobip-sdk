@@ -66,10 +66,10 @@ final class Status extends \InfobipSDK\Client
      *
      * Use this method to change agents status. <a href="https://www.infobip.com/docs/conversations/get-started" target="_blank">More info</a>
      */
-    public function put(string $agentId, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentStatusRequest $payload): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse
+    public function put(string $agentId, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentStatusRequest $body): \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse
     {
         /** @var \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse $result */
-        $result = $this->executeBody(self::operation(self::PUT), $payload, path: ['agentId' => $agentId]);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['agentId' => $agentId], body: $body);
         return $result;
     }
 }

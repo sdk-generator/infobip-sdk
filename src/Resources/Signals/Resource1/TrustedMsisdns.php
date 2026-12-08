@@ -70,10 +70,10 @@ final class TrustedMsisdns extends \InfobipSDK\Client
      * **Intended for non-CPaaSX accounts.** CPaaSX accounts should use the CPaaSX Signals trusted MSISDNs API.
      *
      */
-    public function delete(\InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnRequest $payload): mixed
+    public function delete(\InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnRequest $body): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeBody(self::operation(self::DELETE), $payload);
+        $result = $this->executeInputs(self::operation(self::DELETE), body: $body);
         return $result;
     }
 
@@ -141,10 +141,10 @@ final class TrustedMsisdns extends \InfobipSDK\Client
      * **Intended for non-CPaaSX accounts.** CPaaSX accounts should use the CPaaSX Signals trusted MSISDNs API.
      *
      */
-    public function post(\InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnRequest $payload): mixed
+    public function post(\InfobipSDK\DTOs\N6ac22f6f3346b6db1d4c8464d58b1329c30df516bb4206699a93fd8658df38c7\TrustedMsisdnRequest $body): mixed
     {
         /** @var mixed $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body);
         return $result;
     }
 }

@@ -71,10 +71,10 @@ final class Status extends \InfobipSDK\Client
      *
      * Update status of existing call route.
      */
-    public function post(string $routeId, \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteStatusRequest $payload): \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse
+    public function post(string $routeId, \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteStatusRequest $body): \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse
     {
         /** @var \InfobipSDK\DTOs\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteResponse $result */
-        $result = $this->executeBody(self::operation(self::POST), $payload, path: ['routeId' => $routeId]);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['routeId' => $routeId], body: $body);
         return $result;
     }
 }
