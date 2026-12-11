@@ -35,7 +35,7 @@ final class ScoreReturn extends \SDKGenerator\Runtime\DTO
      * Format: uuid
      */
     public string $campaignId;
-    public \InfobipSDK\Enums\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\Channel $channel;
+    public \InfobipSDK\Enums\Channel\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719Enum $channel;
     /**
      * Date and time when this score was last modified, in UTC.
      * Format: date-time
@@ -77,7 +77,7 @@ final class ScoreReturn extends \SDKGenerator\Runtime\DTO
             'audioUrl' => is_string($value) ? $this->audioUrl = $value : parent::assignMember($name, $value),
             'bestScore' => is_int($value) ? $this->bestScore = $value : parent::assignMember($name, $value),
             'campaignId' => is_string($value) ? $this->campaignId = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\Channel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\Channel\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719Enum::from($value) : parent::assignMember($name, $value),
             'dateModified' => is_string($value) ? $this->dateModified = $value : parent::assignMember($name, $value),
             'finalScore' => is_int($value) ? $this->finalScore = $value : parent::assignMember($name, $value),
             'keywordScore' => is_float($value) ? $this->keywordScore = $value : parent::assignMember($name, $value),

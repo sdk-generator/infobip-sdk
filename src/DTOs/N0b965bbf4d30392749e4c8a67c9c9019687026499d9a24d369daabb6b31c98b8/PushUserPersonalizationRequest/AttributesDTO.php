@@ -27,7 +27,7 @@ final class AttributesDTO extends \SDKGenerator\Runtime\DTO
      * User first name
      */
     public string $firstName;
-    public \InfobipSDK\Enums\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiGender $gender;
+    public \InfobipSDK\Enums\PushApiGenderEnum $gender;
     /**
      * User last name
      */
@@ -39,7 +39,7 @@ final class AttributesDTO extends \SDKGenerator\Runtime\DTO
     /**
      * Set of string labels attached to the user
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $tags {
+    public \TypedArray\StringArray $tags {
         set {
             $this->assigning('tags', $value);
             $this->tags = $value;
@@ -50,11 +50,12 @@ final class AttributesDTO extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'birthday' => is_string($value) ? $this->birthday = $value : parent::assignMember($name, $value),
+            'customAttributes' => $value instanceof \stdClass ? $this->customAttributes = new \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushUserPersonalizationRequest\Attributes\CustomAttributesMap($value) : parent::assignMember($name, $value),
             'firstName' => is_string($value) ? $this->firstName = $value : parent::assignMember($name, $value),
-            'gender' => is_string($value) ? $this->gender = \InfobipSDK\Enums\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiGender::from($value) : parent::assignMember($name, $value),
+            'gender' => is_string($value) ? $this->gender = \InfobipSDK\Enums\PushApiGenderEnum::from($value) : parent::assignMember($name, $value),
             'lastName' => is_string($value) ? $this->lastName = $value : parent::assignMember($name, $value),
             'middleName' => is_string($value) ? $this->middleName = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->tags = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'tags' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->tags = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

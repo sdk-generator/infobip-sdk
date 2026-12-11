@@ -23,13 +23,6 @@ final class Blocking extends \InfobipSDK\Client
                 'OAuth2' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -87,14 +80,6 @@ final class Blocking extends \InfobipSDK\Client
             [
                 'OAuth2' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [
@@ -166,13 +151,6 @@ final class Blocking extends \InfobipSDK\Client
         ],
         'success' => [
             201,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [

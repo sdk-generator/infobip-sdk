@@ -23,13 +23,6 @@ final class Links extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\E7089e7463ca9bbf5ccd1fc35b7db93dfead631972de2930bb5def17a2b45bf6\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\E7089e7463ca9bbf5ccd1fc35b7db93dfead631972de2930bb5def17a2b45bf6\\ApiException',
@@ -86,13 +79,6 @@ final class Links extends \InfobipSDK\Client
         ],
         'success' => [
             201,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\E7089e7463ca9bbf5ccd1fc35b7db93dfead631972de2930bb5def17a2b45bf6\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -154,13 +140,6 @@ final class Links extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\E7089e7463ca9bbf5ccd1fc35b7db93dfead631972de2930bb5def17a2b45bf6\\ApiException',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -214,14 +193,6 @@ final class Links extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\E7089e7463ca9bbf5ccd1fc35b7db93dfead631972de2930bb5def17a2b45bf6\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [

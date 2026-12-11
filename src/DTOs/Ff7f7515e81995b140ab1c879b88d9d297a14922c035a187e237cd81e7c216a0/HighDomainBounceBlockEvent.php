@@ -36,7 +36,7 @@ final class HighDomainBounceBlockEvent extends \InfobipSDK\DTOs\Ff7f7515e81995b1
      * Example: "example.com"
      */
     public string $domain;
-    public \InfobipSDK\Enums\Ff7f7515e81995b140ab1c879b88d9d297a14922c035a187e237cd81e7c216a0\WebhookScope $scope;
+    public \InfobipSDK\Enums\WebhookScopeEnum $scope;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -45,7 +45,7 @@ final class HighDomainBounceBlockEvent extends \InfobipSDK\DTOs\Ff7f7515e81995b1
             'blockThreshold' => is_float($value) ? $this->blockThreshold = $value : parent::assignMember($name, $value),
             'bounceRate' => is_float($value) ? $this->bounceRate = $value : parent::assignMember($name, $value),
             'domain' => is_string($value) ? $this->domain = $value : parent::assignMember($name, $value),
-            'scope' => is_string($value) ? $this->scope = \InfobipSDK\Enums\Ff7f7515e81995b140ab1c879b88d9d297a14922c035a187e237cd81e7c216a0\WebhookScope::from($value) : parent::assignMember($name, $value),
+            'scope' => is_string($value) ? $this->scope = \InfobipSDK\Enums\WebhookScopeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

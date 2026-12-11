@@ -16,12 +16,12 @@ final class LogsResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Collection of logs.
      */
-    public \InfobipSDK\Collections\B41d7b140d24800c94ddcc7df92e32ab37fc7d5f310ce1050b04561c5e59a3b7\LogsResponse\ResultsCollection $results;
+    public \InfobipSDK\Collections\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\LogArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\B41d7b140d24800c94ddcc7df92e32ab37fc7d5f310ce1050b04561c5e59a3b7\LogsResponse\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\Log::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\LogArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\Log::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

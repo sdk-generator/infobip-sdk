@@ -57,13 +57,13 @@ final class PublicBusiness extends \SDKGenerator\Runtime\DTO
      * Example: "12-3456789"
      */
     public string $einVatNumber;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaIndustry $industry;
+    public \InfobipSDK\Enums\PublicHiyaIndustryEnum $industry;
     /**
      * Legal name of the business.
      * Example: "Example Corp"
      */
     public string $legalName;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaNumberOfEmployees $numberOfEmployees;
+    public \InfobipSDK\Enums\PublicHiyaNumberOfEmployeesEnum $numberOfEmployees;
     /**
      * Postal/ZIP code.
      * Example: "94105"
@@ -96,7 +96,7 @@ final class PublicBusiness extends \SDKGenerator\Runtime\DTO
             $this->registeredTns = $value;
         }
     }
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaBusinessStatus $status;
+    public \InfobipSDK\Enums\PublicHiyaBusinessStatusEnum $status;
     /**
      * Street address line 1.
      * Example: "123 Main St"
@@ -128,15 +128,15 @@ final class PublicBusiness extends \SDKGenerator\Runtime\DTO
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
             'dunsNumber' => is_string($value) ? $this->dunsNumber = $value : parent::assignMember($name, $value),
             'einVatNumber' => is_string($value) ? $this->einVatNumber = $value : parent::assignMember($name, $value),
-            'industry' => is_string($value) ? $this->industry = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaIndustry::from($value) : parent::assignMember($name, $value),
+            'industry' => is_string($value) ? $this->industry = \InfobipSDK\Enums\PublicHiyaIndustryEnum::from($value) : parent::assignMember($name, $value),
             'legalName' => is_string($value) ? $this->legalName = $value : parent::assignMember($name, $value),
-            'numberOfEmployees' => is_string($value) ? $this->numberOfEmployees = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaNumberOfEmployees::from($value) : parent::assignMember($name, $value),
+            'numberOfEmployees' => is_string($value) ? $this->numberOfEmployees = \InfobipSDK\Enums\PublicHiyaNumberOfEmployeesEnum::from($value) : parent::assignMember($name, $value),
             'postcode' => is_string($value) ? $this->postcode = $value : parent::assignMember($name, $value),
             'primaryName' => is_string($value) ? $this->primaryName = $value : parent::assignMember($name, $value),
             'region' => is_string($value) ? $this->region = $value : parent::assignMember($name, $value),
             'registered' => is_string($value) ? $this->registered = $value : parent::assignMember($name, $value),
             'registeredTns' => is_int($value) ? $this->registeredTns = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaBusinessStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\PublicHiyaBusinessStatusEnum::from($value) : parent::assignMember($name, $value),
             'streetAddressLine1' => is_string($value) ? $this->streetAddressLine1 = $value : parent::assignMember($name, $value),
             'streetAddressLine2' => is_string($value) ? $this->streetAddressLine2 = $value : parent::assignMember($name, $value),
             'updated' => is_string($value) ? $this->updated = $value : parent::assignMember($name, $value),

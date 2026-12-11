@@ -34,19 +34,19 @@ final class PublicRecordingFile extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $endTime;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\FileFormat $fileFormat;
+    public \InfobipSDK\Enums\FileFormat\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum $fileFormat;
     /**
      * File ID.
      * Example: "65f0b3d7c8b6a00001a2b3c4"
      */
     public string $id;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingFileLocation $location;
+    public \InfobipSDK\Enums\RecordingFileLocation\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum $location;
     /**
      * File name.
      * Example: "example-audio.wav"
      */
     public string $name;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SftpUploadStatus $sftpUploadStatus;
+    public \InfobipSDK\Enums\SftpUploadStatusEnum $sftpUploadStatus;
     /**
      * File size in bytes.
      * Example: 292190
@@ -63,13 +63,14 @@ final class PublicRecordingFile extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'creationTime' => is_string($value) ? $this->creationTime = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\A8c993b4bcabd2960dfaf3986394e0fe85cd1c09dc98b0a81b51403a00c8f97c\PublicRecordingFile\CustomDataMap($value) : parent::assignMember($name, $value),
             'duration' => is_int($value) ? $this->duration = $value : parent::assignMember($name, $value),
             'endTime' => is_string($value) ? $this->endTime = $value : parent::assignMember($name, $value),
-            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\FileFormat::from($value) : parent::assignMember($name, $value),
+            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\FileFormat\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'location' => is_string($value) ? $this->location = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingFileLocation::from($value) : parent::assignMember($name, $value),
+            'location' => is_string($value) ? $this->location = \InfobipSDK\Enums\RecordingFileLocation\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'sftpUploadStatus' => is_string($value) ? $this->sftpUploadStatus = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SftpUploadStatus::from($value) : parent::assignMember($name, $value),
+            'sftpUploadStatus' => is_string($value) ? $this->sftpUploadStatus = \InfobipSDK\Enums\SftpUploadStatusEnum::from($value) : parent::assignMember($name, $value),
             'size' => is_int($value) ? $this->size = $value : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

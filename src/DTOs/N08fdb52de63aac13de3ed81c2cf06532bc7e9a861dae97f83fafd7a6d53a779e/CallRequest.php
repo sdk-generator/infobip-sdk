@@ -88,6 +88,7 @@ final class CallRequest extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'callsConfigurationId' => is_string($value) ? $this->callsConfigurationId = $value : parent::assignMember($name, $value),
             'connectTimeout' => is_int($value) ? $this->connectTimeout = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\CallRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'endpoint' => $value instanceof \stdClass ? $this->endpoint = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallEndpoint($value) : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),

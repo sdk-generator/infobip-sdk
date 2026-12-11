@@ -26,7 +26,7 @@ final class AppleMfbOutboundQuickReplyContent extends \SDKGenerator\Runtime\DTO
     /**
      * An array of possible replies.
      */
-    public \InfobipSDK\Collections\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundQuickReplyContent\ItemsCollection $items {
+    public \InfobipSDK\Collections\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\QuickReplyItemArray $items {
         set {
             $this->assigning('items', $value);
             $this->items = $value;
@@ -50,15 +50,15 @@ final class AppleMfbOutboundQuickReplyContent extends \SDKGenerator\Runtime\DTO
             $this->summaryText = $value;
         }
     }
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType $type;
+    public \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \InfobipSDK\Collections\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundQuickReplyContent\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\QuickReplyItem::class)) : parent::assignMember($name, $value),
+            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \InfobipSDK\Collections\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\QuickReplyItemArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\QuickReplyItem::class)) : parent::assignMember($name, $value),
             'requestIdentifier' => is_string($value) ? $this->requestIdentifier = $value : parent::assignMember($name, $value),
             'summaryText' => is_string($value) ? $this->summaryText = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

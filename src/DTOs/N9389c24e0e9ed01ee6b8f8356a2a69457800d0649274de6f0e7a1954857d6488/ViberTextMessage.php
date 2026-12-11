@@ -99,7 +99,7 @@ final class ViberTextMessage extends \SDKGenerator\Runtime\DTO
             $this->from = $value;
         }
     }
-    public \InfobipSDK\Enums\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\Label $label;
+    public \InfobipSDK\Enums\MessagesApiTrafficTypeEnum $label;
     /**
      * The ID that uniquely identifies the message sent.
      */
@@ -152,7 +152,7 @@ final class ViberTextMessage extends \SDKGenerator\Runtime\DTO
             'content' => $value instanceof \stdClass ? $this->content = new \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\TextContent($value) : parent::assignMember($name, $value),
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
-            'label' => is_string($value) ? $this->label = \InfobipSDK\Enums\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\Label::from($value) : parent::assignMember($name, $value),
+            'label' => is_string($value) ? $this->label = \InfobipSDK\Enums\MessagesApiTrafficTypeEnum::from($value) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'notifyUrl' => is_string($value) ? $this->notifyUrl = $value : parent::assignMember($name, $value),
             'smsFailover' => $value instanceof \stdClass ? $this->smsFailover = new \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\SmsFailover($value) : parent::assignMember($name, $value),

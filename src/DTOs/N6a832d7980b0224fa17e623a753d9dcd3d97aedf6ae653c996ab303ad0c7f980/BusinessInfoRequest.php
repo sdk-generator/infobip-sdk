@@ -88,12 +88,12 @@ final class BusinessInfoRequest extends \SDKGenerator\Runtime\DTO
             $this->logoUrl = $value;
         }
     }
-    public \InfobipSDK\Enums\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessVertical $vertical;
+    public \InfobipSDK\Enums\BusinessVerticalEnum $vertical;
     /**
      * Websites of the business.
      * Example: "https://www.infobip.com"
      */
-    public \InfobipSDK\Collections\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessInfoRequest\WebsitesCollection $websites {
+    public \InfobipSDK\Collections\WebsitesArray $websites {
         set {
             $this->assigning('websites', $value);
             $this->websites = $value;
@@ -108,8 +108,8 @@ final class BusinessInfoRequest extends \SDKGenerator\Runtime\DTO
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'email' => is_string($value) ? $this->email = $value : parent::assignMember($name, $value),
             'logoUrl' => is_string($value) ? $this->logoUrl = $value : parent::assignMember($name, $value),
-            'vertical' => is_string($value) ? $this->vertical = \InfobipSDK\Enums\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessVertical::from($value) : parent::assignMember($name, $value),
-            'websites' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->websites = new \InfobipSDK\Collections\N6a832d7980b0224fa17e623a753d9dcd3d97aedf6ae653c996ab303ad0c7f980\BusinessInfoRequest\WebsitesCollection($value) : parent::assignMember($name, $value),
+            'vertical' => is_string($value) ? $this->vertical = \InfobipSDK\Enums\BusinessVerticalEnum::from($value) : parent::assignMember($name, $value),
+            'websites' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\WebsitesArray::class, 'string')) !== null ? $this->websites = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

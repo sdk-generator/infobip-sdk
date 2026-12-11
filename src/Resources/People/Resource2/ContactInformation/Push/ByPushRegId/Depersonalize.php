@@ -23,14 +23,6 @@ final class Depersonalize extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\\PushApiErrorResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\\PushApiErrorResponse',

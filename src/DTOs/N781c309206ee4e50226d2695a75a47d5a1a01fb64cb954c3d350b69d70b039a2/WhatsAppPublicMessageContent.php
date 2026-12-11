@@ -41,12 +41,12 @@ class WhatsAppPublicMessageContent extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\WhatsAppMessageContentType $type;
+    public \InfobipSDK\Enums\WhatsAppMessageContentTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\WhatsAppMessageContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\WhatsAppMessageContentTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -28,7 +28,7 @@ final class CollectableApiModel extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\Action $action;
+    public \InfobipSDK\Enums\Action\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866Enum $action;
     /**
      * Code attached to the collectable.
      */
@@ -51,7 +51,7 @@ final class CollectableApiModel extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\Action::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\Action\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866Enum::from($value) : parent::assignMember($name, $value),
             'code' => is_string($value) ? $this->code = $value : parent::assignMember($name, $value),
             'value' => is_string($value) ? $this->value = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

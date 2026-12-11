@@ -56,12 +56,12 @@ final class PushRequestNotificationOptions extends \SDKGenerator\Runtime\DTO
             $this->inAppExpirationPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\InAppExpirationTimeUnit $inAppExpirationTimeUnit;
+    public \InfobipSDK\Enums\InAppExpirationTimeUnitEnum $inAppExpirationTimeUnit;
     /**
      * Specifies custom title for `Open` button. Supported on Android since version 3.4.0, on iOS since version 8.2.1.
      */
     public string $inAppOpenTitle;
-    public \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\InAppStyle $inAppStyle;
+    public \InfobipSDK\Enums\InAppStyleEnum $inAppStyle;
     /**
      * A case sensitive topic name to save a message to an inbox. If the topic name does not exist for a specified account, message sending will be rejected.
      */
@@ -105,9 +105,9 @@ final class PushRequestNotificationOptions extends \SDKGenerator\Runtime\DTO
             'contentUrl' => is_string($value) ? $this->contentUrl = $value : parent::assignMember($name, $value),
             'inAppDismissTitle' => is_string($value) ? $this->inAppDismissTitle = $value : parent::assignMember($name, $value),
             'inAppExpirationPeriod' => is_int($value) ? $this->inAppExpirationPeriod = $value : parent::assignMember($name, $value),
-            'inAppExpirationTimeUnit' => is_string($value) ? $this->inAppExpirationTimeUnit = \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\InAppExpirationTimeUnit::from($value) : parent::assignMember($name, $value),
+            'inAppExpirationTimeUnit' => is_string($value) ? $this->inAppExpirationTimeUnit = \InfobipSDK\Enums\InAppExpirationTimeUnitEnum::from($value) : parent::assignMember($name, $value),
             'inAppOpenTitle' => is_string($value) ? $this->inAppOpenTitle = $value : parent::assignMember($name, $value),
-            'inAppStyle' => is_string($value) ? $this->inAppStyle = \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\InAppStyle::from($value) : parent::assignMember($name, $value),
+            'inAppStyle' => is_string($value) ? $this->inAppStyle = \InfobipSDK\Enums\InAppStyleEnum::from($value) : parent::assignMember($name, $value),
             'inboxTopic' => is_string($value) ? $this->inboxTopic = $value : parent::assignMember($name, $value),
             'isSilent' => is_bool($value) ? $this->isSilent = $value : parent::assignMember($name, $value),
             'primaryButtonAction' => $value instanceof \stdClass ? $this->primaryButtonAction = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PrimaryButtonAction($value) : parent::assignMember($name, $value),

@@ -16,7 +16,7 @@ final class RecordingStatusCallbackRequest extends \SDKGenerator\Runtime\DTO
      * Example: "3fa85f64-5717-4562-b3fc-2c963f66afa6"
      */
     public string $callId;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallDirection $direction;
+    public \InfobipSDK\Enums\CallDirectionEnum $direction;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackEndpoint $endpoint;
     /**
      * The phone number of the caller in the [E.164](https://en.wikipedia.org/wiki/E.164) format.
@@ -28,7 +28,7 @@ final class RecordingStatusCallbackRequest extends \SDKGenerator\Runtime\DTO
      * Example: "b83f049e-6b2a-4111-bbeb-32426fe0a737"
      */
     public string $recordingFileId;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingStatusEvent $recordingStatus;
+    public \InfobipSDK\Enums\RecordingStatusEventEnum $recordingStatus;
     /**
      * The timestamp when the call started, in ISO-8601 UTC format (yyyy-MM-dd'T'HH:mm:ss.SSSZ).
      * Example: "2025-04-04T11:38:01.724Z"
@@ -45,11 +45,11 @@ final class RecordingStatusCallbackRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'callId' => is_string($value) ? $this->callId = $value : parent::assignMember($name, $value),
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallDirection::from($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\CallDirectionEnum::from($value) : parent::assignMember($name, $value),
             'endpoint' => $value instanceof \stdClass ? $this->endpoint = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackEndpoint($value) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'recordingFileId' => is_string($value) ? $this->recordingFileId = $value : parent::assignMember($name, $value),
-            'recordingStatus' => is_string($value) ? $this->recordingStatus = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingStatusEvent::from($value) : parent::assignMember($name, $value),
+            'recordingStatus' => is_string($value) ? $this->recordingStatus = \InfobipSDK\Enums\RecordingStatusEventEnum::from($value) : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

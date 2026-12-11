@@ -48,7 +48,7 @@ final class NotificationOptions extends \SDKGenerator\Runtime\DTO
      * URL of the image displayed in the notification. Rich push notifications are available on devices with iOS 10 and Android 4.1.+. Supported on iOS since MM SDK version 2.5.8. Supported on Android since MM SDK version 1.6.4.
      */
     public string $contentUrl;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\InAppStyle $inAppStyle;
+    public \InfobipSDK\Enums\InAppStyleEnum $inAppStyle;
     /**
      * A case sensitive topic name to save a message to an inbox. If the topic name does not exist for a specified account, message sending will be rejected.
      */
@@ -84,7 +84,7 @@ final class NotificationOptions extends \SDKGenerator\Runtime\DTO
             'badge' => is_int($value) ? $this->badge = $value : parent::assignMember($name, $value),
             'category' => is_string($value) ? $this->category = $value : parent::assignMember($name, $value),
             'contentUrl' => is_string($value) ? $this->contentUrl = $value : parent::assignMember($name, $value),
-            'inAppStyle' => is_string($value) ? $this->inAppStyle = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\InAppStyle::from($value) : parent::assignMember($name, $value),
+            'inAppStyle' => is_string($value) ? $this->inAppStyle = \InfobipSDK\Enums\InAppStyleEnum::from($value) : parent::assignMember($name, $value),
             'inboxTopic' => is_string($value) ? $this->inboxTopic = $value : parent::assignMember($name, $value),
             'isSilent' => is_bool($value) ? $this->isSilent = $value : parent::assignMember($name, $value),
             'soundEnabled' => is_bool($value) ? $this->soundEnabled = $value : parent::assignMember($name, $value),

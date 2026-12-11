@@ -14,12 +14,12 @@ final class MediaStreamingConfigResponse extends \InfobipSDK\DTOs\N655eaf80f7479
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\AudioEncoding $audioEncoding;
+    public \InfobipSDK\Enums\AudioEncodingEnum $audioEncoding;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'audioEncoding' => is_string($value) ? $this->audioEncoding = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\AudioEncoding::from($value) : parent::assignMember($name, $value),
+            'audioEncoding' => is_string($value) ? $this->audioEncoding = \InfobipSDK\Enums\AudioEncodingEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

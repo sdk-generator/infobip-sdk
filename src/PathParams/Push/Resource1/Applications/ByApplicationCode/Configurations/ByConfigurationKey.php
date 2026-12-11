@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Push\Resource1\Applications\ByApplicationCode\Configurations;
 
-final class ByConfigurationKey extends \SDKGenerator\Runtime\DTO
+final class ByConfigurationKey extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'applicationCode',
         'configurationKey',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'applicationCode' => 'applicationCode',
-            'configurationKey' => 'configurationKey',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
     public string $applicationCode;
     public string $configurationKey;
+
+    public function __construct(string $applicationCode, string $configurationKey)
+    {
+        $this->applicationCode = $applicationCode;
+        $this->configurationKey = $configurationKey;
+        $this->validateLevel('request');
+    }
 }

@@ -17,7 +17,7 @@ final class UpdateQueueApiRequest extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AutoAssignmentAlgorithm $autoAssignmentAlgorithm;
+    public \InfobipSDK\Enums\AutoAssignmentAlgorithmEnum $autoAssignmentAlgorithm;
     /**
      * External identifier for the queue.
      */
@@ -60,7 +60,7 @@ final class UpdateQueueApiRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'autoAssignmentAlgorithm' => is_string($value) ? $this->autoAssignmentAlgorithm = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AutoAssignmentAlgorithm::from($value) : parent::assignMember($name, $value),
+            'autoAssignmentAlgorithm' => is_string($value) ? $this->autoAssignmentAlgorithm = \InfobipSDK\Enums\AutoAssignmentAlgorithmEnum::from($value) : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'isAutoAssignmentEnabled' => is_bool($value) ? $this->isAutoAssignmentEnabled = $value : parent::assignMember($name, $value),
             'isAutoAssignmentOutsideOfWorkingHoursEnabled' => is_bool($value) ? $this->isAutoAssignmentOutsideOfWorkingHoursEnabled = $value : parent::assignMember($name, $value),

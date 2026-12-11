@@ -12,15 +12,9 @@ final class Authorize extends \InfobipSDK\Client
         'success' => [
             '2XX',
         ],
-        'errors' => [
-            302 => null,
-            400 => '\\InfobipSDK\\Responses\\Errors\\Status400Response',
-            401 => null,
-            500 => '\\InfobipSDK\\Responses\\Errors\\Status500Response',
-        ],
         'errorResponses' => [
             302 => [
-                'type' => '\\InfobipSDK\\DTOs\\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\\CamaraResponseBaseDto',
+                'type' => '\\stdClass',
                 'schemaNullable' => false,
             ],
             400 => [

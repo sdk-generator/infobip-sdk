@@ -15,13 +15,13 @@ final class WhatsAppOutboundEventTypingIndicatorContent extends \SDKGenerator\Ru
      * @deprecated
      */
     public string $messageId;
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppOutboundEventContentType $type;
+    public \InfobipSDK\Enums\AppleMfbInboundEventContentTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppOutboundEventContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\AppleMfbInboundEventContentTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

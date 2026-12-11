@@ -39,6 +39,7 @@ final class TemplateRcsApiMtContent extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'templateData' => $value instanceof \stdClass ? $this->templateData = new \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\TemplateRcsApiMtContent\TemplateDataMap($value) : parent::assignMember($name, $value),
             'templateName' => is_string($value) ? $this->templateName = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

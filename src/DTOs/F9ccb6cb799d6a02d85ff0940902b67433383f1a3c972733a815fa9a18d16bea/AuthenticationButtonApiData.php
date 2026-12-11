@@ -30,12 +30,12 @@ class AuthenticationButtonApiData extends \SDKGenerator\Runtime\DTO
     /**
      * Type of OTP button.
      */
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\AuthenticationButtonApiData\OtpTypeEnum $otpType;
+    public \InfobipSDK\Enums\OtpTypeEnum $otpType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'otpType' => is_string($value) ? $this->otpType = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\AuthenticationButtonApiData\OtpTypeEnum::from($value) : parent::assignMember($name, $value),
+            'otpType' => is_string($value) ? $this->otpType = \InfobipSDK\Enums\OtpTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -23,13 +23,6 @@ final class Holiday extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\\StatusCodeResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\\StatusCodeResponse',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\\StatusCodeResponse',
@@ -97,12 +90,6 @@ final class Holiday extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f\\StatusCodeResponse',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             401 => [

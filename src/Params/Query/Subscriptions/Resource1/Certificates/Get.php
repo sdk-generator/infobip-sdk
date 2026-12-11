@@ -6,23 +6,15 @@ namespace InfobipSDK\Params\Query\Subscriptions\Resource1\Certificates;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'direction' => 'direction',
-            'page' => 'page',
-            'search' => 'search',
-            'size' => 'size',
-            'sortBy' => 'sortBy',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
-    public ?\InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SortDirection $direction;
+    public ?\InfobipSDK\Enums\SortDirectionEnum $direction;
     public ?string $page;
     public ?string $search;
     public ?string $size;
-    public ?\InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificatesSortType $sortBy;
+    public ?\InfobipSDK\Enums\CertificatesSortTypeEnum $sortBy;
 
-    public function __construct(\InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\SortDirection|null|\SDKGenerator\Runtime\Omitted $direction = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $search = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificatesSortType|null|\SDKGenerator\Runtime\Omitted $sortBy = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\InfobipSDK\Enums\SortDirectionEnum|null|\SDKGenerator\Runtime\Omitted $direction = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $search = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\CertificatesSortTypeEnum|null|\SDKGenerator\Runtime\Omitted $sortBy = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($direction !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->direction = $direction;

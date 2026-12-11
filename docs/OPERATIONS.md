@@ -1,6 +1,6 @@
 # Infobip SDK for PHP: operations
 
-1004 operations. Each is a static method of a facade class (`InfobipSDK\...`); configure the SDK once with `InfobipOpenAPISpecificationSDK::configure()`, then call them. The same operations are available on a connection object: `Client::connect($configuration)->resource(ResourceClass::class)`.
+1,001 operations. Each is a static method of a facade class (`InfobipSDK\...`); configure the SDK once with `InfobipOpenAPISpecificationSDK::configure()`, then call them. The same operations are available on a connection object: `Client::connect($configuration)->resource(ResourceClass::class)`.
 
 | Operation | HTTP | Path | Call |
 | --- | --- | --- | --- |
@@ -898,9 +898,6 @@
 | Delete Voice IVR Scenarios | DELETE | `/voice/ivr/1/scenarios/{id}` | `Voice\Ivr\Resource1\Scenarios::deleteById()` |
 | Get a Voice IVR Scenario | GET | `/voice/ivr/1/scenarios/{id}` | `Voice\Ivr\Resource1\Scenarios::getById()` |
 | Update Voice IVR Scenarios | PUT | `/voice/ivr/1/scenarios/{id}` | `Voice\Ivr\Resource1\Scenarios::putById()` |
-| Get files | GET | `/voice/ivr/1/uploads` | `Voice\Ivr\Resource1\Uploads::get()` |
-| Upload file | POST | `/voice/ivr/1/uploads` | `Voice\Ivr\Resource1\Uploads::post()` |
-| Upload audio files | POST | `/voice/masking/1/upload` | `Voice\Masking\Resource1\Upload::post()` |
 | Get number masking configurations | GET | `/voice/masking/2/config` | `Voice\Masking\Resource2\Config::get()` |
 | Create number masking configuration | POST | `/voice/masking/2/config` | `Voice\Masking\Resource2\Config::post()` |
 | Delete number masking configuration | DELETE | `/voice/masking/2/config/{key}` | `Voice\Masking\Resource2\Config::deleteByKey()` |

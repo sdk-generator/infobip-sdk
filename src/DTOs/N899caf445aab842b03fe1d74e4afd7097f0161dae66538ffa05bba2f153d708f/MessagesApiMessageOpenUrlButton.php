@@ -26,7 +26,7 @@ final class MessagesApiMessageOpenUrlButton extends \InfobipSDK\DTOs\N899caf445a
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiOpenUrlButtonOpenIn $openIn;
+    public \InfobipSDK\Enums\MessagesApiOpenUrlButtonOpenInEnum $openIn;
     /**
      * Custom data that will be sent to you when the user replies to the message.
      */
@@ -53,7 +53,7 @@ final class MessagesApiMessageOpenUrlButton extends \InfobipSDK\DTOs\N899caf445a
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'openIn' => is_string($value) ? $this->openIn = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiOpenUrlButtonOpenIn::from($value) : parent::assignMember($name, $value),
+            'openIn' => is_string($value) ? $this->openIn = \InfobipSDK\Enums\MessagesApiOpenUrlButtonOpenInEnum::from($value) : parent::assignMember($name, $value),
             'postbackData' => is_string($value) ? $this->postbackData = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

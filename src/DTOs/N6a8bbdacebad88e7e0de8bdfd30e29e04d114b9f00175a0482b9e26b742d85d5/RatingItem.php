@@ -47,7 +47,7 @@ final class RatingItem extends \SDKGenerator\Runtime\DTO
     /**
      * Optional list of predefined answers.
      */
-    public \InfobipSDK\Collections\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\RatingItem\AnswersCollection $answers {
+    public \InfobipSDK\Collections\StringMaxLength5MinLength1Array $answers {
         set {
             $this->assigning('answers', $value);
             $this->answers = $value;
@@ -102,7 +102,7 @@ final class RatingItem extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'answers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->answers = new \InfobipSDK\Collections\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\RatingItem\AnswersCollection($value) : parent::assignMember($name, $value),
+            'answers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMaxLength5MinLength1Array::class, 'string')) !== null ? $this->answers = $list : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'question' => is_string($value) ? $this->question = $value : parent::assignMember($name, $value),
             'rate' => is_string($value) ? $this->rate = $value : parent::assignMember($name, $value),

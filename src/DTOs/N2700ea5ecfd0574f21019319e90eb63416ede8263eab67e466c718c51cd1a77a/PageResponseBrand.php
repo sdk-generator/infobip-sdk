@@ -13,7 +13,7 @@ final class PageResponseBrand extends \SDKGenerator\Runtime\DTO
     /**
      * The list of the results for this page.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PageResponseBrand\ResultsCollection $results;
+    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {

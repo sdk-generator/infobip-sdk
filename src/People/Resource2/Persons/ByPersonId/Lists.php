@@ -40,7 +40,7 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function patchByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\ListBodyCollection $body): mixed
+    public static function patchByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\OnDetectingArray $body): mixed
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->patchByListName($identifier, $body);
     }
@@ -53,7 +53,7 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function putByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\DeprecatedReplaceListBodyArray\ListBodyCollection $body): mixed
+    public static function putByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\OnDetectingArray $body): mixed
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists::class)->putByListName($identifier, $body);
     }

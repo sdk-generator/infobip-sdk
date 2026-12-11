@@ -24,7 +24,7 @@ final class LiveChatInboundButtonResponseContent extends \InfobipSDK\DTOs\N245a7
      * Button payload.
      */
     public string $payload;
-    public \InfobipSDK\Enums\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatButtonResponsePayloadType $payloadType;
+    public \InfobipSDK\Enums\LiveChatButtonResponsePayloadTypeEnum $payloadType;
     /**
      * Card button title.
      */
@@ -39,7 +39,7 @@ final class LiveChatInboundButtonResponseContent extends \InfobipSDK\DTOs\N245a7
     {
         match ($name) {
             'payload' => is_string($value) ? $this->payload = $value : parent::assignMember($name, $value),
-            'payloadType' => is_string($value) ? $this->payloadType = \InfobipSDK\Enums\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatButtonResponsePayloadType::from($value) : parent::assignMember($name, $value),
+            'payloadType' => is_string($value) ? $this->payloadType = \InfobipSDK\Enums\LiveChatButtonResponsePayloadTypeEnum::from($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

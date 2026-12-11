@@ -23,12 +23,6 @@ final class Links extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',

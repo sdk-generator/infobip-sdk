@@ -19,12 +19,12 @@ final class TemplatePositionalBodyContent extends \InfobipSDK\DTOs\F30d78c250ad1
     /**
      * Template's parameter values submitted in the same order as in the registered template. The value must not be null, but it can be an empty array, if the template was registered without placeholders. Values within the array must not be null or empty.
      */
-    public \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection $placeholders;
+    public \InfobipSDK\Collections\StringMinLength1Array $placeholders;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'placeholders' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->placeholders = new \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection($value) : parent::assignMember($name, $value),
+            'placeholders' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMinLength1Array::class, 'string')) !== null ? $this->placeholders = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

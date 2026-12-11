@@ -40,7 +40,7 @@ final class PushData extends \SDKGenerator\Runtime\DTO
     /**
      * Key set of custom attributes on device for additional filtering.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $deviceSubscriptions {
+    public \TypedArray\StringArray $deviceSubscriptions {
         set {
             $this->assigning('deviceSubscriptions', $value);
             $this->deviceSubscriptions = $value;
@@ -54,7 +54,7 @@ final class PushData extends \SDKGenerator\Runtime\DTO
     /**
      * Key set of custom attributes on person for additional filtering.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $personSubscriptions {
+    public \TypedArray\StringArray $personSubscriptions {
         set {
             $this->assigning('personSubscriptions', $value);
             $this->personSubscriptions = $value;
@@ -78,19 +78,20 @@ final class PushData extends \SDKGenerator\Runtime\DTO
             $this->validityPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\TimeUnit $validityPeriodTimeUnit;
+    public \InfobipSDK\Enums\TimeUnit\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum $validityPeriodTimeUnit;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'deviceSubscriptions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->deviceSubscriptions = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'customPayload' => $value instanceof \stdClass ? $this->customPayload = new \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\PushData\CustomPayloadMap($value) : parent::assignMember($name, $value),
+            'deviceSubscriptions' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->deviceSubscriptions = $list : parent::assignMember($name, $value),
             'includeNotificationsDisabledDevices' => is_bool($value) ? $this->includeNotificationsDisabledDevices = $value : parent::assignMember($name, $value),
             'notificationOptions' => $value instanceof \stdClass ? $this->notificationOptions = new \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\NotificationOptions($value) : parent::assignMember($name, $value),
-            'personSubscriptions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->personSubscriptions = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'personSubscriptions' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->personSubscriptions = $list : parent::assignMember($name, $value),
             'targetOnlyPrimaryDevices' => is_bool($value) ? $this->targetOnlyPrimaryDevices = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'validityPeriod' => is_int($value) ? $this->validityPeriod = $value : parent::assignMember($name, $value),
-            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\TimeUnit::from($value) : parent::assignMember($name, $value),
+            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\TimeUnit\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

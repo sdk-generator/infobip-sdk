@@ -50,16 +50,17 @@ final class AppleMfbOutboundInvitationContent extends \SDKGenerator\Runtime\DTO
      * Identifier of the template that should be used in the Invitation message. Possible values are defined by Apple.
      */
     public string $templateId;
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType $type;
+    public \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'locale' => is_string($value) ? $this->locale = $value : parent::assignMember($name, $value),
+            'placeholders' => $value instanceof \stdClass ? $this->placeholders = new \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundInvitationContent\PlaceholdersMap($value) : parent::assignMember($name, $value),
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
             'requestIdentifier' => is_string($value) ? $this->requestIdentifier = $value : parent::assignMember($name, $value),
             'templateId' => is_string($value) ? $this->templateId = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

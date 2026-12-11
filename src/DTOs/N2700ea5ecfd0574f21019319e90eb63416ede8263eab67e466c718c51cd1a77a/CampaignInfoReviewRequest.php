@@ -91,7 +91,7 @@ class CampaignInfoReviewRequest extends \SDKGenerator\Runtime\DTO
     /**
      * The example message(s) a user may receive from this campaign. Each example message must be at least 20 characters long.
      */
-    public \InfobipSDK\Collections\StringCollection $messageExamples {
+    public \TypedArray\StringArray $messageExamples {
         set {
             $this->assigning('messageExamples', $value);
             $this->messageExamples = $value;
@@ -113,7 +113,7 @@ class CampaignInfoReviewRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Type of review submission
      */
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignInfoReviewRequest\ReviewTypeEnum $reviewType;
+    public \InfobipSDK\Enums\ReviewTypeEnum $reviewType;
     /**
      * URL where the terms and conditions of the campaign are located.
      */
@@ -126,10 +126,10 @@ class CampaignInfoReviewRequest extends \SDKGenerator\Runtime\DTO
             'brandSupportEmail' => is_string($value) ? $this->brandSupportEmail = $value : parent::assignMember($name, $value),
             'brandWebsite' => is_string($value) ? $this->brandWebsite = $value : parent::assignMember($name, $value),
             'customerCareEmail' => is_string($value) ? $this->customerCareEmail = $value : parent::assignMember($name, $value),
-            'messageExamples' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->messageExamples = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'messageExamples' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->messageExamples = $list : parent::assignMember($name, $value),
             'privacyPolicyUrl' => is_string($value) ? $this->privacyPolicyUrl = $value : parent::assignMember($name, $value),
             'programDescription' => is_string($value) ? $this->programDescription = $value : parent::assignMember($name, $value),
-            'reviewType' => is_string($value) ? $this->reviewType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignInfoReviewRequest\ReviewTypeEnum::from($value) : parent::assignMember($name, $value),
+            'reviewType' => is_string($value) ? $this->reviewType = \InfobipSDK\Enums\ReviewTypeEnum::from($value) : parent::assignMember($name, $value),
             'termsAndConditionsUrl' => is_string($value) ? $this->termsAndConditionsUrl = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -23,7 +23,7 @@ final class HmacCredentialsPayload extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\HmacAlgorithm $algorithm;
+    public \InfobipSDK\Enums\HmacAlgorithmEnum $algorithm;
     /**
      * Secret key.
      */
@@ -37,7 +37,7 @@ final class HmacCredentialsPayload extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'algorithm' => is_string($value) ? $this->algorithm = \InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\HmacAlgorithm::from($value) : parent::assignMember($name, $value),
+            'algorithm' => is_string($value) ? $this->algorithm = \InfobipSDK\Enums\HmacAlgorithmEnum::from($value) : parent::assignMember($name, $value),
             'secretKey' => is_string($value) ? $this->secretKey = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

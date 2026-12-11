@@ -26,7 +26,7 @@ final class SMSAdvancedBinaryRequest extends \SDKGenerator\Runtime\DTO
     /**
      * An array of message objects of a single message or multiple messages sent under one bulk ID.
      */
-    public \InfobipSDK\Collections\N7b23cc7ec456214e90b61e3d5abd3aaf7422ea4b20f1cdd2d4e9c44fbceaf035\SMSAdvancedBinaryRequest\MessagesCollection $messages {
+    public \InfobipSDK\Collections\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SMSBinaryMessageArray $messages {
         set {
             $this->assigning('messages', $value);
             $this->messages = $value;
@@ -38,7 +38,7 @@ final class SMSAdvancedBinaryRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
-            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N7b23cc7ec456214e90b61e3d5abd3aaf7422ea4b20f1cdd2d4e9c44fbceaf035\SMSAdvancedBinaryRequest\MessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SMSBinaryMessage::class)) : parent::assignMember($name, $value),
+            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SMSBinaryMessageArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SMSBinaryMessage::class)) : parent::assignMember($name, $value),
             'sendingSpeedLimit' => $value instanceof \stdClass ? $this->sendingSpeedLimit = new \InfobipSDK\DTOs\N87cf6d665490382407be009353007f071b1d6d4a375e96d31d3bf0b04b7fb3c7\SendingSpeedLimit($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -42,7 +42,7 @@ final class VoiceData extends \SDKGenerator\Runtime\DTO
             $this->chargedDuration = $value;
         }
     }
-    public \InfobipSDK\Enums\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CallDirection $direction;
+    public \InfobipSDK\Enums\CallDirectionEnum $direction;
     /**
      * DTMF code entered by user. Can be empty string, if user did not press anything, or `null` in case of IVR if user did not participate in Collect action.
      */
@@ -83,7 +83,7 @@ final class VoiceData extends \SDKGenerator\Runtime\DTO
             'answeredBy' => is_string($value) ? $this->answeredBy = $value : parent::assignMember($name, $value),
             'callRecordingFileId' => is_string($value) ? $this->callRecordingFileId = $value : parent::assignMember($name, $value),
             'chargedDuration' => is_int($value) ? $this->chargedDuration = $value : parent::assignMember($name, $value),
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CallDirection::from($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\CallDirectionEnum::from($value) : parent::assignMember($name, $value),
             'dtmfCodes' => is_string($value) ? $this->dtmfCodes = $value : parent::assignMember($name, $value),
             'duration' => is_int($value) ? $this->duration = $value : parent::assignMember($name, $value),
             'endTime' => is_string($value) ? $this->endTime = $value : parent::assignMember($name, $value),

@@ -33,7 +33,7 @@ final class Say extends \SDKGenerator\Runtime\DTO
     /**
      * Action discriminator.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Say\ActionEnum $action;
+    public \InfobipSDK\Enums\Action\Value287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8SayEnum $action;
     /**
      * Text language. Must be defined for correct pronunciation. More info about available languages and voices can be found [here](https://www.infobip.com/docs/voice-and-video/reference#text-to-speech-languages). Use value from abbreviation column in the table.
      * Example: "en"
@@ -73,7 +73,7 @@ final class Say extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Say\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\Action\Value287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8SayEnum::from($value) : parent::assignMember($name, $value),
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
             'loopCount' => is_int($value) ? $this->loopCount = $value : parent::assignMember($name, $value),
             'speechRate' => is_float($value) ? $this->speechRate = $value : parent::assignMember($name, $value),

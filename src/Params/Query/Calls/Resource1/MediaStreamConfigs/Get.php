@@ -6,12 +6,7 @@ namespace InfobipSDK\Params\Query\Calls\Resource1\MediaStreamConfigs;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'page' => 'page',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

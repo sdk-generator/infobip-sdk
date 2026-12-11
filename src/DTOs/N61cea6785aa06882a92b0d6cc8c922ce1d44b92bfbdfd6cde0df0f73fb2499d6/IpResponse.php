@@ -37,7 +37,7 @@ final class IpResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of IP addresses that are paired together.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $ipAddresses {
+    public \TypedArray\StringArray $ipAddresses {
         set {
             $this->assigning('ipAddresses', $value);
             $this->ipAddresses = $value;
@@ -49,7 +49,7 @@ final class IpResponse extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'ip' => is_string($value) ? $this->ip = $value : parent::assignMember($name, $value),
-            'ipAddresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->ipAddresses = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'ipAddresses' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->ipAddresses = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

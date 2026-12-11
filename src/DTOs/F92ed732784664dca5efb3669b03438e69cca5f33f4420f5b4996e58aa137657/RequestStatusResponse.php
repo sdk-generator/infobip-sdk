@@ -18,19 +18,19 @@ final class RequestStatusResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Details about user request status.
      */
-    public \InfobipSDK\Collections\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\RequestStatusResponse\DetailsCollection $details;
+    public \InfobipSDK\Collections\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\RequestDetailsResponseArray $details;
     /**
      * Request identifier.
      */
     public string $requestId;
-    public \InfobipSDK\Enums\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\StatusResponse $status;
+    public \InfobipSDK\Enums\StatusResponseEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->details = new \InfobipSDK\Collections\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\RequestStatusResponse\DetailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\RequestDetailsResponse::class)) : parent::assignMember($name, $value),
+            'details' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->details = new \InfobipSDK\Collections\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\RequestDetailsResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\RequestDetailsResponse::class)) : parent::assignMember($name, $value),
             'requestId' => is_string($value) ? $this->requestId = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\StatusResponse::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\StatusResponseEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

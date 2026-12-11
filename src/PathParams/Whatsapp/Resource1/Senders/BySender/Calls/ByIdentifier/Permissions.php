@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Calls\ByIdentifier;
 
-final class Permissions extends \SDKGenerator\Runtime\DTO
+final class Permissions extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'identifier',
         'sender',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'identifier' => 'identifier',
-            'sender' => 'sender',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -41,5 +33,12 @@ final class Permissions extends \SDKGenerator\Runtime\DTO
             $this->assigning('sender', $value);
             $this->sender = $value;
         }
+    }
+
+    public function __construct(string $identifier, string $sender)
+    {
+        $this->identifier = $identifier;
+        $this->sender = $sender;
+        $this->validateLevel('request');
     }
 }

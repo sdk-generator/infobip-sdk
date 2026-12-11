@@ -31,7 +31,7 @@ class SipTrunkResponse extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\AnonymizationType $anonymization;
+    public \InfobipSDK\Enums\AnonymizationTypeEnum $anonymization;
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\BillingPackage $billingPackage;
     /**
      * Maximum number of concurrent channels.
@@ -46,9 +46,9 @@ class SipTrunkResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of audio codecs supported by a SIP trunk.
      */
-    public \InfobipSDK\Collections\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\AuthenticatedSipTrunkRequest\CodecsCollection $codecs;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\DtmfType $dtmf;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\FaxType $fax;
+    public \InfobipSDK\Collections\AudioCodecEnumArray $codecs;
+    public \InfobipSDK\Enums\DtmfTypeEnum $dtmf;
+    public \InfobipSDK\Enums\FaxTypeEnum $fax;
     /**
      * SIP trunk ID.
      */
@@ -57,37 +57,37 @@ class SipTrunkResponse extends \SDKGenerator\Runtime\DTO
      * Indicates whether international calls should be allowed. Calls between different countries are considered international.
      */
     public bool $internationalCallsAllowed;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkLocation $location;
+    public \InfobipSDK\Enums\SipTrunkLocationEnum $location;
     /**
      * SIP trunk name.
      */
     public string $name;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\NumberPresentationFormat $numberFormat;
+    public \InfobipSDK\Enums\NumberPresentationFormatEnum $numberFormat;
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SbcHosts $sbcHosts;
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipOptions $sipOptions;
     /**
      * Indicates whether communication is secured by the TLS protocol.
      */
     public bool $tls;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PegasusSipTrunkType $type;
+    public \InfobipSDK\Enums\PegasusSipTrunkTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'anonymization' => is_string($value) ? $this->anonymization = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\AnonymizationType::from($value) : parent::assignMember($name, $value),
+            'anonymization' => is_string($value) ? $this->anonymization = \InfobipSDK\Enums\AnonymizationTypeEnum::from($value) : parent::assignMember($name, $value),
             'billingPackage' => $value instanceof \stdClass ? $this->billingPackage = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\BillingPackage($value) : parent::assignMember($name, $value),
             'channelLimit' => is_int($value) ? $this->channelLimit = $value : parent::assignMember($name, $value),
-            'dtmf' => is_string($value) ? $this->dtmf = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\DtmfType::from($value) : parent::assignMember($name, $value),
-            'fax' => is_string($value) ? $this->fax = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\FaxType::from($value) : parent::assignMember($name, $value),
+            'dtmf' => is_string($value) ? $this->dtmf = \InfobipSDK\Enums\DtmfTypeEnum::from($value) : parent::assignMember($name, $value),
+            'fax' => is_string($value) ? $this->fax = \InfobipSDK\Enums\FaxTypeEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'internationalCallsAllowed' => is_bool($value) ? $this->internationalCallsAllowed = $value : parent::assignMember($name, $value),
-            'location' => is_string($value) ? $this->location = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkLocation::from($value) : parent::assignMember($name, $value),
+            'location' => is_string($value) ? $this->location = \InfobipSDK\Enums\SipTrunkLocationEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'numberFormat' => is_string($value) ? $this->numberFormat = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\NumberPresentationFormat::from($value) : parent::assignMember($name, $value),
+            'numberFormat' => is_string($value) ? $this->numberFormat = \InfobipSDK\Enums\NumberPresentationFormatEnum::from($value) : parent::assignMember($name, $value),
             'sbcHosts' => $value instanceof \stdClass ? $this->sbcHosts = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SbcHosts($value) : parent::assignMember($name, $value),
             'sipOptions' => $value instanceof \stdClass ? $this->sipOptions = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipOptions($value) : parent::assignMember($name, $value),
             'tls' => is_bool($value) ? $this->tls = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PegasusSipTrunkType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PegasusSipTrunkTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

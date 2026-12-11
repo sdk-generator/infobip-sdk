@@ -49,7 +49,7 @@ final class EmailMessage extends \SDKGenerator\Runtime\DTO
     /**
      * The type of PIN code that will be generated and sent as part of 2FA message. You can set PIN type to numeric, alpha, alphanumeric or hex.
      */
-    public \InfobipSDK\Enums\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3\PinType $pinType;
+    public \InfobipSDK\Enums\PinTypeEnum $pinType;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -60,7 +60,7 @@ final class EmailMessage extends \SDKGenerator\Runtime\DTO
             'landingPageId' => is_string($value) ? $this->landingPageId = $value : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'pinLength' => is_int($value) ? $this->pinLength = $value : parent::assignMember($name, $value),
-            'pinType' => is_string($value) ? $this->pinType = \InfobipSDK\Enums\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3\PinType::from($value) : parent::assignMember($name, $value),
+            'pinType' => is_string($value) ? $this->pinType = \InfobipSDK\Enums\PinTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

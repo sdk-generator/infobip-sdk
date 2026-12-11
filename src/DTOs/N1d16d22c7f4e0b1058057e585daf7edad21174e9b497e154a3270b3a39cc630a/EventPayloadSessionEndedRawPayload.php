@@ -15,7 +15,7 @@ final class EventPayloadSessionEndedRawPayload extends \SDKGenerator\Runtime\DTO
      * Indicates who ended the session.
      * Example: "USER"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\EventPayloadSessionEndedRawPayload\ByTypeEnum $endedByType;
+    public \InfobipSDK\Enums\EndedByTypeEnum $endedByType;
     public \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\InvokerInfo $invoker;
     public \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\PersonBasicInfo $person;
     /**
@@ -72,7 +72,7 @@ final class EventPayloadSessionEndedRawPayload extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'endedByType' => is_string($value) ? $this->endedByType = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\EventPayloadSessionEndedRawPayload\ByTypeEnum::from($value) : parent::assignMember($name, $value),
+            'endedByType' => is_string($value) ? $this->endedByType = \InfobipSDK\Enums\EndedByTypeEnum::from($value) : parent::assignMember($name, $value),
             'invoker' => $value instanceof \stdClass ? $this->invoker = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\InvokerInfo($value) : parent::assignMember($name, $value),
             'person' => $value instanceof \stdClass ? $this->person = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\PersonBasicInfo($value) : parent::assignMember($name, $value),
             'sessionEnd' => is_string($value) ? $this->sessionEnd = $value : parent::assignMember($name, $value),

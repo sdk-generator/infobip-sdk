@@ -48,14 +48,14 @@ final class TemplateParam extends \SDKGenerator\Runtime\DTO
             $this->name = $value;
         }
     }
-    public \InfobipSDK\Enums\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d05084863a1fb3\TemplateParamType $type;
+    public \InfobipSDK\Enums\MessagesApiMessageHeaderTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'example' => is_string($value) ? $this->example = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d05084863a1fb3\TemplateParamType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\MessagesApiMessageHeaderTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -13,12 +13,12 @@ final class WhatsAppSenderRegistrationResponse extends \SDKGenerator\Runtime\DTO
         'status',
     ];
 
-    public \InfobipSDK\Enums\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\WhatsAppSenderRegistrationStatus $status;
+    public \InfobipSDK\Enums\WhatsAppSenderRegistrationStatusEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\WhatsAppSenderRegistrationStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\WhatsAppSenderRegistrationStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

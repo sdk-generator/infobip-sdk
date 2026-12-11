@@ -22,7 +22,7 @@ final class RcsTemplateProvidersResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of available template providers.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $providers {
+    public \TypedArray\StringArray $providers {
         set {
             $this->assigning('providers', $value);
             $this->providers = $value;
@@ -32,7 +32,7 @@ final class RcsTemplateProvidersResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'providers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->providers = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'providers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->providers = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

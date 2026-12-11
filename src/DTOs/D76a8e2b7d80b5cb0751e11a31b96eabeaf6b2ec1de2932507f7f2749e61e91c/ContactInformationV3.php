@@ -52,7 +52,7 @@ final class ContactInformationV3 extends \SDKGenerator\Runtime\DTO
             $this->sender = $value;
         }
     }
-    public \InfobipSDK\Enums\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\ContactInformationTypeV3 $type;
+    public \InfobipSDK\Enums\ContactInformationTypeV3Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -60,7 +60,7 @@ final class ContactInformationV3 extends \SDKGenerator\Runtime\DTO
             'identifier' => is_string($value) ? $this->identifier = $value : parent::assignMember($name, $value),
             'primary' => is_bool($value) ? $this->primary = $value : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\ContactInformationTypeV3::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ContactInformationTypeV3Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

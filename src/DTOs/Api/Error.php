@@ -59,11 +59,11 @@ final class Error extends \SDKGenerator\Runtime\DTO
     /**
      * List of available resources to recover from the error.
      */
-    public \InfobipSDK\Collections\Api\Error\ResourcesCollection $resources;
+    public \InfobipSDK\Collections\Api\ErrorResourceArray $resources;
     /**
      * List of violations that caused the error.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ValidationBadResponse\SkippableViolationsCollection $violations;
+    public \InfobipSDK\Collections\Api\ErrorViolationArray $violations;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -71,8 +71,8 @@ final class Error extends \SDKGenerator\Runtime\DTO
             'action' => is_string($value) ? $this->action = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'errorCode' => is_string($value) ? $this->errorCode = $value : parent::assignMember($name, $value),
-            'resources' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->resources = new \InfobipSDK\Collections\Api\Error\ResourcesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\Api\ErrorResource::class)) : parent::assignMember($name, $value),
-            'violations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->violations = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ValidationBadResponse\SkippableViolationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\Api\ErrorViolation::class)) : parent::assignMember($name, $value),
+            'resources' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->resources = new \InfobipSDK\Collections\Api\ErrorResourceArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\Api\ErrorResource::class)) : parent::assignMember($name, $value),
+            'violations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->violations = new \InfobipSDK\Collections\Api\ErrorViolationArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\Api\ErrorViolation::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

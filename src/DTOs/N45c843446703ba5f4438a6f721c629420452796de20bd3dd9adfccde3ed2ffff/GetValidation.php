@@ -57,8 +57,8 @@ final class GetValidation extends \SDKGenerator\Runtime\DTO
      *
      */
     public bool $disposable;
-    public \InfobipSDK\Enums\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ValidationReason $reason;
-    public \InfobipSDK\Enums\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ApiRisk $risk;
+    public \InfobipSDK\Enums\ValidationReasonEnum $reason;
+    public \InfobipSDK\Enums\ApiRiskEnum $risk;
     /**
      * Indicates whether email address is role-based.
      * A role-based email address is one that is associated with a specific function or group within an organization,
@@ -95,8 +95,8 @@ final class GetValidation extends \SDKGenerator\Runtime\DTO
             'detailedReasons' => is_string($value) ? $this->detailedReasons = $value : parent::assignMember($name, $value),
             'didYouMean' => is_string($value) ? $this->didYouMean = $value : parent::assignMember($name, $value),
             'disposable' => is_bool($value) ? $this->disposable = $value : parent::assignMember($name, $value),
-            'reason' => is_string($value) ? $this->reason = \InfobipSDK\Enums\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ValidationReason::from($value) : parent::assignMember($name, $value),
-            'risk' => is_string($value) ? $this->risk = \InfobipSDK\Enums\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ApiRisk::from($value) : parent::assignMember($name, $value),
+            'reason' => is_string($value) ? $this->reason = \InfobipSDK\Enums\ValidationReasonEnum::from($value) : parent::assignMember($name, $value),
+            'risk' => is_string($value) ? $this->risk = \InfobipSDK\Enums\ApiRiskEnum::from($value) : parent::assignMember($name, $value),
             'roleBased' => is_bool($value) ? $this->roleBased = $value : parent::assignMember($name, $value),
             'validMailbox' => is_string($value) ? $this->validMailbox = $value : parent::assignMember($name, $value),
             'validSyntax' => is_bool($value) ? $this->validSyntax = $value : parent::assignMember($name, $value),

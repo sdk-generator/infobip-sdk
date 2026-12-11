@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\Voice\Ivr\Resource1\Files;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'messageId' => 'messageId',
-            'number' => 'number',
-            'page' => 'page',
-            'pageSize' => 'pageSize',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

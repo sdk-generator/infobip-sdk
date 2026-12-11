@@ -19,13 +19,13 @@ final class InThreadAuthenticationReply extends \SDKGenerator\Runtime\DTO
      * Business-scoped passkey hash, present only when status is verified.
      */
     public string $businessScopedPasskeyHash;
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InThreadAuthenticationStatus $status;
+    public \InfobipSDK\Enums\InThreadAuthenticationStatusEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'businessScopedPasskeyHash' => is_string($value) ? $this->businessScopedPasskeyHash = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InThreadAuthenticationStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\InThreadAuthenticationStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

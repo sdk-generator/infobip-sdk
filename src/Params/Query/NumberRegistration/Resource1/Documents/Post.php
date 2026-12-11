@@ -6,12 +6,7 @@ namespace InfobipSDK\Params\Query\NumberRegistration\Resource1\Documents;
 
 final class Post extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'entityId' => 'entityId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $applicationId;
     public ?string $entityId;

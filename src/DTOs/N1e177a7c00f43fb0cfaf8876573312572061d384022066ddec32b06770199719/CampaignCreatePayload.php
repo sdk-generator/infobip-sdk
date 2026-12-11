@@ -48,6 +48,7 @@ final class CampaignCreatePayload extends \SDKGenerator\Runtime\DTO
             'activeFrom' => is_string($value) ? $this->activeFrom = $value : parent::assignMember($name, $value),
             'activeUntil' => is_string($value) ? $this->activeUntil = $value : parent::assignMember($name, $value),
             'imageUrl' => is_string($value) ? $this->imageUrl = $value : parent::assignMember($name, $value),
+            'keywordSpec' => $value instanceof \stdClass ? $this->keywordSpec = new \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignCreatePayload\KeywordSpecMap($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'settings' => $value instanceof \stdClass ? $this->settings = new \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignSettings($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

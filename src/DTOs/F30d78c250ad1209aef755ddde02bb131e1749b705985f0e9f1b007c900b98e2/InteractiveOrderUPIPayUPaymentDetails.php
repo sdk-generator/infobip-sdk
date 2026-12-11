@@ -46,7 +46,7 @@ final class InteractiveOrderUPIPayUPaymentDetails extends \InfobipSDK\DTOs\F30d7
     /**
      * List of custom parameters corresponding to the transaction.
      */
-    public \InfobipSDK\Collections\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\AgentOsNoIdSubscriptionRequest\ResourcesCollection $callbackData {
+    public \InfobipSDK\Collections\StringMaxLength255MinLength0Array $callbackData {
         set {
             $this->assigning('callbackData', $value);
             $this->callbackData = $value;
@@ -102,7 +102,7 @@ final class InteractiveOrderUPIPayUPaymentDetails extends \InfobipSDK\DTOs\F30d7
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'callbackData' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->callbackData = new \InfobipSDK\Collections\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\AgentOsNoIdSubscriptionRequest\ResourcesCollection($value) : parent::assignMember($name, $value),
+            'callbackData' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMaxLength255MinLength0Array::class, 'string')) !== null ? $this->callbackData = $list : parent::assignMember($name, $value),
             'customerEmail' => is_string($value) ? $this->customerEmail = $value : parent::assignMember($name, $value),
             'customerFirstName' => is_string($value) ? $this->customerFirstName = $value : parent::assignMember($name, $value),
             'customerLastName' => is_string($value) ? $this->customerLastName = $value : parent::assignMember($name, $value),

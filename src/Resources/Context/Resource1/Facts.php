@@ -26,13 +26,6 @@ final class Facts extends \InfobipSDK\Client
         'success' => [
             204,
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -91,13 +84,6 @@ final class Facts extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -154,14 +140,6 @@ final class Facts extends \InfobipSDK\Client
         ],
         'success' => [
             201,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            409 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [
@@ -227,13 +205,6 @@ final class Facts extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -287,14 +258,6 @@ final class Facts extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [

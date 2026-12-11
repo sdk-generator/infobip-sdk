@@ -6,15 +6,7 @@ namespace InfobipSDK\Params\Query\KakaoBrandMessages\Resource1\Templates;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'page' => 'page',
-            'senderGroupKey' => 'senderGroupKey',
-            'senderKey' => 'senderKey',
-            'since' => 'since',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

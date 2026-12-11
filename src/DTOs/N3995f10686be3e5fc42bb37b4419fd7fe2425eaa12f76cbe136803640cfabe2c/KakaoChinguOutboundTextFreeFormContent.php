@@ -28,7 +28,7 @@ final class KakaoChinguOutboundTextFreeFormContent extends \InfobipSDK\DTOs\N399
      *  In case of multiple buttons, if `ADD_CHANNEL` is used together with `BUSINESS_FORM`, the `ADD_CHANNEL` button must be the first button used. In all other cases, the `BUSINESS_FORM` button must be used as the first button.
      *
      */
-    public \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundImageFreeFormContent\ButtonsCollection $buttons;
+    public \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\TextAndImageFreeFormButtonArray $buttons;
     public \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\Coupon $coupon;
     /**
      * Message text.

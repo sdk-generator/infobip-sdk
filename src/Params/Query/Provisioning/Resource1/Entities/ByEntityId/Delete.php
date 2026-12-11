@@ -6,11 +6,7 @@ namespace InfobipSDK\Params\Query\Provisioning\Resource1\Entities\ByEntityId;
 
 final class Delete extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'failOnLinkedResources' => 'failOnLinkedResources',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $failOnLinkedResources;
 

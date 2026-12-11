@@ -12,7 +12,7 @@ final class Config extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to get all Voice number masking configurations.
      */
-    public static function get(): \InfobipSDK\Collections\Voice\Masking\Resource2\Config\Get\Resource2ConfigCollection
+    public static function get(): \InfobipSDK\Collections\N322179e48f777ec7fa4be8d16ebc634ba865098b0ae9d513535e196958077f6c\NumberMaskingSetupResponseArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Voice\Masking\Resource2\Config::class)->get();
     }

@@ -23,12 +23,6 @@ final class Single extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N676955110d1a0dfd70a111f0d54754844fb76cec84585649da79c94c1af5f6bc\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N676955110d1a0dfd70a111f0d54754844fb76cec84585649da79c94c1af5f6bc\\ApiException',

@@ -33,97 +33,97 @@ final class IamPersonContactsV2 extends \SDKGenerator\Runtime\DTO
     /**
      * A list of person's Apple Business Chat destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $appleBusinessChat;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $appleBusinessChat;
     /**
      * A list of person's email addresses. Max 100 emails per person.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\EmailCollection $email;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamEmailContactV2Array $email;
     /**
      * A list of person's Messenger destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $facebook;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $facebook;
     /**
      * A list of person's Instagram destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $instagram;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $instagram;
     /**
      * A list of person's Instagram DM destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $instagramDm;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $instagramDm;
     /**
      * A list of person's Kakao Sangdam destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $kakaoSangdam;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $kakaoSangdam;
     /**
      * A list of person's KakaoTalk destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $kakaoTalk;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $kakaoTalk;
     /**
      * A list of person's Line destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $line;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $line;
     /**
      * A list of person's Live Chat destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $liveChat;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $liveChat;
     /**
      * A list of person's Open Channel destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $openChannel;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $openChannel;
     /**
      * A list of person's phone numbers. Max 100 numbers per person.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\PhoneCollection $phone;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPhoneContactV2Array $phone;
     /**
      * List of person's push registrations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\PushCollection $push;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPushContactV2Array $push;
     /**
      * A list of person's Telegram destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $telegram;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $telegram;
     /**
      * A list of person's TikTok Business Messaging destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $tiktokBm;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $tiktokBm;
     /**
      * A list of person's Viber Bots destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $viberBots;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $viberBots;
     /**
      * A list of person's web push destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\WebpushCollection $webpush;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\CommonPushContactArray $webpush;
     /**
      * A list of person's WhatsApp destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $whatsapp;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $whatsapp;
     /**
      * A list of person's Zalo Follower destinations.
      */
-    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection $zaloFollower;
+    public \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array $zaloFollower;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'appleBusinessChat' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->appleBusinessChat = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'email' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->email = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\EmailCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamEmailContactV2::class)) : parent::assignMember($name, $value),
-            'facebook' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->facebook = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'instagram' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->instagram = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'instagramDm' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->instagramDm = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'kakaoSangdam' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->kakaoSangdam = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'kakaoTalk' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->kakaoTalk = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'line' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->line = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'liveChat' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->liveChat = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'openChannel' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->openChannel = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'phone' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->phone = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\PhoneCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPhoneContactV2::class)) : parent::assignMember($name, $value),
-            'push' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->push = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\PushCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPushContactV2::class)) : parent::assignMember($name, $value),
-            'telegram' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->telegram = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'tiktokBm' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiktokBm = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'viberBots' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->viberBots = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'webpush' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->webpush = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\WebpushCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\CommonPushContact::class)) : parent::assignMember($name, $value),
-            'whatsapp' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->whatsapp = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
-            'zaloFollower' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->zaloFollower = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2\BusinessChatCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'appleBusinessChat' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->appleBusinessChat = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'email' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->email = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamEmailContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamEmailContactV2::class)) : parent::assignMember($name, $value),
+            'facebook' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->facebook = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'instagram' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->instagram = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'instagramDm' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->instagramDm = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'kakaoSangdam' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->kakaoSangdam = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'kakaoTalk' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->kakaoTalk = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'line' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->line = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'liveChat' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->liveChat = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'openChannel' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->openChannel = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'phone' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->phone = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPhoneContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPhoneContactV2::class)) : parent::assignMember($name, $value),
+            'push' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->push = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPushContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPushContactV2::class)) : parent::assignMember($name, $value),
+            'telegram' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->telegram = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'tiktokBm' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tiktokBm = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'viberBots' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->viberBots = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'webpush' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->webpush = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\CommonPushContactArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\CommonPushContact::class)) : parent::assignMember($name, $value),
+            'whatsapp' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->whatsapp = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
+            'zaloFollower' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->zaloFollower = new \InfobipSDK\Collections\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2Array(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamOttContactV2::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

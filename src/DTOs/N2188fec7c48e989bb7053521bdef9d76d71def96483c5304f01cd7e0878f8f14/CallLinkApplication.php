@@ -28,7 +28,7 @@ final class CallLinkApplication extends \InfobipSDK\DTOs\N2188fec7c48e989bb70535
      * Destination the call was made towards. For WEBRTC calls, this is the WebRTC identity. For PHONE calls, this is the phone number. For ROOM calls, this is the room name.
      */
     public string $destinationData;
-    public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallLinkDestination $destinationType;
+    public \InfobipSDK\Enums\CallLinkDestinationEnum $destinationType;
     /**
      * Date and time when the (last) call recording ended.
      * Format: date-time
@@ -50,7 +50,7 @@ final class CallLinkApplication extends \InfobipSDK\DTOs\N2188fec7c48e989bb70535
             'callLinkConfigId' => is_string($value) ? $this->callLinkConfigId = $value : parent::assignMember($name, $value),
             'callLinkId' => is_string($value) ? $this->callLinkId = $value : parent::assignMember($name, $value),
             'destinationData' => is_string($value) ? $this->destinationData = $value : parent::assignMember($name, $value),
-            'destinationType' => is_string($value) ? $this->destinationType = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallLinkDestination::from($value) : parent::assignMember($name, $value),
+            'destinationType' => is_string($value) ? $this->destinationType = \InfobipSDK\Enums\CallLinkDestinationEnum::from($value) : parent::assignMember($name, $value),
             'endTime' => is_string($value) ? $this->endTime = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),

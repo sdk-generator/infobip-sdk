@@ -31,13 +31,13 @@ final class SendingSpeedLimit extends \SDKGenerator\Runtime\DTO
             $this->amount = $value;
         }
     }
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\SpeedLimitTimeUnit $timeUnit;
+    public \InfobipSDK\Enums\SpeedLimitTimeUnitEnum $timeUnit;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'amount' => is_int($value) ? $this->amount = $value : parent::assignMember($name, $value),
-            'timeUnit' => is_string($value) ? $this->timeUnit = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\SpeedLimitTimeUnit::from($value) : parent::assignMember($name, $value),
+            'timeUnit' => is_string($value) ? $this->timeUnit = \InfobipSDK\Enums\SpeedLimitTimeUnitEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

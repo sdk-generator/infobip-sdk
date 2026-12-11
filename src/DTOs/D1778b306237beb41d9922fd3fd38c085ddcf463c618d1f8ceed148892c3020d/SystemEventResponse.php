@@ -26,6 +26,7 @@ final class SystemEventResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'content' => $value instanceof \stdClass ? $this->content = new \InfobipSDK\DTOs\D1778b306237beb41d9922fd3fd38c085ddcf463c618d1f8ceed148892c3020d\SystemEventResponse\ContentDTO($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

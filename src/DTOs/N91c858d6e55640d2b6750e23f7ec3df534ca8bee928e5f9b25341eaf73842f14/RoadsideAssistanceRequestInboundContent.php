@@ -24,6 +24,7 @@ final class RoadsideAssistanceRequestInboundContent extends \InfobipSDK\DTOs\N91
     {
         match ($name) {
             'location' => $value instanceof \stdClass ? $this->location = new \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\Location($value) : parent::assignMember($name, $value),
+            'request' => $value instanceof \stdClass ? $this->request = new \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\RoadsideAssistanceRequestInboundContent\Map($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -20,7 +20,7 @@ final class ApiKeyResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of allowed IP addresses from which this API key will be used. Authentication will fail from any other IP not specified in this list.
      */
-    public \InfobipSDK\Collections\StringCollection $allowedIPs;
+    public \TypedArray\StringArray $allowedIPs;
     /**
      * Is API key enabled.
      */
@@ -36,7 +36,7 @@ final class ApiKeyResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of permissions this API key has granted.
      */
-    public \InfobipSDK\Collections\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKeyResponse\PermissionsCollection $permissions;
+    public \InfobipSDK\Collections\PermissionEnumArray $permissions;
     /**
      * Authentication key. Use this value for authentication on API. Keep this in secure storage and don't share it.
      */
@@ -56,7 +56,7 @@ final class ApiKeyResponse extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'accountKey' => is_string($value) ? $this->accountKey = $value : parent::assignMember($name, $value),
-            'allowedIPs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->allowedIPs = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'allowedIPs' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->allowedIPs = $list : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),

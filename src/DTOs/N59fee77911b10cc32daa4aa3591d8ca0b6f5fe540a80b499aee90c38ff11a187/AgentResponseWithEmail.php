@@ -27,7 +27,7 @@ final class AgentResponseWithEmail extends \SDKGenerator\Runtime\DTO
         'updatedAt',
     ];
 
-    public \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentStatusGroup $availability;
+    public \InfobipSDK\Enums\AgentStatusGroupEnum $availability;
     /**
      * Time stamp when agent is created.
      * Format: date-time
@@ -54,8 +54,8 @@ final class AgentResponseWithEmail extends \SDKGenerator\Runtime\DTO
      * Agent ID.
      */
     public string $id;
-    public \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentRole $role;
-    public \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentStatusGroup $status;
+    public \InfobipSDK\Enums\AgentRoleEnum $role;
+    public \InfobipSDK\Enums\AgentStatusGroupEnum $status;
     /**
      * Time stamp when agent is last updated.
      * Format: date-time
@@ -65,14 +65,14 @@ final class AgentResponseWithEmail extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'availability' => is_string($value) ? $this->availability = \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentStatusGroup::from($value) : parent::assignMember($name, $value),
+            'availability' => is_string($value) ? $this->availability = \InfobipSDK\Enums\AgentStatusGroupEnum::from($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
             'email' => is_string($value) ? $this->email = $value : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'role' => is_string($value) ? $this->role = \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentRole::from($value) : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentStatusGroup::from($value) : parent::assignMember($name, $value),
+            'role' => is_string($value) ? $this->role = \InfobipSDK\Enums\AgentRoleEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\AgentStatusGroupEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

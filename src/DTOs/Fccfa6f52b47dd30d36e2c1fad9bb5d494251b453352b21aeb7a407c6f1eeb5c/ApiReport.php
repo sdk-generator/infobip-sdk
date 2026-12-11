@@ -25,7 +25,7 @@ final class ApiReport extends \SDKGenerator\Runtime\DTO
      * Callback data sent through callbackData field in Send PUSH notifications or Send bulk PUSH notifications API methods.
      */
     public string $callbackData;
-    public \InfobipSDK\Enums\N999e23a63911c41e6f288f288564c4bc2e6a35a6f2a9edba53ecac8c52fe9339\OMNIChannel $channel;
+    public \InfobipSDK\Enums\OMNIChannel\N999e23a63911c41e6f288f288564c4bc2e6a35a6f2a9edba53ecac8c52fe9339Enum $channel;
     /**
      * Tells when the message was finished processing by Infobip (ie. delivered to destination, delivered to destination network, etc.)
      * Format: date-time
@@ -67,7 +67,7 @@ final class ApiReport extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N999e23a63911c41e6f288f288564c4bc2e6a35a6f2a9edba53ecac8c52fe9339\OMNIChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\OMNIChannel\N999e23a63911c41e6f288f288564c4bc2e6a35a6f2a9edba53ecac8c52fe9339Enum::from($value) : parent::assignMember($name, $value),
             'doneAt' => is_string($value) ? $this->doneAt = $value : parent::assignMember($name, $value),
             'error' => $value instanceof \stdClass ? $this->error = new \InfobipSDK\DTOs\Fccfa6f52b47dd30d36e2c1fad9bb5d494251b453352b21aeb7a407c6f1eeb5c\Error($value) : parent::assignMember($name, $value),
             'mccMnc' => is_string($value) ? $this->mccMnc = $value : parent::assignMember($name, $value),

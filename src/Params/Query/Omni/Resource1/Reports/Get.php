@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\Omni\Resource1\Reports;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'bulkId' => 'bulkId',
-            'channel' => 'channel',
-            'limit' => 'limit',
-            'messageId' => 'messageId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [
@@ -23,7 +16,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     ];
 
     public ?string $bulkId;
-    public ?\InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\OmniChannel $channel;
+    public ?\InfobipSDK\Enums\OMNIChannel\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum $channel;
     public ?int $limit {
         set {
             $this->assigning('limit', $value);
@@ -32,7 +25,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     }
     public ?string $messageId;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $bulkId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\OmniChannel|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $messageId = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $bulkId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\OMNIChannel\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $messageId = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($bulkId !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->bulkId = $bulkId;

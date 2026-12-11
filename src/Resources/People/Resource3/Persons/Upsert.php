@@ -26,13 +26,6 @@ final class Upsert extends \InfobipSDK\Client
         'success' => [
             207,
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -95,13 +88,6 @@ final class Upsert extends \InfobipSDK\Client
         ],
         'success' => [
             207,
-        ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [

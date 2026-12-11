@@ -37,7 +37,7 @@ final class KakaoChinguOutboundItemListFreeFormContent extends \InfobipSDK\DTOs\
      *  In case of multiple buttons, if `ADD_CHANNEL` is used together with `BUSINESS_FORM`, the `ADD_CHANNEL` button must be the last button used. In all other cases, the `BUSINESS_FORM` button must be used as the last button.
      *
      */
-    public \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\CarouselCommerceFreeFormElementAttachment\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\RichContentFreeFormButtonArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;
@@ -56,7 +56,7 @@ final class KakaoChinguOutboundItemListFreeFormContent extends \InfobipSDK\DTOs\
     /**
      * List of 3-5 item list elements. First item title: maximum 25 characters. Remaining items: maximum 30 characters.
      */
-    public \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundItemListFreeFormContent\ListCollection $itemList {
+    public \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\ItemListElementArray $itemList {
         set {
             $this->assigning('itemList', $value);
             $this->itemList = $value;
@@ -68,7 +68,7 @@ final class KakaoChinguOutboundItemListFreeFormContent extends \InfobipSDK\DTOs\
         match ($name) {
             'coupon' => $value instanceof \stdClass ? $this->coupon = new \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\LongDescriptionCoupon($value) : parent::assignMember($name, $value),
             'header' => is_string($value) ? $this->header = $value : parent::assignMember($name, $value),
-            'itemList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->itemList = new \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundItemListFreeFormContent\ListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\ItemListElement::class)) : parent::assignMember($name, $value),
+            'itemList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->itemList = new \InfobipSDK\Collections\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\ItemListElementArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\ItemListElement::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

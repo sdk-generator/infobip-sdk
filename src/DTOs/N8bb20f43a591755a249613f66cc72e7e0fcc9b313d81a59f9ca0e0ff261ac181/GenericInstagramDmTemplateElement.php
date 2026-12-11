@@ -28,7 +28,7 @@ final class GenericInstagramDmTemplateElement extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Collections\N8bb20f43a591755a249613f66cc72e7e0fcc9b313d81a59f9ca0e0ff261ac181\GenericInstagramDmTemplateElement\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N8bb20f43a591755a249613f66cc72e7e0fcc9b313d81a59f9ca0e0ff261ac181\InstagramDmButtonArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

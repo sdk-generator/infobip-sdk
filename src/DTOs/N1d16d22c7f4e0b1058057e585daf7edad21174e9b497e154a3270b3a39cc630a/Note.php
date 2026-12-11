@@ -20,7 +20,7 @@ final class Note extends \SDKGenerator\Runtime\DTO
      * Note content.
      * Example: "Note Content"
      */
-    public \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Note\ContentDTO $content;
+    public \stdClass $content;
     /**
      * Note ID. UUID v4.
      * Example: "c0cc9ec3-9b59-4c2a-8230-421530f5329c"
@@ -30,13 +30,13 @@ final class Note extends \SDKGenerator\Runtime\DTO
      * Note type.
      * Example: "INTERNAL"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Note\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\Value1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630aNoteEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Note\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\Value1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630aNoteEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

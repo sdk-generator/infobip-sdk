@@ -23,14 +23,6 @@ final class Attachments extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -57,7 +49,7 @@ final class Attachments extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\InfobipSDK\\Collections\\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\\EmailTemplate\\AttachmentsCollection',
+        'responseType' => '\\InfobipSDK\\Collections\\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\\AttachmentArray',
     ];
 
     /**
@@ -65,9 +57,9 @@ final class Attachments extends \InfobipSDK\Client
      *
      * Retrieves a list of attachments associated with a specific email template.
      */
-    public function get(int $templateId): \InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate\AttachmentsCollection
+    public function get(int $templateId): \InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\AttachmentArray
     {
-        /** @var \InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate\AttachmentsCollection $result */
+        /** @var \InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\AttachmentArray $result */
         $result = $this->executeInputs(self::operation(self::GET), path: ['templateId' => $templateId]);
         return $result;
     }
@@ -91,14 +83,6 @@ final class Attachments extends \InfobipSDK\Client
         ],
         'success' => [
             201,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [
@@ -172,14 +156,6 @@ final class Attachments extends \InfobipSDK\Client
         ],
         'success' => [
             204,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [

@@ -15,13 +15,13 @@ final class CampaignBuilderResultCta extends \SDKGenerator\Runtime\DTO
      * Description of the call-to-action
      */
     public string $description;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PromotionMethodType $promotionMethod;
+    public \InfobipSDK\Enums\PromotionMethodTypeEnum $promotionMethod;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'promotionMethod' => is_string($value) ? $this->promotionMethod = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PromotionMethodType::from($value) : parent::assignMember($name, $value),
+            'promotionMethod' => is_string($value) ? $this->promotionMethod = \InfobipSDK\Enums\PromotionMethodTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

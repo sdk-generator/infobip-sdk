@@ -26,7 +26,7 @@ final class LineOaInboundMemberLeaveEventContent extends \InfobipSDK\DTOs\N53932
      * LINE user IDs of members who left.
      * Example: ["U4af4980629c7d8b0ec2081de268c027d"]
      */
-    public \InfobipSDK\Collections\StringCollection $members {
+    public \TypedArray\StringArray $members {
         set {
             $this->assigning('members', $value);
             $this->members = $value;
@@ -42,7 +42,7 @@ final class LineOaInboundMemberLeaveEventContent extends \InfobipSDK\DTOs\N53932
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->members = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'members' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->members = $list : parent::assignMember($name, $value),
             'timestamp' => is_int($value) ? $this->timestamp = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

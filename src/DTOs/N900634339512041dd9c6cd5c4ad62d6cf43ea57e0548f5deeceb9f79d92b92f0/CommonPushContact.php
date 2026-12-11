@@ -38,8 +38,10 @@ final class CommonPushContact extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'additionalData' => $value instanceof \stdClass ? $this->additionalData = new \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\CommonPushContact\AdditionalDataMap($value) : parent::assignMember($name, $value),
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
             'registrationId' => is_string($value) ? $this->registrationId = $value : parent::assignMember($name, $value),
+            'systemData' => $value instanceof \stdClass ? $this->systemData = new \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\CommonPushContact\SystemDataMap($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

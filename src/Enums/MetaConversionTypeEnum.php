@@ -1,0 +1,29 @@
+<?php
+
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums;
+
+/**
+ * Type of the conversion. Can be `PURCHASE` or `LEAD_SUBMITTED`.
+ *
+ * Used by:
+ * - 52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60.MetaConversionType
+ */
+enum MetaConversionTypeEnum: string
+{
+    case ADDTOCART = 'ADD_TO_CART';
+    case CARTABANDONED = 'CART_ABANDONED';
+    case INITIATECHECKOUT = 'INITIATE_CHECKOUT';
+    case LEADSUBMITTED = 'LEAD_SUBMITTED';
+    case ORDERCANCELED = 'ORDER_CANCELED';
+    case ORDERCREATED = 'ORDER_CREATED';
+    case ORDERDELIVERED = 'ORDER_DELIVERED';
+    case ORDERRETURNED = 'ORDER_RETURNED';
+    case ORDERSHIPPED = 'ORDER_SHIPPED';
+    case PURCHASE = 'PURCHASE';
+    case QUALIFIEDLEAD = 'QUALIFIED_LEAD';
+    case RATINGPROVIDED = 'RATING_PROVIDED';
+    case REVIEWPROVIDED = 'REVIEW_PROVIDED';
+    case VIEWCONTENT = 'VIEW_CONTENT';
+}

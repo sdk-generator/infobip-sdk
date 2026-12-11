@@ -26,13 +26,6 @@ final class Blocklists extends \InfobipSDK\Client
         'success' => [
             202,
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Bad08f31d0530c669218bdbac07f91125fbbb50284a2712ce5d27fb95dd26628\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Bad08f31d0530c669218bdbac07f91125fbbb50284a2712ce5d27fb95dd26628\\ApiException',
@@ -101,13 +94,6 @@ final class Blocklists extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Bad08f31d0530c669218bdbac07f91125fbbb50284a2712ce5d27fb95dd26628\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Bad08f31d0530c669218bdbac07f91125fbbb50284a2712ce5d27fb95dd26628\\ApiException',
@@ -164,13 +150,6 @@ final class Blocklists extends \InfobipSDK\Client
         ],
         'success' => [
             202,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Bad08f31d0530c669218bdbac07f91125fbbb50284a2712ce5d27fb95dd26628\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [

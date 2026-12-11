@@ -39,7 +39,7 @@ final class RichContentFreeFormUrlButton extends \InfobipSDK\DTOs\N3995f10686be3
             $this->name = $value;
         }
     }
-    public \InfobipSDK\Enums\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\RichContentFreeFormButtonTarget $target;
+    public \InfobipSDK\Enums\RichContentFreeFormButtonTargetEnum $target;
     /**
      * URL to redirect when a user is in a mobile environment. Must be a valid URL starting with `https://` or `http://`.
      */
@@ -63,7 +63,7 @@ final class RichContentFreeFormUrlButton extends \InfobipSDK\DTOs\N3995f10686be3
     {
         match ($name) {
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'target' => is_string($value) ? $this->target = \InfobipSDK\Enums\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\RichContentFreeFormButtonTarget::from($value) : parent::assignMember($name, $value),
+            'target' => is_string($value) ? $this->target = \InfobipSDK\Enums\RichContentFreeFormButtonTargetEnum::from($value) : parent::assignMember($name, $value),
             'urlMobile' => is_string($value) ? $this->urlMobile = $value : parent::assignMember($name, $value),
             'urlPc' => is_string($value) ? $this->urlPc = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

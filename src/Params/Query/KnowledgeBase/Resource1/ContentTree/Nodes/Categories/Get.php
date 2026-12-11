@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\KnowledgeBase\Resource1\ContentTree\Nodes\Cate
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'expandedToNodeId' => 'expandedToNodeId',
-            'page' => 'page',
-            'size' => 'size',
-            'sort' => 'sort',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

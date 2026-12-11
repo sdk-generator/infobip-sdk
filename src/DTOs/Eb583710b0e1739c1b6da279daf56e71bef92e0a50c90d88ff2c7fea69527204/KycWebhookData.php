@@ -20,7 +20,7 @@ final class KycWebhookData extends \SDKGenerator\Runtime\DTO
      * Biometric vector associated with the end user. Used, if Infobip does not store the vector.
      * Example: [-0.09652680158615112,0.07107646763324738,-0.029479391872882843,-0.006973235867917538]
      */
-    public \InfobipSDK\Collections\FloatCollection $biometricVector;
+    public \TypedArray\FloatArray $biometricVector;
     /**
      * Confidence score between face images from a document and a selfie. Possible values are numbers between `0.00` and `100.00`. The closer the number is to `100.00`, the more likely it is that the images match.
      * Example: 83
@@ -44,7 +44,7 @@ final class KycWebhookData extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'biometricReference' => is_string($value) ? $this->biometricReference = $value : parent::assignMember($name, $value),
-            'biometricVector' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_float($item)) ? $this->biometricVector = new \InfobipSDK\Collections\FloatCollection($value) : parent::assignMember($name, $value),
+            'biometricVector' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\FloatArray::class, 'float')) !== null ? $this->biometricVector = $list : parent::assignMember($name, $value),
             'faceConfidenceScore' => is_float($value) ? $this->faceConfidenceScore = $value : parent::assignMember($name, $value),
             'faceDistance' => is_float($value) ? $this->faceDistance = $value : parent::assignMember($name, $value),
             'faceMatch' => is_bool($value) ? $this->faceMatch = $value : parent::assignMember($name, $value),

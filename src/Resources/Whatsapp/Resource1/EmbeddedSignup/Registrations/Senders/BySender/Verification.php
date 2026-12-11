@@ -26,14 +26,6 @@ final class Verification extends \InfobipSDK\Client
         'success' => [
             202,
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N2d9ba0ce97cbc02fae57e41d1bc0e149a861cca6355f94de8d80841221b66e06\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N2d9ba0ce97cbc02fae57e41d1bc0e149a861cca6355f94de8d80841221b66e06\\ApiException',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N2d9ba0ce97cbc02fae57e41d1bc0e149a861cca6355f94de8d80841221b66e06\\ApiException',
@@ -104,14 +96,6 @@ final class Verification extends \InfobipSDK\Client
         ],
         'success' => [
             202,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N2d9ba0ce97cbc02fae57e41d1bc0e149a861cca6355f94de8d80841221b66e06\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N2d9ba0ce97cbc02fae57e41d1bc0e149a861cca6355f94de8d80841221b66e06\\ApiException',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [

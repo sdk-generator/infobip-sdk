@@ -6,11 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Resource2\Conversations\ByConversationId
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'formId' => 'formId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $formId;
 

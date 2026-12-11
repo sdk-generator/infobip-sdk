@@ -45,7 +45,7 @@ final class MessagesApiIncomingMessageResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Incoming messages
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiIncomingMessage\ResultsCollection $results;
+    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiInboundEventArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {

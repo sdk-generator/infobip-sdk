@@ -28,7 +28,7 @@ final class CreateFlowRequest extends \SDKGenerator\Runtime\DTO
      * Categories of the flow.
      * Example: "SIGN_UP"
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\CreateFlowRequest\CategoriesCollection $categories {
+    public \InfobipSDK\Collections\FlowCategoryEnumArray $categories {
         set {
             $this->assigning('categories', $value);
             $this->categories = $value;

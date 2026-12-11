@@ -22,8 +22,8 @@ final class HttpForwardAction extends \InfobipSDK\DTOs\N7c77a2c703ce12a601f12056
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ContentType $contentType;
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\HttpMethod $httpMethod;
+    public \InfobipSDK\Enums\ContentType\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553Enum $contentType;
+    public \InfobipSDK\Enums\MarkupHttpMethodEnum $httpMethod;
     /**
      * Specifies URL where message will be pushed.
      */
@@ -37,8 +37,8 @@ final class HttpForwardAction extends \InfobipSDK\DTOs\N7c77a2c703ce12a601f12056
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'contentType' => is_string($value) ? $this->contentType = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ContentType::from($value) : parent::assignMember($name, $value),
-            'httpMethod' => is_string($value) ? $this->httpMethod = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\HttpMethod::from($value) : parent::assignMember($name, $value),
+            'contentType' => is_string($value) ? $this->contentType = \InfobipSDK\Enums\ContentType\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553Enum::from($value) : parent::assignMember($name, $value),
+            'httpMethod' => is_string($value) ? $this->httpMethod = \InfobipSDK\Enums\MarkupHttpMethodEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

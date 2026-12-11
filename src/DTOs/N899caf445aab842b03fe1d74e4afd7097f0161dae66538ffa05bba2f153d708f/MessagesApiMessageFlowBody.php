@@ -50,7 +50,7 @@ final class MessagesApiMessageFlowBody extends \InfobipSDK\DTOs\N899caf445aab842
             $this->id = $value;
         }
     }
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageFlowMode $mode;
+    public \InfobipSDK\Enums\WorkflowStatusEnum $mode;
     /**
      * Text to be sent.
      */
@@ -75,7 +75,7 @@ final class MessagesApiMessageFlowBody extends \InfobipSDK\DTOs\N899caf445aab842
         match ($name) {
             'buttonText' => is_string($value) ? $this->buttonText = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'mode' => is_string($value) ? $this->mode = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageFlowMode::from($value) : parent::assignMember($name, $value),
+            'mode' => is_string($value) ? $this->mode = \InfobipSDK\Enums\WorkflowStatusEnum::from($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'token' => is_string($value) ? $this->token = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

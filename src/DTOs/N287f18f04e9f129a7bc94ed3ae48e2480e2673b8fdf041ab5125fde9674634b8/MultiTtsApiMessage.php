@@ -42,7 +42,7 @@ final class MultiTtsApiMessage extends \SDKGenerator\Runtime\DTO
     /**
      * Phone number of the recipient. Phone number must be written in E.164 standard format (Example: 41793026727). Maximum number of phone numbers listed is 20k.
      */
-    public \InfobipSDK\Collections\StringCollection $to {
+    public \TypedArray\StringArray $to {
         set {
             $this->assigning('to', $value);
             $this->to = $value;
@@ -57,7 +57,7 @@ final class MultiTtsApiMessage extends \SDKGenerator\Runtime\DTO
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
-            'to' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->to = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'to' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->to = $list : parent::assignMember($name, $value),
             'voice' => $value instanceof \stdClass ? $this->voice = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Voice($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

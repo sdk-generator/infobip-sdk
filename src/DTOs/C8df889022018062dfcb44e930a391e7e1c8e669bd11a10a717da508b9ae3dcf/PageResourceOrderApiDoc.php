@@ -13,7 +13,7 @@ final class PageResourceOrderApiDoc extends \SDKGenerator\Runtime\DTO
     /**
      * The list of the results for this page.
      */
-    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\PageResourceOrderApiDoc\ResultsCollection $results;
+    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\PageResourceOrderApiDoc\ResultsArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {

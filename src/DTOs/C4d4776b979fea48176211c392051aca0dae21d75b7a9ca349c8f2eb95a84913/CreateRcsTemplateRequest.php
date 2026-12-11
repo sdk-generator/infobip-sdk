@@ -30,7 +30,7 @@ final class CreateRcsTemplateRequest extends \SDKGenerator\Runtime\DTO
      * List of providers with which the template should be registered. For list of available providers please check [Get RCS template providers](#channels/rcs/rcs-service-management/rcs-template-management/rcs-template-providers) endpoint. Please note that default value is empty array and in that case the template will be registered with all providers available for given sender.
      * Example: ["INDIA_VI"]
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ExternalTenDlcCampaign\NumberKeysCollection $providers {
+    public \InfobipSDK\Collections\StringMinLength1Array $providers {
         set {
             $this->assigning('providers', $value);
             $this->providers = $value;
@@ -50,7 +50,7 @@ final class CreateRcsTemplateRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'providers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->providers = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ExternalTenDlcCampaign\NumberKeysCollection($value) : parent::assignMember($name, $value),
+            'providers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMinLength1Array::class, 'string')) !== null ? $this->providers = $list : parent::assignMember($name, $value),
             'templateName' => is_string($value) ? $this->templateName = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

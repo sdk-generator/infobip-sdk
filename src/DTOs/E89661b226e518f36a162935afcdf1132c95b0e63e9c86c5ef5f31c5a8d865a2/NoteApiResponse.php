@@ -31,7 +31,7 @@ final class NoteApiResponse extends \SDKGenerator\Runtime\DTO
      * Note Id
      */
     public string $id;
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteType $type;
+    public \InfobipSDK\Enums\NoteTypeEnum $type;
     /**
      * Time stamp when note is updated.
      * Format: date-time
@@ -46,7 +46,7 @@ final class NoteApiResponse extends \SDKGenerator\Runtime\DTO
             'conversationId' => is_string($value) ? $this->conversationId = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\NoteType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\NoteTypeEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

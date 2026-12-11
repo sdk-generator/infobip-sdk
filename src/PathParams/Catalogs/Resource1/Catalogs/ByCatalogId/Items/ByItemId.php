@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items;
 
-final class ByItemId extends \SDKGenerator\Runtime\DTO
+final class ByItemId extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'catalogId',
         'itemId',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'catalogId' => 'catalogId',
-            'itemId' => 'itemId',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
     public int $catalogId;
     public int $itemId;
+
+    public function __construct(int $catalogId, int $itemId)
+    {
+        $this->catalogId = $catalogId;
+        $this->itemId = $itemId;
+        $this->validateLevel('request');
+    }
 }

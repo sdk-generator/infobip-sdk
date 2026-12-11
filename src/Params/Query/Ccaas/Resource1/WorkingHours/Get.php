@@ -6,20 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Resource1\WorkingHours;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'createdAfter' => 'createdAfter',
-            'createdBefore' => 'createdBefore',
-            'enabled' => 'enabled',
-            'isDefault' => 'isDefault',
-            'limit' => 'limit',
-            'name' => 'name',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-            'updatedAfter' => 'updatedAfter',
-            'updatedBefore' => 'updatedBefore',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

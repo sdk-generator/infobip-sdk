@@ -23,12 +23,6 @@ final class Ips extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',

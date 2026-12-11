@@ -30,7 +30,7 @@ final class NcNotifyRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Array of phone numbers to look up. Numbers must be in international format (Example: `41793026727`). Numbers longer than 256 characters in the request will be clipped during processing. The clipped numbers will be included in the response, reports, and logs.
      */
-    public \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection $to {
+    public \InfobipSDK\Collections\StringMinLength1Array $to {
         set {
             $this->assigning('to', $value);
             $this->to = $value;
@@ -42,7 +42,7 @@ final class NcNotifyRequest extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'notifyContentType' => is_string($value) ? $this->notifyContentType = $value : parent::assignMember($name, $value),
             'notifyUrl' => is_string($value) ? $this->notifyUrl = $value : parent::assignMember($name, $value),
-            'to' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->to = new \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection($value) : parent::assignMember($name, $value),
+            'to' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMinLength1Array::class, 'string')) !== null ? $this->to = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

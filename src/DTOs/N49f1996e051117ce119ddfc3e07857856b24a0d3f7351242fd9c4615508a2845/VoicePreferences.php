@@ -16,13 +16,13 @@ final class VoicePreferences extends \SDKGenerator\Runtime\DTO
      * Example: "Joanna"
      */
     public string $voice;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Gender $voiceGender;
+    public \InfobipSDK\Enums\PushApiGenderEnum $voiceGender;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'voice' => is_string($value) ? $this->voice = $value : parent::assignMember($name, $value),
-            'voiceGender' => is_string($value) ? $this->voiceGender = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Gender::from($value) : parent::assignMember($name, $value),
+            'voiceGender' => is_string($value) ? $this->voiceGender = \InfobipSDK\Enums\PushApiGenderEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

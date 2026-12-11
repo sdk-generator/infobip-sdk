@@ -10,13 +10,13 @@ namespace InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90
  */
 final class AgentResponseResultPage extends \SDKGenerator\Runtime\DTO
 {
-    public \InfobipSDK\Collections\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponseResultPage\AgentsCollection $agents;
+    public \InfobipSDK\Collections\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponseArray $agents;
     public \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Pagination $pagination;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'agents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->agents = new \InfobipSDK\Collections\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponseResultPage\AgentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse::class)) : parent::assignMember($name, $value),
+            'agents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->agents = new \InfobipSDK\Collections\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\AgentResponse::class)) : parent::assignMember($name, $value),
             'pagination' => $value instanceof \stdClass ? $this->pagination = new \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Pagination($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

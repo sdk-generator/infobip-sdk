@@ -6,15 +6,7 @@ namespace InfobipSDK\Params\Query\KnowledgeBase\Resource1\Categories;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'name' => 'name',
-            'page' => 'page',
-            'scope' => 'scope',
-            'size' => 'size',
-            'sort' => 'sort',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [
@@ -35,7 +27,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->page = $value;
         }
     }
-    public ?\InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ContentScope $scope;
+    public ?\InfobipSDK\Enums\ContentScopeEnum $scope;
     public ?int $size {
         set {
             $this->assigning('size', $value);
@@ -44,7 +36,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     }
     public ?string $sort;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $name = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ContentScope|null|\SDKGenerator\Runtime\Omitted $scope = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sort = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $name = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\ContentScopeEnum|null|\SDKGenerator\Runtime\Omitted $scope = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sort = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($name !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->name = $name;

@@ -13,7 +13,7 @@ final class ConversationRoutingResultApiResponse extends \SDKGenerator\Runtime\D
      * Conversation Id.
      */
     public string $id;
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationPriority $priority;
+    public \InfobipSDK\Enums\ConversationPriorityEnum $priority;
     /**
      * Resolved queue Id.
      */
@@ -23,7 +23,7 @@ final class ConversationRoutingResultApiResponse extends \SDKGenerator\Runtime\D
     {
         match ($name) {
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'priority' => is_string($value) ? $this->priority = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationPriority::from($value) : parent::assignMember($name, $value),
+            'priority' => is_string($value) ? $this->priority = \InfobipSDK\Enums\ConversationPriorityEnum::from($value) : parent::assignMember($name, $value),
             'queueId' => is_string($value) ? $this->queueId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -36,7 +36,7 @@ final class RcsTemplateInnerCardContent extends \SDKGenerator\Runtime\DTO
         }
     }
     public \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CardMedia $media;
-    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateInnerCardContent\SuggestionsCollection $suggestions {
+    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateSuggestionArray $suggestions {
         set {
             $this->assigning('suggestions', $value);
             $this->suggestions = $value;

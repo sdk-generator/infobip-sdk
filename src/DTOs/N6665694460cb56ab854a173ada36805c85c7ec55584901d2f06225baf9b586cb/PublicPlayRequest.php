@@ -51,6 +51,7 @@ final class PublicPlayRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N6665694460cb56ab854a173ada36805c85c7ec55584901d2f06225baf9b586cb\PublicPlayRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'loopCount' => is_int($value) ? $this->loopCount = $value : parent::assignMember($name, $value),
             'offset' => is_int($value) ? $this->offset = $value : parent::assignMember($name, $value),
             'timeout' => is_int($value) ? $this->timeout = $value : parent::assignMember($name, $value),

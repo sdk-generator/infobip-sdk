@@ -14,5 +14,5 @@ final class WebhookCallbackResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Array of markup language instructions defining the call flow.
      */
-    public \InfobipSDK\Collections\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\WebhookCallbackResponse\ActionsCollection $actions;
+    public \InfobipSDK\Collections\Eaaf11bb9830fc826a8597df01bea6f2a14ef6d1ed129a4f6623981d52827778\WebhookCallbackResponse\ActionsArray $actions;
 }

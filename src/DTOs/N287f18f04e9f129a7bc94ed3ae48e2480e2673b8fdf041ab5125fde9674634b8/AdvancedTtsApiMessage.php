@@ -66,7 +66,7 @@ final class AdvancedTtsApiMessage extends \SDKGenerator\Runtime\DTO
     /**
      * Call transfers object enables transferring the ongoing call to another recipient(s) and establish a communication between your original recipient and additional one.
      */
-    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AdvancedTtsApiMessage\CallTransfersCollection $callTransfers;
+    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallTransferArray $callTransfers;
     /**
      * Additional client's data that will be sent on the notifyUrl. The maximum value is 700 characters. Example:  `Text containing some additional data needed in Delivery Report`.
      */
@@ -80,7 +80,7 @@ final class AdvancedTtsApiMessage extends \SDKGenerator\Runtime\DTO
     /**
      * Array of message destination addresses. Maximum number of destination addresses is 20k.
      */
-    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AdvancedTtsApiMessage\DestinationsCollection $destinations {
+    public \InfobipSDK\Collections\N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8\DestinationArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;
@@ -196,10 +196,10 @@ final class AdvancedTtsApiMessage extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'audioFileUrl' => is_string($value) ? $this->audioFileUrl = $value : parent::assignMember($name, $value),
             'callTimeout' => is_int($value) ? $this->callTimeout = $value : parent::assignMember($name, $value),
-            'callTransfers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->callTransfers = new \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AdvancedTtsApiMessage\CallTransfersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallTransfer::class)) : parent::assignMember($name, $value),
+            'callTransfers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->callTransfers = new \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallTransferArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallTransfer::class)) : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'deliveryTimeWindow' => $value instanceof \stdClass ? $this->deliveryTimeWindow = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\DeliveryTimeWindow($value) : parent::assignMember($name, $value),
-            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AdvancedTtsApiMessage\DestinationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8\Destination::class)) : parent::assignMember($name, $value),
+            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8\DestinationArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8\Destination::class)) : parent::assignMember($name, $value),
             'dtmfTimeout' => is_int($value) ? $this->dtmfTimeout = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),

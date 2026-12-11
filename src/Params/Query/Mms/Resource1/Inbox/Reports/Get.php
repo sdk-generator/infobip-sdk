@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Mms\Resource1\Inbox\Reports;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'entityId' => 'entityId',
-            'limit' => 'limit',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

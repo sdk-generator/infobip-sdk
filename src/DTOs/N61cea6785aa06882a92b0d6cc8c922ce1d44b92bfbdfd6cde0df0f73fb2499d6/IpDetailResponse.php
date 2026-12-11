@@ -40,7 +40,7 @@ final class IpDetailResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of IP addresses that are paired together.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $ipAddresses {
+    public \TypedArray\StringArray $ipAddresses {
         set {
             $this->assigning('ipAddresses', $value);
             $this->ipAddresses = $value;
@@ -49,7 +49,7 @@ final class IpDetailResponse extends \SDKGenerator\Runtime\DTO
     /**
      * IP pools which have assigned the provided dedicated IP.
      */
-    public \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpDetailResponse\PoolsCollection $pools {
+    public \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponseArray $pools {
         set {
             $this->assigning('pools', $value);
             $this->pools = $value;
@@ -61,8 +61,8 @@ final class IpDetailResponse extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'ip' => is_string($value) ? $this->ip = $value : parent::assignMember($name, $value),
-            'ipAddresses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->ipAddresses = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'pools' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->pools = new \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpDetailResponse\PoolsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponse::class)) : parent::assignMember($name, $value),
+            'ipAddresses' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->ipAddresses = $list : parent::assignMember($name, $value),
+            'pools' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->pools = new \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolResponse::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

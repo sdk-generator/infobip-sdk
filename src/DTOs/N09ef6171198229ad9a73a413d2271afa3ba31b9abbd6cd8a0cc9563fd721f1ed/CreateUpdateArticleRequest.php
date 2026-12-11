@@ -54,7 +54,7 @@ final class CreateUpdateArticleRequest extends \SDKGenerator\Runtime\DTO
      * List of attachment identifiers to link to the article.
      * Example: ["3fa85f64-5717-4562-b3fc-2c963f66afa6"]
      */
-    public \InfobipSDK\Collections\StringCollection $links;
+    public \TypedArray\StringArray $links;
     /**
      * Name of the article.
      * Example: "Getting Started with SMS API"
@@ -65,12 +65,12 @@ final class CreateUpdateArticleRequest extends \SDKGenerator\Runtime\DTO
             $this->name = $value;
         }
     }
-    public \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\WorkflowStatus $status;
+    public \InfobipSDK\Enums\WorkflowStatusEnum $status;
     /**
      * List of tag names to assign to the article.
      * Example: ["sms","api","getting-started"]
      */
-    public \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection $tags;
+    public \InfobipSDK\Collections\StringMinLength1Array $tags;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -78,10 +78,10 @@ final class CreateUpdateArticleRequest extends \SDKGenerator\Runtime\DTO
             'categoryId' => is_string($value) ? $this->categoryId = $value : parent::assignMember($name, $value),
             'content' => is_string($value) ? $this->content = $value : parent::assignMember($name, $value),
             'folderId' => is_string($value) ? $this->folderId = $value : parent::assignMember($name, $value),
-            'links' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->links = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'links' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->links = $list : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\WorkflowStatus::from($value) : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->tags = new \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\WorkflowStatusEnum::from($value) : parent::assignMember($name, $value),
+            'tags' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMinLength1Array::class, 'string')) !== null ? $this->tags = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

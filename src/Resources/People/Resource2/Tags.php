@@ -23,14 +23,6 @@ final class Tags extends \InfobipSDK\Client
                 'OAuth2' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -57,7 +49,7 @@ final class Tags extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\InfobipSDK\\Collections\\People\\Resource2\\Tags\\Get\\Resource2TagsCollection',
+        'responseType' => '\\InfobipSDK\\Collections\\N731de3b862f8fe6ae84afd9eafc472a32d21c61fcef8ad54ed49d0a754dea9e0\\IamTagV2Array',
     ];
 
     /**
@@ -65,9 +57,9 @@ final class Tags extends \InfobipSDK\Client
      *
      * Use this method to get a list of tags with pagination.
      */
-    public function get(?\InfobipSDK\Params\Query\People\Resource2\Tags\Get $query = null): \InfobipSDK\Collections\People\Resource2\Tags\Get\Resource2TagsCollection
+    public function get(?\InfobipSDK\Params\Query\People\Resource2\Tags\Get $query = null): \InfobipSDK\Collections\N731de3b862f8fe6ae84afd9eafc472a32d21c61fcef8ad54ed49d0a754dea9e0\IamTagV2Array
     {
-        /** @var \InfobipSDK\Collections\People\Resource2\Tags\Get\Resource2TagsCollection $result */
+        /** @var \InfobipSDK\Collections\N731de3b862f8fe6ae84afd9eafc472a32d21c61fcef8ad54ed49d0a754dea9e0\IamTagV2Array $result */
         $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
@@ -88,15 +80,6 @@ final class Tags extends \InfobipSDK\Client
             [
                 'OAuth2' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
         ],
         'errorResponses' => [
             400 => [
@@ -165,15 +148,6 @@ final class Tags extends \InfobipSDK\Client
             [
                 'OAuth2' => [],
             ],
-        ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
         ],
         'errorResponses' => [
             401 => [
@@ -255,15 +229,6 @@ final class Tags extends \InfobipSDK\Client
             [
                 'OAuth2' => [],
             ],
-        ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
         ],
         'errorResponses' => [
             401 => [

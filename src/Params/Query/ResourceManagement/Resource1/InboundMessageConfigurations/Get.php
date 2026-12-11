@@ -9,18 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'channel',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'channel' => 'channel',
-            'configurationKey' => 'configurationKey',
-            'countryCode' => 'countryCode',
-            'keyword' => 'keyword',
-            'number' => 'number',
-            'numberKey' => 'numberKey',
-            'resource' => 'resource',
-            'resourceKey' => 'resourceKey',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'countryCode' => [
@@ -32,7 +22,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         ],
     ];
 
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ConfigurationType $channel;
+    public \InfobipSDK\Enums\ConfigurationTypeEnum $channel;
     public ?string $configurationKey;
     public ?string $countryCode {
         set {
@@ -51,7 +41,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?string $resource;
     public ?string $resourceKey;
 
-    public function __construct(\InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ConfigurationType $channel, string|null|\SDKGenerator\Runtime\Omitted $configurationKey = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $countryCode = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $keyword = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $number = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $numberKey = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $resource = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $resourceKey = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\InfobipSDK\Enums\ConfigurationTypeEnum $channel, string|null|\SDKGenerator\Runtime\Omitted $configurationKey = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $countryCode = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $keyword = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $number = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $numberKey = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $resource = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $resourceKey = \SDKGenerator\Runtime\Omitted::Value)
     {
         $this->channel = $channel;
         if ($configurationKey !== \SDKGenerator\Runtime\Omitted::Value) {

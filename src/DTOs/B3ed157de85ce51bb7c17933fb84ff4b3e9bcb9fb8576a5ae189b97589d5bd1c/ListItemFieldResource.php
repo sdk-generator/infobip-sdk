@@ -34,7 +34,7 @@ final class ListItemFieldResource extends \SDKGenerator\Runtime\DTO
     /**
      * Field data type within a List item.<br>**Note**: `List` type is not allowed for nested fields.
      */
-    public \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ListItemFieldResource\TypeDTO $type;
+    public \stdClass $type;
 
     protected function assignMember(string $name, mixed $value): void
     {

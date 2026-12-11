@@ -30,7 +30,7 @@ final class MatchAmgModel extends \SDKGenerator\Runtime\DTO
      * Sender or application ID.
      */
     public string $sender;
-    public \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonUniqueFieldType $type;
+    public \InfobipSDK\Enums\PersonUniqueFieldType\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -38,7 +38,7 @@ final class MatchAmgModel extends \SDKGenerator\Runtime\DTO
             'identifier' => is_string($value) ? $this->identifier = $value : parent::assignMember($name, $value),
             'personId' => is_int($value) ? $this->personId = $value : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonUniqueFieldType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PersonUniqueFieldType\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

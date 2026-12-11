@@ -43,7 +43,7 @@ final class AppleMfbOutboundImageContent extends \SDKGenerator\Runtime\DTO
             $this->header = $value;
         }
     }
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType $type;
+    public \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum $type;
     /**
      * URL of the image being sent.
      */
@@ -59,7 +59,7 @@ final class AppleMfbOutboundImageContent extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'caption' => is_string($value) ? $this->caption = $value : parent::assignMember($name, $value),
             'header' => is_string($value) ? $this->header = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -34,7 +34,7 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update list of filtered items.
      */
-    public static function patch(int $catalogId, \InfobipSDK\Collections\ItemsBodyCollection $body, ?\InfobipSDK\Params\Query\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Patch $query = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
+    public static function patch(int $catalogId, \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogValueDtoArray $body, ?\InfobipSDK\Params\Query\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Patch $query = null): \InfobipSDK\DTOs\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CountResponse
     {
         return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Items::class)->patch($catalogId, $body, $query);
     }
@@ -47,7 +47,7 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * <strong>NOTE</strong><br>Response details:<ul><li>This endpoint only returns successful results</li><li>Other results are ignored</li><li>Errors are not returned</li>
      * </ul><br><strong>NOTE</strong><br><ul><li>Maximum of <code>1000</code> item field values are allowed.</li></ul>
      */
-    public static function post(int $catalogId, \InfobipSDK\Collections\AddItemsBodyArray\ItemsBodyCollection $body): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Items\Post\ByCatalogIdItemsCollection
+    public static function post(int $catalogId, \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CreateCatalogItemDtoArray $body): \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogItemDtoArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Items::class)->post($catalogId, $body);
     }
@@ -80,7 +80,7 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to update the field values of items.
      */
-    public static function patchByItemId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items\ByItemId $identifier, \InfobipSDK\Collections\ItemsBodyCollection $body): \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogItemDto\ValuesCollection
+    public static function patchByItemId(\InfobipSDK\PathParams\Catalogs\Resource1\Catalogs\ByCatalogId\Items\ByItemId $identifier, \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\UpdateCatalogValueDtoArray $body): \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogValueDtoArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Items::class)->patchByItemId($identifier, $body);
     }

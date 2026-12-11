@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Voice\Resource2\HoldConfigsPerQueue;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'pageNumber' => 'pageNumber',
-            'pageSize' => 'pageSize',
-            'sortBy' => 'sortBy',
-            'sortDirection' => 'sortDirection',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'pageNumber' => [

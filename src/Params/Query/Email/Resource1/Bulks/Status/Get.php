@@ -9,11 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'bulkId',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'bulkId' => 'bulkId',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'bulkId' => [

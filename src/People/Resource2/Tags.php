@@ -12,7 +12,7 @@ final class Tags extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get a list of tags with pagination.
      */
-    public static function get(?\InfobipSDK\Params\Query\People\Resource2\Tags\Get $query = null): \InfobipSDK\Collections\People\Resource2\Tags\Get\Resource2TagsCollection
+    public static function get(?\InfobipSDK\Params\Query\People\Resource2\Tags\Get $query = null): \InfobipSDK\Collections\N731de3b862f8fe6ae84afd9eafc472a32d21c61fcef8ad54ed49d0a754dea9e0\IamTagV2Array
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Tags::class)->get($query);
     }

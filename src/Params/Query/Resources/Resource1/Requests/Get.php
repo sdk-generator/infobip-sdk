@@ -6,20 +6,7 @@ namespace InfobipSDK\Params\Query\Resources\Resource1\Requests;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'countryCode' => 'countryCode',
-            'entityId' => 'entityId',
-            'id' => 'id',
-            'page' => 'page',
-            'senderNameLike' => 'senderNameLike',
-            'size' => 'size',
-            'sort' => 'sort',
-            'status' => 'status',
-            'type' => 'type',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'applicationId' => 'multi',

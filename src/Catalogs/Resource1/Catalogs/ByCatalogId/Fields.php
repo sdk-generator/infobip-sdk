@@ -12,7 +12,7 @@ final class Fields extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get a list of fields for a specific catalog.
      */
-    public static function get(int $catalogId): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection
+    public static function get(int $catalogId): \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDtoArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Fields::class)->get($catalogId);
     }
@@ -24,7 +24,7 @@ final class Fields extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Use this method to add catalog fields to a specific catalog.<br><br>
      * <strong>NOTE</strong><br><ul><li>Maximum of <code>100</code> catalog fields are allowed.</li></ul>
      */
-    public static function post(int $catalogId, \InfobipSDK\Collections\FieldsBodyCollection $body): \InfobipSDK\Collections\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\Get\ByCatalogIdFieldsCollection
+    public static function post(int $catalogId, \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CreateCatalogFieldDtoArray $body): \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\CatalogFieldDtoArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Catalogs\Resource1\Catalogs\ByCatalogId\Fields::class)->post($catalogId, $body);
     }

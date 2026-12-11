@@ -46,8 +46,8 @@ final class MessagesApiMessageOptions extends \SDKGenerator\Runtime\DTO
      * Defines if the message should be charged using session rate. Supported by Viber for content with text/image/document only (without buttons, extra text etc.) body type. For text/image only body types `sessionRate` won't be applied if parameter `primaryDevice` is set to true.
      */
     public bool $sessionRate;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTrafficType $trafficType;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\TransliterationCode $transliteration;
+    public \InfobipSDK\Enums\MessagesApiTrafficTypeEnum $trafficType;
+    public \InfobipSDK\Enums\TransliterationCodeEnum $transliteration;
     public \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ValidityPeriod $validityPeriod;
 
     protected function assignMember(string $name, mixed $value): void
@@ -61,8 +61,8 @@ final class MessagesApiMessageOptions extends \SDKGenerator\Runtime\DTO
             'primaryDevice' => is_bool($value) ? $this->primaryDevice = $value : parent::assignMember($name, $value),
             'regional' => $value instanceof \stdClass ? $this->regional = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\RegionalOptions($value) : parent::assignMember($name, $value),
             'sessionRate' => is_bool($value) ? $this->sessionRate = $value : parent::assignMember($name, $value),
-            'trafficType' => is_string($value) ? $this->trafficType = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTrafficType::from($value) : parent::assignMember($name, $value),
-            'transliteration' => is_string($value) ? $this->transliteration = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\TransliterationCode::from($value) : parent::assignMember($name, $value),
+            'trafficType' => is_string($value) ? $this->trafficType = \InfobipSDK\Enums\MessagesApiTrafficTypeEnum::from($value) : parent::assignMember($name, $value),
+            'transliteration' => is_string($value) ? $this->transliteration = \InfobipSDK\Enums\TransliterationCodeEnum::from($value) : parent::assignMember($name, $value),
             'validityPeriod' => $value instanceof \stdClass ? $this->validityPeriod = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ValidityPeriod($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

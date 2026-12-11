@@ -41,14 +41,14 @@ final class ButtonsLineTemplatePayload extends \InfobipSDK\DTOs\N53932f53b54839f
     /**
      * Action buttons shown in the template.
      */
-    public \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ButtonsLineTemplatePayload\ActionsCollection $actions {
+    public \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ActionArray $actions {
         set {
             $this->assigning('actions', $value);
             $this->actions = $value;
         }
     }
     public \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Action $defaultAction;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\AspectRatio $imageAspectRatio;
+    public \InfobipSDK\Enums\AspectRatioEnum $imageAspectRatio;
     /**
      * Background color of the thumbnail image as a hex color.
      * Example: "#FFFFFF"
@@ -59,7 +59,7 @@ final class ButtonsLineTemplatePayload extends \InfobipSDK\DTOs\N53932f53b54839f
             $this->imageBackgroundColor = $value;
         }
     }
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ImageSize $imageSize;
+    public \InfobipSDK\Enums\ImageSizeEnum $imageSize;
     /**
      * Message text displayed in the template.
      * Example: "Check out our latest products."
@@ -94,9 +94,9 @@ final class ButtonsLineTemplatePayload extends \InfobipSDK\DTOs\N53932f53b54839f
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'imageAspectRatio' => is_string($value) ? $this->imageAspectRatio = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\AspectRatio::from($value) : parent::assignMember($name, $value),
+            'imageAspectRatio' => is_string($value) ? $this->imageAspectRatio = \InfobipSDK\Enums\AspectRatioEnum::from($value) : parent::assignMember($name, $value),
             'imageBackgroundColor' => is_string($value) ? $this->imageBackgroundColor = $value : parent::assignMember($name, $value),
-            'imageSize' => is_string($value) ? $this->imageSize = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ImageSize::from($value) : parent::assignMember($name, $value),
+            'imageSize' => is_string($value) ? $this->imageSize = \InfobipSDK\Enums\ImageSizeEnum::from($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'thumbnailImageUrl' => is_string($value) ? $this->thumbnailImageUrl = $value : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),

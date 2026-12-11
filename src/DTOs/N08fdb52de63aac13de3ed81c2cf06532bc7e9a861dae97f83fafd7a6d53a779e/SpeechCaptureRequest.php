@@ -40,17 +40,17 @@ final class SpeechCaptureRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Array of custom words (typically, industry-specific terms) used for improved speech capture.
      */
-    public \InfobipSDK\Collections\StringCollection $customDictionary;
+    public \TypedArray\StringArray $customDictionary;
     /**
      * Array of key-phrases used for matching capturing speech.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $keyPhrases {
+    public \TypedArray\StringArray $keyPhrases {
         set {
             $this->assigning('keyPhrases', $value);
             $this->keyPhrases = $value;
         }
     }
-    public \InfobipSDK\Enums\N61f95109c33ad36c729390593c474a655f9ca0e00403d6dbc107cf0f6c5cf04b\Language $language;
+    public \InfobipSDK\Enums\Language\N61f95109c33ad36c729390593c474a655f9ca0e00403d6dbc107cf0f6c5cf04bEnum $language;
     /**
      * The silence duration before terminating the speech capture after speech has been detected.
      * Format: int32
@@ -64,7 +64,7 @@ final class SpeechCaptureRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Speech-to-text provider to use. Defaults to `GOOGLE`.
      */
-    public \InfobipSDK\Enums\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\SpeechCaptureRequest\ProviderEnum $provider {
+    public \InfobipSDK\Enums\STTModelProviderEnum $provider {
         set {
             $this->assigning('provider', $value);
             $this->provider = $value;
@@ -89,11 +89,11 @@ final class SpeechCaptureRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'advancedFormatting' => is_bool($value) ? $this->advancedFormatting = $value : parent::assignMember($name, $value),
-            'customDictionary' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->customDictionary = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
-            'keyPhrases' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->keyPhrases = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\N61f95109c33ad36c729390593c474a655f9ca0e00403d6dbc107cf0f6c5cf04b\Language::from($value) : parent::assignMember($name, $value),
+            'customDictionary' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->customDictionary = $list : parent::assignMember($name, $value),
+            'keyPhrases' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->keyPhrases = $list : parent::assignMember($name, $value),
+            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\Language\N61f95109c33ad36c729390593c474a655f9ca0e00403d6dbc107cf0f6c5cf04bEnum::from($value) : parent::assignMember($name, $value),
             'maxSilence' => is_int($value) ? $this->maxSilence = $value : parent::assignMember($name, $value),
-            'provider' => is_string($value) ? $this->provider = \InfobipSDK\Enums\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\SpeechCaptureRequest\ProviderEnum::from($value) : parent::assignMember($name, $value),
+            'provider' => is_string($value) ? $this->provider = \InfobipSDK\Enums\STTModelProviderEnum::from($value) : parent::assignMember($name, $value),
             'terminateOnKeyPhrase' => is_bool($value) ? $this->terminateOnKeyPhrase = $value : parent::assignMember($name, $value),
             'timeout' => is_int($value) ? $this->timeout = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

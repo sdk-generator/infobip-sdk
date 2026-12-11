@@ -15,7 +15,7 @@ final class RcsSenderResourceOrderApiDoc extends \SDKGenerator\Runtime\DTO
     /**
      * Additional email addresses.
      */
-    public \InfobipSDK\Collections\StringCollection $additionalContactEmails;
+    public \TypedArray\StringArray $additionalContactEmails;
     /**
      * Country code in two-letter ISO standard.
      */
@@ -23,11 +23,11 @@ final class RcsSenderResourceOrderApiDoc extends \SDKGenerator\Runtime\DTO
     /**
      * List of carrier names excluded from the sender launch.
      */
-    public \InfobipSDK\Collections\StringCollection $excludedCarriers;
+    public \TypedArray\StringArray $excludedCarriers;
     /**
      * List of standardized and structured feedback for the resource order. Provided only when the `structuredFeedback` feature opt-in is enabled.
      */
-    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RcsSenderResourceOrderApiDoc\FeedbackCollection $feedback;
+    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RcsSenderResourceOrderFeedbackApiDocArray $feedback;
     /**
      * The ID of the resource.
      * Format: uuid
@@ -50,42 +50,42 @@ final class RcsSenderResourceOrderApiDoc extends \SDKGenerator\Runtime\DTO
     /**
      * List of requirements for the resource.
      */
-    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderApiDoc\RequirementsCollection $requirements;
+    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirementArray $requirements;
     /**
      * List of feedback for requirements. Deprecated only when the `structuredFeedback` feature opt-in is enabled.
      *
      * @deprecated
      */
-    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderApiDoc\RequirementsFeedbackCollection $requirementsFeedback;
+    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirementFeedbackArray $requirementsFeedback;
     /**
      * Sender name.
      */
     public string $senderName;
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderStatus $status;
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\TrafficOrigin $trafficOrigin;
+    public \InfobipSDK\Enums\ResourceOrderStatusEnum $status;
+    public \InfobipSDK\Enums\NumberOfferClientTypeEnum $trafficOrigin;
     /**
      * Type of resource.
      */
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RcsSenderResourceOrderApiDoc\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\RcsRequirementSpecsRequestApiDocEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'additionalContactEmails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->additionalContactEmails = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'additionalContactEmails' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->additionalContactEmails = $list : parent::assignMember($name, $value),
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
-            'excludedCarriers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->excludedCarriers = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
-            'feedback' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->feedback = new \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RcsSenderResourceOrderApiDoc\FeedbackCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RcsSenderResourceOrderFeedbackApiDoc::class)) : parent::assignMember($name, $value),
+            'excludedCarriers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->excludedCarriers = $list : parent::assignMember($name, $value),
+            'feedback' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->feedback = new \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RcsSenderResourceOrderFeedbackApiDocArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RcsSenderResourceOrderFeedbackApiDoc::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'note' => is_string($value) ? $this->note = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Platform($value) : parent::assignMember($name, $value),
             'requestedByEmailAddress' => is_string($value) ? $this->requestedByEmailAddress = $value : parent::assignMember($name, $value),
             'requestedDate' => is_string($value) ? $this->requestedDate = $value : parent::assignMember($name, $value),
-            'requirements' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requirements = new \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderApiDoc\RequirementsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirement::class)) : parent::assignMember($name, $value),
-            'requirementsFeedback' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requirementsFeedback = new \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderApiDoc\RequirementsFeedbackCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirementFeedback::class)) : parent::assignMember($name, $value),
+            'requirements' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requirements = new \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirementArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirement::class)) : parent::assignMember($name, $value),
+            'requirementsFeedback' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requirementsFeedback = new \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirementFeedbackArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirementFeedback::class)) : parent::assignMember($name, $value),
             'senderName' => is_string($value) ? $this->senderName = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderStatus::from($value) : parent::assignMember($name, $value),
-            'trafficOrigin' => is_string($value) ? $this->trafficOrigin = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\TrafficOrigin::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RcsSenderResourceOrderApiDoc\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\ResourceOrderStatusEnum::from($value) : parent::assignMember($name, $value),
+            'trafficOrigin' => is_string($value) ? $this->trafficOrigin = \InfobipSDK\Enums\NumberOfferClientTypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\RcsRequirementSpecsRequestApiDocEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

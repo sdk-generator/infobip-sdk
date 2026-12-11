@@ -12,15 +12,8 @@ namespace InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125f
 final class CallTransfer extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
-        'if_',
+        'if',
         'transferTo',
-    ];
-
-    protected const array PROPERTY_MAP = [
-        'if' => 'if_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'if_' => 'if',
     ];
 
     protected const array VALIDATION = [
@@ -46,7 +39,7 @@ final class CallTransfer extends \SDKGenerator\Runtime\DTO
     /**
      * Specifies what to evaluate. Can be `dtmf` or `anyDtmf`.
      */
-    public string $if_;
+    public string $if;
     /**
      * Phone number of the recipient that will receive transferred call. Must be written in E.164 standard (Example: 41793026727).
      */
@@ -57,7 +50,7 @@ final class CallTransfer extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'callTransferMaxDuration' => is_int($value) ? $this->callTransferMaxDuration = $value : parent::assignMember($name, $value),
             'equals' => is_string($value) ? $this->equals = $value : parent::assignMember($name, $value),
-            'if' => is_string($value) ? $this->if_ = $value : parent::assignMember($name, $value),
+            'if' => is_string($value) ? $this->if = $value : parent::assignMember($name, $value),
             'transferTo' => is_string($value) ? $this->transferTo = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

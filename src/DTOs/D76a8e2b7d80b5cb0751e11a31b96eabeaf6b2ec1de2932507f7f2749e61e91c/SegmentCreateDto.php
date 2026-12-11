@@ -21,7 +21,7 @@ final class SegmentCreateDto extends \SDKGenerator\Runtime\DTO
     /**
      * List of events that persons should match.
      */
-    public \InfobipSDK\Collections\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentCreateDto\EventsCollection $events;
+    public \InfobipSDK\Collections\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\EventClauseDtoArray $events;
     /**
      * A unique segment name.
      * Example: "VIP Alex Clients"
@@ -366,13 +366,13 @@ final class SegmentCreateDto extends \SDKGenerator\Runtime\DTO
      *
      * Example: {"#and":[{"firstName":"Alex"},{"#contains":{"tags":"VIP Client"}}]}
      */
-    public \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentCreateDto\QueryMap $query;
+    public \stdClass $query;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \InfobipSDK\Collections\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\SegmentCreateDto\EventsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\EventClauseDto::class)) : parent::assignMember($name, $value),
+            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \InfobipSDK\Collections\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\EventClauseDtoArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\EventClauseDto::class)) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

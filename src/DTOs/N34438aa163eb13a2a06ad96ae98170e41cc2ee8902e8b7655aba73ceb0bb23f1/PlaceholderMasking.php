@@ -41,7 +41,7 @@ final class PlaceholderMasking extends \SDKGenerator\Runtime\DTO
     /**
      * A list of characters that should not be masked, even if they fall within the masked region. For example, if we want to mask `(385)-9134849` into `(***)-********`, we should include the characters `(`,`)` and `-` in this list to preserve the formatting. In this case, only digits will be masked while parentheses and dashes remain visible.
      */
-    public \InfobipSDK\Collections\StringCollection $skipChars;
+    public \TypedArray\StringArray $skipChars;
     /**
      * The number of characters to leave visible. Ignored if a delimiter is specified. Defaults to 0 (i.e., all characters hidden) if not specified.
      * Format: int32
@@ -60,7 +60,7 @@ final class PlaceholderMasking extends \SDKGenerator\Runtime\DTO
             'maskChar' => is_string($value) ? $this->maskChar = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'side' => is_string($value) ? $this->side = $value : parent::assignMember($name, $value),
-            'skipChars' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->skipChars = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'skipChars' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->skipChars = $list : parent::assignMember($name, $value),
             'visibleChars' => is_int($value) ? $this->visibleChars = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

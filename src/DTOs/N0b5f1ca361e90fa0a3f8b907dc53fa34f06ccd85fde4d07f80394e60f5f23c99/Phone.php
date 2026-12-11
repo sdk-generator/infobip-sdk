@@ -22,7 +22,7 @@ final class Phone extends \SDKGenerator\Runtime\DTO
     /**
      * Type of a phone.
      */
-    public \InfobipSDK\Enums\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\Phone\TypeEnum $type;
+    public \InfobipSDK\Enums\PhoneTypeEnum $type;
     /**
      * WhatsApp ID.
      */
@@ -32,7 +32,7 @@ final class Phone extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'phone' => is_string($value) ? $this->phone = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\Phone\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PhoneTypeEnum::from($value) : parent::assignMember($name, $value),
             'waId' => is_string($value) ? $this->waId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

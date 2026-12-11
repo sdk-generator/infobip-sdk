@@ -15,12 +15,12 @@ final class RouteStatusRequest extends \SDKGenerator\Runtime\DTO
         'routeStatus',
     ];
 
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RouteStatus $routeStatus;
+    public \InfobipSDK\Enums\RouteStatusEnum $routeStatus;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'routeStatus' => is_string($value) ? $this->routeStatus = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RouteStatus::from($value) : parent::assignMember($name, $value),
+            'routeStatus' => is_string($value) ? $this->routeStatus = \InfobipSDK\Enums\RouteStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

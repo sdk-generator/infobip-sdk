@@ -12,7 +12,7 @@ final class Templates extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Retrieve all RCS templates and their statuses for a specified sender. Available only for senders that support templates.
      */
-    public static function get(string $sender, ?\InfobipSDK\Params\Query\Rcs\Resource1\Senders\BySender\Templates\Get $query = null): \InfobipSDK\Collections\Rcs\Resource1\Senders\BySender\Templates\Get\BySenderTemplatesCollection
+    public static function get(string $sender, ?\InfobipSDK\Params\Query\Rcs\Resource1\Senders\BySender\Templates\Get $query = null): \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateListItemArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Rcs\Resource1\Senders\BySender\Templates::class)->get($sender, $query);
     }

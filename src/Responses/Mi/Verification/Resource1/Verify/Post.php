@@ -15,7 +15,7 @@ final class Post extends \SDKGenerator\Runtime\DTO
     /**
      * Silent Mobile Verification request status.
      */
-    public \InfobipSDK\Enums\Mi\Verification\Resource1\Verify\Post\VerifyStatusEnum $status;
+    public \InfobipSDK\Enums\Status\Resource1VerifyEnum $status;
     /**
      * Unique request ID. The whole flow from the request to response has same token so it can be used for debugging in case of error or matching API request with the callback webhook response.
      * Example: "123e4567-e89b-12d3-a456-426655440000"
@@ -27,7 +27,7 @@ final class Post extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'deviceRedirectUrl' => is_string($value) ? $this->deviceRedirectUrl = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Mi\Verification\Resource1\Verify\Post\VerifyStatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Status\Resource1VerifyEnum::from($value) : parent::assignMember($name, $value),
             'token' => is_string($value) ? $this->token = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

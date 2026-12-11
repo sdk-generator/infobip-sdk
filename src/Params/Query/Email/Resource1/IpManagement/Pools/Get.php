@@ -6,11 +6,7 @@ namespace InfobipSDK\Params\Query\Email\Resource1\IpManagement\Pools;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'name' => 'name',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'name' => [

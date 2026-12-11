@@ -6,16 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Resource2\ConversationForms\Forms;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'isDefault' => 'isDefault',
-            'isEnabled' => 'isEnabled',
-            'limit' => 'limit',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-            'title' => 'title',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

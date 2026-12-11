@@ -23,7 +23,7 @@ final class AlphaResourceInfo extends \SDKGenerator\Runtime\DTO
     /**
      * Capabilities of the sender.
      */
-    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\AlphaResourceInfo\CapabilitiesCollection $capabilities {
+    public \InfobipSDK\Collections\ResourceCapabilityChannelEnumArray $capabilities {
         set {
             $this->assigning('capabilities', $value);
             $this->capabilities = $value;
@@ -44,7 +44,7 @@ final class AlphaResourceInfo extends \SDKGenerator\Runtime\DTO
      * Example: "United Kingdom"
      */
     public string $countryName;
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\IbResourceType $resourceType;
+    public \InfobipSDK\Enums\IbResourceTypeEnum $resourceType;
     /**
      * Alphanumeric sender name.
      * Example: "MySender"
@@ -56,7 +56,7 @@ final class AlphaResourceInfo extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
             'countryName' => is_string($value) ? $this->countryName = $value : parent::assignMember($name, $value),
-            'resourceType' => is_string($value) ? $this->resourceType = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\IbResourceType::from($value) : parent::assignMember($name, $value),
+            'resourceType' => is_string($value) ? $this->resourceType = \InfobipSDK\Enums\IbResourceTypeEnum::from($value) : parent::assignMember($name, $value),
             'senderName' => is_string($value) ? $this->senderName = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

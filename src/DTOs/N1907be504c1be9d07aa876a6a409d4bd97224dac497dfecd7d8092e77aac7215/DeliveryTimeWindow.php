@@ -24,7 +24,7 @@ final class DeliveryTimeWindow extends \SDKGenerator\Runtime\DTO
     /**
      * Days of the week which are included in the delivery time window. At least one day must be provided. Separate multiple days with a comma.
      */
-    public \InfobipSDK\Collections\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d8092e77aac7215\DeliveryTimeWindow\DaysCollection $days {
+    public \InfobipSDK\Collections\DeliveryDayEnumArray $days {
         set {
             $this->assigning('days', $value);
             $this->days = $value;

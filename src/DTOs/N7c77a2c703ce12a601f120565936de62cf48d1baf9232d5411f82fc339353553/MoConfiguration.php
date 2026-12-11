@@ -66,11 +66,11 @@ final class MoConfiguration extends \SDKGenerator\Runtime\DTO
     /**
      * List of other configured action types/names on this keyword. Ignored in POST/PUT calls.
      */
-    public \InfobipSDK\Collections\StringCollection $otherActions;
+    public \TypedArray\StringArray $otherActions;
     /**
      * List of other configured actions on this keyword. Ignored in POST/PUT calls.
      */
-    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfiguration\ActionsDetailsCollection $otherActionsDetails;
+    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoNonForwardActionArray $otherActionsDetails;
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\UseConversation $useConversation;
 
     protected function assignMember(string $name, mixed $value): void
@@ -79,7 +79,7 @@ final class MoConfiguration extends \SDKGenerator\Runtime\DTO
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
             'keyword' => is_string($value) ? $this->keyword = $value : parent::assignMember($name, $value),
-            'otherActions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->otherActions = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'otherActions' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->otherActions = $list : parent::assignMember($name, $value),
             'useConversation' => $value instanceof \stdClass ? $this->useConversation = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\UseConversation($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

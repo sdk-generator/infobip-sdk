@@ -6,19 +6,7 @@ namespace InfobipSDK\Params\Query\NumberActivationState\Resource1\NetworkReports
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'dateFrom' => 'dateFrom',
-            'dateTo' => 'dateTo',
-            'generatedDateFrom' => 'generatedDateFrom',
-            'generatedDateTo' => 'generatedDateTo',
-            'networkId' => 'networkId',
-            'networkName' => 'networkName',
-            'page' => 'page',
-            'reportId' => 'reportId',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'networkId' => [

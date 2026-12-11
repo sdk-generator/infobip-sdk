@@ -20,12 +20,12 @@ final class DefinitionsResponseBody extends \SDKGenerator\Runtime\DTO
     /**
      * Available `definitionId`s.
      */
-    public \InfobipSDK\Collections\StringCollection $definitionIdList;
+    public \TypedArray\StringArray $definitionIdList;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'definitionIdList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->definitionIdList = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'definitionIdList' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->definitionIdList = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

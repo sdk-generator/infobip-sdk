@@ -10,4 +10,12 @@ namespace InfobipSDK\DTOs\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0
 final class ApiRequestError extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\ApiRequestError\ServiceExceptionDTO $serviceException;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'serviceException' => $value instanceof \stdClass ? $this->serviceException = new \InfobipSDK\DTOs\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\ApiRequestError\ServiceExceptionDTO($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
 }

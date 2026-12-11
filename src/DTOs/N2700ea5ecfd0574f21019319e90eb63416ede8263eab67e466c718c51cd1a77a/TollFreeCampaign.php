@@ -114,11 +114,11 @@ final class TollFreeCampaign extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e
             $this->exampleMessage = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeMessageVolume $messageVolume;
+    public \InfobipSDK\Enums\TollFreeMessageVolumeEnum $messageVolume;
     /**
      * The numberKey(s) of the numbers to use with the campaign. Campaign must have at least one TFN number associated before it can be submitted for review. Alternatively, you can use the 'numbers' property to specify the numbers directly, but note that 'numberKeys' property takes precedence if both are specified.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ExternalTenDlcCampaign\NumberKeysCollection $numberKeys {
+    public \InfobipSDK\Collections\StringMinLength1Array $numberKeys {
         set {
             $this->assigning('numberKeys', $value);
             $this->numberKeys = $value;
@@ -127,7 +127,7 @@ final class TollFreeCampaign extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e
     /**
      * The number(s) to use with the campaign. This property is read-only and ignored in POST/PUT calls.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ExternalTenDlcCampaign\NumberPreviewsCollection $numberPreviews {
+    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreviewArray $numberPreviews {
         set {
             $this->assigning('numberPreviews', $value);
             $this->numberPreviews = $value;
@@ -136,7 +136,7 @@ final class TollFreeCampaign extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e
     /**
      * US TFN numbers to use with the campaign. Campaign must have at least one TFN number associated before it can be submitted for review. You may only use numbers that are associated with your account inside the Infobip platform. Numbers must be provided in international format including the country prefix, e.g. 18881234567. This property can be used instead of 'numberKeys' to specify the campaign numbers; it is not returned in the API response.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $numbers {
+    public \TypedArray\StringArray $numbers {
         set {
             $this->assigning('numbers', $value);
             $this->numbers = $value;
@@ -145,7 +145,7 @@ final class TollFreeCampaign extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e
     /**
      * List of URLs linking to screenshots that show how end-users opt in to receive messages.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeCampaign\ImageURLsCollection $optInImageURLs {
+    public \InfobipSDK\Collections\OptInImageURLsArray $optInImageURLs {
         set {
             $this->assigning('optInImageURLs', $value);
             $this->optInImageURLs = $value;
@@ -179,7 +179,7 @@ final class TollFreeCampaign extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e
             $this->termsAndConditionsUrl = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeUseCase $useCase;
+    public \InfobipSDK\Enums\TollFreeUseCaseEnum $useCase;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -191,16 +191,16 @@ final class TollFreeCampaign extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e
             'campaignVerifyToken' => is_string($value) ? $this->campaignVerifyToken = $value : parent::assignMember($name, $value),
             'customerCareEmail' => is_string($value) ? $this->customerCareEmail = $value : parent::assignMember($name, $value),
             'exampleMessage' => is_string($value) ? $this->exampleMessage = $value : parent::assignMember($name, $value),
-            'messageVolume' => is_string($value) ? $this->messageVolume = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeMessageVolume::from($value) : parent::assignMember($name, $value),
-            'numberKeys' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->numberKeys = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ExternalTenDlcCampaign\NumberKeysCollection($value) : parent::assignMember($name, $value),
-            'numberPreviews' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->numberPreviews = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ExternalTenDlcCampaign\NumberPreviewsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreview::class)) : parent::assignMember($name, $value),
-            'numbers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->numbers = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'optInImageURLs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->optInImageURLs = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeCampaign\ImageURLsCollection($value) : parent::assignMember($name, $value),
+            'messageVolume' => is_string($value) ? $this->messageVolume = \InfobipSDK\Enums\TollFreeMessageVolumeEnum::from($value) : parent::assignMember($name, $value),
+            'numberKeys' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMinLength1Array::class, 'string')) !== null ? $this->numberKeys = $list : parent::assignMember($name, $value),
+            'numberPreviews' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->numberPreviews = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreviewArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreview::class)) : parent::assignMember($name, $value),
+            'numbers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->numbers = $list : parent::assignMember($name, $value),
+            'optInImageURLs' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\OptInImageURLsArray::class, 'string')) !== null ? $this->optInImageURLs = $list : parent::assignMember($name, $value),
             'optIns' => $value instanceof \stdClass ? $this->optIns = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\OptIns($value) : parent::assignMember($name, $value),
             'privacyPolicyUrl' => is_string($value) ? $this->privacyPolicyUrl = $value : parent::assignMember($name, $value),
             'programSummary' => is_string($value) ? $this->programSummary = $value : parent::assignMember($name, $value),
             'termsAndConditionsUrl' => is_string($value) ? $this->termsAndConditionsUrl = $value : parent::assignMember($name, $value),
-            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeUseCase::from($value) : parent::assignMember($name, $value),
+            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\TollFreeUseCaseEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

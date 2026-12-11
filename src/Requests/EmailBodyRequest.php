@@ -46,7 +46,9 @@ final class EmailBodyRequest extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
+            'landingPagePlaceholders' => $value instanceof \stdClass ? $this->landingPagePlaceholders = new \InfobipSDK\Requests\AllOfSend2faPinCodeOverEmailBody\PlaceholdersMapRequest($value) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
+            'placeholders' => $value instanceof \stdClass ? $this->placeholders = new \InfobipSDK\Requests\AllOfSend2faPinCodeOverEmailBody\PlaceholdersMap\PlaceholdersMapRequest($value) : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

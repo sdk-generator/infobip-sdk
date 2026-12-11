@@ -35,13 +35,13 @@ final class Priority extends \SDKGenerator\Runtime\DTO
             $this->priority = $value;
         }
     }
-    public \InfobipSDK\Enums\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1\SenderType $senderType;
+    public \InfobipSDK\Enums\SenderTypeEnum $senderType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'priority' => is_int($value) ? $this->priority = $value : parent::assignMember($name, $value),
-            'senderType' => is_string($value) ? $this->senderType = \InfobipSDK\Enums\N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1\SenderType::from($value) : parent::assignMember($name, $value),
+            'senderType' => is_string($value) ? $this->senderType = \InfobipSDK\Enums\SenderTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -11,14 +11,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
  */
 final class SynthesisVoiceResponse extends \SDKGenerator\Runtime\DTO
 {
-    protected const array PROPERTY_MAP = [
-        'default' => 'default_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'default_' => 'default',
-    ];
-
-    public bool $default_;
+    public bool $default;
     /**
      * Gender of the voice. Can be `male` or `female`.
      */
@@ -48,7 +41,7 @@ final class SynthesisVoiceResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'default' => is_bool($value) ? $this->default_ = $value : parent::assignMember($name, $value),
+            'default' => is_bool($value) ? $this->default = $value : parent::assignMember($name, $value),
             'gender' => is_string($value) ? $this->gender = $value : parent::assignMember($name, $value),
             'isDefault' => is_bool($value) ? $this->isDefault = $value : parent::assignMember($name, $value),
             'isNeural' => is_bool($value) ? $this->isNeural = $value : parent::assignMember($name, $value),

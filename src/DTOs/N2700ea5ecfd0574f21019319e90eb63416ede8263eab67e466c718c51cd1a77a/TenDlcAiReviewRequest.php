@@ -82,7 +82,7 @@ final class TenDlcAiReviewRequest extends \InfobipSDK\DTOs\N2700ea5ecfd0574f2101
     /**
      * List of call-to-action texts
      */
-    public \InfobipSDK\Collections\StringCollection $ctas {
+    public \TypedArray\StringArray $ctas {
         set {
             $this->assigning('ctas', $value);
             $this->ctas = $value;
@@ -131,7 +131,7 @@ final class TenDlcAiReviewRequest extends \InfobipSDK\DTOs\N2700ea5ecfd0574f2101
     /**
      * The use cases for this campaign.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TenDlcAiReviewRequest\UseCasesCollection $useCases {
+    public \InfobipSDK\Collections\TenDlcUseCaseEnumArray $useCases {
         set {
             $this->assigning('useCases', $value);
             $this->useCases = $value;
@@ -143,7 +143,7 @@ final class TenDlcAiReviewRequest extends \InfobipSDK\DTOs\N2700ea5ecfd0574f2101
         match ($name) {
             'ageGated' => is_bool($value) ? $this->ageGated = $value : parent::assignMember($name, $value),
             'ctaWebsite' => is_string($value) ? $this->ctaWebsite = $value : parent::assignMember($name, $value),
-            'ctas' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->ctas = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'ctas' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->ctas = $list : parent::assignMember($name, $value),
             'directLending' => is_bool($value) ? $this->directLending = $value : parent::assignMember($name, $value),
             'helpMessage' => is_string($value) ? $this->helpMessage = $value : parent::assignMember($name, $value),
             'messageFlow' => is_string($value) ? $this->messageFlow = $value : parent::assignMember($name, $value),

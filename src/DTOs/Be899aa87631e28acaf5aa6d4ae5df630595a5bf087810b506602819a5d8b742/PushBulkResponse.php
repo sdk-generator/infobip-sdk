@@ -39,6 +39,7 @@ final class PushBulkResponse extends \SDKGenerator\Runtime\DTO
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'messageCount' => is_int($value) ? $this->messageCount = $value : parent::assignMember($name, $value),
             'status' => $value instanceof \stdClass ? $this->status = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushStatusResponse($value) : parent::assignMember($name, $value),
+            'to' => $value instanceof \stdClass ? $this->to = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushBulkResponse\ToMap($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

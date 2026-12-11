@@ -11,12 +11,12 @@ namespace InfobipSDK\DTOs\N74d8b21d2b740d37eba3fa2f7296b180343b1bcffffec58c82756
  */
 final class PublicHangupRequest extends \SDKGenerator\Runtime\DTO
 {
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicErrorCode $errorCode;
+    public \InfobipSDK\Enums\PublicErrorCodeEnum $errorCode;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'errorCode' => is_string($value) ? $this->errorCode = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicErrorCode::from($value) : parent::assignMember($name, $value),
+            'errorCode' => is_string($value) ? $this->errorCode = \InfobipSDK\Enums\PublicErrorCodeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -39,7 +39,7 @@ final class Beneficiary extends \SDKGenerator\Runtime\DTO
      * City name.
      */
     public string $city;
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\BeneficiaryCountry $country;
+    public \InfobipSDK\Enums\MessagesApiMessagePaymentBeneficiaryCountryEnum $country;
     /**
      * First address.
      */
@@ -85,7 +85,7 @@ final class Beneficiary extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'city' => is_string($value) ? $this->city = $value : parent::assignMember($name, $value),
-            'country' => is_string($value) ? $this->country = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\BeneficiaryCountry::from($value) : parent::assignMember($name, $value),
+            'country' => is_string($value) ? $this->country = \InfobipSDK\Enums\MessagesApiMessagePaymentBeneficiaryCountryEnum::from($value) : parent::assignMember($name, $value),
             'firstAddressLine' => is_string($value) ? $this->firstAddressLine = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'postalCode' => is_string($value) ? $this->postalCode = $value : parent::assignMember($name, $value),

@@ -23,14 +23,6 @@ final class Check extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\Responses\\Errors\\Status400Response',
-            401 => '\\InfobipSDK\\DTOs\\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\\PlatformErrorResponse',
-            403 => null,
-            404 => '\\InfobipSDK\\Responses\\Errors\\Camara\\SimSwap\\V0\\Check\\PostStatus404Response',
-            422 => '\\InfobipSDK\\Responses\\Errors\\Status422Response',
-            500 => '\\InfobipSDK\\Responses\\Errors\\Status500Variant2Response',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\Responses\\Errors\\Status400Response',

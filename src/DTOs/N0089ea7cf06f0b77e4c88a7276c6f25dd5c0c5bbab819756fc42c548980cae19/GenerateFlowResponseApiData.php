@@ -18,7 +18,7 @@ final class GenerateFlowResponseApiData extends \SDKGenerator\Runtime\DTO
     /**
      * The generated output corresponding to the provided prompt.
      */
-    public \InfobipSDK\DTOs\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\GenerateFlowResponseApiData\GeneratedFlowDTO $generatedFlow;
+    public \stdClass $generatedFlow;
     /**
      * The prompt text used to generate this flow.
      * Example: "Flow that contains form with name, surname and email of the user."

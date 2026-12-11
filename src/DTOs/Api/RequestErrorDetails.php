@@ -27,6 +27,7 @@ final class RequestErrorDetails extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
+            'validationErrors' => $value instanceof \stdClass ? $this->validationErrors = new \InfobipSDK\DTOs\Api\RequestErrorDetails\ValidationErrorsMap($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

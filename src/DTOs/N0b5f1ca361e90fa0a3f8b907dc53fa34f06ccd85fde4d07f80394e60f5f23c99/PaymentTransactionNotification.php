@@ -32,11 +32,11 @@ final class PaymentTransactionNotification extends \SDKGenerator\Runtime\DTO
     /**
      * Status of the transaction.
      */
-    public \InfobipSDK\Enums\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\PaymentTransactionNotification\StatusEnum $status;
+    public \InfobipSDK\Enums\PaymentTransactionStatusEnum $status;
     /**
      * Type of the transaction.
      */
-    public \InfobipSDK\Enums\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\PaymentTransactionNotification\TypeEnum $type;
+    public \InfobipSDK\Enums\PaymentTransactionTypeEnum $type;
     /**
      * Update time of the transaction. Has the following format: `yyyy-MM-dd'T'HH:mm:ss.SSSZ`.
      * Format: date-time
@@ -48,8 +48,8 @@ final class PaymentTransactionNotification extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'createdTimestamp' => is_string($value) ? $this->createdTimestamp = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\PaymentTransactionNotification\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\PaymentTransactionNotification\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\PaymentTransactionStatusEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PaymentTransactionTypeEnum::from($value) : parent::assignMember($name, $value),
             'updatedTimestamp' => is_string($value) ? $this->updatedTimestamp = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

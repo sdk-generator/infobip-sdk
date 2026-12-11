@@ -28,7 +28,7 @@ final class AuthenticationTemplateStructureApiData extends \SDKGenerator\Runtime
     /**
      * Authentication template buttons. Has to be either a 'copy code' button or 'one-tap' button.
      */
-    public \InfobipSDK\Collections\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\AuthenticationTemplateStructureApiData\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\AuthenticationButtonApiDataArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

@@ -44,6 +44,7 @@ final class ViberOutboundTransactionalTemplateContent extends \InfobipSDK\DTOs\N
     {
         match ($name) {
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
+            'parameters' => $value instanceof \stdClass ? $this->parameters = new \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberOutboundTransactionalTemplateContent\ParametersMap($value) : parent::assignMember($name, $value),
             'templateId' => is_string($value) ? $this->templateId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

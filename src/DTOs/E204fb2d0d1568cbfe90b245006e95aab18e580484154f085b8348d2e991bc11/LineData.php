@@ -50,7 +50,7 @@ final class LineData extends \SDKGenerator\Runtime\DTO
      * Thumbnail of the image sent in the Line message. Max 1000 characters.
      */
     public string $thumbnailUrl;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\LineDataType $type;
+    public \InfobipSDK\Enums\LineDataTypeEnum $type;
     /**
      * Url of the image sent in the Line message. Max 1000 characters.
      */
@@ -65,7 +65,7 @@ final class LineData extends \SDKGenerator\Runtime\DTO
             $this->validityPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\TimeUnit $validityPeriodTimeUnit;
+    public \InfobipSDK\Enums\TimeUnit\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum $validityPeriodTimeUnit;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -76,10 +76,10 @@ final class LineData extends \SDKGenerator\Runtime\DTO
             'stickerId' => is_string($value) ? $this->stickerId = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'thumbnailUrl' => is_string($value) ? $this->thumbnailUrl = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\LineDataType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\LineDataTypeEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             'validityPeriod' => is_int($value) ? $this->validityPeriod = $value : parent::assignMember($name, $value),
-            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\TimeUnit::from($value) : parent::assignMember($name, $value),
+            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\TimeUnit\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

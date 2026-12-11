@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Message\ByMessageId;
 
-final class Read extends \SDKGenerator\Runtime\DTO
+final class Read extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'messageId',
         'sender',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'messageId' => 'messageId',
-            'sender' => 'sender',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
     public string $messageId;
     public string $sender;
+
+    public function __construct(string $messageId, string $sender)
+    {
+        $this->messageId = $messageId;
+        $this->sender = $sender;
+        $this->validateLevel('request');
+    }
 }

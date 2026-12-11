@@ -147,6 +147,7 @@ final class OauthCredentialsPayload extends \SDKGenerator\Runtime\DTO
             'clientId' => is_string($value) ? $this->clientId = $value : parent::assignMember($name, $value),
             'clientSecret' => is_string($value) ? $this->clientSecret = $value : parent::assignMember($name, $value),
             'grantType' => is_string($value) ? $this->grantType = $value : parent::assignMember($name, $value),
+            'headers' => $value instanceof \stdClass ? $this->headers = new \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\OauthCredentialsPayload\HeadersMap($value) : parent::assignMember($name, $value),
             'password' => is_string($value) ? $this->password = $value : parent::assignMember($name, $value),
             'refreshToken' => is_string($value) ? $this->refreshToken = $value : parent::assignMember($name, $value),
             'resource' => is_string($value) ? $this->resource = $value : parent::assignMember($name, $value),

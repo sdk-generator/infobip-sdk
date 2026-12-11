@@ -15,7 +15,7 @@ final class InboundMessageConfigurations extends \InfobipSDK\InfobipOpenAPISpeci
      * If you are using <code>configurationKey</code> none of previously mentioned parameters are needed.
      * Documentation: https://www.infobip.com/docs/numbers/keywords-and-actions
      */
-    public static function get(?\InfobipSDK\Params\Query\ResourceManagement\Resource1\InboundMessageConfigurations\Get $query = null): \InfobipSDK\Collections\ResourceManagement\Resource1\InboundMessageConfigurations\Get\Resource1InboundMessageConfigurationsCollection
+    public static function get(?\InfobipSDK\Params\Query\ResourceManagement\Resource1\InboundMessageConfigurations\Get $query = null): \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationResponseArray
     {
         return self::client()->resource(\InfobipSDK\Resources\ResourceManagement\Resource1\InboundMessageConfigurations::class)->get($query);
     }

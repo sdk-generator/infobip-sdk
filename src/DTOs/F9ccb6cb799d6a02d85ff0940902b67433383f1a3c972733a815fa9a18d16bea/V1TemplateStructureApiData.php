@@ -46,7 +46,7 @@ final class V1TemplateStructureApiData extends \SDKGenerator\Runtime\DTO
     /**
      * Template buttons. Can be either up to 3 `quick reply` buttons or up to 2 `call to action` buttons. Call to action buttons must be unique in type.
      */
-    public \InfobipSDK\Collections\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\V1TemplateStructureApiData\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\V1ButtonApiDataArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;
@@ -63,14 +63,14 @@ final class V1TemplateStructureApiData extends \SDKGenerator\Runtime\DTO
         }
     }
     public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\V1HeaderApiData $header;
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\V1TemplateStructureApiData\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\StructureApiDataEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'body' => is_string($value) ? $this->body = $value : parent::assignMember($name, $value),
             'footer' => is_string($value) ? $this->footer = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\V1TemplateStructureApiData\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\StructureApiDataEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

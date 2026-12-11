@@ -31,7 +31,7 @@ final class Record extends \SDKGenerator\Runtime\DTO
     /**
      * Action discriminator.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Record\ActionEnum $action;
+    public \InfobipSDK\Enums\Action\Value287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8RecordEnum $action;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackUrl $callback;
     /**
      * DTMF digit to escape recording.
@@ -54,7 +54,7 @@ final class Record extends \SDKGenerator\Runtime\DTO
     /**
      * Set of recording status events that trigger the recording status callback.
      */
-    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\DialRecording\CallbackEventsCollection $recordingStatusCallbackEvents {
+    public \InfobipSDK\Collections\RecordingStatusEventEnumArray $recordingStatusCallbackEvents {
         set {
             $this->assigning('recordingStatusCallbackEvents', $value);
             $this->recordingStatusCallbackEvents = $value;
@@ -75,7 +75,7 @@ final class Record extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Record\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\Action\Value287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8RecordEnum::from($value) : parent::assignMember($name, $value),
             'callback' => $value instanceof \stdClass ? $this->callback = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackUrl($value) : parent::assignMember($name, $value),
             'escapeDtmf' => is_string($value) ? $this->escapeDtmf = $value : parent::assignMember($name, $value),
             'maxSilence' => is_int($value) ? $this->maxSilence = $value : parent::assignMember($name, $value),

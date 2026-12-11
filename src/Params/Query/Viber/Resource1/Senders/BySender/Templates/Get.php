@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Viber\Resource1\Senders\BySender\Templates;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

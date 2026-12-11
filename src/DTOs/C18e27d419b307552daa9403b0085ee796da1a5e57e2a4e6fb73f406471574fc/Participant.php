@@ -41,7 +41,7 @@ final class Participant extends \SDKGenerator\Runtime\DTO
     public string $leaveTime;
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\MediaProperties $media;
     public \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\Role $role;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ParticipantState $state;
+    public \InfobipSDK\Enums\ConferenceFinalStateEnum $state;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -51,7 +51,7 @@ final class Participant extends \SDKGenerator\Runtime\DTO
             'joinTime' => is_string($value) ? $this->joinTime = $value : parent::assignMember($name, $value),
             'leaveTime' => is_string($value) ? $this->leaveTime = $value : parent::assignMember($name, $value),
             'media' => $value instanceof \stdClass ? $this->media = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\MediaProperties($value) : parent::assignMember($name, $value),
-            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ParticipantState::from($value) : parent::assignMember($name, $value),
+            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\ConferenceFinalStateEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

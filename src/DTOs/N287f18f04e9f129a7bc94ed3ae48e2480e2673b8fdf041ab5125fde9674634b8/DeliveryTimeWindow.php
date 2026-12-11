@@ -24,7 +24,7 @@ final class DeliveryTimeWindow extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\DeliveryTimeWindow\DaysCollection $days {
+    public \InfobipSDK\Collections\DeliveryDayEnumArray $days {
         set {
             $this->assigning('days', $value);
             $this->days = $value;

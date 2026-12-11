@@ -43,12 +43,12 @@ final class ClosedConversationEventPayload extends \SDKGenerator\Runtime\DTO
      * Conversation direction.
      * Example: "INBOUND"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\DirectionEnum $direction;
+    public \InfobipSDK\Enums\CallDirectionEnum $direction;
     public \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ConversationForm $form;
     /**
      * List of final conversation [form fields](https://www.infobip.com/docs/conversations/conversations-setup#conversation-forms) and values.
      */
-    public \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\FormFieldsCollection $formFields;
+    public \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\FormFieldArray $formFields;
     /**
      * Unique conversation ID. UUID v4 value.
      * Example: "d1d1de2e-d8dc-4ad7-970e-acca0035e19d"
@@ -61,7 +61,7 @@ final class ClosedConversationEventPayload extends \SDKGenerator\Runtime\DTO
      * Conversation priority.
      * Example: "NORMAL"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\PriorityEnum $priority;
+    public \InfobipSDK\Enums\ConversationPriorityEnum $priority;
     public \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ConversationQueue $queue;
     /**
      * Final sentiment after closed, range -1.0 to 1.0.
@@ -78,7 +78,7 @@ final class ClosedConversationEventPayload extends \SDKGenerator\Runtime\DTO
      * Conversation status.
      * Example: "CLOSED"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\StatusEnum $status;
+    public \InfobipSDK\Enums\ConversationStatusEnum $status;
     /**
      * Conversation summary.
      * Example: "Summary"
@@ -87,7 +87,7 @@ final class ClosedConversationEventPayload extends \SDKGenerator\Runtime\DTO
     /**
      * List of associated conversation tags.
      */
-    public \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\TagsCollection $tags {
+    public \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\TagArray $tags {
         set {
             $this->assigning('tags', $value);
             $this->tags = $value;
@@ -110,20 +110,20 @@ final class ClosedConversationEventPayload extends \SDKGenerator\Runtime\DTO
             'assignee' => $value instanceof \stdClass ? $this->assignee = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ConversationAssignee($value) : parent::assignMember($name, $value),
             'channel' => is_string($value) ? $this->channel = $value : parent::assignMember($name, $value),
             'customer' => $value instanceof \stdClass ? $this->customer = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Customer($value) : parent::assignMember($name, $value),
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\DirectionEnum::from($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\CallDirectionEnum::from($value) : parent::assignMember($name, $value),
             'form' => $value instanceof \stdClass ? $this->form = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ConversationForm($value) : parent::assignMember($name, $value),
-            'formFields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->formFields = new \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\FormFieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\FormField::class)) : parent::assignMember($name, $value),
+            'formFields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->formFields = new \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\FormFieldArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\FormField::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'interaction' => $value instanceof \stdClass ? $this->interaction = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\InteractionContext($value) : parent::assignMember($name, $value),
             'invoker' => $value instanceof \stdClass ? $this->invoker = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Invoker($value) : parent::assignMember($name, $value),
             'lastMessage' => $value instanceof \stdClass ? $this->lastMessage = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\LastMessageData($value) : parent::assignMember($name, $value),
-            'priority' => is_string($value) ? $this->priority = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\PriorityEnum::from($value) : parent::assignMember($name, $value),
+            'priority' => is_string($value) ? $this->priority = \InfobipSDK\Enums\ConversationPriorityEnum::from($value) : parent::assignMember($name, $value),
             'queue' => $value instanceof \stdClass ? $this->queue = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ConversationQueue($value) : parent::assignMember($name, $value),
             'sentiment' => is_float($value) ? $this->sentiment = $value : parent::assignMember($name, $value),
             'shortId' => is_string($value) ? $this->shortId = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\ConversationStatusEnum::from($value) : parent::assignMember($name, $value),
             'summary' => is_string($value) ? $this->summary = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ClosedConversationEventPayload\TagsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Tag::class)) : parent::assignMember($name, $value),
+            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \InfobipSDK\Collections\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\TagArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Tag::class)) : parent::assignMember($name, $value),
             'timestamp' => is_string($value) ? $this->timestamp = $value : parent::assignMember($name, $value),
             'topic' => is_string($value) ? $this->topic = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

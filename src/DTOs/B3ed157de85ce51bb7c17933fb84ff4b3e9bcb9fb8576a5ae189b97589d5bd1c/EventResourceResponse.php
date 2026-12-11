@@ -37,7 +37,9 @@ final class EventResourceResponse extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'definitionId' => is_string($value) ? $this->definitionId = $value : parent::assignMember($name, $value),
             'eventId' => is_string($value) ? $this->eventId = $value : parent::assignMember($name, $value),
+            'metadata' => $value === null || $value instanceof \stdClass ? $this->metadata = $value === null ? null : new \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventResourceResponse\MetadataMap($value) : parent::assignMember($name, $value),
             'occurredTime' => is_string($value) ? $this->occurredTime = $value : parent::assignMember($name, $value),
+            'properties' => $value === null || $value instanceof \stdClass ? $this->properties = $value === null ? null : new \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventResourceResponse\PropertiesMap($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

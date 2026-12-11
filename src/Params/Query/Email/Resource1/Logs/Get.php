@@ -6,23 +6,7 @@ namespace InfobipSDK\Params\Query\Email\Resource1\Logs;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'bulkId' => 'bulkId',
-            'campaignReferenceId' => 'campaignReferenceId',
-            'cursor' => 'cursor',
-            'entityId' => 'entityId',
-            'from' => 'from',
-            'generalStatus' => 'generalStatus',
-            'limit' => 'limit',
-            'messageId' => 'messageId',
-            'sentSince' => 'sentSince',
-            'sentUntil' => 'sentUntil',
-            'to' => 'to',
-            'useCursor' => 'useCursor',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

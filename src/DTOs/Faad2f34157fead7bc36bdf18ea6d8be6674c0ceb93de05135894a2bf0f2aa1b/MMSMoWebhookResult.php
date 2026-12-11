@@ -28,11 +28,11 @@ final class MMSMoWebhookResult extends \SDKGenerator\Runtime\DTO
     /**
      * Recipients of group MMS.
      */
-    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MMSMoReport\GroupCollection $group;
+    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\AnyOfMoDestinationArray $group;
     /**
      * All parts of the received message.
      */
-    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MMSMoWebhookResult\MessageCollection $message;
+    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\AnyOfMmsMoMessageSegmentArray $message;
     /**
      * ID that uniquely identifies the received message.
      */

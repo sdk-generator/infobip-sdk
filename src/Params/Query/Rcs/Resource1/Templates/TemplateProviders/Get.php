@@ -6,12 +6,7 @@ namespace InfobipSDK\Params\Query\Rcs\Resource1\Templates\TemplateProviders;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'countryCode' => 'countryCode',
-            'sender' => 'sender',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $countryCode;
     public ?string $sender;

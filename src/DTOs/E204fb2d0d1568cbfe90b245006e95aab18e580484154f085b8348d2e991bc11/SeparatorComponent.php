@@ -23,13 +23,13 @@ final class SeparatorComponent extends \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245
             $this->color = $value;
         }
     }
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing $margin;
+    public \InfobipSDK\Enums\SpacingEnum $margin;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'color' => is_string($value) ? $this->color = $value : parent::assignMember($name, $value),
-            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing::from($value) : parent::assignMember($name, $value),
+            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

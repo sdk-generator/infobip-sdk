@@ -48,6 +48,7 @@ final class CreateTriggerApiRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'expression' => $value instanceof \stdClass ? $this->expression = new \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\CreateTriggerApiRequest\ExpressionMap($value) : parent::assignMember($name, $value),
             'formId' => is_string($value) ? $this->formId = $value : parent::assignMember($name, $value),
             'isEnabled' => is_bool($value) ? $this->isEnabled = $value : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),

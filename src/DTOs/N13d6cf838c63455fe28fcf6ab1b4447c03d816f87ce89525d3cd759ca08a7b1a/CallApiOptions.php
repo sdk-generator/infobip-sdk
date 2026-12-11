@@ -26,14 +26,15 @@ final class CallApiOptions extends \SDKGenerator\Runtime\DTO
      * HTTP headers
      */
     public \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CallApiOptions\HeadersMap $headers;
-    public \InfobipSDK\Enums\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\HttpMethod $method;
+    public \InfobipSDK\Enums\HttpMethodEnum $method;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'body' => is_string($value) ? $this->body = $value : parent::assignMember($name, $value),
             'collectResponse' => is_bool($value) ? $this->collectResponse = $value : parent::assignMember($name, $value),
-            'method' => is_string($value) ? $this->method = \InfobipSDK\Enums\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\HttpMethod::from($value) : parent::assignMember($name, $value),
+            'headers' => $value instanceof \stdClass ? $this->headers = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CallApiOptions\HeadersMap($value) : parent::assignMember($name, $value),
+            'method' => is_string($value) ? $this->method = \InfobipSDK\Enums\HttpMethodEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -26,7 +26,7 @@ final class DeleteOverrideRequest extends \SDKGenerator\Runtime\DTO
     /**
      * ISO alpha-2 country codes of the overrides to delete.
      */
-    public \InfobipSDK\Collections\StringCollection $countryCodes {
+    public \TypedArray\StringArray $countryCodes {
         set {
             $this->assigning('countryCodes', $value);
             $this->countryCodes = $value;
@@ -36,7 +36,7 @@ final class DeleteOverrideRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'countryCodes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->countryCodes = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'countryCodes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->countryCodes = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

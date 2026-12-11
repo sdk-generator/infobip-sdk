@@ -32,7 +32,7 @@ final class FacebookOutboundUtilityMessageContent extends \InfobipSDK\DTOs\N747c
     /**
      * Template buttons, in the order the template declares them. A template can declare at most three. Buttons are rendered even when left out, so set this only to fill in a URL suffix or a payload.
      */
-    public \InfobipSDK\Collections\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689fea92b213b0\FacebookOutboundUtilityMessageContent\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689fea92b213b0\UtilityButtonParameterArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

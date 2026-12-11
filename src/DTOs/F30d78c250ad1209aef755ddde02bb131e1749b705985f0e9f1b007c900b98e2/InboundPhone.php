@@ -18,7 +18,7 @@ final class InboundPhone extends \SDKGenerator\Runtime\DTO
     /**
      * Type of the phone number. Can be `CELL`, `MAIN`, `IPHONE`, `HOME` or `WORK`.
      */
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InboundPhone\TypeEnum $type;
+    public \InfobipSDK\Enums\PhoneTypeEnum $type;
     /**
      * Contact's WhatsApp ID.
      */
@@ -28,7 +28,7 @@ final class InboundPhone extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'phone' => is_string($value) ? $this->phone = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InboundPhone\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PhoneTypeEnum::from($value) : parent::assignMember($name, $value),
             'waId' => is_string($value) ? $this->waId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

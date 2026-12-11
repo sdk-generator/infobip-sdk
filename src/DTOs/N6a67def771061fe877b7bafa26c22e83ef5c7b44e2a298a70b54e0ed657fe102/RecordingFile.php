@@ -31,12 +31,12 @@ final class RecordingFile extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $endTime;
-    public \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\FileFormat $fileFormat;
+    public \InfobipSDK\Enums\FileFormat\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352eEnum $fileFormat;
     /**
      * File ID.
      */
     public string $id;
-    public \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\ProcessedLocation $location;
+    public \InfobipSDK\Enums\RecordingFileLocation\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591eEnum $location;
     /**
      * File name.
      */
@@ -57,11 +57,12 @@ final class RecordingFile extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'creationTime' => is_string($value) ? $this->creationTime = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N6a67def771061fe877b7bafa26c22e83ef5c7b44e2a298a70b54e0ed657fe102\RecordingFile\CustomDataMap($value) : parent::assignMember($name, $value),
             'duration' => is_int($value) ? $this->duration = $value : parent::assignMember($name, $value),
             'endTime' => is_string($value) ? $this->endTime = $value : parent::assignMember($name, $value),
-            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\FileFormat::from($value) : parent::assignMember($name, $value),
+            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\FileFormat\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352eEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'location' => is_string($value) ? $this->location = \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\ProcessedLocation::from($value) : parent::assignMember($name, $value),
+            'location' => is_string($value) ? $this->location = \InfobipSDK\Enums\RecordingFileLocation\N6ee61eb40f9e4619d309dfe8df9b479488b43bcde7df95f6a044b2e14abf591eEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'size' => is_int($value) ? $this->size = $value : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),

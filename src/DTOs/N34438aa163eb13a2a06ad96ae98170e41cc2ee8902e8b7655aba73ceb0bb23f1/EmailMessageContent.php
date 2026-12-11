@@ -25,7 +25,7 @@ final class EmailMessageContent extends \SDKGenerator\Runtime\DTO
     /**
      * File attachments.
      */
-    public \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMessageContent\AttachmentsCollection $attachments;
+    public \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMediaAttachmentArray $attachments;
     /**
      * General placeholders: `{"ph1": "Success"}` will replace the key `{{ph1}}` with the value Success throughout the email, including the `subject`, `text`, and HTML. If there are multiple recipients in the To field, this placeholder will use the same value for the key ph1 for all recipients.
      */
@@ -43,7 +43,7 @@ final class EmailMessageContent extends \SDKGenerator\Runtime\DTO
     /**
      * Allows for inserting an image file inside the HTML code of the email by using `cid:FILENAME` instead of providing an external link to the image.
      */
-    public \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMessageContent\ImagesCollection $inlineImages;
+    public \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMediaInlineImageArray $inlineImages;
     /**
      * Personalize Opt-Out Landing Page by inserting placeholders. Insert placeholder or tag while designing landing page. Value should be defined as: `{"unsubscribe": "Unsubscribe"}`
      */
@@ -82,7 +82,7 @@ final class EmailMessageContent extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'ampHtml' => is_string($value) ? $this->ampHtml = $value : parent::assignMember($name, $value),
-            'attachments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attachments = new \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMessageContent\AttachmentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMediaAttachment::class)) : parent::assignMember($name, $value),
+            'attachments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attachments = new \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMediaAttachmentArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\EmailMediaAttachment::class)) : parent::assignMember($name, $value),
             'defaultPlaceholders' => is_string($value) ? $this->defaultPlaceholders = $value : parent::assignMember($name, $value),
             'headers' => is_string($value) ? $this->headers = $value : parent::assignMember($name, $value),
             'html' => is_string($value) ? $this->html = $value : parent::assignMember($name, $value),

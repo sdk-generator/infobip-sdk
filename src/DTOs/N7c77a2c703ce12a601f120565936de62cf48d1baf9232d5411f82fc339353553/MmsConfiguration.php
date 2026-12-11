@@ -70,7 +70,7 @@ final class MmsConfiguration extends \SDKGenerator\Runtime\DTO
     /**
      * List of other configured action types/names on this keyword. Ignored in POST/PUT calls.
      */
-    public \InfobipSDK\Collections\StringCollection $otherActions;
+    public \TypedArray\StringArray $otherActions;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -79,7 +79,7 @@ final class MmsConfiguration extends \SDKGenerator\Runtime\DTO
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'keyword' => is_string($value) ? $this->keyword = $value : parent::assignMember($name, $value),
-            'otherActions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->otherActions = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'otherActions' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->otherActions = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

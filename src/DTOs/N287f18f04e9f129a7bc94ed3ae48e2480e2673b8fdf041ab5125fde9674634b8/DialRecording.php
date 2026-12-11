@@ -29,7 +29,7 @@ final class DialRecording extends \SDKGenerator\Runtime\DTO
     /**
      * Set of recording status events that trigger the recording status callback.
      */
-    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\DialRecording\CallbackEventsCollection $recordingStatusCallbackEvents {
+    public \InfobipSDK\Collections\RecordingStatusEventEnumArray $recordingStatusCallbackEvents {
         set {
             $this->assigning('recordingStatusCallbackEvents', $value);
             $this->recordingStatusCallbackEvents = $value;
@@ -40,6 +40,7 @@ final class DialRecording extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\DialRecording\CustomDataMap($value) : parent::assignMember($name, $value),
             'filePrefix' => is_string($value) ? $this->filePrefix = $value : parent::assignMember($name, $value),
             'recordingComposition' => $value instanceof \stdClass ? $this->recordingComposition = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingComposition($value) : parent::assignMember($name, $value),
             'recordingStatusCallbackUrl' => $value instanceof \stdClass ? $this->recordingStatusCallbackUrl = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackUrl($value) : parent::assignMember($name, $value),

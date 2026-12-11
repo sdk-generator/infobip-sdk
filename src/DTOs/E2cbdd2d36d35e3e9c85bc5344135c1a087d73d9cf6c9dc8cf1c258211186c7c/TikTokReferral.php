@@ -27,8 +27,8 @@ final class TikTokReferral extends \SDKGenerator\Runtime\DTO
      * The name of the related ad.
      */
     public string $sourceName;
-    public \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokReferralSourceStatus $sourceStatus;
-    public \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokReferralSourceType $sourceType;
+    public \InfobipSDK\Enums\PrefilledMessageAuditStatusEnum $sourceStatus;
+    public \InfobipSDK\Enums\TikTokReferralSourceTypeEnum $sourceType;
     /**
      * An embeddable link for the TikTok post used in the ad.
      */
@@ -45,8 +45,8 @@ final class TikTokReferral extends \SDKGenerator\Runtime\DTO
             'creativeId' => is_string($value) ? $this->creativeId = $value : parent::assignMember($name, $value),
             'sourceId' => is_string($value) ? $this->sourceId = $value : parent::assignMember($name, $value),
             'sourceName' => is_string($value) ? $this->sourceName = $value : parent::assignMember($name, $value),
-            'sourceStatus' => is_string($value) ? $this->sourceStatus = \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokReferralSourceStatus::from($value) : parent::assignMember($name, $value),
-            'sourceType' => is_string($value) ? $this->sourceType = \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokReferralSourceType::from($value) : parent::assignMember($name, $value),
+            'sourceStatus' => is_string($value) ? $this->sourceStatus = \InfobipSDK\Enums\PrefilledMessageAuditStatusEnum::from($value) : parent::assignMember($name, $value),
+            'sourceType' => is_string($value) ? $this->sourceType = \InfobipSDK\Enums\TikTokReferralSourceTypeEnum::from($value) : parent::assignMember($name, $value),
             'sourceUrl' => is_string($value) ? $this->sourceUrl = $value : parent::assignMember($name, $value),
             'trackingRef' => is_string($value) ? $this->trackingRef = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

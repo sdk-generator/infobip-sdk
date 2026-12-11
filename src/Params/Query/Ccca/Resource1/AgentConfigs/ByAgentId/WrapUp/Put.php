@@ -6,11 +6,7 @@ namespace InfobipSDK\Params\Query\Ccca\Resource1\AgentConfigs\ByAgentId\WrapUp;
 
 final class Put extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'wrapUpSeconds' => 'wrapUpSeconds',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'wrapUpSeconds' => [

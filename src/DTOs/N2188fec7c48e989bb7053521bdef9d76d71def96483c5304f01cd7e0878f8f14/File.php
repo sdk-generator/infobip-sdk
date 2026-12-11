@@ -11,7 +11,7 @@ namespace InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd
  */
 final class File extends \SDKGenerator\Runtime\DTO
 {
-    public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\FileFormat $fileFormat;
+    public \InfobipSDK\Enums\FileFormat\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum $fileFormat;
     /**
      * Id of the file.
      */
@@ -24,7 +24,7 @@ final class File extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\FileFormat::from($value) : parent::assignMember($name, $value),
+            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\FileFormat\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

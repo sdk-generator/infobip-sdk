@@ -23,12 +23,6 @@ final class Logs extends \InfobipSDK\Client
                 'IBSSOTokenHeader' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -47,7 +41,7 @@ final class Logs extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\InfobipSDK\\Collections\\Audit\\Resource1\\Logs\\Get\\Resource1LogsCollection',
+        'responseType' => '\\InfobipSDK\\Collections\\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1d\\SearchResultArray',
     ];
 
     /**
@@ -55,9 +49,9 @@ final class Logs extends \InfobipSDK\Client
      *
      * This method allows you to track and search through users' activities on the web interface.
      */
-    public function get(?\InfobipSDK\Params\Query\Audit\Resource1\Logs\Get $query = null): \InfobipSDK\Collections\Audit\Resource1\Logs\Get\Resource1LogsCollection
+    public function get(?\InfobipSDK\Params\Query\Audit\Resource1\Logs\Get $query = null): \InfobipSDK\Collections\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1d\SearchResultArray
     {
-        /** @var \InfobipSDK\Collections\Audit\Resource1\Logs\Get\Resource1LogsCollection $result */
+        /** @var \InfobipSDK\Collections\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1d\SearchResultArray $result */
         $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }

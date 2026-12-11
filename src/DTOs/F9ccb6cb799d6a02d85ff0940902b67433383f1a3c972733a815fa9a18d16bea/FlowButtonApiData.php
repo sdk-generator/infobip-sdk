@@ -24,7 +24,7 @@ final class FlowButtonApiData extends \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940
     /**
      * Type of action after pressing the button.
      */
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\FlowButtonApiData\FlowActionEnum $flowAction;
+    public \InfobipSDK\Enums\MessagesApiMessageFlowActionTypeEnum $flowAction;
     /**
      * Flow Id.
      * Format: int64
@@ -47,7 +47,7 @@ final class FlowButtonApiData extends \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'flowAction' => is_string($value) ? $this->flowAction = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\FlowButtonApiData\FlowActionEnum::from($value) : parent::assignMember($name, $value),
+            'flowAction' => is_string($value) ? $this->flowAction = \InfobipSDK\Enums\MessagesApiMessageFlowActionTypeEnum::from($value) : parent::assignMember($name, $value),
             'flowId' => is_int($value) ? $this->flowId = $value : parent::assignMember($name, $value),
             'navigateScreen' => is_string($value) ? $this->navigateScreen = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),

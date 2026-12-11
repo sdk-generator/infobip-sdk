@@ -26,7 +26,7 @@ final class ProblemDetailsResponse extends \SDKGenerator\Runtime\DTO
     /**
      * An array containing detailed information about each error encountered.
      */
-    public \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ProblemDetailsResponse\ErrorsCollection $errors;
+    public \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ErrorDetailsResponseArray $errors;
     /**
      * The HTTP status code indicating the nature of the error.
      * Format: int32
@@ -54,7 +54,7 @@ final class ProblemDetailsResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ProblemDetailsResponse\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ErrorDetailsResponse::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ErrorDetailsResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\ErrorDetailsResponse::class)) : parent::assignMember($name, $value),
             'status' => is_int($value) ? $this->status = $value : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             'traceId' => is_string($value) ? $this->traceId = $value : parent::assignMember($name, $value),

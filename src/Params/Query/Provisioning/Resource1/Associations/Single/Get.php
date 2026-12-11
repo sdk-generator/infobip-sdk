@@ -12,15 +12,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'resourceId',
         'resourceType',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'channel' => 'channel',
-            'entityId' => 'entityId',
-            'resourceId' => 'resourceId',
-            'resourceType' => 'resourceType',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'applicationId' => [
@@ -40,7 +33,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->applicationId = $value;
         }
     }
-    public \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ChannelType $channel;
+    public \InfobipSDK\Enums\ChannelTypeEnum $channel;
     public ?string $entityId {
         set {
             $this->assigning('entityId', $value);
@@ -53,9 +46,9 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->resourceId = $value;
         }
     }
-    public \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceType $resourceType;
+    public \InfobipSDK\Enums\ResourceType\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEnum $resourceType;
 
-    public function __construct(string $applicationId, \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ChannelType $channel, string $resourceId, \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceType $resourceType, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $applicationId, \InfobipSDK\Enums\ChannelTypeEnum $channel, string $resourceId, \InfobipSDK\Enums\ResourceType\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEnum $resourceType, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value)
     {
         $this->applicationId = $applicationId;
         $this->channel = $channel;

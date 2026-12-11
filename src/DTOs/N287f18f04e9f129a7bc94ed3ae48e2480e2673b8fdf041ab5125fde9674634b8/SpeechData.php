@@ -24,7 +24,7 @@ final class SpeechData extends \SDKGenerator\Runtime\DTO
      * Specific phrase matched during the capture.
      */
     public string $matchedKeyPhrase;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\TerminationReason $terminationReason;
+    public \InfobipSDK\Enums\TerminationReasonEnum $terminationReason;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -32,7 +32,7 @@ final class SpeechData extends \SDKGenerator\Runtime\DTO
             'confidence' => is_float($value) ? $this->confidence = $value : parent::assignMember($name, $value),
             'fullText' => is_string($value) ? $this->fullText = $value : parent::assignMember($name, $value),
             'matchedKeyPhrase' => is_string($value) ? $this->matchedKeyPhrase = $value : parent::assignMember($name, $value),
-            'terminationReason' => is_string($value) ? $this->terminationReason = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\TerminationReason::from($value) : parent::assignMember($name, $value),
+            'terminationReason' => is_string($value) ? $this->terminationReason = \InfobipSDK\Enums\TerminationReasonEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

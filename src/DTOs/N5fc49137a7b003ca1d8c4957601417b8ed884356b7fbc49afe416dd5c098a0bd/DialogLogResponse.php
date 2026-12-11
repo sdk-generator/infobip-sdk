@@ -63,7 +63,7 @@ final class DialogLogResponse extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $establishTime;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\DialogHangupSource $hangupSource;
+    public \InfobipSDK\Enums\DialogHangupSourceEnum $hangupSource;
     /**
      * Unique parent call ID.
      * Example: "d8d84155-3831-43fb-91c9-10b5a8d628a0"
@@ -81,7 +81,7 @@ final class DialogLogResponse extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $startTime;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicDialogState $state;
+    public \InfobipSDK\Enums\DialogStateEnum $state;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -93,12 +93,12 @@ final class DialogLogResponse extends \SDKGenerator\Runtime\DTO
             'endTime' => is_string($value) ? $this->endTime = $value : parent::assignMember($name, $value),
             'errorCode' => $value instanceof \stdClass ? $this->errorCode = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ErrorCodeInfo($value) : parent::assignMember($name, $value),
             'establishTime' => is_string($value) ? $this->establishTime = $value : parent::assignMember($name, $value),
-            'hangupSource' => is_string($value) ? $this->hangupSource = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\DialogHangupSource::from($value) : parent::assignMember($name, $value),
+            'hangupSource' => is_string($value) ? $this->hangupSource = \InfobipSDK\Enums\DialogHangupSourceEnum::from($value) : parent::assignMember($name, $value),
             'parentCallId' => is_string($value) ? $this->parentCallId = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\Platform($value) : parent::assignMember($name, $value),
             'recording' => $value instanceof \stdClass ? $this->recording = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\DialogRecordingLog($value) : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),
-            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicDialogState::from($value) : parent::assignMember($name, $value),
+            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\DialogStateEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

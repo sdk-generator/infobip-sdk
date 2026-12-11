@@ -25,6 +25,7 @@ final class DtmfSendRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N94dad8b938c4159f751dc1ff0b70e7beab7409955ce0b31399dbe9488973d3a6\DtmfSendRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'dtmf' => is_string($value) ? $this->dtmf = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

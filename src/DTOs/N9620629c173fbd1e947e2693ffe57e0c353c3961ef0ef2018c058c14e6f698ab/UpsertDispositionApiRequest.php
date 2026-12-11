@@ -23,7 +23,7 @@ final class UpsertDispositionApiRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of fields and agent inputs to those fields.
      */
-    public \InfobipSDK\Collections\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionApiRequest\FieldsCollection $fields {
+    public \InfobipSDK\Collections\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionFieldApiRequestArray $fields {
         set {
             $this->assigning('fields', $value);
             $this->fields = $value;
@@ -33,7 +33,7 @@ final class UpsertDispositionApiRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \InfobipSDK\Collections\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionApiRequest\FieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionFieldApiRequest::class)) : parent::assignMember($name, $value),
+            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \InfobipSDK\Collections\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionFieldApiRequestArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\UpsertDispositionFieldApiRequest::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

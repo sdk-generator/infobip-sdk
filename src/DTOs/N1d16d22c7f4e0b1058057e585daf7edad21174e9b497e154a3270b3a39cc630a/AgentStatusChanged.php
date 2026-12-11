@@ -33,7 +33,7 @@ final class AgentStatusChanged extends \SDKGenerator\Runtime\DTO
      * Agent role.
      * Example: "AGENT"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\AgentStatusChanged\RoleEnum $role;
+    public \InfobipSDK\Enums\RoleEnum $role;
     public \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\AgentStatus $status;
     /**
      * Unique encrypted user ID.
@@ -46,7 +46,7 @@ final class AgentStatusChanged extends \SDKGenerator\Runtime\DTO
             'email' => is_string($value) ? $this->email = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'invoker' => $value instanceof \stdClass ? $this->invoker = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Invoker($value) : parent::assignMember($name, $value),
-            'role' => is_string($value) ? $this->role = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\AgentStatusChanged\RoleEnum::from($value) : parent::assignMember($name, $value),
+            'role' => is_string($value) ? $this->role = \InfobipSDK\Enums\RoleEnum::from($value) : parent::assignMember($name, $value),
             'status' => $value instanceof \stdClass ? $this->status = new \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\AgentStatus($value) : parent::assignMember($name, $value),
             'userId' => is_string($value) ? $this->userId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

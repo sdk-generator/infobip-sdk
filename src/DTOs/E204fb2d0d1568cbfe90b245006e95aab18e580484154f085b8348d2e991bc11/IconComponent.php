@@ -21,8 +21,8 @@ final class IconComponent extends \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e9
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
     public string $aspectRatio;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing $margin;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Size $size;
+    public \InfobipSDK\Enums\SpacingEnum $margin;
+    public \InfobipSDK\Enums\SizeEnum $size;
     public string $url {
         set {
             $this->assigning('url', $value);
@@ -34,8 +34,8 @@ final class IconComponent extends \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e9
     {
         match ($name) {
             'aspectRatio' => is_string($value) ? $this->aspectRatio = $value : parent::assignMember($name, $value),
-            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing::from($value) : parent::assignMember($name, $value),
-            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Size::from($value) : parent::assignMember($name, $value),
+            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
+            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\SizeEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

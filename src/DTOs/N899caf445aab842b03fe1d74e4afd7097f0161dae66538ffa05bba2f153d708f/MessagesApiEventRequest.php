@@ -22,7 +22,7 @@ final class MessagesApiEventRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Array of event objects of a single event or multiple events sent
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiEventRequest\EventsCollection $events {
+    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiOutboundEventArray $events {
         set {
             $this->assigning('events', $value);
             $this->events = $value;

@@ -6,21 +6,7 @@ namespace InfobipSDK\Params\Query\Platform\Resource1\Blocklists;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'accountKey' => 'accountKey',
-            'campaign' => 'campaign',
-            'channel' => 'channel',
-            'createdDateFrom' => 'createdDateFrom',
-            'createdDateTo' => 'createdDateTo',
-            'destination' => 'destination',
-            'getAllAccountKeysBlocklists' => 'getAllAccountKeysBlocklists',
-            'page' => 'page',
-            'sender' => 'sender',
-            'size' => 'size',
-            'sourceType' => 'sourceType',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'campaign' => [
@@ -51,7 +37,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->campaign = $value;
         }
     }
-    public ?\InfobipSDK\Enums\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\ViewableChannel $channel;
+    public ?\InfobipSDK\Enums\ViewableChannelEnum $channel;
     public ?string $createdDateFrom;
     public ?string $createdDateTo;
     public ?string $destination {
@@ -79,9 +65,9 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->size = $value;
         }
     }
-    public ?\InfobipSDK\Enums\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\SourceType $sourceType;
+    public ?\InfobipSDK\Enums\SourceTypeEnum $sourceType;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $accountKey = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $campaign = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\ViewableChannel|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdDateFrom = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdDateTo = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $destination = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $getAllAccountKeysBlocklists = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sender = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\SourceType|null|\SDKGenerator\Runtime\Omitted $sourceType = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $accountKey = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $campaign = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\ViewableChannelEnum|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdDateFrom = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdDateTo = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $destination = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $getAllAccountKeysBlocklists = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sender = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\SourceTypeEnum|null|\SDKGenerator\Runtime\Omitted $sourceType = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($accountKey !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->accountKey = $accountKey;

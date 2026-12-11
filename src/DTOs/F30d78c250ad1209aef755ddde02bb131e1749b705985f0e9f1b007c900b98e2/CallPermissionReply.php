@@ -20,13 +20,13 @@ final class CallPermissionReply extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $expirationTimestamp;
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Response $response;
+    public \InfobipSDK\Enums\CallResponseTypeEnum $response;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'expirationTimestamp' => is_string($value) ? $this->expirationTimestamp = $value : parent::assignMember($name, $value),
-            'response' => is_string($value) ? $this->response = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Response::from($value) : parent::assignMember($name, $value),
+            'response' => is_string($value) ? $this->response = \InfobipSDK\Enums\CallResponseTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -24,7 +24,7 @@ final class Text extends \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690f
     ];
 
     public \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Action $action;
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Alignment $align;
+    public \InfobipSDK\Enums\AlignmentEnum $align;
     /**
      * Font color as a hexadecimal color code.
      */
@@ -32,7 +32,7 @@ final class Text extends \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690f
     /**
      * Spans that make up the text, taking precedence over text when both are set.
      */
-    public \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Text\ContentsCollection $contents;
+    public \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\SpanArray $contents;
     /**
      * Ratio of the width or height of this component within the parent box.
      * Format: int32
@@ -43,7 +43,7 @@ final class Text extends \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690f
             $this->flex = $value;
         }
     }
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Gravity $gravity;
+    public \InfobipSDK\Enums\GravityEnum $gravity;
     /**
      * Minimum amount of space before this component in its parent container.
      */
@@ -74,7 +74,7 @@ final class Text extends \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690f
      * Offset from the top, applied relative to the reference given by position.
      */
     public string $offsetTop;
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Position $position;
+    public \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum $position;
     /**
      * Font size, either a keyword such as xs, sm, md, lg or xl, or a value in pixels.
      */
@@ -83,7 +83,7 @@ final class Text extends \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690f
      * Text to display. Ignored when contents is set.
      */
     public string $text;
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Weight $weight;
+    public \InfobipSDK\Enums\WeightEnum $weight;
     /**
      * Whether the text wraps onto multiple lines.
      */
@@ -92,20 +92,20 @@ final class Text extends \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690f
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'align' => is_string($value) ? $this->align = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Alignment::from($value) : parent::assignMember($name, $value),
+            'align' => is_string($value) ? $this->align = \InfobipSDK\Enums\AlignmentEnum::from($value) : parent::assignMember($name, $value),
             'color' => is_string($value) ? $this->color = $value : parent::assignMember($name, $value),
             'flex' => is_int($value) ? $this->flex = $value : parent::assignMember($name, $value),
-            'gravity' => is_string($value) ? $this->gravity = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Gravity::from($value) : parent::assignMember($name, $value),
+            'gravity' => is_string($value) ? $this->gravity = \InfobipSDK\Enums\GravityEnum::from($value) : parent::assignMember($name, $value),
             'margin' => is_string($value) ? $this->margin = $value : parent::assignMember($name, $value),
             'maxLines' => is_int($value) ? $this->maxLines = $value : parent::assignMember($name, $value),
             'offsetBottom' => is_string($value) ? $this->offsetBottom = $value : parent::assignMember($name, $value),
             'offsetEnd' => is_string($value) ? $this->offsetEnd = $value : parent::assignMember($name, $value),
             'offsetStart' => is_string($value) ? $this->offsetStart = $value : parent::assignMember($name, $value),
             'offsetTop' => is_string($value) ? $this->offsetTop = $value : parent::assignMember($name, $value),
-            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Position::from($value) : parent::assignMember($name, $value),
+            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum::from($value) : parent::assignMember($name, $value),
             'size' => is_string($value) ? $this->size = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
-            'weight' => is_string($value) ? $this->weight = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Weight::from($value) : parent::assignMember($name, $value),
+            'weight' => is_string($value) ? $this->weight = \InfobipSDK\Enums\WeightEnum::from($value) : parent::assignMember($name, $value),
             'wrap' => is_bool($value) ? $this->wrap = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

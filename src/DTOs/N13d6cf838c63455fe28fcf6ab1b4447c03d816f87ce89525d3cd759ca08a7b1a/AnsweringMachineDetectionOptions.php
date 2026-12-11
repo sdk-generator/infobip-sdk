@@ -27,13 +27,13 @@ final class AnsweringMachineDetectionOptions extends \SDKGenerator\Runtime\DTO
             $this->endOfMessageDetectionTimeout = $value;
         }
     }
-    public \InfobipSDK\Enums\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\WaitForEom $waitEndOfMessageDetection;
+    public \InfobipSDK\Enums\WaitForEomEnum $waitEndOfMessageDetection;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'endOfMessageDetectionTimeout' => is_int($value) ? $this->endOfMessageDetectionTimeout = $value : parent::assignMember($name, $value),
-            'waitEndOfMessageDetection' => is_string($value) ? $this->waitEndOfMessageDetection = \InfobipSDK\Enums\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\WaitForEom::from($value) : parent::assignMember($name, $value),
+            'waitEndOfMessageDetection' => is_string($value) ? $this->waitEndOfMessageDetection = \InfobipSDK\Enums\WaitForEomEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

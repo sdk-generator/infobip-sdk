@@ -88,8 +88,8 @@ class Campaign extends \SDKGenerator\Runtime\DTO
             $this->referenceId = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStage $stage;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignType $type;
+    public \InfobipSDK\Enums\CampaignStageEnum $stage;
+    public \InfobipSDK\Enums\CampaignType\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -103,8 +103,8 @@ class Campaign extends \SDKGenerator\Runtime\DTO
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'priority' => $value instanceof \stdClass ? $this->priority = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PriorityInfo($value) : parent::assignMember($name, $value),
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
-            'stage' => is_string($value) ? $this->stage = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStage::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignType::from($value) : parent::assignMember($name, $value),
+            'stage' => is_string($value) ? $this->stage = \InfobipSDK\Enums\CampaignStageEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\CampaignType\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

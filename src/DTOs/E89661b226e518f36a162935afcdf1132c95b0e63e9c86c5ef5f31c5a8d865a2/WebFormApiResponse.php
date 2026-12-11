@@ -10,7 +10,7 @@ namespace InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31
  */
 final class WebFormApiResponse extends \SDKGenerator\Runtime\DTO
 {
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationChannel $channel;
+    public \InfobipSDK\Enums\ConversationChannelEnum $channel;
     /**
      * Time stamp when Web Form is created.
      * Format: date-time
@@ -35,7 +35,7 @@ final class WebFormApiResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of tag Ids used on the Web Form.
      */
-    public \InfobipSDK\Collections\StringCollection $tagIds;
+    public \TypedArray\StringArray $tagIds;
     /**
      * Time stamp when Web Form was updated.
      * Format: date-time
@@ -49,13 +49,13 @@ final class WebFormApiResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\ConversationChannelEnum::from($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'destination' => is_string($value) ? $this->destination = $value : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'tagIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->tagIds = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'tagIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->tagIds = $list : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

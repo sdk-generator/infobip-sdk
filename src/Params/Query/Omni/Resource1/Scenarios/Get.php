@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Omni\Resource1\Scenarios;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'isDefault' => 'isDefault',
-            'limit' => 'limit',
-            'page' => 'page',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

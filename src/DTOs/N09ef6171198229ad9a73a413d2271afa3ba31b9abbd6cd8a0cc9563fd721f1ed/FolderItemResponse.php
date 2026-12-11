@@ -21,7 +21,7 @@ final class FolderItemResponse extends \SDKGenerator\Runtime\DTO
      * Breadcrumb path from root to this folder.
      * Example: ["API Guides","SMS","Getting Started"]
      */
-    public \InfobipSDK\Collections\StringCollection $breadCrumbList;
+    public \TypedArray\StringArray $breadCrumbList;
     /**
      * Unique identifier of the folder.
      * Example: "3fa85f64-5717-4562-b3fc-2c963f66afa6"
@@ -37,7 +37,7 @@ final class FolderItemResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'breadCrumbList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->breadCrumbList = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'breadCrumbList' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->breadCrumbList = $list : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

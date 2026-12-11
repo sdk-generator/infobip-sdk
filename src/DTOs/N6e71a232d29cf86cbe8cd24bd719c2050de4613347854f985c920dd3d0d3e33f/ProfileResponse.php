@@ -50,7 +50,7 @@ final class ProfileResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Specifies which security protocols should be used to send a HTTP request. Multiple options can be used.
      */
-    public \InfobipSDK\Collections\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfileResponse\EnabledSSLProtocolsCollection $enabledSSLProtocols {
+    public \InfobipSDK\Collections\EnabledSSLProtocolsEnumArray $enabledSSLProtocols {
         set {
             $this->assigning('enabledSSLProtocols', $value);
             $this->enabledSSLProtocols = $value;
@@ -120,6 +120,7 @@ final class ProfileResponse extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'clientCertificateId' => is_string($value) ? $this->clientCertificateId = $value : parent::assignMember($name, $value),
             'connectTimeout' => is_int($value) ? $this->connectTimeout = $value : parent::assignMember($name, $value),
+            'headers' => $value instanceof \stdClass ? $this->headers = new \InfobipSDK\DTOs\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\ProfileResponse\HeadersMap($value) : parent::assignMember($name, $value),
             'maxBucketSize' => is_int($value) ? $this->maxBucketSize = $value : parent::assignMember($name, $value),
             'profileId' => is_string($value) ? $this->profileId = $value : parent::assignMember($name, $value),
             'rateLimit' => is_int($value) ? $this->rateLimit = $value : parent::assignMember($name, $value),

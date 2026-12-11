@@ -16,7 +16,7 @@ final class CampaignAiBuilderWebhookMessage extends \SDKGenerator\Runtime\DTO
      * The name of the event.
      * Example: "AI_CAMPAIGN_BUILDER"
      */
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiBuilderWebhookMessage\EventEnum $event;
+    public \InfobipSDK\Enums\Event\BuilderWebhookMessageEnum $event;
     public \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignWebhookPlatform $platform;
     /**
      * Date and time when Infobip received the event.
@@ -28,7 +28,7 @@ final class CampaignAiBuilderWebhookMessage extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'content' => $value instanceof \stdClass ? $this->content = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiBuilderWebhookContent($value) : parent::assignMember($name, $value),
-            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiBuilderWebhookMessage\EventEnum::from($value) : parent::assignMember($name, $value),
+            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\Event\BuilderWebhookMessageEnum::from($value) : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignWebhookPlatform($value) : parent::assignMember($name, $value),
             'receivedAt' => is_string($value) ? $this->receivedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -34,11 +34,11 @@ final class RouteResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of criteria that should match route. For a route to match, any criterion should be met.
      */
-    public \InfobipSDK\Collections\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteRequest\CriteriaCollection $criteria;
+    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SearchCriteriaArray $criteria;
     /**
      * List of destinations. First destination in the list is the first one to be executed. Subsequent destinations are executed only if the previous one fails.
      */
-    public \InfobipSDK\Collections\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteRequest\DestinationsCollection $destinations {
+    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\DestinationArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;
@@ -67,7 +67,7 @@ final class RouteResponse extends \SDKGenerator\Runtime\DTO
             $this->order = $value;
         }
     }
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RouteStatus $status;
+    public \InfobipSDK\Enums\RouteStatusEnum $status;
     /**
      * Indicates whether this route should be used exclusively for call transfers initiated via the REFER SIP message. The `to` number value will be taken from the `Refer-To` header.
      */
@@ -76,11 +76,11 @@ final class RouteResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'criteria' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->criteria = new \InfobipSDK\Collections\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteRequest\CriteriaCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SearchCriteria::class)) : parent::assignMember($name, $value),
+            'criteria' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->criteria = new \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SearchCriteriaArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SearchCriteria::class)) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'order' => is_int($value) ? $this->order = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RouteStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\RouteStatusEnum::from($value) : parent::assignMember($name, $value),
             'transferOnly' => is_bool($value) ? $this->transferOnly = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

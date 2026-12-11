@@ -23,13 +23,6 @@ final class Records extends \InfobipSDK\Client
                 'OAuth2' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\Responses\\Errors\\Status404Variant2Response',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -40,7 +33,7 @@ final class Records extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
             404 => [
-                'type' => '\\InfobipSDK\\Responses\\Errors\\Status404Variant2Response',
+                'type' => '\\stdClass',
                 'schemaNullable' => false,
             ],
             429 => [

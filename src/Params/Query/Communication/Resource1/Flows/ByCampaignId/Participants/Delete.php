@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Communication\Resource1\Flows\ByCampaignId\Par
 
 final class Delete extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'email' => 'email',
-            'externalId' => 'externalId',
-            'phone' => 'phone',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $email;
     public ?string $externalId;

@@ -21,6 +21,7 @@ final class WhatsAppFlowReplyInboundMessageContent extends \InfobipSDK\DTOs\N781
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'response' => $value instanceof \stdClass ? $this->response = new \InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\WhatsAppFlowReplyInboundMessageContent\Map($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

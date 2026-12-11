@@ -41,6 +41,7 @@ final class WhatsAppInboundFlowReplyContent extends \InfobipSDK\DTOs\F30d78c250a
     {
         match ($name) {
             'context' => $value instanceof \stdClass ? $this->context = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Context($value) : parent::assignMember($name, $value),
+            'response' => $value instanceof \stdClass ? $this->response = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppInboundFlowReplyContent\Map($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

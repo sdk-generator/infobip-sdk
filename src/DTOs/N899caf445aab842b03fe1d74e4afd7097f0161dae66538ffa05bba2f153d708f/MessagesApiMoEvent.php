@@ -30,12 +30,12 @@ final class MessagesApiMoEvent extends \InfobipSDK\DTOs\N899caf445aab842b03fe1d7
      * ID of a campaign that was sent in the MT message
      */
     public string $campaignReferenceId;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\InboundMoEventChannel $channel;
+    public \InfobipSDK\Enums\InboundMoEventChannelEnum $channel;
     public \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiContact $contact;
     /**
      * Content of the message.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEvent\ContentCollection $content;
+    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventContentArray $content;
     /**
      * Sender provided during the activation process.
      */
@@ -75,7 +75,7 @@ final class MessagesApiMoEvent extends \InfobipSDK\DTOs\N899caf445aab842b03fe1d7
         match ($name) {
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'campaignReferenceId' => is_string($value) ? $this->campaignReferenceId = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\InboundMoEventChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\InboundMoEventChannelEnum::from($value) : parent::assignMember($name, $value),
             'contact' => $value instanceof \stdClass ? $this->contact = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiContact($value) : parent::assignMember($name, $value),
             'destination' => is_string($value) ? $this->destination = $value : parent::assignMember($name, $value),
             'messageCount' => is_int($value) ? $this->messageCount = $value : parent::assignMember($name, $value),

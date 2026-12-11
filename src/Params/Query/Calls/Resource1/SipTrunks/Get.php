@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Calls\Resource1\SipTrunks;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'name' => 'name',
-            'page' => 'page',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

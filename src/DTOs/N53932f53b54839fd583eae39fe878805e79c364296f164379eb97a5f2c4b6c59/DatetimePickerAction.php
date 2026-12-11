@@ -62,7 +62,7 @@ final class DatetimePickerAction extends \InfobipSDK\DTOs\N53932f53b54839fd583ea
      * Example: "2024-01-01"
      */
     public string $min;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\DatetimePickerMode $mode;
+    public \InfobipSDK\Enums\DatetimePickerModeEnum $mode;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -72,7 +72,7 @@ final class DatetimePickerAction extends \InfobipSDK\DTOs\N53932f53b54839fd583ea
             'label' => is_string($value) ? $this->label = $value : parent::assignMember($name, $value),
             'max' => is_string($value) ? $this->max = $value : parent::assignMember($name, $value),
             'min' => is_string($value) ? $this->min = $value : parent::assignMember($name, $value),
-            'mode' => is_string($value) ? $this->mode = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\DatetimePickerMode::from($value) : parent::assignMember($name, $value),
+            'mode' => is_string($value) ? $this->mode = \InfobipSDK\Enums\DatetimePickerModeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

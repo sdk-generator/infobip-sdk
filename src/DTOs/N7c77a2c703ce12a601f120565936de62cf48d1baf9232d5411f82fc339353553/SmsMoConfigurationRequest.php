@@ -15,13 +15,6 @@ final class SmsMoConfigurationRequest extends \InfobipSDK\DTOs\N7c77a2c703ce12a6
         'channel',
     ];
 
-    protected const array PROPERTY_MAP = [
-        'unset' => 'unset_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'unset_' => 'unset',
-    ];
-
     protected const array VALIDATION = [
         'countryCode' => [
             'pattern' => '^[A-Z]{2}$',
@@ -30,7 +23,7 @@ final class SmsMoConfigurationRequest extends \InfobipSDK\DTOs\N7c77a2c703ce12a6
             'minLength' => 0,
             'maxLength' => 50,
         ],
-        'unset_' => [
+        'unset' => [
             'uniqueItems' => true,
         ],
         'username' => [

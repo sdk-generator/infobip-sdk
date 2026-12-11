@@ -23,12 +23,6 @@ final class Bulk extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N7e9cb629dd52a85ce6e062228c85b37a768e3c9da7cd3bd0d9451171d2b14262\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N7e9cb629dd52a85ce6e062228c85b37a768e3c9da7cd3bd0d9451171d2b14262\\ApiException',

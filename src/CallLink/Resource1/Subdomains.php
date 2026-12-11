@@ -12,7 +12,7 @@ final class Subdomains extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to get all subdomains.
      */
-    public static function get(): \InfobipSDK\Collections\CallLink\Resource1\Subdomains\Get\Resource1SubdomainsCollection
+    public static function get(): \InfobipSDK\Collections\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\SubdomainResponseArray
     {
         return self::client()->resource(\InfobipSDK\Resources\CallLink\Resource1\Subdomains::class)->get();
     }

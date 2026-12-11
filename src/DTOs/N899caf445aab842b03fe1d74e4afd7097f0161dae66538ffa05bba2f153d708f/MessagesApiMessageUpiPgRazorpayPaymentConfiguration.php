@@ -46,6 +46,7 @@ final class MessagesApiMessageUpiPgRazorpayPaymentConfiguration extends \Infobip
     {
         match ($name) {
             'beneficiary' => $value instanceof \stdClass ? $this->beneficiary = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessagePaymentBeneficiary($value) : parent::assignMember($name, $value),
+            'callbackData' => $value instanceof \stdClass ? $this->callbackData = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageUpiPgRazorpayPaymentConfiguration\CallbackDataMap($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

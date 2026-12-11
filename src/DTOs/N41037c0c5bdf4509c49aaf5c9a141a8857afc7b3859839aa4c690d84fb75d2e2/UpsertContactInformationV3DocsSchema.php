@@ -47,7 +47,7 @@ final class UpsertContactInformationV3DocsSchema extends \SDKGenerator\Runtime\D
             $this->sender = $value;
         }
     }
-    public \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\ContactInformationTypeV3Upsert $type;
+    public \InfobipSDK\Enums\ContactInformationTypeV3UpsertEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -55,7 +55,7 @@ final class UpsertContactInformationV3DocsSchema extends \SDKGenerator\Runtime\D
             'identifier' => is_string($value) ? $this->identifier = $value : parent::assignMember($name, $value),
             'primary' => is_bool($value) ? $this->primary = $value : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\ContactInformationTypeV3Upsert::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ContactInformationTypeV3UpsertEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

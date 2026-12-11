@@ -22,11 +22,11 @@ final class FieldApiResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of available operators based on field type.
      */
-    public \InfobipSDK\Collections\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldApiResponse\OperatorsCollection $operators;
+    public \InfobipSDK\Collections\FieldOperatorApiResponseEnumArray $operators;
     /**
      * List of available options.
      */
-    public \InfobipSDK\Collections\StringCollection $options;
+    public \TypedArray\StringArray $options;
     /**
      * Regular expression. Valid only for REGEX field type.
      */
@@ -35,7 +35,7 @@ final class FieldApiResponse extends \SDKGenerator\Runtime\DTO
      * Field title.
      */
     public string $title;
-    public \InfobipSDK\Enums\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldTypeApiModel $type;
+    public \InfobipSDK\Enums\FieldTypeApiModelEnum $type;
     public string $updatedAt;
 
     protected function assignMember(string $name, mixed $value): void
@@ -45,10 +45,10 @@ final class FieldApiResponse extends \SDKGenerator\Runtime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'isDefault' => is_bool($value) ? $this->isDefault = $value : parent::assignMember($name, $value),
             'isEnabled' => is_bool($value) ? $this->isEnabled = $value : parent::assignMember($name, $value),
-            'options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->options = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'options' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->options = $list : parent::assignMember($name, $value),
             'regex' => is_string($value) ? $this->regex = $value : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\FieldTypeApiModel::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\FieldTypeApiModelEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

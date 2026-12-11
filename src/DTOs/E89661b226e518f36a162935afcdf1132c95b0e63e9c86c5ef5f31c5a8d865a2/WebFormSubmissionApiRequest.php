@@ -27,11 +27,11 @@ final class WebFormSubmissionApiRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Web form submission attachment Ids.
      */
-    public \InfobipSDK\Collections\StringCollection $attachmentIds;
+    public \TypedArray\StringArray $attachmentIds;
     /**
      * List of web form submission carbon copy recipients.
      */
-    public \InfobipSDK\Collections\StringCollection $cc;
+    public \TypedArray\StringArray $cc;
     /**
      * Web form submission body content.
      */
@@ -58,8 +58,8 @@ final class WebFormSubmissionApiRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'attachmentIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->attachmentIds = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
-            'cc' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->cc = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'attachmentIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->attachmentIds = $list : parent::assignMember($name, $value),
+            'cc' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->cc = $list : parent::assignMember($name, $value),
             'content' => is_string($value) ? $this->content = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'subject' => is_string($value) ? $this->subject = $value : parent::assignMember($name, $value),

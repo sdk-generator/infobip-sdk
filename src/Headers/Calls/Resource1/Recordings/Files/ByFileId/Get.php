@@ -6,11 +6,7 @@ namespace InfobipSDK\Headers\Calls\Resource1\Recordings\Files\ByFileId;
 
 final class Get extends \SDKGenerator\Runtime\Headers
 {
-    public const array OPERATION_FIELDS = [
-        'header' => [
-            'Range' => 'Range',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $Range;
 

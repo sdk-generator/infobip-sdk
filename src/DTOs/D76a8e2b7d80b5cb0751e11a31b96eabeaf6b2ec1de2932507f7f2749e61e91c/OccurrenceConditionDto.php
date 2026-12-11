@@ -22,7 +22,7 @@ final class OccurrenceConditionDto extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\OccurrenceConditionOperation $operation;
+    public \InfobipSDK\Enums\OccurrenceConditionOperationEnum $operation;
     /**
      * Number of times the event has occurred.
      * Example: 5
@@ -38,7 +38,7 @@ final class OccurrenceConditionDto extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'operation' => is_string($value) ? $this->operation = \InfobipSDK\Enums\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\OccurrenceConditionOperation::from($value) : parent::assignMember($name, $value),
+            'operation' => is_string($value) ? $this->operation = \InfobipSDK\Enums\OccurrenceConditionOperationEnum::from($value) : parent::assignMember($name, $value),
             'times' => is_int($value) ? $this->times = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

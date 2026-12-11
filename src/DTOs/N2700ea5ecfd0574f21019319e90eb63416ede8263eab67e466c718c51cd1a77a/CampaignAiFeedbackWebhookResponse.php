@@ -12,12 +12,12 @@ final class CampaignAiFeedbackWebhookResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Incoming events
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiFeedbackWebhookResponse\ResultsCollection $results;
+    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiFeedbackWebhookMessageArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiFeedbackWebhookResponse\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiFeedbackWebhookMessage::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiFeedbackWebhookMessageArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignAiFeedbackWebhookMessage::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

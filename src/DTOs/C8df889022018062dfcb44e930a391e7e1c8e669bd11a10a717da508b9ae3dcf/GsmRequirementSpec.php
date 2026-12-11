@@ -14,7 +14,7 @@ final class GsmRequirementSpec extends \InfobipSDK\DTOs\C8df889022018062dfcb44e9
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Category $category;
+    public \InfobipSDK\Enums\Category\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfEnum $category;
     /**
      * Description of the requirement.
      */
@@ -39,7 +39,7 @@ final class GsmRequirementSpec extends \InfobipSDK\DTOs\C8df889022018062dfcb44e9
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Category::from($value) : parent::assignMember($name, $value),
+            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\Category\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfEnum::from($value) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'multipleValuesSupported' => is_bool($value) ? $this->multipleValuesSupported = $value : parent::assignMember($name, $value),

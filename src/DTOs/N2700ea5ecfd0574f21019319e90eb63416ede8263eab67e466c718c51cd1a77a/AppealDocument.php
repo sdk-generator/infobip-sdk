@@ -28,13 +28,13 @@ final class AppealDocument extends \SDKGenerator\Runtime\DTO
      * Defaults to OTHER if not specified.
      *
      */
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AppealDocument\DocumentTypeEnum $documentType;
+    public \InfobipSDK\Enums\DocumentType\AppealDocumentEnum $documentType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'documentId' => is_string($value) ? $this->documentId = $value : parent::assignMember($name, $value),
-            'documentType' => is_string($value) ? $this->documentType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AppealDocument\DocumentTypeEnum::from($value) : parent::assignMember($name, $value),
+            'documentType' => is_string($value) ? $this->documentType = \InfobipSDK\Enums\DocumentType\AppealDocumentEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

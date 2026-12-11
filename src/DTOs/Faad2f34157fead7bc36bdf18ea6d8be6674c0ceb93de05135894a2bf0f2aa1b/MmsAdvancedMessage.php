@@ -73,7 +73,7 @@ final class MmsAdvancedMessage extends \SDKGenerator\Runtime\DTO
     /**
      * An array of destination objects for where messages are being sent. Each object in array can be one of available options. A valid destination is required.
      */
-    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MmsAdvancedMessage\DestinationsCollection $destinations {
+    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\AnyOfDestinationArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;
@@ -99,7 +99,7 @@ final class MmsAdvancedMessage extends \SDKGenerator\Runtime\DTO
     /**
      * Content of the message being sent.
      */
-    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MmsAdvancedMessage\MessageSegmentsCollection $messageSegments;
+    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\AnyOfMmsAdvancedMessageSegmentArray $messageSegments;
     /**
      * The URL on your call back server on to which a delivery report will be sent.
      * Documentation: https://www.infobip.com/docs/api/channels/mms/get-outbound-mms-message-delivery-reports

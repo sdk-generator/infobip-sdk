@@ -32,13 +32,13 @@ final class TemplatePublicApiRequest extends \SDKGenerator\Runtime\DTO
      * Category of the template. Mind that each category has different fields available for the endpoint. If you're sending traffic in India, for `AUTHENTICATION`, use fields available for `UTILITY` with `AUTHENTICATION` as category. Note that category of the template can be automatically changed by Meta.
      * Example: "MARKETING"
      */
-    public \InfobipSDK\Enums\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatePublicApiRequest\CategoryEnum $category {
+    public \InfobipSDK\Enums\NewTemplateCategoryEnum $category {
         set {
             $this->assigning('category', $value);
             $this->category = $value;
         }
     }
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Language $language;
+    public \InfobipSDK\Enums\Language\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum $language;
     /**
      * Template name. Must only contain lowercase alphanumeric characters and underscores.
      */
@@ -49,14 +49,14 @@ final class TemplatePublicApiRequest extends \SDKGenerator\Runtime\DTO
         }
     }
     public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Platform $platform;
-    public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\TemplateStructureApiData $structure;
+    public \stdClass $structure;
     public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\ValidityPeriodApiData $validityPeriod;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatePublicApiRequest\CategoryEnum::from($value) : parent::assignMember($name, $value),
-            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Language::from($value) : parent::assignMember($name, $value),
+            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\NewTemplateCategoryEnum::from($value) : parent::assignMember($name, $value),
+            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\Language\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Platform($value) : parent::assignMember($name, $value),
             'validityPeriod' => $value instanceof \stdClass ? $this->validityPeriod = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\ValidityPeriodApiData($value) : parent::assignMember($name, $value),

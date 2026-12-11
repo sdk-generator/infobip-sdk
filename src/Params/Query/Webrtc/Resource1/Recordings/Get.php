@@ -6,24 +6,7 @@ namespace InfobipSDK\Params\Query\Webrtc\Resource1\Recordings;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'callType' => 'callType',
-            'entityId' => 'entityId',
-            'identity' => 'identity',
-            'location' => 'location',
-            'page' => 'page',
-            'phoneNumber' => 'phoneNumber',
-            'roomId' => 'roomId',
-            'roomName' => 'roomName',
-            'size' => 'size',
-            'sortBy' => 'sortBy',
-            'sortDirection' => 'sortDirection',
-            'startTimeAfter' => 'startTimeAfter',
-            'startTimeBefore' => 'startTimeBefore',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [
@@ -38,10 +21,10 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     ];
 
     public ?string $applicationId;
-    public ?\InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\CallType $callType;
+    public ?\InfobipSDK\Enums\CallTypeEnum $callType;
     public ?string $entityId;
     public ?string $identity;
-    public ?\InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\RecordingLocation $location;
+    public ?\InfobipSDK\Enums\RecordingLocation\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum $location;
     public ?int $page {
         set {
             $this->assigning('page', $value);
@@ -57,12 +40,12 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->size = $value;
         }
     }
-    public ?\InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\RecordingSortColumn $sortBy;
-    public ?\InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\SortDirection $sortDirection;
+    public ?\InfobipSDK\Enums\RecordingSortColumn\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352eEnum $sortBy;
+    public ?\InfobipSDK\Enums\SortDirectionEnum $sortDirection;
     public ?string $startTimeAfter;
     public ?string $startTimeBefore;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $applicationId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\CallType|null|\SDKGenerator\Runtime\Omitted $callType = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $identity = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\RecordingLocation|null|\SDKGenerator\Runtime\Omitted $location = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $phoneNumber = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $roomId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $roomName = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\RecordingSortColumn|null|\SDKGenerator\Runtime\Omitted $sortBy = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\SortDirection|null|\SDKGenerator\Runtime\Omitted $sortDirection = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $startTimeAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $startTimeBefore = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $applicationId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\CallTypeEnum|null|\SDKGenerator\Runtime\Omitted $callType = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $identity = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\RecordingLocation\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum|null|\SDKGenerator\Runtime\Omitted $location = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $phoneNumber = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $roomId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $roomName = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\RecordingSortColumn\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352eEnum|null|\SDKGenerator\Runtime\Omitted $sortBy = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\SortDirectionEnum|null|\SDKGenerator\Runtime\Omitted $sortDirection = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $startTimeAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $startTimeBefore = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($applicationId !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->applicationId = $applicationId;

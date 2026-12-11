@@ -6,15 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Resource1\Tags;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'conversationId' => 'conversationId',
-            'limit' => 'limit',
-            'name' => 'name',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

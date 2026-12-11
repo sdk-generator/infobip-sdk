@@ -51,7 +51,7 @@ final class CamaraKycMatchRequestDto extends \SDKGenerator\Runtime\DTO
      * Gender of the customer.
      * Example: "FEMALE"
      */
-    public \InfobipSDK\Enums\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\CamaraKycMatchRequestDto\GenderEnum $gender;
+    public \InfobipSDK\Enums\GenderEnum $gender;
     /**
      * First/given name or compound first/given name of the customer.
      * Example: "Jane"
@@ -127,7 +127,7 @@ final class CamaraKycMatchRequestDto extends \SDKGenerator\Runtime\DTO
             'email' => is_string($value) ? $this->email = $value : parent::assignMember($name, $value),
             'familyName' => is_string($value) ? $this->familyName = $value : parent::assignMember($name, $value),
             'familyNameAtBirth' => is_string($value) ? $this->familyNameAtBirth = $value : parent::assignMember($name, $value),
-            'gender' => is_string($value) ? $this->gender = \InfobipSDK\Enums\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\CamaraKycMatchRequestDto\GenderEnum::from($value) : parent::assignMember($name, $value),
+            'gender' => is_string($value) ? $this->gender = \InfobipSDK\Enums\GenderEnum::from($value) : parent::assignMember($name, $value),
             'givenName' => is_string($value) ? $this->givenName = $value : parent::assignMember($name, $value),
             'houseNumberExtension' => is_string($value) ? $this->houseNumberExtension = $value : parent::assignMember($name, $value),
             'idDocument' => is_string($value) ? $this->idDocument = $value : parent::assignMember($name, $value),

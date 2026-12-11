@@ -37,7 +37,7 @@ final class NumberResponse extends \SDKGenerator\Runtime\DTO
     /**
      * An array of communication channels the number can support.
      */
-    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResponse\CapabilitiesCollection $capabilities;
+    public \InfobipSDK\Collections\NumberCapabilityTypeEnumArray $capabilities;
     /**
      * Number's country code.
      */
@@ -60,7 +60,7 @@ final class NumberResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Keywords defined for the number.
      */
-    public \InfobipSDK\Collections\StringCollection $keywords;
+    public \TypedArray\StringArray $keywords;
     /**
      * Indicates the network that owns the number.
      */
@@ -78,12 +78,12 @@ final class NumberResponse extends \SDKGenerator\Runtime\DTO
      */
     public string $numberKey;
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberPrice $price;
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ReservationStatus $reservationStatus;
+    public \InfobipSDK\Enums\ReservationStatusEnum $reservationStatus;
     /**
      * Indicates whether a number is shared.
      */
     public bool $shared;
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberType $type;
+    public \InfobipSDK\Enums\NumberType\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553Enum $type;
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup $voiceSetup;
 
     protected function assignMember(string $name, mixed $value): void
@@ -95,15 +95,15 @@ final class NumberResponse extends \SDKGenerator\Runtime\DTO
             'countryName' => is_string($value) ? $this->countryName = $value : parent::assignMember($name, $value),
             'editPermissions' => $value instanceof \stdClass ? $this->editPermissions = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\EditPermissions($value) : parent::assignMember($name, $value),
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
-            'keywords' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->keywords = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'keywords' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->keywords = $list : parent::assignMember($name, $value),
             'network' => is_string($value) ? $this->network = $value : parent::assignMember($name, $value),
             'note' => is_string($value) ? $this->note = $value : parent::assignMember($name, $value),
             'number' => is_string($value) ? $this->number = $value : parent::assignMember($name, $value),
             'numberKey' => is_string($value) ? $this->numberKey = $value : parent::assignMember($name, $value),
             'price' => $value instanceof \stdClass ? $this->price = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberPrice($value) : parent::assignMember($name, $value),
-            'reservationStatus' => is_string($value) ? $this->reservationStatus = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ReservationStatus::from($value) : parent::assignMember($name, $value),
+            'reservationStatus' => is_string($value) ? $this->reservationStatus = \InfobipSDK\Enums\ReservationStatusEnum::from($value) : parent::assignMember($name, $value),
             'shared' => is_bool($value) ? $this->shared = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\NumberType\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553Enum::from($value) : parent::assignMember($name, $value),
             'voiceSetup' => $value instanceof \stdClass ? $this->voiceSetup = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\VoiceSetup($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

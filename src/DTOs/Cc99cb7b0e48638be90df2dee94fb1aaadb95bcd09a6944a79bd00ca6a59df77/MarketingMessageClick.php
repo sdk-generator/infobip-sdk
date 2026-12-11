@@ -35,7 +35,7 @@ final class MarketingMessageClick extends \SDKGenerator\Runtime\DTO
      * The ID that uniquely identifies the message sent to the recipient.
      */
     public string $messageId;
-    public \InfobipSDK\Enums\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\NotificationType $notificationType;
+    public \InfobipSDK\Enums\NotificationTypeEnum $notificationType;
     /**
      * Page ID.
      */
@@ -48,7 +48,7 @@ final class MarketingMessageClick extends \SDKGenerator\Runtime\DTO
             'clickedAt' => is_string($value) ? $this->clickedAt = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
-            'notificationType' => is_string($value) ? $this->notificationType = \InfobipSDK\Enums\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\NotificationType::from($value) : parent::assignMember($name, $value),
+            'notificationType' => is_string($value) ? $this->notificationType = \InfobipSDK\Enums\NotificationTypeEnum::from($value) : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

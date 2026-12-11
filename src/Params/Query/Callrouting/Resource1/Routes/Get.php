@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Callrouting\Resource1\Routes;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'nameContains' => 'nameContains',
-            'page' => 'page',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'nameContains' => [

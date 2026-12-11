@@ -12,7 +12,7 @@ final class Definitions extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Retrieve a paginated list of event definitions, including standard, custom, and template definitions. Use query parameters to filter by category (`External`, `Person`, `Channel`, `Product`, `Template`) or search by definition ID, title, or description. Results can be ordered by definition ID or title.
      */
-    public static function get(?\InfobipSDK\Params\Query\Peopleevents\Resource2\Definitions\Get $query = null): \InfobipSDK\Collections\Peopleevents\Resource2\Definitions\Get\Resource2DefinitionsCollection
+    public static function get(?\InfobipSDK\Params\Query\Peopleevents\Resource2\Definitions\Get $query = null): \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResourceArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Peopleevents\Resource2\Definitions::class)->get($query);
     }

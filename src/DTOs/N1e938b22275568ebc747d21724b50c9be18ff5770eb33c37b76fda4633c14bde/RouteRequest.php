@@ -29,11 +29,11 @@ final class RouteRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of criteria used to match a route. For a route to match, any criterion should be met.
      */
-    public \InfobipSDK\Collections\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteRequest\CriteriaCollection $criteria;
+    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SearchCriteriaArray $criteria;
     /**
      * List of destinations. First destination in the list is the first one to be executed. Subsequent destinations are executed only if the previous one fails.
      */
-    public \InfobipSDK\Collections\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteRequest\DestinationsCollection $destinations {
+    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\DestinationArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;
@@ -56,7 +56,7 @@ final class RouteRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'criteria' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->criteria = new \InfobipSDK\Collections\N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bde\RouteRequest\CriteriaCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SearchCriteria::class)) : parent::assignMember($name, $value),
+            'criteria' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->criteria = new \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SearchCriteriaArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SearchCriteria::class)) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'transferOnly' => is_bool($value) ? $this->transferOnly = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

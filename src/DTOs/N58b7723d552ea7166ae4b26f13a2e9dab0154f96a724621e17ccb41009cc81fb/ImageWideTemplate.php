@@ -33,7 +33,7 @@ final class ImageWideTemplate extends \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f
      *  In case of multiple buttons, if `ADD_CHANNEL` is used together with `BUSINESS_FORM`, the `ADD_CHANNEL` button must be the last button used. In all other cases, the `BUSINESS_FORM` button must be used as the last button.
      *
      */
-    public \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ImageWideTemplate\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\GeneralButtonArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

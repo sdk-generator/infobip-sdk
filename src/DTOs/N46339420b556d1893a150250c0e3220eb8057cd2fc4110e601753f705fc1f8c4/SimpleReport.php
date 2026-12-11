@@ -31,7 +31,7 @@ final class SimpleReport extends \SDKGenerator\Runtime\DTO
     /**
      * Integration type.
      */
-    public \InfobipSDK\Enums\N46339420b556d1893a150250c0e3220eb8057cd2fc4110e601753f705fc1f8c4\SimpleReport\IntegrationTypeEnum $integrationType;
+    public \InfobipSDK\Enums\IntegrationType\Value32babbebe659b3766e613639af834c2c8d0ef32612ea561cefb60f69be9f25b9IntegrationTypeEnum $integrationType;
     public \InfobipSDK\DTOs\N46339420b556d1893a150250c0e3220eb8057cd2fc4110e601753f705fc1f8c4\SimpleReport\MessageDTO $message;
     /**
      * The ID that uniquely identifies the received message.
@@ -57,7 +57,7 @@ final class SimpleReport extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
-            'integrationType' => is_string($value) ? $this->integrationType = \InfobipSDK\Enums\N46339420b556d1893a150250c0e3220eb8057cd2fc4110e601753f705fc1f8c4\SimpleReport\IntegrationTypeEnum::from($value) : parent::assignMember($name, $value),
+            'integrationType' => is_string($value) ? $this->integrationType = \InfobipSDK\Enums\IntegrationType\Value32babbebe659b3766e613639af834c2c8d0ef32612ea561cefb60f69be9f25b9IntegrationTypeEnum::from($value) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'pairedMessageId' => is_string($value) ? $this->pairedMessageId = $value : parent::assignMember($name, $value),
             'price' => $value instanceof \stdClass ? $this->price = new \InfobipSDK\DTOs\N3307df001c42dd833d79f33c79b6946b4d01c30ce33030254141df9a2298b3c8\Price($value) : parent::assignMember($name, $value),

@@ -13,12 +13,12 @@ final class BiometricVector extends \SDKGenerator\Runtime\DTO
      * Biometric vector associated with the end user. Used when Infobip didn't store the vector in enrolment phase.
      * Example: [-0.09652680158615112,0.07107646763324738,-0.029479391872882843,-0.006973235867917538]
      */
-    public \InfobipSDK\Collections\FloatCollection $vector;
+    public \TypedArray\FloatArray $vector;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'vector' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_float($item)) ? $this->vector = new \InfobipSDK\Collections\FloatCollection($value) : parent::assignMember($name, $value),
+            'vector' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\FloatArray::class, 'float')) !== null ? $this->vector = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

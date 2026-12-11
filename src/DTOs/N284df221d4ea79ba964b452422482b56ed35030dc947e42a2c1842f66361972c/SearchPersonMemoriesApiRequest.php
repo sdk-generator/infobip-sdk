@@ -56,7 +56,7 @@ final class SearchPersonMemoriesApiRequest extends \SDKGenerator\Runtime\DTO
             $this->query = $value;
         }
     }
-    public \InfobipSDK\Enums\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\ApiRelativeTimeRange $relativeTimeRange;
+    public \InfobipSDK\Enums\ApiRelativeTimeRangeEnum $relativeTimeRange;
     /**
      * End of an absolute time window (UTC, ISO-8601). Must be provided together with `from` and be later than it.
      * Example: "2026-09-30T23:59:59.999Z"
@@ -70,7 +70,7 @@ final class SearchPersonMemoriesApiRequest extends \SDKGenerator\Runtime\DTO
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'maxResults' => is_int($value) ? $this->maxResults = $value : parent::assignMember($name, $value),
             'query' => is_string($value) ? $this->query = $value : parent::assignMember($name, $value),
-            'relativeTimeRange' => is_string($value) ? $this->relativeTimeRange = \InfobipSDK\Enums\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\ApiRelativeTimeRange::from($value) : parent::assignMember($name, $value),
+            'relativeTimeRange' => is_string($value) ? $this->relativeTimeRange = \InfobipSDK\Enums\ApiRelativeTimeRangeEnum::from($value) : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

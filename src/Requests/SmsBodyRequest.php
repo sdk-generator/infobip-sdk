@@ -51,6 +51,7 @@ final class SmsBodyRequest extends \SDKGenerator\Runtime\DTO
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
+            'placeholders' => $value instanceof \stdClass ? $this->placeholders = new \InfobipSDK\Requests\AllOfSend2faPinCodeOverSmsBody\PlaceholdersMapRequest($value) : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             'trackDelivery' => is_bool($value) ? $this->trackDelivery = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

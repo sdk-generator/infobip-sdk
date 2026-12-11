@@ -23,6 +23,7 @@ final class SmsBodyRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'placeholders' => $value instanceof \stdClass ? $this->placeholders = new \InfobipSDK\Requests\AllOfResend2faPinCodeOverSmsBody\PlaceholdersMapRequest($value) : parent::assignMember($name, $value),
             'trackDelivery' => is_bool($value) ? $this->trackDelivery = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

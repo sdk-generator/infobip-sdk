@@ -12,17 +12,8 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 final class SwitchCase extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
-        'case_',
-        'switch_',
-    ];
-
-    protected const array PROPERTY_MAP = [
-        'case' => 'case_',
-        'switch' => 'switch_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'case_' => 'case',
-        'switch_' => 'switch',
+        'case',
+        'switch',
     ];
 
     protected const array VALIDATION = [
@@ -41,18 +32,18 @@ final class SwitchCase extends \SDKGenerator\Runtime\DTO
             $this->actionId = $value;
         }
     }
-    public \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CaseObject $case_;
+    public \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CaseObject $case;
     /**
      * Name of the variable whose value to inspect.
      */
-    public string $switch_;
+    public string $switch;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'actionId' => is_int($value) ? $this->actionId = $value : parent::assignMember($name, $value),
-            'case' => $value instanceof \stdClass ? $this->case_ = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CaseObject($value) : parent::assignMember($name, $value),
-            'switch' => is_string($value) ? $this->switch_ = $value : parent::assignMember($name, $value),
+            'case' => $value instanceof \stdClass ? $this->case = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CaseObject($value) : parent::assignMember($name, $value),
+            'switch' => is_string($value) ? $this->switch = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

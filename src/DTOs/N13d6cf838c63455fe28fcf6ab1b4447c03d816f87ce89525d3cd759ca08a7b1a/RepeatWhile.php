@@ -13,29 +13,22 @@ final class RepeatWhile extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'repeat',
-        'while_',
-    ];
-
-    protected const array PROPERTY_MAP = [
-        'while' => 'while_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'while_' => 'while',
+        'while',
     ];
 
     /**
      * Array of actions to execute.
      */
-    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\RepeatWhile\RepeatCollection $repeat;
+    public \InfobipSDK\Collections\OnDetectingArray $repeat;
     /**
      * The expression to evaluate.
      */
-    public string $while_;
+    public string $while;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'while' => is_string($value) ? $this->while_ = $value : parent::assignMember($name, $value),
+            'while' => is_string($value) ? $this->while = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

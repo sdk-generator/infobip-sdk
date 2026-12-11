@@ -39,7 +39,7 @@ final class MetaConversionModel extends \SDKGenerator\Runtime\DTO
         }
     }
     public \InfobipSDK\DTOs\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\ConversionDetails $details;
-    public \InfobipSDK\Enums\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\MetaConversionType $type;
+    public \InfobipSDK\Enums\MetaConversionTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -47,7 +47,7 @@ final class MetaConversionModel extends \SDKGenerator\Runtime\DTO
             'conversionTime' => is_string($value) ? $this->conversionTime = $value : parent::assignMember($name, $value),
             'ctwaClickId' => is_string($value) ? $this->ctwaClickId = $value : parent::assignMember($name, $value),
             'details' => $value instanceof \stdClass ? $this->details = new \InfobipSDK\DTOs\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\ConversionDetails($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\MetaConversionType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\MetaConversionTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

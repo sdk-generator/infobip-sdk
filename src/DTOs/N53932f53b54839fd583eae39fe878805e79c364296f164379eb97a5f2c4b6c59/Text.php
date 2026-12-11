@@ -29,7 +29,7 @@ final class Text extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c3
     ];
 
     public \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Action $action;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Alignment $align;
+    public \InfobipSDK\Enums\AlignmentEnum $align;
     /**
      * Font color. Use a hexadecimal color code.
      * Example: "#555555"
@@ -43,7 +43,7 @@ final class Text extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c3
     /**
      * Span components used for decorated text within this component.
      */
-    public \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Text\ContentsCollection $contents;
+    public \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\SpanArray $contents;
     /**
      * Ratio of the width or height of this component within the parent box.
      * Example: 1
@@ -55,8 +55,8 @@ final class Text extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c3
             $this->flex = $value;
         }
     }
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Gravity $gravity;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing $margin;
+    public \InfobipSDK\Enums\GravityEnum $gravity;
+    public \InfobipSDK\Enums\SpacingEnum $margin;
     /**
      * Maximum number of lines. A value of 0 means no limit.
      * Example: 0
@@ -68,13 +68,13 @@ final class Text extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c3
             $this->maxLines = $value;
         }
     }
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Size $size;
+    public \InfobipSDK\Enums\SizeEnum $size;
     /**
      * Text to display. Required unless contents is provided. Ignored by LINE when contents is set.
      * Example: "Hello, World!"
      */
     public string $text;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Weight $weight;
+    public \InfobipSDK\Enums\WeightEnum $weight;
     /**
      * Whether the text wraps onto multiple lines.
      * Example: true
@@ -84,15 +84,15 @@ final class Text extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c3
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'align' => is_string($value) ? $this->align = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Alignment::from($value) : parent::assignMember($name, $value),
+            'align' => is_string($value) ? $this->align = \InfobipSDK\Enums\AlignmentEnum::from($value) : parent::assignMember($name, $value),
             'color' => is_string($value) ? $this->color = $value : parent::assignMember($name, $value),
             'flex' => is_int($value) ? $this->flex = $value : parent::assignMember($name, $value),
-            'gravity' => is_string($value) ? $this->gravity = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Gravity::from($value) : parent::assignMember($name, $value),
-            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing::from($value) : parent::assignMember($name, $value),
+            'gravity' => is_string($value) ? $this->gravity = \InfobipSDK\Enums\GravityEnum::from($value) : parent::assignMember($name, $value),
+            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
             'maxLines' => is_int($value) ? $this->maxLines = $value : parent::assignMember($name, $value),
-            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Size::from($value) : parent::assignMember($name, $value),
+            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\SizeEnum::from($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
-            'weight' => is_string($value) ? $this->weight = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Weight::from($value) : parent::assignMember($name, $value),
+            'weight' => is_string($value) ? $this->weight = \InfobipSDK\Enums\WeightEnum::from($value) : parent::assignMember($name, $value),
             'wrap' => is_bool($value) ? $this->wrap = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

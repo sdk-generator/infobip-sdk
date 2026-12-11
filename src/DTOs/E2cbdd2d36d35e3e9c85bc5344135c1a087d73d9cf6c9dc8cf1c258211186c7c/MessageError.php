@@ -34,7 +34,7 @@ final class MessageError extends \SDKGenerator\Runtime\DTO
             $this->groupId = $value;
         }
     }
-    public \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\MessageErrorGroup $groupName;
+    public \InfobipSDK\Enums\MessageErrorGroupEnum $groupName;
     /**
      * Error ID.
      * Format: int32
@@ -59,7 +59,7 @@ final class MessageError extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'groupId' => is_int($value) ? $this->groupId = $value : parent::assignMember($name, $value),
-            'groupName' => is_string($value) ? $this->groupName = \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\MessageErrorGroup::from($value) : parent::assignMember($name, $value),
+            'groupName' => is_string($value) ? $this->groupName = \InfobipSDK\Enums\MessageErrorGroupEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'permanent' => is_bool($value) ? $this->permanent = $value : parent::assignMember($name, $value),

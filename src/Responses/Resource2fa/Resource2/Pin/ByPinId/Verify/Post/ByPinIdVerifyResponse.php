@@ -37,7 +37,7 @@ final class ByPinIdVerifyResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Indicates whether an error has occurred during PIN verification.
      */
-    public \InfobipSDK\Enums\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3\PinError $pinError;
+    public \InfobipSDK\Enums\PinErrorEnum $pinError;
     /**
      * Sent PIN code ID.
      */
@@ -52,7 +52,7 @@ final class ByPinIdVerifyResponse extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'attemptsRemaining' => is_int($value) ? $this->attemptsRemaining = $value : parent::assignMember($name, $value),
             'msisdn' => is_string($value) ? $this->msisdn = $value : parent::assignMember($name, $value),
-            'pinError' => is_string($value) ? $this->pinError = \InfobipSDK\Enums\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3\PinError::from($value) : parent::assignMember($name, $value),
+            'pinError' => is_string($value) ? $this->pinError = \InfobipSDK\Enums\PinErrorEnum::from($value) : parent::assignMember($name, $value),
             'pinId' => is_string($value) ? $this->pinId = $value : parent::assignMember($name, $value),
             'verified' => is_bool($value) ? $this->verified = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

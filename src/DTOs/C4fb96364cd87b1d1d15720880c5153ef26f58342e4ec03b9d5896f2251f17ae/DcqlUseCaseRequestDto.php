@@ -14,11 +14,27 @@ final class DcqlUseCaseRequestDto extends \SDKGenerator\Runtime\DTO
         'nonce',
     ];
 
+    protected const array VALIDATION = [
+        'carrierIds' => [
+            'items' => [
+                'type' => 'int',
+                'rules' => [
+                    'format' => 'int32',
+                ],
+            ],
+        ],
+    ];
+
     /**
      * Array of Android canonical carrier IDs.
      * Example: [123,456]
      */
-    public \InfobipSDK\Collections\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonText\PaddingsCollection $carrierIds;
+    public \TypedArray\IntegerArray $carrierIds {
+        set {
+            $this->assigning('carrierIds', $value);
+            $this->carrierIds = $value;
+        }
+    }
     /**
      * A single-use, client generated value. The client keeps it and uses it to correlate the eventual response. Infobip embeds this same value in the credential_authorization_jwt payload.
      *
@@ -29,7 +45,7 @@ final class DcqlUseCaseRequestDto extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'carrierIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->carrierIds = new \InfobipSDK\Collections\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonText\PaddingsCollection($value) : parent::assignMember($name, $value),
+            'carrierIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\IntegerArray::class, 'int')) !== null ? $this->carrierIds = $list : parent::assignMember($name, $value),
             'nonce' => is_string($value) ? $this->nonce = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -20,7 +20,7 @@ final class FilledRequirement extends \SDKGenerator\Runtime\DTO
      * The key of the requirement.
      */
     public string $key;
-    public \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\JsonNode $value;
+    public \stdClass $value;
 
     protected function assignMember(string $name, mixed $value): void
     {

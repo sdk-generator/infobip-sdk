@@ -43,6 +43,7 @@ final class ApplicationTransferRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\Be917819c3f3f7072f44fe3d7909e7b833fe4857710e7f5ab585df108ef1ed5b\ApplicationTransferRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'destinationCallsConfigurationId' => is_string($value) ? $this->destinationCallsConfigurationId = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\Platform($value) : parent::assignMember($name, $value),
             'propagationOptions' => $value instanceof \stdClass ? $this->propagationOptions = new \InfobipSDK\DTOs\Be917819c3f3f7072f44fe3d7909e7b833fe4857710e7f5ab585df108ef1ed5b\ApplicationTransferPropagationOptions($value) : parent::assignMember($name, $value),

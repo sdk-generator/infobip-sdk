@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Ccaas\Resource1\Conversations\ByConversationId\Notes;
 
-final class ByNoteId extends \SDKGenerator\Runtime\DTO
+final class ByNoteId extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'conversationId',
         'noteId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'conversationId' => 'conversationId',
-            'noteId' => 'noteId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -31,5 +23,12 @@ final class ByNoteId extends \SDKGenerator\Runtime\DTO
             $this->assigning('noteId', $value);
             $this->noteId = $value;
         }
+    }
+
+    public function __construct(string $conversationId, string $noteId)
+    {
+        $this->conversationId = $conversationId;
+        $this->noteId = $noteId;
+        $this->validateLevel('request');
     }
 }

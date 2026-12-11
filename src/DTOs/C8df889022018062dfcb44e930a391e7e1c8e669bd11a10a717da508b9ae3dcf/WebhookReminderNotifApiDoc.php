@@ -41,19 +41,19 @@ final class WebhookReminderNotifApiDoc extends \SDKGenerator\Runtime\DTO
     /**
      * Status of the resource request.
      */
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookReminderNotifApiDoc\StatusEnum $status;
+    public \InfobipSDK\Enums\Status\ReminderNotifApiDocEnum $status;
     /**
      * Type of resource.
      */
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookReminderNotifApiDoc\TypeEnum $type;
+    public \InfobipSDK\Enums\ResourceOrderTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'daysUntilRejection' => is_int($value) ? $this->daysUntilRejection = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookReminderNotifApiDoc\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookReminderNotifApiDoc\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Status\ReminderNotifApiDocEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ResourceOrderTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

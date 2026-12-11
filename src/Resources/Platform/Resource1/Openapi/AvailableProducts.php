@@ -9,10 +9,6 @@ final class AvailableProducts extends \InfobipSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/platform/1/openapi/available-products',
-        'errors' => [
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             429 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',

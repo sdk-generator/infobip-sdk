@@ -23,7 +23,7 @@ final class DurationApiModel extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\Unit $unit;
+    public \InfobipSDK\Enums\ValidityPeriodTimeUnitEnum $unit;
     /**
      * Format: int32
      */
@@ -37,7 +37,7 @@ final class DurationApiModel extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'unit' => is_string($value) ? $this->unit = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\Unit::from($value) : parent::assignMember($name, $value),
+            'unit' => is_string($value) ? $this->unit = \InfobipSDK\Enums\ValidityPeriodTimeUnitEnum::from($value) : parent::assignMember($name, $value),
             'value' => is_int($value) ? $this->value = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -134,7 +134,7 @@ final class ViberData extends \SDKGenerator\Runtime\DTO
             $this->validityPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\TimeUnit $validityPeriodTimeUnit;
+    public \InfobipSDK\Enums\TimeUnit\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum $validityPeriodTimeUnit;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -150,7 +150,7 @@ final class ViberData extends \SDKGenerator\Runtime\DTO
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'trackingData' => is_string($value) ? $this->trackingData = $value : parent::assignMember($name, $value),
             'validityPeriod' => is_int($value) ? $this->validityPeriod = $value : parent::assignMember($name, $value),
-            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\TimeUnit::from($value) : parent::assignMember($name, $value),
+            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\TimeUnit\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

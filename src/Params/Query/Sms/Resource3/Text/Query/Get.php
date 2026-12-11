@@ -10,33 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'text',
         'to',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'bulkId' => 'bulkId',
-            'callbackData' => 'callbackData',
-            'flash' => 'flash',
-            'from' => 'from',
-            'includeSmsCountInResponse' => 'includeSmsCountInResponse',
-            'indiaDltContentTemplateId' => 'indiaDltContentTemplateId',
-            'indiaDltPrincipalEntityId' => 'indiaDltPrincipalEntityId',
-            'indiaDltTelemarketerId' => 'indiaDltTelemarketerId',
-            'intermediateReport' => 'intermediateReport',
-            'languageCode' => 'languageCode',
-            'notifyContentType' => 'notifyContentType',
-            'notifyUrl' => 'notifyUrl',
-            'sendAt' => 'sendAt',
-            'southKoreaResellerCode' => 'southKoreaResellerCode',
-            'southKoreaTitle' => 'southKoreaTitle',
-            'text' => 'text',
-            'to' => 'to',
-            'trackingType' => 'trackingType',
-            'trackingUrl' => 'trackingUrl',
-            'transliteration' => 'transliteration',
-            'turkeyIysBrandCode' => 'turkeyIysBrandCode',
-            'turkeyIysRecipientType' => 'turkeyIysRecipientType',
-            'validityPeriod' => 'validityPeriod',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'to' => 'multi',

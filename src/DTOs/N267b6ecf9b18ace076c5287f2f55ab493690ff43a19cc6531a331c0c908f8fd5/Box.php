@@ -39,7 +39,7 @@ final class Box extends \SDKGenerator\Runtime\DTO
     /**
      * Components contained in this box.
      */
-    public \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Box\ContentsCollection $contents;
+    public \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\ComponentArray $contents;
     /**
      * Radius used when rounding the corners of the border, either a keyword such as none, xs, sm, md, lg, xl or xxl, or a value in pixels.
      */
@@ -58,7 +58,7 @@ final class Box extends \SDKGenerator\Runtime\DTO
      * Height of the box, either a value in pixels or a percentage of the height of the parent element.
      */
     public string $height;
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\BoxLayout $layout;
+    public \InfobipSDK\Enums\BoxLayoutEnum $layout;
     /**
      * Minimum amount of space before this component in its parent container.
      */
@@ -99,12 +99,12 @@ final class Box extends \SDKGenerator\Runtime\DTO
      * Free space between the upper border of this box and the upper end of its child elements.
      */
     public string $paddingTop;
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Position $position;
+    public \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum $position;
     /**
      * Minimum amount of space between the components in this box.
      */
     public string $spacing;
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\ComponentType $type;
+    public \InfobipSDK\Enums\ComponentType\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum $type;
     /**
      * Width of the box, either a value in pixels or a percentage of the width of the parent element.
      */
@@ -116,11 +116,11 @@ final class Box extends \SDKGenerator\Runtime\DTO
             'backgroundColor' => is_string($value) ? $this->backgroundColor = $value : parent::assignMember($name, $value),
             'borderColor' => is_string($value) ? $this->borderColor = $value : parent::assignMember($name, $value),
             'borderWidth' => is_string($value) ? $this->borderWidth = $value : parent::assignMember($name, $value),
-            'contents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contents = new \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Box\ContentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Component::class)) : parent::assignMember($name, $value),
+            'contents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contents = new \InfobipSDK\Collections\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\ComponentArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Component::class)) : parent::assignMember($name, $value),
             'cornerRadius' => is_string($value) ? $this->cornerRadius = $value : parent::assignMember($name, $value),
             'flex' => is_int($value) ? $this->flex = $value : parent::assignMember($name, $value),
             'height' => is_string($value) ? $this->height = $value : parent::assignMember($name, $value),
-            'layout' => is_string($value) ? $this->layout = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\BoxLayout::from($value) : parent::assignMember($name, $value),
+            'layout' => is_string($value) ? $this->layout = \InfobipSDK\Enums\BoxLayoutEnum::from($value) : parent::assignMember($name, $value),
             'margin' => is_string($value) ? $this->margin = $value : parent::assignMember($name, $value),
             'offsetBottom' => is_string($value) ? $this->offsetBottom = $value : parent::assignMember($name, $value),
             'offsetEnd' => is_string($value) ? $this->offsetEnd = $value : parent::assignMember($name, $value),
@@ -131,9 +131,9 @@ final class Box extends \SDKGenerator\Runtime\DTO
             'paddingEnd' => is_string($value) ? $this->paddingEnd = $value : parent::assignMember($name, $value),
             'paddingStart' => is_string($value) ? $this->paddingStart = $value : parent::assignMember($name, $value),
             'paddingTop' => is_string($value) ? $this->paddingTop = $value : parent::assignMember($name, $value),
-            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Position::from($value) : parent::assignMember($name, $value),
+            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum::from($value) : parent::assignMember($name, $value),
             'spacing' => is_string($value) ? $this->spacing = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\ComponentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ComponentType\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum::from($value) : parent::assignMember($name, $value),
             'width' => is_string($value) ? $this->width = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

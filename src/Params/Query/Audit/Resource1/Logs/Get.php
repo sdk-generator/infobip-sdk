@@ -6,18 +6,7 @@ namespace InfobipSDK\Params\Query\Audit\Resource1\Logs;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'action' => 'action',
-            'description' => 'description',
-            'from' => 'from',
-            'ipAddress' => 'ipAddress',
-            'item' => 'item',
-            'limit' => 'limit',
-            'to' => 'to',
-            'userKey' => 'userKey',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [
@@ -27,11 +16,11 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         ],
     ];
 
-    public ?\InfobipSDK\Enums\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1d\Action $action;
+    public ?\InfobipSDK\Enums\Action\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1dEnum $action;
     public ?string $description;
     public ?string $from;
     public ?string $ipAddress;
-    public ?\InfobipSDK\Enums\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1d\Item $item;
+    public ?\InfobipSDK\Enums\ItemEnum $item;
     public ?int $limit {
         set {
             $this->assigning('limit', $value);
@@ -41,7 +30,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?string $to;
     public ?string $userKey;
 
-    public function __construct(\InfobipSDK\Enums\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1d\Action|null|\SDKGenerator\Runtime\Omitted $action = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $description = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $from = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $ipAddress = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1d\Item|null|\SDKGenerator\Runtime\Omitted $item = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $to = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $userKey = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\InfobipSDK\Enums\Action\N40143f8c1273929a779db5eeca48aaeec6583ec5c7f80b29e546fbb75ba02e1dEnum|null|\SDKGenerator\Runtime\Omitted $action = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $description = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $from = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $ipAddress = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\ItemEnum|null|\SDKGenerator\Runtime\Omitted $item = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $to = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $userKey = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($action !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->action = $action;

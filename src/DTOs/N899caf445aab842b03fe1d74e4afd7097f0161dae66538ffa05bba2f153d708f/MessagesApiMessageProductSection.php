@@ -24,7 +24,7 @@ final class MessagesApiMessageProductSection extends \SDKGenerator\Runtime\DTO
     /**
      * Unique product identifier, as defined in catalog.
      */
-    public \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection $productRetailerIds {
+    public \InfobipSDK\Collections\StringMinLength1Array $productRetailerIds {
         set {
             $this->assigning('productRetailerIds', $value);
             $this->productRetailerIds = $value;
@@ -38,7 +38,7 @@ final class MessagesApiMessageProductSection extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'productRetailerIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->productRetailerIds = new \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection($value) : parent::assignMember($name, $value),
+            'productRetailerIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMinLength1Array::class, 'string')) !== null ? $this->productRetailerIds = $list : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

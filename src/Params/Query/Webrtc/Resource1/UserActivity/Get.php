@@ -9,16 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'identity',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'endTime' => 'endTime',
-            'identity' => 'identity',
-            'page' => 'page',
-            'sessionId' => 'sessionId',
-            'size' => 'size',
-            'startTime' => 'startTime',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

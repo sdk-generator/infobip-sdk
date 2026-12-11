@@ -15,7 +15,7 @@ final class BubbleFlexContainer extends \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b24
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
     public \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BoxComponent $body;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BubbleDirection $direction;
+    public \InfobipSDK\Enums\BubbleDirectionEnum $direction;
     public \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BoxComponent $footer;
     public \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BoxComponent $header;
     public \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ImageComponent $hero;
@@ -24,7 +24,7 @@ final class BubbleFlexContainer extends \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b24
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BubbleDirection::from($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\BubbleDirectionEnum::from($value) : parent::assignMember($name, $value),
             'hero' => $value instanceof \stdClass ? $this->hero = new \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ImageComponent($value) : parent::assignMember($name, $value),
             'styles' => $value instanceof \stdClass ? $this->styles = new \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ComponentStyle($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

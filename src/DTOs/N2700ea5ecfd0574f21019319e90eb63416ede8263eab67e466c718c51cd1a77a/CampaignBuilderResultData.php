@@ -25,11 +25,11 @@ class CampaignBuilderResultData extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignType $campaignType;
+    public \InfobipSDK\Enums\CampaignType\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aEnum $campaignType;
     /**
      * Opt-in configuration.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultData\InMethodsCollection $optInMethods;
+    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultOptInArray $optInMethods;
     /**
      * Privacy policy content sample.
      */
@@ -42,8 +42,8 @@ class CampaignBuilderResultData extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'campaignType' => is_string($value) ? $this->campaignType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignType::from($value) : parent::assignMember($name, $value),
-            'optInMethods' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->optInMethods = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultData\InMethodsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultOptIn::class)) : parent::assignMember($name, $value),
+            'campaignType' => is_string($value) ? $this->campaignType = \InfobipSDK\Enums\CampaignType\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aEnum::from($value) : parent::assignMember($name, $value),
+            'optInMethods' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->optInMethods = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultOptInArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultOptIn::class)) : parent::assignMember($name, $value),
             'privacyPolicySample' => is_string($value) ? $this->privacyPolicySample = $value : parent::assignMember($name, $value),
             'termsConditionsSample' => is_string($value) ? $this->termsConditionsSample = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

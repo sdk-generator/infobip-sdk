@@ -26,7 +26,7 @@ final class Callback extends \SDKGenerator\Runtime\DTO
      * URL where errors will be sent
      */
     public string $errorUrl;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\MarkupHttpMethod $method;
+    public \InfobipSDK\Enums\MarkupHttpMethodEnum $method;
     /**
      * URL where markup language is hosted
      */
@@ -41,7 +41,7 @@ final class Callback extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'errorUrl' => is_string($value) ? $this->errorUrl = $value : parent::assignMember($name, $value),
-            'method' => is_string($value) ? $this->method = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\MarkupHttpMethod::from($value) : parent::assignMember($name, $value),
+            'method' => is_string($value) ? $this->method = \InfobipSDK\Enums\MarkupHttpMethodEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

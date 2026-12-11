@@ -11,14 +11,8 @@ final class Delete extends \SDKGenerator\Runtime\QueryParams
         'listNames',
         'type',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'identifier' => 'identifier',
-            'listNames' => 'listNames',
-            'sender' => 'sender',
-            'type' => 'type',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'listNames' => 'multi',
@@ -45,12 +39,12 @@ final class Delete extends \SDKGenerator\Runtime\QueryParams
     /** @var list<string> */
     public array $listNames;
     public ?string $sender;
-    public \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonUniqueFieldType $type;
+    public \InfobipSDK\Enums\PersonUniqueFieldType\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2Enum $type;
 
     /**
      * @param list<string> $listNames
      */
-    public function __construct(string $identifier, array $listNames, \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonUniqueFieldType $type, string|null|\SDKGenerator\Runtime\Omitted $sender = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $identifier, array $listNames, \InfobipSDK\Enums\PersonUniqueFieldType\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2Enum $type, string|null|\SDKGenerator\Runtime\Omitted $sender = \SDKGenerator\Runtime\Omitted::Value)
     {
         $this->identifier = $identifier;
         $this->listNames = $listNames;

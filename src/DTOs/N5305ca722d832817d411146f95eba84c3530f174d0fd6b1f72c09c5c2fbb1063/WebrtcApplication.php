@@ -18,7 +18,7 @@ final class WebrtcApplication extends \InfobipSDK\DTOs\N5305ca722d832817d411146f
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\CallType $callType;
+    public \InfobipSDK\Enums\CallTypeEnum $callType;
     /**
      * End time of the call.
      * Example: "2024-05-01T14:30:22.458Z"
@@ -47,7 +47,7 @@ final class WebrtcApplication extends \InfobipSDK\DTOs\N5305ca722d832817d411146f
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'callType' => is_string($value) ? $this->callType = \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\CallType::from($value) : parent::assignMember($name, $value),
+            'callType' => is_string($value) ? $this->callType = \InfobipSDK\Enums\CallTypeEnum::from($value) : parent::assignMember($name, $value),
             'endTime' => is_string($value) ? $this->endTime = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'roomId' => is_string($value) ? $this->roomId = $value : parent::assignMember($name, $value),

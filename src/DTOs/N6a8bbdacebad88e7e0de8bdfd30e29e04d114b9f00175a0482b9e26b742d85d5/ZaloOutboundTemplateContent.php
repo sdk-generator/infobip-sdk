@@ -47,6 +47,7 @@ final class ZaloOutboundTemplateContent extends \InfobipSDK\DTOs\N6a8bbdacebad88
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'templateData' => $value instanceof \stdClass ? $this->templateData = new \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\ZaloOutboundTemplateContent\TemplateDataMap($value) : parent::assignMember($name, $value),
             'templateName' => is_int($value) ? $this->templateName = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

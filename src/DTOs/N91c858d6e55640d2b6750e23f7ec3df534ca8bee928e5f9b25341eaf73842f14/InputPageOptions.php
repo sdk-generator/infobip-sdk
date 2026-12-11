@@ -30,9 +30,9 @@ final class InputPageOptions extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\TextContentType $appleTextContentType;
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\InputType $inputType;
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\KeyboardType $keyboardType;
+    public \InfobipSDK\Enums\TextContentTypeEnum $appleTextContentType;
+    public \InfobipSDK\Enums\MessagesApiMessageInputFormInputTypeEnum $inputType;
+    public \InfobipSDK\Enums\KeyboardTypeEnum $keyboardType;
     /**
      * Text label shown to identify the input field. Only applies to inputType: SINGLELINE.
      */
@@ -82,9 +82,9 @@ final class InputPageOptions extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'appleTextContentType' => is_string($value) ? $this->appleTextContentType = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\TextContentType::from($value) : parent::assignMember($name, $value),
-            'inputType' => is_string($value) ? $this->inputType = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\InputType::from($value) : parent::assignMember($name, $value),
-            'keyboardType' => is_string($value) ? $this->keyboardType = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\KeyboardType::from($value) : parent::assignMember($name, $value),
+            'appleTextContentType' => is_string($value) ? $this->appleTextContentType = \InfobipSDK\Enums\TextContentTypeEnum::from($value) : parent::assignMember($name, $value),
+            'inputType' => is_string($value) ? $this->inputType = \InfobipSDK\Enums\MessagesApiMessageInputFormInputTypeEnum::from($value) : parent::assignMember($name, $value),
+            'keyboardType' => is_string($value) ? $this->keyboardType = \InfobipSDK\Enums\KeyboardTypeEnum::from($value) : parent::assignMember($name, $value),
             'labelText' => is_string($value) ? $this->labelText = $value : parent::assignMember($name, $value),
             'maximumCharacterCount' => is_int($value) ? $this->maximumCharacterCount = $value : parent::assignMember($name, $value),
             'placeholder' => is_string($value) ? $this->placeholder = $value : parent::assignMember($name, $value),

@@ -28,7 +28,7 @@ final class OutboundCallConversationRequestApiModel extends \SDKGenerator\Runtim
      * Destination number.
      */
     public string $to;
-    public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\VoiceClientType $voiceClientType;
+    public \InfobipSDK\Enums\VoiceClientTypeEnum $voiceClientType;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -36,7 +36,7 @@ final class OutboundCallConversationRequestApiModel extends \SDKGenerator\Runtim
             'agentId' => is_string($value) ? $this->agentId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
-            'voiceClientType' => is_string($value) ? $this->voiceClientType = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\VoiceClientType::from($value) : parent::assignMember($name, $value),
+            'voiceClientType' => is_string($value) ? $this->voiceClientType = \InfobipSDK\Enums\VoiceClientTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

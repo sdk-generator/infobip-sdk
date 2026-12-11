@@ -24,7 +24,7 @@ final class WABAConversionEventRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Conversion events collection.
      */
-    public \InfobipSDK\Collections\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\WABAConversionEventRequest\ConversionsCollection $conversions {
+    public \InfobipSDK\Collections\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\MetaConversionModelArray $conversions {
         set {
             $this->assigning('conversions', $value);
             $this->conversions = $value;
@@ -39,7 +39,7 @@ final class WABAConversionEventRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'conversions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conversions = new \InfobipSDK\Collections\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\WABAConversionEventRequest\ConversionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\MetaConversionModel::class)) : parent::assignMember($name, $value),
+            'conversions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conversions = new \InfobipSDK\Collections\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\MetaConversionModelArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N52c80a2bd29a734b52d9eb3ddb9b5d8ef0cb7c55640245f275763458f4c36a60\MetaConversionModel::class)) : parent::assignMember($name, $value),
             'sourceId' => is_string($value) ? $this->sourceId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

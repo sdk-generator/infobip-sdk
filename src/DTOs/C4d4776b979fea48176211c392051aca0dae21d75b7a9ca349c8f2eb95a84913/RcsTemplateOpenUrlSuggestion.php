@@ -34,7 +34,7 @@ final class RcsTemplateOpenUrlSuggestion extends \InfobipSDK\DTOs\C4d4776b979fea
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\OpenUrlApplicationType $application;
+    public \InfobipSDK\Enums\OpenUrlApplicationTypeEnum $application;
     public string $postbackData {
         set {
             $this->assigning('postbackData', $value);
@@ -57,16 +57,16 @@ final class RcsTemplateOpenUrlSuggestion extends \InfobipSDK\DTOs\C4d4776b979fea
             $this->url = $value;
         }
     }
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\WebviewViewModeType $webviewViewMode;
+    public \InfobipSDK\Enums\WebviewViewModeTypeEnum $webviewViewMode;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'application' => is_string($value) ? $this->application = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\OpenUrlApplicationType::from($value) : parent::assignMember($name, $value),
+            'application' => is_string($value) ? $this->application = \InfobipSDK\Enums\OpenUrlApplicationTypeEnum::from($value) : parent::assignMember($name, $value),
             'postbackData' => is_string($value) ? $this->postbackData = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
-            'webviewViewMode' => is_string($value) ? $this->webviewViewMode = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\WebviewViewModeType::from($value) : parent::assignMember($name, $value),
+            'webviewViewMode' => is_string($value) ? $this->webviewViewMode = \InfobipSDK\Enums\WebviewViewModeTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

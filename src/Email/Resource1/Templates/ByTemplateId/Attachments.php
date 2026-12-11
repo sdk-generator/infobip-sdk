@@ -12,7 +12,7 @@ final class Attachments extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Retrieves a list of attachments associated with a specific email template.
      */
-    public static function get(int $templateId): \InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\EmailTemplate\AttachmentsCollection
+    public static function get(int $templateId): \InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\AttachmentArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\Templates\ByTemplateId\Attachments::class)->get($templateId);
     }

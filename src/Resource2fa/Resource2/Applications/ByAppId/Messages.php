@@ -13,7 +13,7 @@ final class Messages extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * List all message templates in a 2FA application.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public static function get(string $appId): \InfobipSDK\Collections\Resource2fa\Resource2\Applications\ByAppId\Messages\Get\ByAppIdMessagesCollection
+    public static function get(string $appId): \InfobipSDK\Collections\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3\MessageArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications\ByAppId\Messages::class)->get($appId);
     }

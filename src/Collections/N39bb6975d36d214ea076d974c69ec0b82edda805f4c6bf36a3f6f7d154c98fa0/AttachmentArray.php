@@ -1,0 +1,11 @@
+<?php
+
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0;
+
+/** @extends \TypedArray\TypedArray<\InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\Attachment> */
+final class AttachmentArray extends \TypedArray\TypedArray
+{
+    protected string $expected_type = \InfobipSDK\DTOs\N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0\Attachment::class;
+}

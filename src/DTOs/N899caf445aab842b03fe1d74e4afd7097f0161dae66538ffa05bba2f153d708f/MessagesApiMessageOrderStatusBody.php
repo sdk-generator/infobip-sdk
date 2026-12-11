@@ -35,8 +35,8 @@ final class MessagesApiMessageOrderStatusBody extends \InfobipSDK\DTOs\N899caf44
             $this->id = $value;
         }
     }
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageOrderStatusOrderStatus $orderStatus;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageOrderStatusOrderType $orderType;
+    public \InfobipSDK\Enums\MessagesApiMessageOrderStatusOrderStatusEnum $orderStatus;
+    public \InfobipSDK\Enums\MessagesApiMessageOrderStatusOrderTypeEnum $orderType;
     /**
      * Content of the message body.
      */
@@ -47,8 +47,8 @@ final class MessagesApiMessageOrderStatusBody extends \InfobipSDK\DTOs\N899caf44
         match ($name) {
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'orderStatus' => is_string($value) ? $this->orderStatus = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageOrderStatusOrderStatus::from($value) : parent::assignMember($name, $value),
-            'orderType' => is_string($value) ? $this->orderType = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageOrderStatusOrderType::from($value) : parent::assignMember($name, $value),
+            'orderStatus' => is_string($value) ? $this->orderStatus = \InfobipSDK\Enums\MessagesApiMessageOrderStatusOrderStatusEnum::from($value) : parent::assignMember($name, $value),
+            'orderType' => is_string($value) ? $this->orderType = \InfobipSDK\Enums\MessagesApiMessageOrderStatusOrderTypeEnum::from($value) : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

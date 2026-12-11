@@ -6,15 +6,7 @@ namespace InfobipSDK\Params\Query\Catalogs\Resource1\Catalogs;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'ids' => 'ids',
-            'name' => 'name',
-            'page' => 'page',
-            'size' => 'size',
-            'type' => 'type',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'ids' => 'multi',

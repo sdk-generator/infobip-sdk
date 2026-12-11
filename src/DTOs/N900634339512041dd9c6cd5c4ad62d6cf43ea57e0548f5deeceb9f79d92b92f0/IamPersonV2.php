@@ -61,7 +61,7 @@ final class IamPersonV2 extends \SDKGenerator\Runtime\DTO
      * Person's first name, 255 characters max.
      */
     public string $firstName;
-    public \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamGender $gender;
+    public \InfobipSDK\Enums\PushApiGenderEnum $gender;
     /**
      * Unique id of the entity.
      * Format: int64
@@ -80,8 +80,8 @@ final class IamPersonV2 extends \SDKGenerator\Runtime\DTO
      * Date and time of last modification. Has the following format: yyyy-MM-dd'T'HH:mm:ss.
      */
     public string $modifiedAt;
-    public \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\PublicIamOrigin $modifiedFrom;
-    public \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\PublicIamOrigin $origin;
+    public \InfobipSDK\Enums\PublicIamOriginEnum $modifiedFrom;
+    public \InfobipSDK\Enums\PublicIamOriginEnum $origin;
     /**
      * Person's preferred language. Must be in two letter ISO (xx) or language-region BCP-47 (xx-YY) format.
      */
@@ -93,13 +93,13 @@ final class IamPersonV2 extends \SDKGenerator\Runtime\DTO
     /**
      * List of tags that this person has.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $tags {
+    public \TypedArray\StringArray $tags {
         set {
             $this->assigning('tags', $value);
             $this->tags = $value;
         }
     }
-    public \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\PublicIamTypeV2 $type;
+    public \InfobipSDK\Enums\PersonTypeV3Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -107,23 +107,25 @@ final class IamPersonV2 extends \SDKGenerator\Runtime\DTO
             'address' => is_string($value) ? $this->address = $value : parent::assignMember($name, $value),
             'birthDate' => is_string($value) ? $this->birthDate = $value : parent::assignMember($name, $value),
             'city' => is_string($value) ? $this->city = $value : parent::assignMember($name, $value),
+            'computedAttributes' => $value instanceof \stdClass ? $this->computedAttributes = new \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonV2\ComputedAttributesMap($value) : parent::assignMember($name, $value),
             'contactInformation' => $value instanceof \stdClass ? $this->contactInformation = new \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonContactsV2($value) : parent::assignMember($name, $value),
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
+            'customAttributes' => $value instanceof \stdClass ? $this->customAttributes = new \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonV2\CustomAttributesMap($value) : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'firstName' => is_string($value) ? $this->firstName = $value : parent::assignMember($name, $value),
-            'gender' => is_string($value) ? $this->gender = \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamGender::from($value) : parent::assignMember($name, $value),
+            'gender' => is_string($value) ? $this->gender = \InfobipSDK\Enums\PushApiGenderEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'integrations' => $value instanceof \stdClass ? $this->integrations = new \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamIntegrationsV2($value) : parent::assignMember($name, $value),
             'lastName' => is_string($value) ? $this->lastName = $value : parent::assignMember($name, $value),
             'middleName' => is_string($value) ? $this->middleName = $value : parent::assignMember($name, $value),
             'modifiedAt' => is_string($value) ? $this->modifiedAt = $value : parent::assignMember($name, $value),
-            'modifiedFrom' => is_string($value) ? $this->modifiedFrom = \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\PublicIamOrigin::from($value) : parent::assignMember($name, $value),
-            'origin' => is_string($value) ? $this->origin = \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\PublicIamOrigin::from($value) : parent::assignMember($name, $value),
+            'modifiedFrom' => is_string($value) ? $this->modifiedFrom = \InfobipSDK\Enums\PublicIamOriginEnum::from($value) : parent::assignMember($name, $value),
+            'origin' => is_string($value) ? $this->origin = \InfobipSDK\Enums\PublicIamOriginEnum::from($value) : parent::assignMember($name, $value),
             'preferredLanguage' => is_string($value) ? $this->preferredLanguage = $value : parent::assignMember($name, $value),
             'profilePicture' => is_string($value) ? $this->profilePicture = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->tags = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\PublicIamTypeV2::from($value) : parent::assignMember($name, $value),
+            'tags' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->tags = $list : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PersonTypeV3Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

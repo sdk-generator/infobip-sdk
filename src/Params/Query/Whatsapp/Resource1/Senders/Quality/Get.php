@@ -9,11 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'senders',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'senders' => 'senders',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'senders' => 'multi',

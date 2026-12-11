@@ -17,12 +17,12 @@ final class FormElementDto extends \SDKGenerator\Runtime\DTO
 
     public \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto\AdditionalConfigurationMap $additionalConfiguration;
     public string $checkboxText;
-    public \InfobipSDK\Enums\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ComponentType $component;
+    public \InfobipSDK\Enums\ComponentType\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93Enum $component;
     public string $fieldId;
     public bool $isHidden;
     public bool $isRequired;
     public string $label;
-    public \InfobipSDK\Collections\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto\OptionsCollection $options;
+    public \InfobipSDK\Collections\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementOptionDtoArray $options;
     public string $personField;
     public string $placeholder;
     public string $textContent;
@@ -32,16 +32,18 @@ final class FormElementDto extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'additionalConfiguration' => $value instanceof \stdClass ? $this->additionalConfiguration = new \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto\AdditionalConfigurationMap($value) : parent::assignMember($name, $value),
             'checkboxText' => is_string($value) ? $this->checkboxText = $value : parent::assignMember($name, $value),
-            'component' => is_string($value) ? $this->component = \InfobipSDK\Enums\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ComponentType::from($value) : parent::assignMember($name, $value),
+            'component' => is_string($value) ? $this->component = \InfobipSDK\Enums\ComponentType\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93Enum::from($value) : parent::assignMember($name, $value),
             'fieldId' => is_string($value) ? $this->fieldId = $value : parent::assignMember($name, $value),
             'isHidden' => is_bool($value) ? $this->isHidden = $value : parent::assignMember($name, $value),
             'isRequired' => is_bool($value) ? $this->isRequired = $value : parent::assignMember($name, $value),
             'label' => is_string($value) ? $this->label = $value : parent::assignMember($name, $value),
-            'options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->options = new \InfobipSDK\Collections\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto\OptionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementOptionDto::class)) : parent::assignMember($name, $value),
+            'options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->options = new \InfobipSDK\Collections\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementOptionDtoArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementOptionDto::class)) : parent::assignMember($name, $value),
             'personField' => is_string($value) ? $this->personField = $value : parent::assignMember($name, $value),
             'placeholder' => is_string($value) ? $this->placeholder = $value : parent::assignMember($name, $value),
             'textContent' => is_string($value) ? $this->textContent = $value : parent::assignMember($name, $value),
+            'validationMessages' => $value instanceof \stdClass ? $this->validationMessages = new \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormElementDto\ValidationMessagesMap($value) : parent::assignMember($name, $value),
             'validationRules' => $value instanceof \stdClass ? $this->validationRules = new \InfobipSDK\DTOs\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\ValidationRules($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

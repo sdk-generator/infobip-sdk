@@ -42,7 +42,7 @@ final class ExportRequestBody extends \SDKGenerator\Runtime\DTO
     /**
      * An optional list of `definitionId`s to use as a whitelist filter for exported events. Accepted format: `["definitionId", "definitionId"]`, e.g. `["formSubmitted", "sms*"]`. A wildcard character '*' may be used to match any number of characters in the `definitionId`. A list of all valid `definitionId`s can be obtained from the [Get list of event definitions](https://www.infobip.com/docs/api#customer-engagement/people/get-events-definitions-for-export) endpoint. The total number of matched `definitionId`s, after wildcard expansion, may not exceed 200. To export all events without filtering, do not specify a `definitionIdList`.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $definitionIdList {
+    public \TypedArray\StringArray $definitionIdList {
         set {
             $this->assigning('definitionIdList', $value);
             $this->definitionIdList = $value;
@@ -77,7 +77,7 @@ final class ExportRequestBody extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'bucket' => is_string($value) ? $this->bucket = $value : parent::assignMember($name, $value),
-            'definitionIdList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->definitionIdList = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'definitionIdList' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->definitionIdList = $list : parent::assignMember($name, $value),
             'directoryPath' => is_string($value) ? $this->directoryPath = $value : parent::assignMember($name, $value),
             'endTime' => is_string($value) ? $this->endTime = $value : parent::assignMember($name, $value),
             'enrichWithMomentsInfo' => is_bool($value) ? $this->enrichWithMomentsInfo = $value : parent::assignMember($name, $value),

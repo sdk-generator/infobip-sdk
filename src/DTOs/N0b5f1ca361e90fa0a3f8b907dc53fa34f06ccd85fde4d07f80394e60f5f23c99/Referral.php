@@ -40,7 +40,7 @@ final class Referral extends \SDKGenerator\Runtime\DTO
     /**
      * Indicates the source of the referral. Takes the value of `UNKNOWN` if there's no value or the value is different from `AD` or `POST`.
      */
-    public \InfobipSDK\Enums\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\Referral\SourceTypeEnum $sourceType;
+    public \InfobipSDK\Enums\ReferralSourceTypeEnum $sourceType;
     /**
      * The URL that leads to a Facebook ad or a post.
      */
@@ -53,7 +53,7 @@ final class Referral extends \SDKGenerator\Runtime\DTO
             'ctwaClickId' => is_string($value) ? $this->ctwaClickId = $value : parent::assignMember($name, $value),
             'headline' => is_string($value) ? $this->headline = $value : parent::assignMember($name, $value),
             'sourceId' => is_string($value) ? $this->sourceId = $value : parent::assignMember($name, $value),
-            'sourceType' => is_string($value) ? $this->sourceType = \InfobipSDK\Enums\N0b5f1ca361e90fa0a3f8b907dc53fa34f06ccd85fde4d07f80394e60f5f23c99\Referral\SourceTypeEnum::from($value) : parent::assignMember($name, $value),
+            'sourceType' => is_string($value) ? $this->sourceType = \InfobipSDK\Enums\ReferralSourceTypeEnum::from($value) : parent::assignMember($name, $value),
             'sourceUrl' => is_string($value) ? $this->sourceUrl = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

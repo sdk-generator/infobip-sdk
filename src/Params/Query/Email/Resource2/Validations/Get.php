@@ -6,22 +6,7 @@ namespace InfobipSDK\Params\Query\Email\Resource2\Validations;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'catchAll' => 'catchAll',
-            'cursor' => 'cursor',
-            'destination' => 'destination',
-            'disposable' => 'disposable',
-            'risk' => 'risk',
-            'roleBased' => 'roleBased',
-            'size' => 'size',
-            'validMailbox' => 'validMailbox',
-            'validSyntax' => 'validSyntax',
-            'validatedDateFrom' => 'validatedDateFrom',
-            'validatedDateTo' => 'validatedDateTo',
-            'validationRequestId' => 'validationRequestId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'destination' => 'multi',
@@ -58,7 +43,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     /** @var list<string>|null */
     public ?array $destination;
     public ?bool $disposable;
-    public ?\InfobipSDK\Enums\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ApiRisk $risk;
+    public ?\InfobipSDK\Enums\ApiRiskEnum $risk;
     public ?bool $roleBased;
     public ?int $size {
         set {
@@ -85,7 +70,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     /**
      * @param list<string>|null|\SDKGenerator\Runtime\Omitted $destination
      */
-    public function __construct(bool|null|\SDKGenerator\Runtime\Omitted $catchAll = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $cursor = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $destination = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $disposable = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffff\ApiRisk|null|\SDKGenerator\Runtime\Omitted $risk = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $roleBased = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $validMailbox = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $validSyntax = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $validatedDateFrom = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $validatedDateTo = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $validationRequestId = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(bool|null|\SDKGenerator\Runtime\Omitted $catchAll = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $cursor = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $destination = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $disposable = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\ApiRiskEnum|null|\SDKGenerator\Runtime\Omitted $risk = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $roleBased = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $validMailbox = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $validSyntax = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $validatedDateFrom = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $validatedDateTo = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $validationRequestId = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($catchAll !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->catchAll = $catchAll;

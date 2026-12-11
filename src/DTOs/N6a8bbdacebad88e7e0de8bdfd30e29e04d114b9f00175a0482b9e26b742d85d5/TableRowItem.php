@@ -27,7 +27,7 @@ final class TableRowItem extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\TableRowEffect $rowType;
+    public \InfobipSDK\Enums\TableRowEffectEnum $rowType;
     /**
      * Title of the row.
      */
@@ -50,7 +50,7 @@ final class TableRowItem extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'rowType' => is_string($value) ? $this->rowType = \InfobipSDK\Enums\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\TableRowEffect::from($value) : parent::assignMember($name, $value),
+            'rowType' => is_string($value) ? $this->rowType = \InfobipSDK\Enums\TableRowEffectEnum::from($value) : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             'value' => is_string($value) ? $this->value = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

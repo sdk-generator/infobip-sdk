@@ -22,6 +22,7 @@ final class BalanceInfoResponse extends \SDKGenerator\Runtime\DTO
             'allowedMinus' => is_float($value) ? $this->allowedMinus = $value : parent::assignMember($name, $value),
             'balance' => is_float($value) ? $this->balance = $value : parent::assignMember($name, $value),
             'currency' => $value instanceof \stdClass ? $this->currency = new \InfobipSDK\DTOs\N66067ae938b1b756af79ad29184e7a22de98929ca991ca01a0c74d258f22a0b6\SimpleCurrencyInfo($value) : parent::assignMember($name, $value),
+            'freeMessages' => $value instanceof \stdClass ? $this->freeMessages = new \InfobipSDK\DTOs\N66067ae938b1b756af79ad29184e7a22de98929ca991ca01a0c74d258f22a0b6\BalanceInfoResponse\FreeMessagesMap($value) : parent::assignMember($name, $value),
             'monthlyBalance' => is_float($value) ? $this->monthlyBalance = $value : parent::assignMember($name, $value),
             'monthlyLimit' => is_float($value) ? $this->monthlyLimit = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

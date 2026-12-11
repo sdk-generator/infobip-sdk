@@ -24,7 +24,7 @@ final class WebhookStatusNotifApiDocResult extends \SDKGenerator\Runtime\DTO
     /**
      * Name of event that is received.
      */
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookStatusNotifApiDocResult\EventEnum $event;
+    public \InfobipSDK\Enums\Event\StatusNotifApiDocResultEnum $event;
     public \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Platform $platform;
     /**
      * Date and time when the request status was updated.
@@ -35,7 +35,7 @@ final class WebhookStatusNotifApiDocResult extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookStatusNotifApiDocResult\EventEnum::from($value) : parent::assignMember($name, $value),
+            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\Event\StatusNotifApiDocResultEnum::from($value) : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Platform($value) : parent::assignMember($name, $value),
             'receivedAt' => is_string($value) ? $this->receivedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

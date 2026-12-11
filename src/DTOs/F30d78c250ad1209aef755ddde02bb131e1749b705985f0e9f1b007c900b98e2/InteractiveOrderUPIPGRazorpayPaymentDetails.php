@@ -40,6 +40,7 @@ final class InteractiveOrderUPIPGRazorpayPaymentDetails extends \SDKGenerator\Ru
     {
         match ($name) {
             'beneficiary' => $value instanceof \stdClass ? $this->beneficiary = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Beneficiary($value) : parent::assignMember($name, $value),
+            'callbackData' => $value instanceof \stdClass ? $this->callbackData = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderUPIPGRazorpayPaymentDetails\CallbackDataMap($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

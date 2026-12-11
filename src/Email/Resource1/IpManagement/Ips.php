@@ -12,7 +12,7 @@ final class Ips extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns all the dedicated IP addresses owned by this account.
      */
-    public static function get(): \InfobipSDK\Collections\Email\Resource1\IpManagement\Ips\Get\IpManagementIpsCollection
+    public static function get(): \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpDetailResponseArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\IpManagement\Ips::class)->get();
     }

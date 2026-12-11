@@ -27,7 +27,7 @@ final class Play extends \SDKGenerator\Runtime\DTO
     /**
      * Action discriminator.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Play\ActionEnum $action;
+    public \InfobipSDK\Enums\Action\Value287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8PlayEnum $action;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\OneOfPlayContent $content;
     /**
      * Number of times to loop the content.
@@ -43,7 +43,7 @@ final class Play extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Play\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\Action\Value287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8PlayEnum::from($value) : parent::assignMember($name, $value),
             'loopCount' => is_int($value) ? $this->loopCount = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -48,7 +48,7 @@ final class AudienceUploadStatus extends \SDKGenerator\Runtime\DTO
      * Custom Audience ID that was updated.
      */
     public string $customAudienceId;
-    public \InfobipSDK\Enums\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\NotificationType $notificationType;
+    public \InfobipSDK\Enums\NotificationTypeEnum $notificationType;
     /**
      * Number of uploaded customer rows processed in this batch.
      * Format: int64
@@ -74,7 +74,7 @@ final class AudienceUploadStatus extends \SDKGenerator\Runtime\DTO
             'batchUploadingStatus' => is_string($value) ? $this->batchUploadingStatus = $value : parent::assignMember($name, $value),
             'businessId' => is_string($value) ? $this->businessId = $value : parent::assignMember($name, $value),
             'customAudienceId' => is_string($value) ? $this->customAudienceId = $value : parent::assignMember($name, $value),
-            'notificationType' => is_string($value) ? $this->notificationType = \InfobipSDK\Enums\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\NotificationType::from($value) : parent::assignMember($name, $value),
+            'notificationType' => is_string($value) ? $this->notificationType = \InfobipSDK\Enums\NotificationTypeEnum::from($value) : parent::assignMember($name, $value),
             'numRows' => is_int($value) ? $this->numRows = $value : parent::assignMember($name, $value),
             'pageId' => is_string($value) ? $this->pageId = $value : parent::assignMember($name, $value),
             'reportedAt' => is_string($value) ? $this->reportedAt = $value : parent::assignMember($name, $value),

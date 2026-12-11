@@ -21,6 +21,7 @@ final class PublicPreAnswerRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N6665694460cb56ab854a173ada36805c85c7ec55584901d2f06225baf9b586cb\PublicPreAnswerRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'ringing' => is_bool($value) ? $this->ringing = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

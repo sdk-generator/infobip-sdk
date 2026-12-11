@@ -6,11 +6,7 @@ namespace InfobipSDK\Params\Query\Resource2fa\Resource2\Pin;
 
 final class Post extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'ncNeeded' => 'ncNeeded',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $ncNeeded;
 

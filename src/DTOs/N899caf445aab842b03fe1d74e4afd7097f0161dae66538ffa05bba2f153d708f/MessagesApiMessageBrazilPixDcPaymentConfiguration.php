@@ -35,7 +35,7 @@ final class MessagesApiMessageBrazilPixDcPaymentConfiguration extends \InfobipSD
      * Key to identify the pix user’s account.
      */
     public string $key;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageBrazilPixDcPaymentContentKeyType $keyType;
+    public \InfobipSDK\Enums\MessagesApiMessageBrazilPixDcPaymentContentKeyTypeEnum $keyType;
     /**
      * Pix account holder name.
      */
@@ -56,7 +56,7 @@ final class MessagesApiMessageBrazilPixDcPaymentConfiguration extends \InfobipSD
             'code' => is_string($value) ? $this->code = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
-            'keyType' => is_string($value) ? $this->keyType = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageBrazilPixDcPaymentContentKeyType::from($value) : parent::assignMember($name, $value),
+            'keyType' => is_string($value) ? $this->keyType = \InfobipSDK\Enums\MessagesApiMessageBrazilPixDcPaymentContentKeyTypeEnum::from($value) : parent::assignMember($name, $value),
             'merchantName' => is_string($value) ? $this->merchantName = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -29,7 +29,7 @@ final class InstagramDmOutboundRichCardContent extends \InfobipSDK\DTOs\N8bb20f4
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Collections\N8bb20f43a591755a249613f66cc72e7e0fcc9b313d81a59f9ca0e0ff261ac181\GenericInstagramDmTemplateElement\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N8bb20f43a591755a249613f66cc72e7e0fcc9b313d81a59f9ca0e0ff261ac181\InstagramDmButtonArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

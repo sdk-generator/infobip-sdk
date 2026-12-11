@@ -6,16 +6,7 @@ namespace InfobipSDK\Params\Query\Voice\Ivr\Resource1\Scenarios;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'label' => 'label',
-            'lastUsageDateSince' => 'lastUsageDateSince',
-            'lastUsageDateUntil' => 'lastUsageDateUntil',
-            'name' => 'name',
-            'page' => 'page',
-            'pageSize' => 'pageSize',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

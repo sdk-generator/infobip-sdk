@@ -34,7 +34,7 @@ final class LineOaOutboundImagemapContent extends \InfobipSDK\DTOs\N53932f53b548
     /**
      * Tappable actions defined over areas of the imagemap.
      */
-    public \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LineOaOutboundImagemapContent\ActionsCollection $actions {
+    public \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ImagemapActionArray $actions {
         set {
             $this->assigning('actions', $value);
             $this->actions = $value;

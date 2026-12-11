@@ -16,7 +16,7 @@ final class ValidationRules extends \SDKGenerator\Runtime\DTO
     ];
 
     public string $datePattern;
-    public \InfobipSDK\Collections\StringCollection $forbiddenSymbols;
+    public \TypedArray\StringArray $forbiddenSymbols;
     /**
      * Format: int32
      */
@@ -35,7 +35,7 @@ final class ValidationRules extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'datePattern' => is_string($value) ? $this->datePattern = $value : parent::assignMember($name, $value),
-            'forbiddenSymbols' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->forbiddenSymbols = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'forbiddenSymbols' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->forbiddenSymbols = $list : parent::assignMember($name, $value),
             'maxLength' => is_int($value) ? $this->maxLength = $value : parent::assignMember($name, $value),
             'maxValue' => is_string($value) ? $this->maxValue = $value : parent::assignMember($name, $value),
             'minValue' => is_string($value) ? $this->minValue = $value : parent::assignMember($name, $value),

@@ -101,7 +101,7 @@ final class TollFreeBrand extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90e
             $this->businessDBA = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BusinessRegistrationType $businessRegistrationType;
+    public \InfobipSDK\Enums\BusinessRegistrationTypeEnum $businessRegistrationType;
     /**
      * The country where the brand is located.
      */
@@ -114,7 +114,7 @@ final class TollFreeBrand extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90e
     /**
      * Legal entity type of the business.
      */
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeBrand\EntityTypeEnum $legalEntityType;
+    public \InfobipSDK\Enums\LegalEntityTypeEnum $legalEntityType;
     /**
      * The legal name of the brand.
      */
@@ -172,9 +172,9 @@ final class TollFreeBrand extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90e
             'businessContactFirstName' => is_string($value) ? $this->businessContactFirstName = $value : parent::assignMember($name, $value),
             'businessContactLastName' => is_string($value) ? $this->businessContactLastName = $value : parent::assignMember($name, $value),
             'businessDBA' => is_string($value) ? $this->businessDBA = $value : parent::assignMember($name, $value),
-            'businessRegistrationType' => is_string($value) ? $this->businessRegistrationType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BusinessRegistrationType::from($value) : parent::assignMember($name, $value),
+            'businessRegistrationType' => is_string($value) ? $this->businessRegistrationType = \InfobipSDK\Enums\BusinessRegistrationTypeEnum::from($value) : parent::assignMember($name, $value),
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
-            'legalEntityType' => is_string($value) ? $this->legalEntityType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeBrand\EntityTypeEnum::from($value) : parent::assignMember($name, $value),
+            'legalEntityType' => is_string($value) ? $this->legalEntityType = \InfobipSDK\Enums\LegalEntityTypeEnum::from($value) : parent::assignMember($name, $value),
             'legalName' => is_string($value) ? $this->legalName = $value : parent::assignMember($name, $value),
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
             'supportEmail' => is_string($value) ? $this->supportEmail = $value : parent::assignMember($name, $value),

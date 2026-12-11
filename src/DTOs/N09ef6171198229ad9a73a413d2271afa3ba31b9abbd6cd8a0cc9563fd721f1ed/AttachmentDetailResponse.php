@@ -44,7 +44,7 @@ final class AttachmentDetailResponse extends \SDKGenerator\Runtime\DTO
      * Example: "https://public.example.com/attachments/product-overview.pdf"
      */
     public string $publicContentUrl;
-    public \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ContentScope $scope;
+    public \InfobipSDK\Enums\ContentScopeEnum $scope;
     /**
      * Size of the attachment in bytes.
      * Example: 1048576
@@ -60,7 +60,7 @@ final class AttachmentDetailResponse extends \SDKGenerator\Runtime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'publicContentUrl' => is_string($value) ? $this->publicContentUrl = $value : parent::assignMember($name, $value),
-            'scope' => is_string($value) ? $this->scope = \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ContentScope::from($value) : parent::assignMember($name, $value),
+            'scope' => is_string($value) ? $this->scope = \InfobipSDK\Enums\ContentScopeEnum::from($value) : parent::assignMember($name, $value),
             'sizeInBytes' => is_int($value) ? $this->sizeInBytes = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

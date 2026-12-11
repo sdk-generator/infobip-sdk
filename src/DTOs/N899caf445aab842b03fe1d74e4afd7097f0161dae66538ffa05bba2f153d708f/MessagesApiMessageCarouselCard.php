@@ -19,7 +19,7 @@ final class MessagesApiMessageCarouselCard extends \SDKGenerator\Runtime\DTO
     /**
      * List of buttons of a card.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageCarouselCard\ButtonsCollection $buttons;
+    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageButtonArray $buttons;
 
     protected function assignMember(string $name, mixed $value): void
     {

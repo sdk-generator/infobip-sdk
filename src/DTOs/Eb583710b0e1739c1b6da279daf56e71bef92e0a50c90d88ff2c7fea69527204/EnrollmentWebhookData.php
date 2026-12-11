@@ -20,13 +20,13 @@ final class EnrollmentWebhookData extends \SDKGenerator\Runtime\DTO
      * Biometric vector associated with the end user. Used, if Infobip does not store the vector.
      * Example: [-0.09652680158615112,0.07107646763324738,-0.029479391872882843,-0.006973235867917538]
      */
-    public \InfobipSDK\Collections\FloatCollection $biometricVector;
+    public \TypedArray\FloatArray $biometricVector;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'biometricReference' => is_string($value) ? $this->biometricReference = $value : parent::assignMember($name, $value),
-            'biometricVector' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_float($item)) ? $this->biometricVector = new \InfobipSDK\Collections\FloatCollection($value) : parent::assignMember($name, $value),
+            'biometricVector' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\FloatArray::class, 'float')) !== null ? $this->biometricVector = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

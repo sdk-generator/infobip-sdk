@@ -19,24 +19,24 @@ final class CampaignBuilderResultOptIn extends \SDKGenerator\Runtime\DTO
      * Disclaimer text for the opt-in method.
      */
     public string $disclaimer;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderOptInMethod $optInMethod;
+    public \InfobipSDK\Enums\CampaignBuilderOptInMethodEnum $optInMethod;
     /**
      * Opt-in restrictions for the opt-in method. Only present for VERBAL opt-in method.
      */
-    public \InfobipSDK\Collections\StringCollection $restrictions;
+    public \TypedArray\StringArray $restrictions;
     /**
      * Opt-in rules for the opt-in method.
      */
-    public \InfobipSDK\Collections\StringCollection $rules;
+    public \TypedArray\StringArray $rules;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'disclaimer' => is_string($value) ? $this->disclaimer = $value : parent::assignMember($name, $value),
-            'optInMethod' => is_string($value) ? $this->optInMethod = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderOptInMethod::from($value) : parent::assignMember($name, $value),
-            'restrictions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->restrictions = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
-            'rules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->rules = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'optInMethod' => is_string($value) ? $this->optInMethod = \InfobipSDK\Enums\CampaignBuilderOptInMethodEnum::from($value) : parent::assignMember($name, $value),
+            'restrictions' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->restrictions = $list : parent::assignMember($name, $value),
+            'rules' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->rules = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

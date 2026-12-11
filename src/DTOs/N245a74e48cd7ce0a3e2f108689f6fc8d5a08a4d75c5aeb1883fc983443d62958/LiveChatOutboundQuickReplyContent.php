@@ -22,13 +22,13 @@ final class LiveChatOutboundQuickReplyContent extends \InfobipSDK\DTOs\N245a74e4
     /**
      * Predefined message suggestions to easily start a conversation.
      */
-    public \InfobipSDK\Collections\StringCollection $suggestedReplies;
+    public \TypedArray\StringArray $suggestedReplies;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'reply' => is_string($value) ? $this->reply = $value : parent::assignMember($name, $value),
-            'suggestedReplies' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->suggestedReplies = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'suggestedReplies' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->suggestedReplies = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

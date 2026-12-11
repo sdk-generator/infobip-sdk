@@ -30,7 +30,7 @@ final class KycWebhookRequest extends \SDKGenerator\Runtime\DTO
      * Current session status.
      * Example: "SUCCESS"
      */
-    public \InfobipSDK\Enums\Eb583710b0e1739c1b6da279daf56e71bef92e0a50c90d88ff2c7fea69527204\KycWebhookRequest\StatusEnum $status;
+    public \InfobipSDK\Enums\Status\GenericSessionEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -38,7 +38,7 @@ final class KycWebhookRequest extends \SDKGenerator\Runtime\DTO
             'data' => $value instanceof \stdClass ? $this->data = new \InfobipSDK\DTOs\Eb583710b0e1739c1b6da279daf56e71bef92e0a50c90d88ff2c7fea69527204\KycWebhookData($value) : parent::assignMember($name, $value),
             'partnerReference' => is_string($value) ? $this->partnerReference = $value : parent::assignMember($name, $value),
             'sessionId' => is_string($value) ? $this->sessionId = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Eb583710b0e1739c1b6da279daf56e71bef92e0a50c90d88ff2c7fea69527204\KycWebhookRequest\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Status\GenericSessionEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

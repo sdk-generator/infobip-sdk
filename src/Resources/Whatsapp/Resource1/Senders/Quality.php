@@ -23,13 +23,6 @@ final class Quality extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N01b456ee89723218fe6e9044f9e602d2dda7aa7bf5bc0607681dd5bae7f811b9\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N01b456ee89723218fe6e9044f9e602d2dda7aa7bf5bc0607681dd5bae7f811b9\\ApiException',

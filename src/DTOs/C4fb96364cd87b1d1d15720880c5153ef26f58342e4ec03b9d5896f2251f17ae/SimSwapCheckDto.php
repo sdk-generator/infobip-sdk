@@ -42,7 +42,7 @@ final class SimSwapCheckDto extends \SDKGenerator\Runtime\DTO
      * - There is no SIM swap coverage
      * - Result of the SIM swap check was unknown
      */
-    public \InfobipSDK\Collections\C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17ae\SimSwapCheckDto\ProceedOnCollection $proceedOn {
+    public \InfobipSDK\Collections\SimSwapProceedOnDtoEnumArray $proceedOn {
         set {
             $this->assigning('proceedOn', $value);
             $this->proceedOn = $value;

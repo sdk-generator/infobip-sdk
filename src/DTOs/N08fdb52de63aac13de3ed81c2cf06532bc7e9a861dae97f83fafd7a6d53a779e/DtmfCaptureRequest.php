@@ -69,6 +69,7 @@ final class DtmfCaptureRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e\DtmfCaptureRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'digitTimeout' => is_int($value) ? $this->digitTimeout = $value : parent::assignMember($name, $value),
             'maxLength' => is_int($value) ? $this->maxLength = $value : parent::assignMember($name, $value),
             'terminator' => is_string($value) ? $this->terminator = $value : parent::assignMember($name, $value),

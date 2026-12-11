@@ -23,7 +23,7 @@ final class NumberResourceInfo extends \SDKGenerator\Runtime\DTO
     /**
      * Capabilities of the number.
      */
-    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\AlphaResourceInfo\CapabilitiesCollection $capabilities {
+    public \InfobipSDK\Collections\ResourceCapabilityChannelEnumArray $capabilities {
         set {
             $this->assigning('capabilities', $value);
             $this->capabilities = $value;
@@ -54,9 +54,9 @@ final class NumberResourceInfo extends \SDKGenerator\Runtime\DTO
      * Example: "58B3840032C7774BAC840EEEA2C23A44"
      */
     public string $numberKey;
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberTypeResourceMoDocs $numberType;
+    public \InfobipSDK\Enums\NumberTypeResourceMoDocsEnum $numberType;
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\PlatformDocs $platform;
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\IbResourceType $resourceType;
+    public \InfobipSDK\Enums\IbResourceTypeEnum $resourceType;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -65,9 +65,9 @@ final class NumberResourceInfo extends \SDKGenerator\Runtime\DTO
             'countryName' => is_string($value) ? $this->countryName = $value : parent::assignMember($name, $value),
             'number' => is_string($value) ? $this->number = $value : parent::assignMember($name, $value),
             'numberKey' => is_string($value) ? $this->numberKey = $value : parent::assignMember($name, $value),
-            'numberType' => is_string($value) ? $this->numberType = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberTypeResourceMoDocs::from($value) : parent::assignMember($name, $value),
+            'numberType' => is_string($value) ? $this->numberType = \InfobipSDK\Enums\NumberTypeResourceMoDocsEnum::from($value) : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\PlatformDocs($value) : parent::assignMember($name, $value),
-            'resourceType' => is_string($value) ? $this->resourceType = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\IbResourceType::from($value) : parent::assignMember($name, $value),
+            'resourceType' => is_string($value) ? $this->resourceType = \InfobipSDK\Enums\IbResourceTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

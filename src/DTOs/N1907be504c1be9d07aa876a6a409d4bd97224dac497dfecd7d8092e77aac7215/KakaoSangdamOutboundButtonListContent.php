@@ -30,7 +30,7 @@ final class KakaoSangdamOutboundButtonListContent extends \InfobipSDK\DTOs\N1907
     /**
      * List of buttons attached to the message.
      */
-    public \InfobipSDK\Collections\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d8092e77aac7215\KakaoSangdamOutboundButtonListContent\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N1907be504c1be9d07aa876a6a409d4bd97224dac497dfecd7d8092e77aac7215\KakaoSangdamButtonArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

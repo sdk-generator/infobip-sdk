@@ -24,7 +24,7 @@ final class Icon extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c3
      * Example: "1:1"
      */
     public string $aspectRatio;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing $margin;
+    public \InfobipSDK\Enums\SpacingEnum $margin;
     /**
      * Bottom offset from the reference position.
      * Example: "0px"
@@ -45,8 +45,8 @@ final class Icon extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c3
      * Example: "0px"
      */
     public string $offsetTop;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Position $position;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Size $size;
+    public \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum $position;
+    public \InfobipSDK\Enums\SizeEnum $size;
     /**
      * URL of the icon image.
      * Example: "https://example.com/icon.png"
@@ -62,13 +62,13 @@ final class Icon extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c3
     {
         match ($name) {
             'aspectRatio' => is_string($value) ? $this->aspectRatio = $value : parent::assignMember($name, $value),
-            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing::from($value) : parent::assignMember($name, $value),
+            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
             'offsetBottom' => is_string($value) ? $this->offsetBottom = $value : parent::assignMember($name, $value),
             'offsetEnd' => is_string($value) ? $this->offsetEnd = $value : parent::assignMember($name, $value),
             'offsetStart' => is_string($value) ? $this->offsetStart = $value : parent::assignMember($name, $value),
             'offsetTop' => is_string($value) ? $this->offsetTop = $value : parent::assignMember($name, $value),
-            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Position::from($value) : parent::assignMember($name, $value),
-            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Size::from($value) : parent::assignMember($name, $value),
+            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum::from($value) : parent::assignMember($name, $value),
+            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\SizeEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

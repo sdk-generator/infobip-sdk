@@ -29,8 +29,8 @@ final class PaymentTransaction extends \SDKGenerator\Runtime\DTO
      * Example: "27194245144"
      */
     public string $id;
-    public \InfobipSDK\Enums\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\PaymentTransactionStatus $status;
-    public \InfobipSDK\Enums\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\PaymentTransactionType $type;
+    public \InfobipSDK\Enums\PaymentTransactionStatusEnum $status;
+    public \InfobipSDK\Enums\PaymentTransactionTypeEnum $type;
     /**
      * Update time of the transaction.
      * Format: date-time
@@ -42,8 +42,8 @@ final class PaymentTransaction extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'createdTimestamp' => is_string($value) ? $this->createdTimestamp = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\PaymentTransactionStatus::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2\PaymentTransactionType::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\PaymentTransactionStatusEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PaymentTransactionTypeEnum::from($value) : parent::assignMember($name, $value),
             'updatedTimestamp' => is_string($value) ? $this->updatedTimestamp = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

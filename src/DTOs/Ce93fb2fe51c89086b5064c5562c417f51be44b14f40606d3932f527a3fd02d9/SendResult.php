@@ -25,7 +25,7 @@ final class SendResult extends \SDKGenerator\Runtime\DTO
     /**
      * Array of sent message objects, one object per every message.
      */
-    public \InfobipSDK\Collections\Ce93fb2fe51c89086b5064c5562c417f51be44b14f40606d3932f527a3fd02d9\SendResult\MessagesCollection $messages;
+    public \InfobipSDK\Collections\Ce93fb2fe51c89086b5064c5562c417f51be44b14f40606d3932f527a3fd02d9\SendResult\MessagesArray $messages;
 
     protected function assignMember(string $name, mixed $value): void
     {

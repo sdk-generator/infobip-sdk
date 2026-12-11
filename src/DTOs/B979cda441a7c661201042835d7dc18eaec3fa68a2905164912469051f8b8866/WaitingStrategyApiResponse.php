@@ -11,8 +11,8 @@ final class WaitingStrategyApiResponse extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithPeriodicCollectApiModel $announcementMessage;
     public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithFileOrTtsAudioSourceApiModel $callbackConfirmationMessage;
-    public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\Condition $condition;
-    public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\ConditionType $conditionType;
+    public \stdClass $condition;
+    public \InfobipSDK\Enums\ConditionTypeEnum $conditionType;
     /**
      * Time at which the waiting strategy was created.
      * Format: date-time
@@ -41,7 +41,7 @@ final class WaitingStrategyApiResponse extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'announcementMessage' => $value instanceof \stdClass ? $this->announcementMessage = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithPeriodicCollectApiModel($value) : parent::assignMember($name, $value),
             'callbackConfirmationMessage' => $value instanceof \stdClass ? $this->callbackConfirmationMessage = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithFileOrTtsAudioSourceApiModel($value) : parent::assignMember($name, $value),
-            'conditionType' => is_string($value) ? $this->conditionType = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\ConditionType::from($value) : parent::assignMember($name, $value),
+            'conditionType' => is_string($value) ? $this->conditionType = \InfobipSDK\Enums\ConditionTypeEnum::from($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'greetingMessage' => $value instanceof \stdClass ? $this->greetingMessage = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithFileOrTtsAudioSourceApiModel($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),

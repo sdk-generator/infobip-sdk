@@ -15,12 +15,12 @@ final class SipTrunkStatusRequest extends \SDKGenerator\Runtime\DTO
         'adminStatus',
     ];
 
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkAdminStatus $adminStatus;
+    public \InfobipSDK\Enums\SipTrunkAdminStatusEnum $adminStatus;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'adminStatus' => is_string($value) ? $this->adminStatus = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkAdminStatus::from($value) : parent::assignMember($name, $value),
+            'adminStatus' => is_string($value) ? $this->adminStatus = \InfobipSDK\Enums\SipTrunkAdminStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

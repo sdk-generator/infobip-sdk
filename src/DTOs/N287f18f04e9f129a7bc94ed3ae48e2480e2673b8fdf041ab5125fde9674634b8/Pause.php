@@ -26,7 +26,7 @@ final class Pause extends \SDKGenerator\Runtime\DTO
     /**
      * Action discriminator.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Pause\ActionEnum $action;
+    public \InfobipSDK\Enums\Action\Value287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8PauseEnum $action;
     /**
      * Duration of the pause in seconds (1 to 5).
      * Format: double
@@ -41,7 +41,7 @@ final class Pause extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Pause\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\Action\Value287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8PauseEnum::from($value) : parent::assignMember($name, $value),
             'duration' => is_float($value) ? $this->duration = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

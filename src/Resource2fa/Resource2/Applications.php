@@ -13,7 +13,7 @@ final class Applications extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * An application is a container for 2FA message templates. Use this method to list your applications.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public static function get(): \InfobipSDK\Collections\Resource2fa\Resource2\Applications\Get\Resource2ApplicationsCollection
+    public static function get(): \InfobipSDK\Collections\N17363474057d152577564d8587b079aa7bdd070a3f49746aea3319eb57a5830c\ApplicationResponseArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Resource2fa\Resource2\Applications::class)->get();
     }

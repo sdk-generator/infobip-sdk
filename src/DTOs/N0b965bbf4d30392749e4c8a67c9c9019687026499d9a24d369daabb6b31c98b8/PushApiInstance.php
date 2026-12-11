@@ -40,6 +40,7 @@ final class PushApiInstance extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'additionalData' => $value instanceof \stdClass ? $this->additionalData = new \InfobipSDK\DTOs\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\PushApiInstance\AdditionalDataMap($value) : parent::assignMember($name, $value),
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
             'isPrimary' => is_bool($value) ? $this->isPrimary = $value : parent::assignMember($name, $value),
             'registrationId' => is_string($value) ? $this->registrationId = $value : parent::assignMember($name, $value),

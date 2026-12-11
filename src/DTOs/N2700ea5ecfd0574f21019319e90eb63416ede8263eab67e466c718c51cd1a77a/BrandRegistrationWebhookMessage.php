@@ -16,7 +16,7 @@ final class BrandRegistrationWebhookMessage extends \SDKGenerator\Runtime\DTO
      * The name of the event.
      * Example: "BRAND_STATUS_UPDATE"
      */
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandRegistrationWebhookMessage\EventEnum $event;
+    public \InfobipSDK\Enums\Event\RegistrationWebhookMessageEnum $event;
     public \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandWebhookPlatform $platform;
     /**
      * Date and time when Infobip received the event.
@@ -28,7 +28,7 @@ final class BrandRegistrationWebhookMessage extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'content' => $value instanceof \stdClass ? $this->content = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandRegistrationWebhookContent($value) : parent::assignMember($name, $value),
-            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandRegistrationWebhookMessage\EventEnum::from($value) : parent::assignMember($name, $value),
+            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\Event\RegistrationWebhookMessageEnum::from($value) : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandWebhookPlatform($value) : parent::assignMember($name, $value),
             'receivedAt' => is_string($value) ? $this->receivedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

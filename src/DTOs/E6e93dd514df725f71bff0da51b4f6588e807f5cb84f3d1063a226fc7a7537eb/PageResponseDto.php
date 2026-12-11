@@ -18,7 +18,7 @@ final class PageResponseDto extends \SDKGenerator\Runtime\DTO
     /**
      * Results on a current page.
      */
-    public \InfobipSDK\Collections\E6e93dd514df725f71bff0da51b4f6588e807f5cb84f3d1063a226fc7a7537eb\PageResponseDto\ResultsCollection $results;
+    public \InfobipSDK\Collections\OnDetectingArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {

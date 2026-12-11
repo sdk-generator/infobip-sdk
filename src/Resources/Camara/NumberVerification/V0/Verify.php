@@ -23,15 +23,6 @@ final class Verify extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\Responses\\Errors\\Status400Response',
-            401 => null,
-            403 => null,
-            404 => '\\InfobipSDK\\Responses\\Errors\\Status404Response',
-            409 => '\\InfobipSDK\\Responses\\Errors\\Status409Response',
-            422 => '\\InfobipSDK\\Responses\\Errors\\Status422Response',
-            500 => '\\InfobipSDK\\Responses\\Errors\\Status500Response',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\Responses\\Errors\\Status400Response',

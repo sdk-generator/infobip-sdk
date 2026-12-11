@@ -17,7 +17,7 @@ final class CampaignStatusWebhookContent extends \SDKGenerator\Runtime\DTO
      * Format: uuid
      */
     public string $campaignId;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\WebhookCampaignStage $campaignStatus;
+    public \InfobipSDK\Enums\WebhookCampaignStageEnum $campaignStatus;
     /**
      * The rejection date. This field is present only when new campaign registration status is 'REJECTED'.
      * Format: date-time
@@ -26,7 +26,7 @@ final class CampaignStatusWebhookContent extends \SDKGenerator\Runtime\DTO
     /**
      * The rejection reasons details. This field is present only when new campaign registration status is 'REJECTED'.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStatusWebhookContent\RejectionDetailsCollection $rejectionDetails;
+    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\RejectionReasonPayloadArray $rejectionDetails;
     /**
      * The rejection reasons. This field is present only when new campaign registration status is 'REJECTED'.
      * Example: "Unable to verify, need website."
@@ -42,9 +42,9 @@ final class CampaignStatusWebhookContent extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'campaignId' => is_string($value) ? $this->campaignId = $value : parent::assignMember($name, $value),
-            'campaignStatus' => is_string($value) ? $this->campaignStatus = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\WebhookCampaignStage::from($value) : parent::assignMember($name, $value),
+            'campaignStatus' => is_string($value) ? $this->campaignStatus = \InfobipSDK\Enums\WebhookCampaignStageEnum::from($value) : parent::assignMember($name, $value),
             'rejectionDate' => is_string($value) ? $this->rejectionDate = $value : parent::assignMember($name, $value),
-            'rejectionDetails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->rejectionDetails = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStatusWebhookContent\RejectionDetailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\RejectionReasonPayload::class)) : parent::assignMember($name, $value),
+            'rejectionDetails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->rejectionDetails = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\RejectionReasonPayloadArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\RejectionReasonPayload::class)) : parent::assignMember($name, $value),
             'rejectionReasons' => is_string($value) ? $this->rejectionReasons = $value : parent::assignMember($name, $value),
             'tcrId' => is_string($value) ? $this->tcrId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

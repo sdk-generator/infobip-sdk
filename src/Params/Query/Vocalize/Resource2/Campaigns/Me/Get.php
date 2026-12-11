@@ -6,12 +6,7 @@ namespace InfobipSDK\Params\Query\Vocalize\Resource2\Campaigns\Me;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'activeOnly' => 'activeOnly',
-            'hasScores' => 'hasScores',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $activeOnly;
     public ?bool $hasScores;

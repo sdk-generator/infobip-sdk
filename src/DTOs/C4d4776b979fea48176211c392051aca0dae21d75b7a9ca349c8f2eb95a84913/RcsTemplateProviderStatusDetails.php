@@ -20,7 +20,7 @@ final class RcsTemplateProviderStatusDetails extends \SDKGenerator\Runtime\DTO
      * Name of the provider.
      */
     public string $providerName;
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsProviderTemplateApiStatus $status;
+    public \InfobipSDK\Enums\RcsProviderTemplateApiStatusEnum $status;
     /**
      * Timestamp when the status for this specific provider was last time updated.
      * Format: date-time
@@ -31,7 +31,7 @@ final class RcsTemplateProviderStatusDetails extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'providerName' => is_string($value) ? $this->providerName = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsProviderTemplateApiStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\RcsProviderTemplateApiStatusEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

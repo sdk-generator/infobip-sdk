@@ -26,7 +26,7 @@ final class UpdateDailyLimitsRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of country daily limits to update.
      */
-    public \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateDailyLimitsRequest\LimitsCollection $limits {
+    public \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CountryLimitRequestArray $limits {
         set {
             $this->assigning('limits', $value);
             $this->limits = $value;
@@ -36,7 +36,7 @@ final class UpdateDailyLimitsRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'limits' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->limits = new \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CreateDailyLimitsRequest\LimitsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CountryLimitRequest::class)) : parent::assignMember($name, $value),
+            'limits' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->limits = new \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CountryLimitRequestArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\CountryLimitRequest::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

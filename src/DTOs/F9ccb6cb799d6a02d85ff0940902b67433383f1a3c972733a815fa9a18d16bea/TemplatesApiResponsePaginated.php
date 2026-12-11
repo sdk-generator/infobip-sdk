@@ -18,7 +18,7 @@ final class TemplatesApiResponsePaginated extends \SDKGenerator\Runtime\DTO
     /**
      * The list of the results for this page.
      */
-    public \InfobipSDK\Collections\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplatesApiResponse\TemplatesCollection $results;
+    public \InfobipSDK\Collections\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponseArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {

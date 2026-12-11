@@ -26,16 +26,16 @@ final class ExtendedSipTrunkStatusResponse extends \SDKGenerator\Runtime\DTO
             $this->activeCalls = $value;
         }
     }
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkAdminStatus $adminStatus;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkRegistrationStatus $registrationStatus;
+    public \InfobipSDK\Enums\SipTrunkAdminStatusEnum $adminStatus;
+    public \InfobipSDK\Enums\SipTrunkRegistrationStatusEnum $registrationStatus;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'actionStatus' => $value instanceof \stdClass ? $this->actionStatus = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkActionStatusResponse($value) : parent::assignMember($name, $value),
             'activeCalls' => is_int($value) ? $this->activeCalls = $value : parent::assignMember($name, $value),
-            'adminStatus' => is_string($value) ? $this->adminStatus = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkAdminStatus::from($value) : parent::assignMember($name, $value),
-            'registrationStatus' => is_string($value) ? $this->registrationStatus = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkRegistrationStatus::from($value) : parent::assignMember($name, $value),
+            'adminStatus' => is_string($value) ? $this->adminStatus = \InfobipSDK\Enums\SipTrunkAdminStatusEnum::from($value) : parent::assignMember($name, $value),
+            'registrationStatus' => is_string($value) ? $this->registrationStatus = \InfobipSDK\Enums\SipTrunkRegistrationStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

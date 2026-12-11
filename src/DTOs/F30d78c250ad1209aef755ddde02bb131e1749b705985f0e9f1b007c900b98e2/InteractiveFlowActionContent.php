@@ -42,7 +42,7 @@ final class InteractiveFlowActionContent extends \SDKGenerator\Runtime\DTO
             $this->callToActionButton = $value;
         }
     }
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveFlowAction $flowAction;
+    public \InfobipSDK\Enums\MessagesApiMessageFlowActionTypeEnum $flowAction;
     public \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveFlowActionPayload $flowActionPayload;
     /**
      * ID of the registered flow.
@@ -72,18 +72,18 @@ final class InteractiveFlowActionContent extends \SDKGenerator\Runtime\DTO
             $this->flowToken = $value;
         }
     }
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveFlowActionMode $mode;
+    public \InfobipSDK\Enums\WorkflowStatusEnum $mode;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'callToActionButton' => is_string($value) ? $this->callToActionButton = $value : parent::assignMember($name, $value),
-            'flowAction' => is_string($value) ? $this->flowAction = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveFlowAction::from($value) : parent::assignMember($name, $value),
+            'flowAction' => is_string($value) ? $this->flowAction = \InfobipSDK\Enums\MessagesApiMessageFlowActionTypeEnum::from($value) : parent::assignMember($name, $value),
             'flowActionPayload' => $value instanceof \stdClass ? $this->flowActionPayload = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveFlowActionPayload($value) : parent::assignMember($name, $value),
             'flowId' => is_string($value) ? $this->flowId = $value : parent::assignMember($name, $value),
             'flowMessageVersion' => is_int($value) ? $this->flowMessageVersion = $value : parent::assignMember($name, $value),
             'flowToken' => is_string($value) ? $this->flowToken = $value : parent::assignMember($name, $value),
-            'mode' => is_string($value) ? $this->mode = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveFlowActionMode::from($value) : parent::assignMember($name, $value),
+            'mode' => is_string($value) ? $this->mode = \InfobipSDK\Enums\WorkflowStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

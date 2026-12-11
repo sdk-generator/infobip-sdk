@@ -38,6 +38,12 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
         ],
         'countryIds' => [
             'uniqueItems' => true,
+            'items' => [
+                'type' => 'int',
+                'rules' => [
+                    'format' => 'int32',
+                ],
+            ],
         ],
         'directions' => [
             'uniqueItems' => true,
@@ -53,6 +59,12 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
         ],
         'networkIds' => [
             'uniqueItems' => true,
+            'items' => [
+                'type' => 'int',
+                'rules' => [
+                    'format' => 'int32',
+                ],
+            ],
         ],
         'platforms' => [
             'uniqueItems' => true,
@@ -108,7 +120,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * [Account list endpoint](https://www.infobip.com/docs/api/platform/account-management/get-all-accounts).
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $accountKeys {
+    public \TypedArray\StringArray $accountKeys {
         set {
             $this->assigning('accountKeys', $value);
             $this->accountKeys = $value;
@@ -140,7 +152,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * Use `campaignReferenceIDs` to filter data related to specific campaigns.
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $campaignReferenceIds {
+    public \TypedArray\StringArray $campaignReferenceIds {
         set {
             $this->assigning('campaignReferenceIds', $value);
             $this->campaignReferenceIds = $value;
@@ -171,7 +183,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * * `INSTAGRAM_DM` – Instagram Direct Messaging
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $capabilities {
+    public \TypedArray\StringArray $capabilities {
         set {
             $this->assigning('capabilities', $value);
             $this->capabilities = $value;
@@ -197,7 +209,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * * `APPLE_MB` - Apple Messages for Business
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ChannelCodesCollection $channelCodes {
+    public \InfobipSDK\Collections\ChannelCodeEnumArray $channelCodes {
         set {
             $this->assigning('channelCodes', $value);
             $this->channelCodes = $value;
@@ -219,7 +231,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * ```
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\CommunicationIdsCollection $communicationIds {
+    public \TypedArray\IntegerArray $communicationIds {
         set {
             $this->assigning('communicationIds', $value);
             $this->communicationIds = $value;
@@ -230,7 +242,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * List of country IDs.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\CountryIdsCollection $countryIds {
+    public \TypedArray\IntegerArray $countryIds {
         set {
             $this->assigning('countryIds', $value);
             $this->countryIds = $value;
@@ -241,7 +253,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * Specifies the direction of traffic, indicating whether the message was sent to the user (OUTBOUND) or received from the user (INBOUND).
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\DirectionsCollection $directions {
+    public \InfobipSDK\Collections\CallDirectionEnumArray $directions {
         set {
             $this->assigning('directions', $value);
             $this->directions = $value;
@@ -274,7 +286,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * [error codes](https://www.infobip.com/docs/essentials/response-status-and-error-codes#general-error-codes).
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $errorCodes {
+    public \TypedArray\StringArray $errorCodes {
         set {
             $this->assigning('errorCodes', $value);
             $this->errorCodes = $value;
@@ -288,7 +300,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * [error codes groups](https://www.infobip.com/docs/essentials/response-status-and-error-codes#general-error-codes).
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ErrorGroupsCollection $errorGroups {
+    public \InfobipSDK\Collections\MessageErrorGroupEnumArray $errorGroups {
         set {
             $this->assigning('errorGroups', $value);
             $this->errorGroups = $value;
@@ -320,7 +332,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * [interaction types](https://www.infobip.com/docs/reporting/metrics-reference/messaging-metrics-reference#interaction-types).
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $interactionTypes {
+    public \TypedArray\StringArray $interactionTypes {
         set {
             $this->assigning('interactionTypes', $value);
             $this->interactionTypes = $value;
@@ -331,7 +343,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * List of network IDs.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\CountryIdsCollection $networkIds {
+    public \TypedArray\IntegerArray $networkIds {
         set {
             $this->assigning('networkIds', $value);
             $this->networkIds = $value;
@@ -347,7 +359,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * [CPaaSX overview](https://www.infobip.com/docs/cpaas-x/application-and-entity-management).
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\PlatformsCollection $platforms {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\PlatformArray $platforms {
         set {
             $this->assigning('platforms', $value);
             $this->platforms = $value;
@@ -365,7 +377,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * ```
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $senderTypes {
+    public \TypedArray\StringArray $senderTypes {
         set {
             $this->assigning('senderTypes', $value);
             $this->senderTypes = $value;
@@ -382,7 +394,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * ```
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $senders {
+    public \TypedArray\StringArray $senders {
         set {
             $this->assigning('senders', $value);
             $this->senders = $value;
@@ -414,7 +426,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * [general status codes](https://www.infobip.com/docs/essentials/response-status-and-error-codes#general-error-codes).
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\StatusGroupsCollection $statusGroups {
+    public \InfobipSDK\Collections\GeneralStatusEnumArray $statusGroups {
         set {
             $this->assigning('statusGroups', $value);
             $this->statusGroups = $value;
@@ -428,7 +440,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * [message status reasons](https://www.infobip.com/docs/essentials/response-status-and-error-codes).
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $statuses {
+    public \TypedArray\StringArray $statuses {
         set {
             $this->assigning('statuses', $value);
             $this->statuses = $value;
@@ -441,7 +453,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * For example, you can filter only for calls answered within a second. The `from` bucket is inclusive, while the `to` bucket is exclusive.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection $timeToAnswer {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray $timeToAnswer {
         set {
             $this->assigning('timeToAnswer', $value);
             $this->timeToAnswer = $value;
@@ -455,7 +467,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      *  is inclusive, while the `to` bucket is exclusive.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection $timeToClickFromDelivered {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray $timeToClickFromDelivered {
         set {
             $this->assigning('timeToClickFromDelivered', $value);
             $this->timeToClickFromDelivered = $value;
@@ -469,7 +481,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * bucket is inclusive, while the `to` bucket is exclusive.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection $timeToClickFromSeen {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray $timeToClickFromSeen {
         set {
             $this->assigning('timeToClickFromSeen', $value);
             $this->timeToClickFromSeen = $value;
@@ -482,7 +494,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * For example, you can filter only for messages delivered within a second. The `from` bucket is inclusive, while the `to` bucket is exclusive.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection $timeToDeliver {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray $timeToDeliver {
         set {
             $this->assigning('timeToDeliver', $value);
             $this->timeToDeliver = $value;
@@ -495,7 +507,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * For example, you can filter only for messages opened within 1 second after they were delivered. The `from` bucket is inclusive, while the `to` bucket is exclusive.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection $timeToOpenFromDelivered {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray $timeToOpenFromDelivered {
         set {
             $this->assigning('timeToOpenFromDelivered', $value);
             $this->timeToOpenFromDelivered = $value;
@@ -509,7 +521,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * inclusive, while the `to` bucket is exclusive.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection $timeToSeenFromDelivered {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray $timeToSeenFromDelivered {
         set {
             $this->assigning('timeToSeenFromDelivered', $value);
             $this->timeToSeenFromDelivered = $value;
@@ -521,7 +533,7 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
      * [traffic types](https://www.infobip.com/docs/reporting/metrics-reference/billing-data-reference#traffic-types-by-channel).
      *
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $trafficTypes {
+    public \TypedArray\StringArray $trafficTypes {
         set {
             $this->assigning('trafficTypes', $value);
             $this->trafficTypes = $value;
@@ -531,30 +543,30 @@ final class AggregateDataFilter extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'accountKeys' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->accountKeys = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'accountKeys' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->accountKeys = $list : parent::assignMember($name, $value),
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
-            'campaignReferenceIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->campaignReferenceIds = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'capabilities' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->capabilities = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'communicationIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->communicationIds = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\CommunicationIdsCollection($value) : parent::assignMember($name, $value),
-            'countryIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->countryIds = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\CountryIdsCollection($value) : parent::assignMember($name, $value),
+            'campaignReferenceIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->campaignReferenceIds = $list : parent::assignMember($name, $value),
+            'capabilities' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->capabilities = $list : parent::assignMember($name, $value),
+            'communicationIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\IntegerArray::class, 'int')) !== null ? $this->communicationIds = $list : parent::assignMember($name, $value),
+            'countryIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\IntegerArray::class, 'int')) !== null ? $this->countryIds = $list : parent::assignMember($name, $value),
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
-            'errorCodes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->errorCodes = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'errorCodes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->errorCodes = $list : parent::assignMember($name, $value),
             'includeSubaccounts' => is_bool($value) ? $this->includeSubaccounts = $value : parent::assignMember($name, $value),
-            'interactionTypes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->interactionTypes = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'networkIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->networkIds = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\CountryIdsCollection($value) : parent::assignMember($name, $value),
-            'platforms' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->platforms = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\PlatformsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\Platform::class)) : parent::assignMember($name, $value),
-            'senderTypes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->senderTypes = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'senders' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->senders = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'interactionTypes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->interactionTypes = $list : parent::assignMember($name, $value),
+            'networkIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\IntegerArray::class, 'int')) !== null ? $this->networkIds = $list : parent::assignMember($name, $value),
+            'platforms' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->platforms = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\PlatformArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\Platform::class)) : parent::assignMember($name, $value),
+            'senderTypes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->senderTypes = $list : parent::assignMember($name, $value),
+            'senders' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->senders = $list : parent::assignMember($name, $value),
             'sentSince' => is_string($value) ? $this->sentSince = $value : parent::assignMember($name, $value),
             'sentUntil' => is_string($value) ? $this->sentUntil = $value : parent::assignMember($name, $value),
-            'statuses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->statuses = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'timeToAnswer' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToAnswer = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
-            'timeToClickFromDelivered' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToClickFromDelivered = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
-            'timeToClickFromSeen' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToClickFromSeen = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
-            'timeToDeliver' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToDeliver = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
-            'timeToOpenFromDelivered' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToOpenFromDelivered = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
-            'timeToSeenFromDelivered' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToSeenFromDelivered = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\ToAnswerCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
-            'trafficTypes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->trafficTypes = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'statuses' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->statuses = $list : parent::assignMember($name, $value),
+            'timeToAnswer' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToAnswer = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
+            'timeToClickFromDelivered' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToClickFromDelivered = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
+            'timeToClickFromSeen' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToClickFromSeen = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
+            'timeToDeliver' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToDeliver = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
+            'timeToOpenFromDelivered' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToOpenFromDelivered = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
+            'timeToSeenFromDelivered' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->timeToSeenFromDelivered = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpanArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeSpan::class)) : parent::assignMember($name, $value),
+            'trafficTypes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->trafficTypes = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

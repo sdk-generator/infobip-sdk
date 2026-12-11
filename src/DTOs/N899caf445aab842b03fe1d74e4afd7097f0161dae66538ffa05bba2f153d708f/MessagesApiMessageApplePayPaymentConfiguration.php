@@ -64,7 +64,7 @@ final class MessagesApiMessageApplePayPaymentConfiguration extends \InfobipSDK\D
     /**
      * An array of payment capabilities supported by the merchant. The array must include 3DS.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageApplePayPaymentConfiguration\MerchantCapabilitiesCollection $merchantCapabilities;
+    public \InfobipSDK\Collections\MessagesApiMessageApplePayPaymentConfigurationMerchantCapabilityEnumArray $merchantCapabilities;
     /**
      * The two-letter ISO 3166 merchant’s country code.
      */
@@ -112,11 +112,11 @@ final class MessagesApiMessageApplePayPaymentConfiguration extends \InfobipSDK\D
     /**
      * The list of the customer's required billing information needed to process the transaction.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageApplePayPaymentConfiguration\BillingFieldsCollection $requiredBillingFields;
+    public \InfobipSDK\Collections\MessagesApiMessageApplePayPaymentConfigurationContactFieldEnumArray $requiredBillingFields;
     /**
      * The list of shipping or contact information required from the customer to fulfill the order.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageApplePayPaymentConfiguration\BillingFieldsCollection $requiredShippingFields;
+    public \InfobipSDK\Collections\MessagesApiMessageApplePayPaymentConfigurationContactFieldEnumArray $requiredShippingFields;
     /**
      * Called by Apple Pay when the user changes their shipping address information.
      */
@@ -138,7 +138,7 @@ final class MessagesApiMessageApplePayPaymentConfiguration extends \InfobipSDK\D
     /**
      * An array of payment networks supported by the merchant. The array must include one or more of the following values: AMEX, DISCOVER, MASTERCARD, PRIVATE_LABEL or VISA.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageApplePayPaymentConfiguration\SupportedNetworksCollection $supportedNetworks;
+    public \InfobipSDK\Collections\MessagesApiMessageApplePayPaymentConfigurationNetworkEnumArray $supportedNetworks;
 
     protected function assignMember(string $name, mixed $value): void
     {

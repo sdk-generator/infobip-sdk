@@ -24,6 +24,7 @@ final class AddExistingCallRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'connectOnEarlyMedia' => is_bool($value) ? $this->connectOnEarlyMedia = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N707907921d4508c2925eddc2449f10db322ecc083be424f87c50fe97ccd8be40\AddExistingCallRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'ringbackGeneration' => $value instanceof \stdClass ? $this->ringbackGeneration = new \InfobipSDK\DTOs\Efc1265916a727aef4eb46ff2e01c3e0ad0c1ad70cf38d568ed99c04a9a73fa0\RingbackGeneration($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

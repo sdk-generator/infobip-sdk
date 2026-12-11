@@ -32,7 +32,7 @@ final class MoReport extends \SDKGenerator\Runtime\DTO
     /**
      * Integration type.
      */
-    public \InfobipSDK\Enums\N477ea179b1fa759a5e4ddd5edaa6af94d896d40bcb5c4181a042ac252296aece\MoReport\IntegrationTypeEnum $integrationType;
+    public \InfobipSDK\Enums\IntegrationType\Value450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6c579419dc38IntegrationTypeEnum $integrationType;
     /**
      * Message content.
      */
@@ -61,7 +61,7 @@ final class MoReport extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
-            'integrationType' => is_string($value) ? $this->integrationType = \InfobipSDK\Enums\N477ea179b1fa759a5e4ddd5edaa6af94d896d40bcb5c4181a042ac252296aece\MoReport\IntegrationTypeEnum::from($value) : parent::assignMember($name, $value),
+            'integrationType' => is_string($value) ? $this->integrationType = \InfobipSDK\Enums\IntegrationType\Value450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6c579419dc38IntegrationTypeEnum::from($value) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'pairedMessageId' => is_string($value) ? $this->pairedMessageId = $value : parent::assignMember($name, $value),
             'price' => $value instanceof \stdClass ? $this->price = new \InfobipSDK\DTOs\N3307df001c42dd833d79f33c79b6946b4d01c30ce33030254141df9a2298b3c8\Price($value) : parent::assignMember($name, $value),

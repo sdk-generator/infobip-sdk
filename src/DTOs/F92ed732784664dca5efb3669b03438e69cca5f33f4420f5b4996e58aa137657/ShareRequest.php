@@ -17,12 +17,12 @@ final class ShareRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of sub account identifiers. Identifiers are account keys.
      */
-    public \InfobipSDK\Collections\StringCollection $accounts;
+    public \TypedArray\StringArray $accounts;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'accounts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->accounts = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'accounts' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->accounts = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

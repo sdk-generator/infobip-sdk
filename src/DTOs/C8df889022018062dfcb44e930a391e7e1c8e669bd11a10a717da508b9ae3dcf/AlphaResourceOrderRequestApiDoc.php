@@ -33,7 +33,7 @@ final class AlphaResourceOrderRequestApiDoc extends \SDKGenerator\Runtime\DTO
     /**
      * Email addresses that would be contacted by Infobip support team for any request related matter.
      */
-    public \InfobipSDK\Collections\StringCollection $additionalContactEmails {
+    public \TypedArray\StringArray $additionalContactEmails {
         set {
             $this->assigning('additionalContactEmails', $value);
             $this->additionalContactEmails = $value;
@@ -48,7 +48,7 @@ final class AlphaResourceOrderRequestApiDoc extends \SDKGenerator\Runtime\DTO
     /**
      * List of requirements for the resource.
      */
-    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderApiDoc\RequirementsCollection $requirements;
+    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirementArray $requirements;
     /**
      * Sender name. GSM7 format required, with at least one letter.
      */
@@ -58,25 +58,25 @@ final class AlphaResourceOrderRequestApiDoc extends \SDKGenerator\Runtime\DTO
             $this->senderName = $value;
         }
     }
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\TrafficOrigin $trafficOrigin;
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\TrafficType $trafficType;
+    public \InfobipSDK\Enums\NumberOfferClientTypeEnum $trafficOrigin;
+    public \InfobipSDK\Enums\MessagesApiTrafficTypeEnum $trafficType;
     /**
      * Type of resource.
      */
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderRequestApiDoc\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\AlphaRequirementSpecsRequestApiDocEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'additionalContactEmails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->additionalContactEmails = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'additionalContactEmails' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->additionalContactEmails = $list : parent::assignMember($name, $value),
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
             'featureOptIns' => $value instanceof \stdClass ? $this->featureOptIns = new \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaFeatureOptInsApiDoc($value) : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Platform($value) : parent::assignMember($name, $value),
-            'requirements' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requirements = new \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderApiDoc\RequirementsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirement::class)) : parent::assignMember($name, $value),
+            'requirements' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->requirements = new \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirementArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FilledRequirement::class)) : parent::assignMember($name, $value),
             'senderName' => is_string($value) ? $this->senderName = $value : parent::assignMember($name, $value),
-            'trafficOrigin' => is_string($value) ? $this->trafficOrigin = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\TrafficOrigin::from($value) : parent::assignMember($name, $value),
-            'trafficType' => is_string($value) ? $this->trafficType = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\TrafficType::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderRequestApiDoc\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'trafficOrigin' => is_string($value) ? $this->trafficOrigin = \InfobipSDK\Enums\NumberOfferClientTypeEnum::from($value) : parent::assignMember($name, $value),
+            'trafficType' => is_string($value) ? $this->trafficType = \InfobipSDK\Enums\MessagesApiTrafficTypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\AlphaRequirementSpecsRequestApiDocEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

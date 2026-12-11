@@ -15,7 +15,7 @@ final class IbResourcesResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of resources.
      */
-    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\IbResourcesResponse\ResultsCollection $results;
+    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\OneOfIbResourceInfoArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {

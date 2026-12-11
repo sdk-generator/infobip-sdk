@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Resource1\Conversations\ByConversationId
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'limit' => 'limit',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

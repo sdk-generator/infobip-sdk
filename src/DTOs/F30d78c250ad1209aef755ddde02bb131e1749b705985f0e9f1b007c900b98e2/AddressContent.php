@@ -31,7 +31,7 @@ final class AddressContent extends \SDKGenerator\Runtime\DTO
      * Street name.
      */
     public string $street;
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\AddressType $type;
+    public \InfobipSDK\Enums\AddressTypeEnum $type;
     /**
      * Zip code value.
      */
@@ -45,7 +45,7 @@ final class AddressContent extends \SDKGenerator\Runtime\DTO
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
             'state' => is_string($value) ? $this->state = $value : parent::assignMember($name, $value),
             'street' => is_string($value) ? $this->street = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\AddressType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\AddressTypeEnum::from($value) : parent::assignMember($name, $value),
             'zip' => is_string($value) ? $this->zip = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

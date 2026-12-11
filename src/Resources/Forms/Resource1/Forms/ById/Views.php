@@ -14,12 +14,6 @@ final class Views extends \InfobipSDK\Client
                 'APIKeyHeader' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N265dbb28cc1ed1396ae9d1feb97047d1e9ccf99987cba8dbae6c3a765606751c\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',

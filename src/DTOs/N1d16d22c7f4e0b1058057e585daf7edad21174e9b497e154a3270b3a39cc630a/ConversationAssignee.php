@@ -30,7 +30,7 @@ final class ConversationAssignee extends \SDKGenerator\Runtime\DTO
      * Agent role.
      * Example: "AGENT"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ConversationAssignee\RoleEnum $role;
+    public \InfobipSDK\Enums\RoleEnum $role;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -38,7 +38,7 @@ final class ConversationAssignee extends \SDKGenerator\Runtime\DTO
             'email' => is_string($value) ? $this->email = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'role' => is_string($value) ? $this->role = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ConversationAssignee\RoleEnum::from($value) : parent::assignMember($name, $value),
+            'role' => is_string($value) ? $this->role = \InfobipSDK\Enums\RoleEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

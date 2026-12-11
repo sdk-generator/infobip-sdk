@@ -10,14 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'clientId',
         'redirectUrl',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'clientId' => 'clientId',
-            'login_hint' => 'login_hint',
-            'redirectUrl' => 'redirectUrl',
-            'state' => 'state',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $clientId;
     public ?string $login_hint;

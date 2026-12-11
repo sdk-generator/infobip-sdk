@@ -29,7 +29,7 @@ final class MessagesApiTemplateMultiProductButtonSection extends \SDKGenerator\R
     /**
      * An array of product-unique identifiers as defined in the catalog. If product retailer ID doesn't exist in your catalog, the product won't be displayed.
      */
-    public \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection $productIds {
+    public \InfobipSDK\Collections\StringMinLength1Array $productIds {
         set {
             $this->assigning('productIds', $value);
             $this->productIds = $value;
@@ -48,7 +48,7 @@ final class MessagesApiTemplateMultiProductButtonSection extends \SDKGenerator\R
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'productIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->productIds = new \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateUpdateArticleRequest\TagsCollection($value) : parent::assignMember($name, $value),
+            'productIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMinLength1Array::class, 'string')) !== null ? $this->productIds = $list : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

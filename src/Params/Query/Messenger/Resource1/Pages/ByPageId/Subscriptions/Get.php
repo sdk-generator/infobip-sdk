@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\Messenger\Resource1\Pages\ByPageId\Subscriptio
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'cursor' => 'cursor',
-            'customAudienceIds' => 'customAudienceIds',
-            'limit' => 'limit',
-            'useCursor' => 'useCursor',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'customAudienceIds' => 'multi',

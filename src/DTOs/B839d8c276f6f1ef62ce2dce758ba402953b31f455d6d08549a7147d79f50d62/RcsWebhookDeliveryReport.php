@@ -32,7 +32,7 @@ final class RcsWebhookDeliveryReport extends \SDKGenerator\Runtime\DTO
     /**
      * The channel used to deliver a message. This property will be present only if the original message was sent with the failover option defined. The property will be included in the delivery report for the original RCS message and for the failover message (in case the failover was triggered).
      */
-    public \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsWebhookDeliveryReport\ChannelEnum $channel;
+    public \InfobipSDK\Enums\Channel\DeliveryReportEnum $channel;
     public \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsConversationInfo $conversation;
     /**
      * Date and time when the Infobip services finished processing the message (i.e., delivered to the destination, network, etc.). Has the following format: yyyy-MM-dd'T'HH:mm:ss.SSSZ.
@@ -40,7 +40,7 @@ final class RcsWebhookDeliveryReport extends \SDKGenerator\Runtime\DTO
      */
     public string $doneAt;
     public \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\MessageError $error;
-    public \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsMessageInteractionType $interactionType;
+    public \InfobipSDK\Enums\RcsMessageInteractionTypeEnum $interactionType;
     /**
      * Mobile country and network codes.
      */
@@ -83,11 +83,11 @@ final class RcsWebhookDeliveryReport extends \SDKGenerator\Runtime\DTO
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'campaignReferenceId' => is_string($value) ? $this->campaignReferenceId = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsWebhookDeliveryReport\ChannelEnum::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\Channel\DeliveryReportEnum::from($value) : parent::assignMember($name, $value),
             'conversation' => $value instanceof \stdClass ? $this->conversation = new \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsConversationInfo($value) : parent::assignMember($name, $value),
             'doneAt' => is_string($value) ? $this->doneAt = $value : parent::assignMember($name, $value),
             'error' => $value instanceof \stdClass ? $this->error = new \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\MessageError($value) : parent::assignMember($name, $value),
-            'interactionType' => is_string($value) ? $this->interactionType = \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsMessageInteractionType::from($value) : parent::assignMember($name, $value),
+            'interactionType' => is_string($value) ? $this->interactionType = \InfobipSDK\Enums\RcsMessageInteractionTypeEnum::from($value) : parent::assignMember($name, $value),
             'mccMnc' => is_string($value) ? $this->mccMnc = $value : parent::assignMember($name, $value),
             'media' => $value instanceof \stdClass ? $this->media = new \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsMediaSizeInfo($value) : parent::assignMember($name, $value),
             'messageCount' => is_int($value) ? $this->messageCount = $value : parent::assignMember($name, $value),

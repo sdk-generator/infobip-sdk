@@ -30,7 +30,7 @@ final class RcsTemplateTextContent extends \InfobipSDK\DTOs\C4d4776b979fea481762
     /**
      * List of suggestions.
      */
-    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateInnerCardContent\SuggestionsCollection $suggestions {
+    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateSuggestionArray $suggestions {
         set {
             $this->assigning('suggestions', $value);
             $this->suggestions = $value;

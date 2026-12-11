@@ -25,14 +25,14 @@ final class SmsTextMessageContent extends \SDKGenerator\Runtime\DTO
             $this->text = $value;
         }
     }
-    public \InfobipSDK\Enums\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\TransliterationCode $transliteration;
+    public \InfobipSDK\Enums\TransliterationCodeEnum $transliteration;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'language' => $value instanceof \stdClass ? $this->language = new \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SmsLanguage($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
-            'transliteration' => is_string($value) ? $this->transliteration = \InfobipSDK\Enums\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\TransliterationCode::from($value) : parent::assignMember($name, $value),
+            'transliteration' => is_string($value) ? $this->transliteration = \InfobipSDK\Enums\TransliterationCodeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

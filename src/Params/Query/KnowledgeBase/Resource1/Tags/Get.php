@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\KnowledgeBase\Resource1\Tags;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'name' => 'name',
-            'page' => 'page',
-            'size' => 'size',
-            'sort' => 'sort',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

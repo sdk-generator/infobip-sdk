@@ -39,14 +39,14 @@ final class CampaignSettings extends \SDKGenerator\Runtime\DTO
     /**
      * Speech-to-text model provider used for the campaign. Currently, only 'AZURE' and 'GOOGLE' are supported.
      */
-    public \InfobipSDK\Enums\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\STTModelProvider $sttModelProvider;
+    public \InfobipSDK\Enums\STTModelProviderEnum $sttModelProvider;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'maxDailyAttemptsPerCampaign' => is_int($value) ? $this->maxDailyAttemptsPerCampaign = $value : parent::assignMember($name, $value),
             'maxDailyAttemptsPerUser' => is_int($value) ? $this->maxDailyAttemptsPerUser = $value : parent::assignMember($name, $value),
-            'sttModelProvider' => is_string($value) ? $this->sttModelProvider = \InfobipSDK\Enums\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\STTModelProvider::from($value) : parent::assignMember($name, $value),
+            'sttModelProvider' => is_string($value) ? $this->sttModelProvider = \InfobipSDK\Enums\STTModelProviderEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

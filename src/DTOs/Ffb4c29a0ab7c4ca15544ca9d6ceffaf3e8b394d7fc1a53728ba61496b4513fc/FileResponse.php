@@ -14,7 +14,7 @@ final class FileResponse extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $creationTime;
-    public \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\FileFormat $fileFormat;
+    public \InfobipSDK\Enums\FileFormat\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352eEnum $fileFormat;
     /**
      * Unique id of the file.
      * Example: "5f4e8861-8ed7-4521-b8c8-f26346726716"
@@ -36,7 +36,7 @@ final class FileResponse extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'creationTime' => is_string($value) ? $this->creationTime = $value : parent::assignMember($name, $value),
-            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352e\FileFormat::from($value) : parent::assignMember($name, $value),
+            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\FileFormat\N7916e19109f991cfe966f390ef0d36117967291fa90eff57d8c8cb768f38352eEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'size' => is_int($value) ? $this->size = $value : parent::assignMember($name, $value),

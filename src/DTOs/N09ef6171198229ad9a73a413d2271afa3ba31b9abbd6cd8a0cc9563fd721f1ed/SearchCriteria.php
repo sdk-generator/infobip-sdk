@@ -27,6 +27,7 @@ final class SearchCriteria extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'filter' => $value instanceof \stdClass ? $this->filter = new \InfobipSDK\DTOs\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\SearchCriteria\FilterMap($value) : parent::assignMember($name, $value),
             'searchExp' => is_string($value) ? $this->searchExp = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -45,7 +45,7 @@ final class MrzWebhookData extends \SDKGenerator\Runtime\DTO
      * MRZ optional data.
      * Example: ["mrzOptionalItem1","mrzOptionalItem2"]
      */
-    public \InfobipSDK\Collections\StringCollection $optionalData;
+    public \TypedArray\StringArray $optionalData;
     /**
      * Personal identification number, part of MRZ optional data.
      * Example: "01234567890"
@@ -76,7 +76,7 @@ final class MrzWebhookData extends \SDKGenerator\Runtime\DTO
             'expiryDate' => is_string($value) ? $this->expiryDate = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'nationality' => is_string($value) ? $this->nationality = $value : parent::assignMember($name, $value),
-            'optionalData' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->optionalData = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'optionalData' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->optionalData = $list : parent::assignMember($name, $value),
             'personalNumber' => is_string($value) ? $this->personalNumber = $value : parent::assignMember($name, $value),
             'sex' => is_string($value) ? $this->sex = $value : parent::assignMember($name, $value),
             'surname' => is_string($value) ? $this->surname = $value : parent::assignMember($name, $value),

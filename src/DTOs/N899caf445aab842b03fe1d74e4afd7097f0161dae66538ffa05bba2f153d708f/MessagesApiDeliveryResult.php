@@ -49,7 +49,7 @@ final class MessagesApiDeliveryResult extends \SDKGenerator\Runtime\DTO
      * ID of a campaign that was sent in the message.
      */
     public string $campaignReferenceId;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\InboundDlrChannel $channel;
+    public \InfobipSDK\Enums\InboundDlrChannelEnum $channel;
     public \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiContact $contact;
     /**
      * Message destination address.
@@ -119,7 +119,7 @@ final class MessagesApiDeliveryResult extends \SDKGenerator\Runtime\DTO
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'campaignReferenceId' => is_string($value) ? $this->campaignReferenceId = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\InboundDlrChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\InboundDlrChannelEnum::from($value) : parent::assignMember($name, $value),
             'contact' => $value instanceof \stdClass ? $this->contact = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiContact($value) : parent::assignMember($name, $value),
             'destination' => is_string($value) ? $this->destination = $value : parent::assignMember($name, $value),
             'deviceDetails' => is_string($value) ? $this->deviceDetails = $value : parent::assignMember($name, $value),

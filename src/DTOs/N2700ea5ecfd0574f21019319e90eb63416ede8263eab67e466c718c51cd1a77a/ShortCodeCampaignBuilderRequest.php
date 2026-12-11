@@ -45,7 +45,7 @@ final class ShortCodeCampaignBuilderRequest extends \InfobipSDK\DTOs\N2700ea5ecf
     /**
      * Campaign attributes indicating special content characteristics.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ShortCodeCampaignBuilderRequest\CampaignAttributesCollection $campaignAttributes {
+    public \InfobipSDK\Collections\CampaignBuilderCampaignAttributesEnumArray $campaignAttributes {
         set {
             $this->assigning('campaignAttributes', $value);
             $this->campaignAttributes = $value;
@@ -58,7 +58,7 @@ final class ShortCodeCampaignBuilderRequest extends \InfobipSDK\DTOs\N2700ea5ecf
     /**
      * Call-to-action (CTA) methods indicating how the short code will be promoted to consumers (e.g. web, TV, radio, print).
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ShortCodeCampaignBuilderRequest\CtaMethodsCollection $ctaMethods {
+    public \InfobipSDK\Collections\PromotionMethodTypeEnumArray $ctaMethods {
         set {
             $this->assigning('ctaMethods', $value);
             $this->ctaMethods = $value;

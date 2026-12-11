@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Push\Resource1\Inbox\Messages;
 
 final class Delete extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'bulkId' => 'bulkId',
-            'campaignId' => 'campaignId',
-            'messageId' => 'messageId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'messageId' => 'multi',

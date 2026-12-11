@@ -45,6 +45,7 @@ final class DialogCallRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'connectTimeout' => is_int($value) ? $this->connectTimeout = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bd\DialogCallRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'endpoint' => $value instanceof \stdClass ? $this->endpoint = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallEndpoint($value) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'fromDisplayName' => is_string($value) ? $this->fromDisplayName = $value : parent::assignMember($name, $value),

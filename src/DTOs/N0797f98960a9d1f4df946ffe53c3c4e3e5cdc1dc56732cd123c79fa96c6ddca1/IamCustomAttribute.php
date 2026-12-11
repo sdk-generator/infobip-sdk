@@ -28,7 +28,7 @@ final class IamCustomAttribute extends \SDKGenerator\Runtime\DTO
     /**
      * Custom attribute type.
      */
-    public \InfobipSDK\Enums\N9a0795f64a40f2cbc302ee52c186009a1de422921e2055e9284671cdc2107f5b\IamAdditionalFieldDataType $dataType;
+    public \InfobipSDK\Enums\IamAdditionalFieldDataTypeEnum $dataType;
     /**
      * Optional description of the custom attribute, 2048 characters max.
      */
@@ -55,10 +55,11 @@ final class IamCustomAttribute extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'dataType' => is_string($value) ? $this->dataType = \InfobipSDK\Enums\N9a0795f64a40f2cbc302ee52c186009a1de422921e2055e9284671cdc2107f5b\IamAdditionalFieldDataType::from($value) : parent::assignMember($name, $value),
+            'dataType' => is_string($value) ? $this->dataType = \InfobipSDK\Enums\IamAdditionalFieldDataTypeEnum::from($value) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'modifiedAt' => is_string($value) ? $this->modifiedAt = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
+            'objectSchema' => $value instanceof \stdClass ? $this->objectSchema = new \InfobipSDK\DTOs\N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79fa96c6ddca1\IamCustomAttribute\ObjectSchemaMap($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }
