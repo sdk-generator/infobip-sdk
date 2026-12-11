@@ -31,7 +31,7 @@ final class MessagesApiMessagePgPayuPaymentConfiguration extends \InfobipSDK\DTO
     /**
      * List of custom parameters corresponding to the transaction.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessagePgPayuPaymentConfiguration\CallbackDataCollection $callbackData {
+    public \InfobipSDK\Collections\StringMaxLength255MinLength1Array $callbackData {
         set {
             $this->assigning('callbackData', $value);
             $this->callbackData = $value;
@@ -55,7 +55,7 @@ final class MessagesApiMessagePgPayuPaymentConfiguration extends \InfobipSDK\DTO
     {
         match ($name) {
             'beneficiary' => $value instanceof \stdClass ? $this->beneficiary = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessagePaymentBeneficiary($value) : parent::assignMember($name, $value),
-            'callbackData' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->callbackData = new \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessagePgPayuPaymentConfiguration\CallbackDataCollection($value) : parent::assignMember($name, $value),
+            'callbackData' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\StringMaxLength255MinLength1Array::class, 'string')) !== null ? $this->callbackData = $list : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

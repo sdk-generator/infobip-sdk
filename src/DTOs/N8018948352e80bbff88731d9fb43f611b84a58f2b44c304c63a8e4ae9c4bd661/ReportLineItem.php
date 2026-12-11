@@ -30,7 +30,7 @@ final class ReportLineItem extends \SDKGenerator\Runtime\DTO
      * Example: "15123456789"
      */
     public string $newDestination;
-    public \InfobipSDK\Enums\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\DeactivationType $type;
+    public \InfobipSDK\Enums\DeactivationTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -38,7 +38,7 @@ final class ReportLineItem extends \SDKGenerator\Runtime\DTO
             'date' => is_string($value) ? $this->date = $value : parent::assignMember($name, $value),
             'destination' => is_string($value) ? $this->destination = $value : parent::assignMember($name, $value),
             'newDestination' => is_string($value) ? $this->newDestination = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N8018948352e80bbff88731d9fb43f611b84a58f2b44c304c63a8e4ae9c4bd661\DeactivationType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\DeactivationTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

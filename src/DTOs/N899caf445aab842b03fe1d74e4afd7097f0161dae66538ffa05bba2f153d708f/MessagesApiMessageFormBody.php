@@ -40,7 +40,7 @@ final class MessagesApiMessageFormBody extends \InfobipSDK\DTOs\N899caf445aab842
     /**
      * An array of different pages to be shown in the form. If INTRO page is included it will always appear first.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageFormBody\PagesCollection $pages {
+    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageFormPageArray $pages {
         set {
             $this->assigning('pages', $value);
             $this->pages = $value;

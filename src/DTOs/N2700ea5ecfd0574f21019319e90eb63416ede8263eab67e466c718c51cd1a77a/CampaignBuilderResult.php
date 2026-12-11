@@ -16,13 +16,13 @@ final class CampaignBuilderResult extends \SDKGenerator\Runtime\DTO
      */
     public string $error;
     public \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultData $result;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultStatus $status;
+    public \InfobipSDK\Enums\CampaignBuilderResultStatusEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'error' => is_string($value) ? $this->error = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderResultStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\CampaignBuilderResultStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

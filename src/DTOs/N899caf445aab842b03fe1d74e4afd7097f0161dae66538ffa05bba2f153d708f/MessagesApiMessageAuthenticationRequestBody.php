@@ -37,7 +37,7 @@ final class MessagesApiMessageAuthenticationRequestBody extends \InfobipSDK\DTOs
     /**
      * Array that specifies the scopes of the request.
      */
-    public \InfobipSDK\Collections\StringCollection $scopes;
+    public \TypedArray\StringArray $scopes;
     /**
      * Text to be sent.
      */
@@ -52,7 +52,7 @@ final class MessagesApiMessageAuthenticationRequestBody extends \InfobipSDK\DTOs
     {
         match ($name) {
             'imageUrl' => is_string($value) ? $this->imageUrl = $value : parent::assignMember($name, $value),
-            'scopes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->scopes = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'scopes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->scopes = $list : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

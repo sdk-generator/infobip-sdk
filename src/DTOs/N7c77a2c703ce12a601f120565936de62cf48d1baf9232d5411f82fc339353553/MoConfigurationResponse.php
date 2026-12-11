@@ -18,7 +18,7 @@ final class MoConfigurationResponse extends \SDKGenerator\Runtime\DTO
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\UseAnswers $answers;
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\AutoResponseActionV2Response $autoResponse;
     public \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\BlockListConfigurationResponse $blockListConfiguration;
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ConfigurationType $channel;
+    public \InfobipSDK\Enums\ConfigurationTypeEnum $channel;
     /**
      * The key of a stored configuration.
      * Example: "E9FCDCA496035F08EEA5933702EDF745"
@@ -44,7 +44,7 @@ final class MoConfigurationResponse extends \SDKGenerator\Runtime\DTO
             'answers' => $value instanceof \stdClass ? $this->answers = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\UseAnswers($value) : parent::assignMember($name, $value),
             'autoResponse' => $value instanceof \stdClass ? $this->autoResponse = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\AutoResponseActionV2Response($value) : parent::assignMember($name, $value),
             'blockListConfiguration' => $value instanceof \stdClass ? $this->blockListConfiguration = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\BlockListConfigurationResponse($value) : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ConfigurationType::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\ConfigurationTypeEnum::from($value) : parent::assignMember($name, $value),
             'configurationKey' => is_string($value) ? $this->configurationKey = $value : parent::assignMember($name, $value),
             'conversations' => $value instanceof \stdClass ? $this->conversations = new \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\UseConversations($value) : parent::assignMember($name, $value),
             'keyword' => is_string($value) ? $this->keyword = $value : parent::assignMember($name, $value),

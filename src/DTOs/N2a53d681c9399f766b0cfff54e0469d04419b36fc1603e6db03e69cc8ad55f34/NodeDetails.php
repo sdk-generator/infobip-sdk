@@ -63,6 +63,7 @@ final class NodeDetails extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'endCharIdx' => is_int($value) ? $this->endCharIdx = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
+            'metadata' => $value instanceof \stdClass ? $this->metadata = new \InfobipSDK\DTOs\N2a53d681c9399f766b0cfff54e0469d04419b36fc1603e6db03e69cc8ad55f34\NodeDetails\MetadataMap($value) : parent::assignMember($name, $value),
             'startCharIdx' => is_int($value) ? $this->startCharIdx = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

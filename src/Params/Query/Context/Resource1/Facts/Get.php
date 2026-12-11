@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\Context\Resource1\Facts;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'direction' => 'direction',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [
@@ -27,8 +20,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         ],
     ];
 
-    public ?\InfobipSDK\Enums\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\Direction $direction;
-    public ?\InfobipSDK\Enums\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactSortField $orderBy;
+    public ?\InfobipSDK\Enums\SortDirectionEnum $direction;
+    public ?\InfobipSDK\Enums\FactSortFieldEnum $orderBy;
     public ?int $page {
         set {
             $this->assigning('page', $value);
@@ -42,7 +35,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         }
     }
 
-    public function __construct(\InfobipSDK\Enums\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\Direction|null|\SDKGenerator\Runtime\Omitted $direction = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\FactSortField|null|\SDKGenerator\Runtime\Omitted $orderBy = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\InfobipSDK\Enums\SortDirectionEnum|null|\SDKGenerator\Runtime\Omitted $direction = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\FactSortFieldEnum|null|\SDKGenerator\Runtime\Omitted $orderBy = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($direction !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->direction = $direction;

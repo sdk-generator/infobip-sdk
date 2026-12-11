@@ -25,14 +25,14 @@ final class CapabilityCheckRequestState extends \SDKGenerator\Runtime\DTO
      * The recipient's phone number that was checked for RCS capability.
      */
     public string $phoneNumber;
-    public \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\StatusReason $status;
+    public \InfobipSDK\Enums\StatusReasonEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'phoneNumber' => is_string($value) ? $this->phoneNumber = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\StatusReason::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\StatusReasonEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -52,7 +52,7 @@ final class AppleMfbOutboundCustomInteractiveContent extends \SDKGenerator\Runti
      * Object describing reply message bubble presented in Messages app.
      */
     public \InfobipSDK\DTOs\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundCustomInteractiveContent\ReplyMessageDTO $replyMessage;
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType $type;
+    public \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum $type;
     /**
      * URL containing the data that the Messages app passes to the iMessage app. It can be a relative URL, for example `?orderId=1234`. If empty, the sender's iMessage app configuration is used. Required when the sender has no iMessage app configuration.
      */
@@ -69,7 +69,7 @@ final class AppleMfbOutboundCustomInteractiveContent extends \SDKGenerator\Runti
             'appId' => is_string($value) ? $this->appId = $value : parent::assignMember($name, $value),
             'appName' => is_string($value) ? $this->appName = $value : parent::assignMember($name, $value),
             'bundleIdentifier' => is_string($value) ? $this->bundleIdentifier = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             'useLiveLayout' => is_bool($value) ? $this->useLiveLayout = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

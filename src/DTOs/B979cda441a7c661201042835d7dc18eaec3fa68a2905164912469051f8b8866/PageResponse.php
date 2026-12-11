@@ -15,7 +15,7 @@ final class PageResponse extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Collections\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\PageResponse\ElementsCollection $elements;
+    public \InfobipSDK\Collections\OnDetectingArray $elements;
     /**
      * Format: int64
      */

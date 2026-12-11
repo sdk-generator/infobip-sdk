@@ -33,13 +33,13 @@ final class ValidityPeriod extends \SDKGenerator\Runtime\DTO
             $this->amount = $value;
         }
     }
-    public \InfobipSDK\Enums\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\ValidityPeriodTimeUnit $timeUnit;
+    public \InfobipSDK\Enums\ValidityPeriodTimeUnitEnum $timeUnit;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'amount' => is_int($value) ? $this->amount = $value : parent::assignMember($name, $value),
-            'timeUnit' => is_string($value) ? $this->timeUnit = \InfobipSDK\Enums\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\ValidityPeriodTimeUnit::from($value) : parent::assignMember($name, $value),
+            'timeUnit' => is_string($value) ? $this->timeUnit = \InfobipSDK\Enums\ValidityPeriodTimeUnitEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

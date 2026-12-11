@@ -95,7 +95,7 @@ final class ChannelDataCreated extends \SDKGenerator\Runtime\DTO
      * Type of the communication channel.
      * Example: "EMAIL"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ChannelDataCreated\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\DataCreatedEnum $type;
     /**
      * Value associated with the channel.
      * Example: "385123456789"
@@ -121,7 +121,7 @@ final class ChannelDataCreated extends \SDKGenerator\Runtime\DTO
             'source' => is_string($value) ? $this->source = $value : parent::assignMember($name, $value),
             'sourceId' => is_string($value) ? $this->sourceId = $value : parent::assignMember($name, $value),
             'timezone' => is_string($value) ? $this->timezone = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\ChannelDataCreated\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\DataCreatedEnum::from($value) : parent::assignMember($name, $value),
             'value' => is_string($value) ? $this->value = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

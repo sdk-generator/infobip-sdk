@@ -20,12 +20,12 @@ final class DeleteDailyLimitsResponse extends \SDKGenerator\Runtime\DTO
      * Country codes for which daily limits were deleted.
      * Example: ["US","GB"]
      */
-    public \InfobipSDK\Collections\StringCollection $deletedCountryCodes;
+    public \TypedArray\StringArray $deletedCountryCodes;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'deletedCountryCodes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->deletedCountryCodes = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'deletedCountryCodes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->deletedCountryCodes = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -23,15 +23,6 @@ final class Queue extends \InfobipSDK\Client
                 'OAuth2' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\\StatusResponse',
-            409 => '\\InfobipSDK\\DTOs\\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\\StatusResponse',
-            412 => '\\InfobipSDK\\DTOs\\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\\StatusResponse',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',

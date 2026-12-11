@@ -24,7 +24,7 @@ final class TenDlcCampaignBuilderResultData extends \InfobipSDK\DTOs\N2700ea5ecf
     public \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TenDlcCampaignBuilderResultMessageFlow $messageFlow;
     public string $privacyPolicy;
     public string $termsConditions;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TenDlcUseCase $useCase;
+    public \InfobipSDK\Enums\TenDlcUseCaseEnum $useCase;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -32,7 +32,7 @@ final class TenDlcCampaignBuilderResultData extends \InfobipSDK\DTOs\N2700ea5ecf
             'messageFlow' => $value instanceof \stdClass ? $this->messageFlow = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TenDlcCampaignBuilderResultMessageFlow($value) : parent::assignMember($name, $value),
             'privacyPolicy' => is_string($value) ? $this->privacyPolicy = $value : parent::assignMember($name, $value),
             'termsConditions' => is_string($value) ? $this->termsConditions = $value : parent::assignMember($name, $value),
-            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TenDlcUseCase::from($value) : parent::assignMember($name, $value),
+            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\TenDlcUseCaseEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -45,13 +45,13 @@ class V1ButtonApiData extends \SDKGenerator\Runtime\DTO
             $this->text = $value;
         }
     }
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\V1ButtonApiData\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\V1ButtonApiDataEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\V1ButtonApiData\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\V1ButtonApiDataEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

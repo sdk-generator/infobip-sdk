@@ -6,20 +6,7 @@ namespace InfobipSDK\Params\Query\NumberReputation\Resource1\Businesses\ByBusine
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'jobName' => 'jobName',
-            'lastUpdatedFrom' => 'lastUpdatedFrom',
-            'lastUpdatedTo' => 'lastUpdatedTo',
-            'page' => 'page',
-            'phoneNumbers' => 'phoneNumbers',
-            'registeredFrom' => 'registeredFrom',
-            'registeredTo' => 'registeredTo',
-            'reputationAvailable' => 'reputationAvailable',
-            'size' => 'size',
-            'status' => 'status',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'phoneNumbers' => 'multi',

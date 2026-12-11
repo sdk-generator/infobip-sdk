@@ -6,17 +6,7 @@ namespace InfobipSDK\Params\Query\Zalo\Resource1\Logs;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'from' => 'from',
-            'generalStatus' => 'generalStatus',
-            'limit' => 'limit',
-            'messageId' => 'messageId',
-            'sentSince' => 'sentSince',
-            'sentUntil' => 'sentUntil',
-            'to' => 'to',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'messageId' => 'multi',
@@ -37,7 +27,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     ];
 
     public ?string $from;
-    public ?\InfobipSDK\Enums\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\IpCoreGeneralStatus $generalStatus;
+    public ?\InfobipSDK\Enums\IpCoreGeneralStatusEnum $generalStatus;
     public ?int $limit {
         set {
             $this->assigning('limit', $value);
@@ -53,7 +43,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     /**
      * @param list<string>|null|\SDKGenerator\Runtime\Omitted $messageId
      */
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $from = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\IpCoreGeneralStatus|null|\SDKGenerator\Runtime\Omitted $generalStatus = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $messageId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sentSince = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sentUntil = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $to = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $from = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\IpCoreGeneralStatusEnum|null|\SDKGenerator\Runtime\Omitted $generalStatus = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $messageId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sentSince = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sentUntil = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $to = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($from !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->from = $from;

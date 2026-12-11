@@ -25,12 +25,12 @@ class BaselineComponent extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ComponentType $type;
+    public \InfobipSDK\Enums\ComponentType\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ComponentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ComponentType\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

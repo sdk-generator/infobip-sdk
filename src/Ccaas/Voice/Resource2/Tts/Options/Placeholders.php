@@ -12,7 +12,7 @@ final class Placeholders extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Use this method to retrieve supported TTS placeholders for specified purpose.
      */
-    public static function getByTtsPurpose(\InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TtsPurposeApiModel $ttsPurpose): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\GetPlaceholdersApiResponse
+    public static function getByTtsPurpose(\InfobipSDK\Enums\TtsPurposeApiModelEnum $ttsPurpose): \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\GetPlaceholdersApiResponse
     {
         return self::client()->resource(\InfobipSDK\Resources\Ccaas\Voice\Resource2\Tts\Options\Placeholders::class)->getByTtsPurpose($ttsPurpose);
     }

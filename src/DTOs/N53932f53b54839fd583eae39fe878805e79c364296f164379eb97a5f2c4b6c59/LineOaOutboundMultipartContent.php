@@ -26,7 +26,7 @@ final class LineOaOutboundMultipartContent extends \InfobipSDK\DTOs\N53932f53b54
     /**
      * Ordered list of message parts to send together.
      */
-    public \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\LineOaOutboundMultipartContent\PartsCollection $parts {
+    public \InfobipSDK\Collections\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\OneOfLineOaOutboundMessagePartArray $parts {
         set {
             $this->assigning('parts', $value);
             $this->parts = $value;

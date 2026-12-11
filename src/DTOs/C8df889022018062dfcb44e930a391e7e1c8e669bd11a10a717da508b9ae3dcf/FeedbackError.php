@@ -27,7 +27,7 @@ final class FeedbackError extends \SDKGenerator\Runtime\DTO
      * Reason for the error.
      */
     public string $reason;
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderType $resourceRequestType;
+    public \InfobipSDK\Enums\ResourceOrderTypeEnum $resourceRequestType;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -36,7 +36,7 @@ final class FeedbackError extends \SDKGenerator\Runtime\DTO
             'details' => is_string($value) ? $this->details = $value : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'reason' => is_string($value) ? $this->reason = $value : parent::assignMember($name, $value),
-            'resourceRequestType' => is_string($value) ? $this->resourceRequestType = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceOrderType::from($value) : parent::assignMember($name, $value),
+            'resourceRequestType' => is_string($value) ? $this->resourceRequestType = \InfobipSDK\Enums\ResourceOrderTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -19,7 +19,7 @@ final class AgentStatus extends \SDKGenerator\Runtime\DTO
      * Status group.
      * Example: "ACTIVE"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\AgentStatus\GroupEnum $group;
+    public \InfobipSDK\Enums\AgentStatusGroupEnum $group;
     /**
      * Unique status ID. UUID v4.
      * Example: "112f35ab-1cc3-4822-9aa2-22ee1f23112a"
@@ -34,7 +34,7 @@ final class AgentStatus extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'group' => is_string($value) ? $this->group = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\AgentStatus\GroupEnum::from($value) : parent::assignMember($name, $value),
+            'group' => is_string($value) ? $this->group = \InfobipSDK\Enums\AgentStatusGroupEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

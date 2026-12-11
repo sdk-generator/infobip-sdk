@@ -31,7 +31,7 @@ final class WhatsAppEvent extends \SDKGenerator\Runtime\DTO
     /**
      * An array of destination objects for where the event is being sent. A valid destination is required.
      */
-    public \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppEvent\DestinationsCollection $destinations {
+    public \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ToDestinationArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;
@@ -52,7 +52,7 @@ final class WhatsAppEvent extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'content' => $value instanceof \stdClass ? $this->content = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppOutboundEventContent($value) : parent::assignMember($name, $value),
-            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppEvent\DestinationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ToDestination::class)) : parent::assignMember($name, $value),
+            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ToDestinationArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ToDestination::class)) : parent::assignMember($name, $value),
             'options' => $value instanceof \stdClass ? $this->options = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppEventOptions($value) : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Settings\Resource1\Accounts;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'enabled' => 'enabled',
-            'limit' => 'limit',
-            'name' => 'name',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

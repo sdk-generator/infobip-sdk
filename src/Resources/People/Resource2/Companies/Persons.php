@@ -23,15 +23,6 @@ final class Persons extends \InfobipSDK\Client
                 'OAuth2' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -97,15 +88,6 @@ final class Persons extends \InfobipSDK\Client
             [
                 'OAuth2' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N85ef14f921059c8d596d8b833b8a149dc14381e2ba3cfb5faaea9e6ec02a0f36\\ApiException',
         ],
         'errorResponses' => [
             400 => [

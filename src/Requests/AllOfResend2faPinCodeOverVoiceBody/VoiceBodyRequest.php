@@ -23,6 +23,7 @@ final class VoiceBodyRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'placeholders' => $value instanceof \stdClass ? $this->placeholders = new \InfobipSDK\Requests\AllOfResend2faPinCodeOverVoiceBody\PlaceholdersMapRequest($value) : parent::assignMember($name, $value),
             'trackDelivery' => is_bool($value) ? $this->trackDelivery = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

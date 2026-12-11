@@ -11,7 +11,7 @@ namespace InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bb
  */
 final class MessagesApiMoEventPaymentTotal extends \SDKGenerator\Runtime\DTO
 {
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventPaymentCurrency $currency;
+    public \InfobipSDK\Enums\PaymentCurrencyEnum $currency;
     /**
      * (Apple specific) A short localized description.
      */
@@ -24,7 +24,7 @@ final class MessagesApiMoEventPaymentTotal extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'currency' => is_string($value) ? $this->currency = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventPaymentCurrency::from($value) : parent::assignMember($name, $value),
+            'currency' => is_string($value) ? $this->currency = \InfobipSDK\Enums\PaymentCurrencyEnum::from($value) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'value' => is_float($value) ? $this->value = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

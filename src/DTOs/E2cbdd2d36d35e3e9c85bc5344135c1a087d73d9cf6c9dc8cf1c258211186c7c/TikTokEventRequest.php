@@ -22,7 +22,7 @@ final class TikTokEventRequest extends \SDKGenerator\Runtime\DTO
     /**
      * An array of event objects of the events to be sent.
      */
-    public \InfobipSDK\Collections\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokEventRequest\EventsCollection $events {
+    public \InfobipSDK\Collections\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokEventArray $events {
         set {
             $this->assigning('events', $value);
             $this->events = $value;
@@ -33,7 +33,7 @@ final class TikTokEventRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \InfobipSDK\Collections\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokEventRequest\EventsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokEvent::class)) : parent::assignMember($name, $value),
+            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \InfobipSDK\Collections\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokEventArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\TikTokEvent::class)) : parent::assignMember($name, $value),
             'options' => $value instanceof \stdClass ? $this->options = new \InfobipSDK\DTOs\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\DefaultEventRequestOptions($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

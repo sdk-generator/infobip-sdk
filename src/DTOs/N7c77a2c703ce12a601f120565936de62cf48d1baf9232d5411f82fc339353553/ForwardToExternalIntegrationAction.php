@@ -14,12 +14,12 @@ final class ForwardToExternalIntegrationAction extends \InfobipSDK\DTOs\N7c77a2c
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ExternalIntegrationType $integrationType;
+    public \InfobipSDK\Enums\ExternalIntegrationTypeEnum $integrationType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'integrationType' => is_string($value) ? $this->integrationType = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ExternalIntegrationType::from($value) : parent::assignMember($name, $value),
+            'integrationType' => is_string($value) ? $this->integrationType = \InfobipSDK\Enums\ExternalIntegrationTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

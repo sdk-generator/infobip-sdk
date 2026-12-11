@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Email\Resource1\IpManagement\Domains\ByDomainId\Pools;
 
-final class ByPoolId extends \SDKGenerator\Runtime\DTO
+final class ByPoolId extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'domainId',
         'poolId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'domainId' => 'domainId',
-            'poolId' => 'poolId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -32,4 +24,11 @@ final class ByPoolId extends \SDKGenerator\Runtime\DTO
         }
     }
     public string $poolId;
+
+    public function __construct(int $domainId, string $poolId)
+    {
+        $this->domainId = $domainId;
+        $this->poolId = $poolId;
+        $this->validateLevel('request');
+    }
 }

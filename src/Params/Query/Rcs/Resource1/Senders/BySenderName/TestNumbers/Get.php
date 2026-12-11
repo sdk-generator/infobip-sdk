@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Rcs\Resource1\Senders\BySenderName\TestNumbers
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'page' => 'page',
-            'size' => 'size',
-            'sort' => 'sort',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

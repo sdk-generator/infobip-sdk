@@ -9,7 +9,7 @@ final class Post extends \SDKGenerator\Runtime\DTO
     /**
      * Additional network information about the SIM swap.
      */
-    public \InfobipSDK\Responses\Mi\Simswap\Resource1\Check\Post\NetworkInfoResponse $networkInfo;
+    public \stdClass $networkInfo;
     /**
      * Unique request identifier.
      * Format: uuid

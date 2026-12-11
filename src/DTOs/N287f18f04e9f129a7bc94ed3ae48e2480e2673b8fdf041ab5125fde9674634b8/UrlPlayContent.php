@@ -50,14 +50,14 @@ final class UrlPlayContent extends \SDKGenerator\Runtime\DTO
     /**
      * Content type discriminator.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\UrlPlayContent\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\UrlPlayContentEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'cacheDuration' => is_int($value) ? $this->cacheDuration = $value : parent::assignMember($name, $value),
             'fileUrl' => is_string($value) ? $this->fileUrl = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\UrlPlayContent\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\UrlPlayContentEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

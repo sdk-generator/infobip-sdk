@@ -39,7 +39,7 @@ final class BlockingConfig extends \SDKGenerator\Runtime\DTO
     /**
      * Blocking sensitivity applied to this configuration. Sensitivity controls how much suspicious traffic is blocked, from VERY_STRICT (the most) to CONSERVATIVE (only high-confidence fraud).
      */
-    public \InfobipSDK\Enums\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfig\SensitivityEnum $sensitivity;
+    public \InfobipSDK\Enums\SensitivityEnum $sensitivity;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -48,7 +48,7 @@ final class BlockingConfig extends \SDKGenerator\Runtime\DTO
             'configId' => is_string($value) ? $this->configId = $value : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
             'entity' => is_string($value) ? $this->entity = $value : parent::assignMember($name, $value),
-            'sensitivity' => is_string($value) ? $this->sensitivity = \InfobipSDK\Enums\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\BlockingConfig\SensitivityEnum::from($value) : parent::assignMember($name, $value),
+            'sensitivity' => is_string($value) ? $this->sensitivity = \InfobipSDK\Enums\SensitivityEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

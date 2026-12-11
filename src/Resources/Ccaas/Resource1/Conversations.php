@@ -23,12 +23,6 @@ final class Conversations extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
@@ -78,12 +72,6 @@ final class Conversations extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -141,13 +129,6 @@ final class Conversations extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
@@ -201,13 +182,6 @@ final class Conversations extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -268,13 +242,6 @@ final class Conversations extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\\StatusCodeResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [

@@ -89,12 +89,13 @@ final class PushRequest extends \SDKGenerator\Runtime\DTO
             $this->validityPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\ValidityPeriodTimeUnit $validityPeriodTimeUnit;
+    public \InfobipSDK\Enums\ValidityPeriodTimeUnitEnum $validityPeriodTimeUnit;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
+            'customPayload' => $value instanceof \stdClass ? $this->customPayload = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushRequest\CustomPayloadMap($value) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'notificationOptions' => $value instanceof \stdClass ? $this->notificationOptions = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushRequestNotificationOptions($value) : parent::assignMember($name, $value),
             'notifyContentType' => is_string($value) ? $this->notifyContentType = $value : parent::assignMember($name, $value),
@@ -102,8 +103,9 @@ final class PushRequest extends \SDKGenerator\Runtime\DTO
             'sendAt' => is_string($value) ? $this->sendAt = $value : parent::assignMember($name, $value),
             'targetOnlyPrimaryDevices' => is_bool($value) ? $this->targetOnlyPrimaryDevices = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
+            'to' => $value instanceof \stdClass ? $this->to = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushRequest\ToMap($value) : parent::assignMember($name, $value),
             'validityPeriod' => is_int($value) ? $this->validityPeriod = $value : parent::assignMember($name, $value),
-            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\ValidityPeriodTimeUnit::from($value) : parent::assignMember($name, $value),
+            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\ValidityPeriodTimeUnitEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

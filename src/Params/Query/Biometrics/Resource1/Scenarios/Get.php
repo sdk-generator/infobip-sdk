@@ -6,11 +6,7 @@ namespace InfobipSDK\Params\Query\Biometrics\Resource1\Scenarios;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationTypes' => 'applicationTypes',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'applicationTypes' => 'multi',

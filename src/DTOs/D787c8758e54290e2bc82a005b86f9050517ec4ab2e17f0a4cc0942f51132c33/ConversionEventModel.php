@@ -43,14 +43,15 @@ final class ConversionEventModel extends \SDKGenerator\Runtime\DTO
      * Example: {"currency":"USD","value":123}
      */
     public \InfobipSDK\DTOs\D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc0942f51132c33\ConversionEventModel\DetailsMap $details;
-    public \InfobipSDK\Enums\D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc0942f51132c33\ConversionType $type;
+    public \InfobipSDK\Enums\ConversionTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'conversionTime' => is_string($value) ? $this->conversionTime = $value : parent::assignMember($name, $value),
             'ctwaClickId' => is_string($value) ? $this->ctwaClickId = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc0942f51132c33\ConversionType::from($value) : parent::assignMember($name, $value),
+            'details' => $value instanceof \stdClass ? $this->details = new \InfobipSDK\DTOs\D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc0942f51132c33\ConversionEventModel\DetailsMap($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ConversionTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

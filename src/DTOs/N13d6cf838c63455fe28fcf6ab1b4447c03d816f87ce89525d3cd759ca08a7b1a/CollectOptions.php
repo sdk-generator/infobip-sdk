@@ -35,7 +35,7 @@ final class CollectOptions extends \SDKGenerator\Runtime\DTO
             $this->maxInputLength = $value;
         }
     }
-    public \InfobipSDK\Enums\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\SendToReports $sendToReports;
+    public \InfobipSDK\Enums\SendToReportsEnum $sendToReports;
     /**
      * Timeout in seconds for user to press both first DTMF and all other inter-digit DTMFs. Default value is 5. Max value is 30. The parameter can be constructed using variables.
      * Format: int32
@@ -50,8 +50,9 @@ final class CollectOptions extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'mappedValues' => $value instanceof \stdClass ? $this->mappedValues = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\CollectOptions\MappedValuesMap($value) : parent::assignMember($name, $value),
             'maxInputLength' => is_int($value) ? $this->maxInputLength = $value : parent::assignMember($name, $value),
-            'sendToReports' => is_string($value) ? $this->sendToReports = \InfobipSDK\Enums\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\SendToReports::from($value) : parent::assignMember($name, $value),
+            'sendToReports' => is_string($value) ? $this->sendToReports = \InfobipSDK\Enums\SendToReportsEnum::from($value) : parent::assignMember($name, $value),
             'timeout' => is_int($value) ? $this->timeout = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

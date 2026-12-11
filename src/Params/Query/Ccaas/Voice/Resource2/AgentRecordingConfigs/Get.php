@@ -6,11 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Voice\Resource2\AgentRecordingConfigs;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'agentIds' => 'agentIds',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $agentIds;
 

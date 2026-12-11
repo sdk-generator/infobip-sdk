@@ -22,7 +22,7 @@ final class MessagesApiRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Array of message objects of a single message or multiple messages sent under one bulk ID.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiRequest\MessagesCollection $messages {
+    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\OneOfMessagesApiBaseMessageArray $messages {
         set {
             $this->assigning('messages', $value);
             $this->messages = $value;

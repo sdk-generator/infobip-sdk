@@ -14,18 +14,18 @@ final class RelatedCommentsApiResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Returns up to 50 comments created after the specified inbound comment, at the same level of the conversation.
      */
-    public \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedCommentsApiResponse\NewerCommentsCollection $newerComments;
+    public \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedMessageApiResponseArray $newerComments;
     /**
      * Returns up to 50 comments created before the specified inbound comment, at the same level of the conversation.
      */
-    public \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedCommentsApiResponse\NewerCommentsCollection $olderComments;
+    public \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedMessageApiResponseArray $olderComments;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'conversationsMessage' => $value instanceof \stdClass ? $this->conversationsMessage = new \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\MessageApiResponse($value) : parent::assignMember($name, $value),
-            'newerComments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->newerComments = new \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedCommentsApiResponse\NewerCommentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedMessageApiResponse::class)) : parent::assignMember($name, $value),
-            'olderComments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->olderComments = new \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedCommentsApiResponse\NewerCommentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedMessageApiResponse::class)) : parent::assignMember($name, $value),
+            'newerComments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->newerComments = new \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedMessageApiResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedMessageApiResponse::class)) : parent::assignMember($name, $value),
+            'olderComments' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->olderComments = new \InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedMessageApiResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\RelatedMessageApiResponse::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

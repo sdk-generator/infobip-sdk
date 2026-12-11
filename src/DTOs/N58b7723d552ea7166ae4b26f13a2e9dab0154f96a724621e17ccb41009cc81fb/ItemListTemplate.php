@@ -37,7 +37,7 @@ final class ItemListTemplate extends \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f1
      *  In case of multiple buttons, if `ADD_CHANNEL` is used together with `BUSINESS_FORM`, the `ADD_CHANNEL` button must be the last button used. In all other cases, the `BUSINESS_FORM` button must be used as the last button.
      *
      */
-    public \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ImageWideTemplate\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\GeneralButtonArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;
@@ -57,7 +57,7 @@ final class ItemListTemplate extends \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f1
     /**
      * 2nd–5th images in the wide image list. Aspect ratio must be 1:1.
      */
-    public \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ItemListTemplate\WideListCollection $wideList {
+    public \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\SubItemListElementArray $wideList {
         set {
             $this->assigning('wideList', $value);
             $this->wideList = $value;
@@ -70,7 +70,7 @@ final class ItemListTemplate extends \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f1
             'coupon' => $value instanceof \stdClass ? $this->coupon = new \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\WideAndVideoTemplateCoupon($value) : parent::assignMember($name, $value),
             'header' => is_string($value) ? $this->header = $value : parent::assignMember($name, $value),
             'wide' => $value instanceof \stdClass ? $this->wide = new \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\MainItemListElement($value) : parent::assignMember($name, $value),
-            'wideList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->wideList = new \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\ItemListTemplate\WideListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\SubItemListElement::class)) : parent::assignMember($name, $value),
+            'wideList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->wideList = new \InfobipSDK\Collections\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\SubItemListElementArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fb\SubItemListElement::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

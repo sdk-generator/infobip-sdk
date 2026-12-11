@@ -37,8 +37,8 @@ final class PublicPhoneNumber extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $registered;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaReputationAvailability $reputationAvailable;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaPhoneNumberStatus $status;
+    public \InfobipSDK\Enums\PublicHiyaReputationAvailabilityEnum $reputationAvailable;
+    public \InfobipSDK\Enums\PublicHiyaPhoneNumberStatusEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -48,8 +48,8 @@ final class PublicPhoneNumber extends \SDKGenerator\Runtime\DTO
             'lastUpdated' => is_string($value) ? $this->lastUpdated = $value : parent::assignMember($name, $value),
             'phoneNumber' => is_string($value) ? $this->phoneNumber = $value : parent::assignMember($name, $value),
             'registered' => is_string($value) ? $this->registered = $value : parent::assignMember($name, $value),
-            'reputationAvailable' => is_string($value) ? $this->reputationAvailable = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaReputationAvailability::from($value) : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PublicHiyaPhoneNumberStatus::from($value) : parent::assignMember($name, $value),
+            'reputationAvailable' => is_string($value) ? $this->reputationAvailable = \InfobipSDK\Enums\PublicHiyaReputationAvailabilityEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\PublicHiyaPhoneNumberStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

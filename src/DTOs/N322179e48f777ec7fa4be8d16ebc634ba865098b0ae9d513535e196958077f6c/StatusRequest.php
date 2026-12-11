@@ -85,7 +85,7 @@ final class StatusRequest extends \SDKGenerator\Runtime\DTO
             $this->inboundDuration = $value;
         }
     }
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\MachineDetectionResult $machineDetectionResult;
+    public \InfobipSDK\Enums\MachineDetectionResult\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8Enum $machineDetectionResult;
     /**
      * Unique identifier for correlation with inbound call, available in Callback and Status requests.
      */
@@ -103,7 +103,7 @@ final class StatusRequest extends \SDKGenerator\Runtime\DTO
      * ID of a recording file of a call.
      */
     public string $recordingFileId;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingStatus $recordingStatus;
+    public \InfobipSDK\Enums\RecordingStatus\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8Enum $recordingStatus;
     /**
      * Date and time when ringing started.
      */
@@ -135,12 +135,12 @@ final class StatusRequest extends \SDKGenerator\Runtime\DTO
             'fileUrl' => is_string($value) ? $this->fileUrl = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'inboundDuration' => is_int($value) ? $this->inboundDuration = $value : parent::assignMember($name, $value),
-            'machineDetectionResult' => is_string($value) ? $this->machineDetectionResult = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\MachineDetectionResult::from($value) : parent::assignMember($name, $value),
+            'machineDetectionResult' => is_string($value) ? $this->machineDetectionResult = \InfobipSDK\Enums\MachineDetectionResult\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8Enum::from($value) : parent::assignMember($name, $value),
             'nmCorrelationId' => is_string($value) ? $this->nmCorrelationId = $value : parent::assignMember($name, $value),
             'pricePerSecond' => is_float($value) ? $this->pricePerSecond = $value : parent::assignMember($name, $value),
             'recordCalleeAnnouncement' => is_bool($value) ? $this->recordCalleeAnnouncement = $value : parent::assignMember($name, $value),
             'recordingFileId' => is_string($value) ? $this->recordingFileId = $value : parent::assignMember($name, $value),
-            'recordingStatus' => is_string($value) ? $this->recordingStatus = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingStatus::from($value) : parent::assignMember($name, $value),
+            'recordingStatus' => is_string($value) ? $this->recordingStatus = \InfobipSDK\Enums\RecordingStatus\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8Enum::from($value) : parent::assignMember($name, $value),
             'ringingTime' => is_string($value) ? $this->ringingTime = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = $value : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),

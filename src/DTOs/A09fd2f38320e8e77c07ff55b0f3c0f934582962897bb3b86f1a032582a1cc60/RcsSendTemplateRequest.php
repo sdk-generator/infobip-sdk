@@ -89,7 +89,7 @@ final class RcsSendTemplateRequest extends \SDKGenerator\Runtime\DTO
             $this->validityPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\TimeUnitValueRange $validityPeriodTimeUnit;
+    public \InfobipSDK\Enums\TimeUnit\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum $validityPeriodTimeUnit;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -104,7 +104,7 @@ final class RcsSendTemplateRequest extends \SDKGenerator\Runtime\DTO
             'smsFailover' => $value instanceof \stdClass ? $this->smsFailover = new \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\SmsFailoverRequest($value) : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             'validityPeriod' => is_int($value) ? $this->validityPeriod = $value : parent::assignMember($name, $value),
-            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\TimeUnitValueRange::from($value) : parent::assignMember($name, $value),
+            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\TimeUnit\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

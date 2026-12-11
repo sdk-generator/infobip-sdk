@@ -28,7 +28,7 @@ final class UpdateFieldApiRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Available field options. Applicable only for DROPDOWN type.
      */
-    public \InfobipSDK\Collections\StringCollection $options;
+    public \TypedArray\StringArray $options;
     /**
      * Regular expression. Applicable only for REGEX type.
      */
@@ -47,7 +47,7 @@ final class UpdateFieldApiRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'isEnabled' => is_bool($value) ? $this->isEnabled = $value : parent::assignMember($name, $value),
-            'options' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->options = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'options' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->options = $list : parent::assignMember($name, $value),
             'regex' => is_string($value) ? $this->regex = $value : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

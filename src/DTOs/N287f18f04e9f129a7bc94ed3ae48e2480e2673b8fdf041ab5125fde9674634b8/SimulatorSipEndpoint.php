@@ -42,6 +42,7 @@ final class SimulatorSipEndpoint extends \InfobipSDK\DTOs\N287f18f04e9f129a7bc94
     {
         match ($name) {
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
+            'headers' => $value instanceof \stdClass ? $this->headers = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SimulatorSipEndpoint\HeadersMap($value) : parent::assignMember($name, $value),
             'sipTrunkId' => is_string($value) ? $this->sipTrunkId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

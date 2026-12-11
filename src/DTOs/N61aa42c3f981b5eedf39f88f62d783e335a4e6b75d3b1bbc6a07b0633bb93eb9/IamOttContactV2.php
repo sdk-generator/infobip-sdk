@@ -32,6 +32,7 @@ final class IamOttContactV2 extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
+            'systemData' => $value instanceof \stdClass ? $this->systemData = new \InfobipSDK\DTOs\N61aa42c3f981b5eedf39f88f62d783e335a4e6b75d3b1bbc6a07b0633bb93eb9\IamOttContactV2\SystemDataMap($value) : parent::assignMember($name, $value),
             'userId' => is_string($value) ? $this->userId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

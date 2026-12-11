@@ -15,7 +15,7 @@ final class MessageResponseMessageResponseDetails extends \SDKGenerator\Runtime\
      * The destination address of the message, i.e., its recipient.
      */
     public string $destination;
-    public \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\MessageResponseDetails $details;
+    public \stdClass $details;
     /**
      * Unique message ID. If not provided, it will be auto-generated and returned in the API response.
      */

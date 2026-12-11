@@ -30,7 +30,7 @@ final class PublicRegisterPhoneNumbersRequest extends \SDKGenerator\Runtime\DTO
      * Phone numbers in international format. Between 1 and 100 per request.
      * Example: ["14155551234","14155551235"]
      */
-    public \InfobipSDK\Collections\StringCollection $phoneNumbers {
+    public \TypedArray\StringArray $phoneNumbers {
         set {
             $this->assigning('phoneNumbers', $value);
             $this->phoneNumbers = $value;
@@ -41,7 +41,7 @@ final class PublicRegisterPhoneNumbersRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'jobName' => is_string($value) ? $this->jobName = $value : parent::assignMember($name, $value),
-            'phoneNumbers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->phoneNumbers = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'phoneNumbers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->phoneNumbers = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

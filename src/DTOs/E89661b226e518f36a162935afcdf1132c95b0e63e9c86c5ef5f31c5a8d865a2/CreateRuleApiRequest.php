@@ -51,7 +51,7 @@ final class CreateRuleApiRequest extends \SDKGenerator\Runtime\DTO
             $this->name = $value;
         }
     }
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationPriority $priority;
+    public \InfobipSDK\Enums\ConversationPriorityEnum $priority;
     /**
      * Queue Id is a destination queue where the new message will be assigned to.
      */
@@ -70,8 +70,9 @@ final class CreateRuleApiRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
+            'expression' => $value instanceof \stdClass ? $this->expression = new \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\CreateRuleApiRequest\ExpressionMap($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'priority' => is_string($value) ? $this->priority = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationPriority::from($value) : parent::assignMember($name, $value),
+            'priority' => is_string($value) ? $this->priority = \InfobipSDK\Enums\ConversationPriorityEnum::from($value) : parent::assignMember($name, $value),
             'queueId' => is_string($value) ? $this->queueId = $value : parent::assignMember($name, $value),
             'routeOnlyDuringWorkingHours' => is_bool($value) ? $this->routeOnlyDuringWorkingHours = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -23,8 +23,8 @@ final class WaitingStrategyApiRequest extends \SDKGenerator\Runtime\DTO
     ];
 
     public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithPeriodicCollectApiModel $announcementMessage;
-    public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\Condition $condition;
-    public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\ConditionType $conditionType;
+    public \stdClass $condition;
+    public \InfobipSDK\Enums\ConditionTypeEnum $conditionType;
     public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithFileOrTtsAudioSourceApiModel $greetingMessage;
     public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\DurationApiModel $maximumWaitTime;
     public \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithFileOrTtsAudioSourceApiModel $maximumWaitTimeMessage;
@@ -43,7 +43,7 @@ final class WaitingStrategyApiRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'announcementMessage' => $value instanceof \stdClass ? $this->announcementMessage = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithPeriodicCollectApiModel($value) : parent::assignMember($name, $value),
-            'conditionType' => is_string($value) ? $this->conditionType = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\ConditionType::from($value) : parent::assignMember($name, $value),
+            'conditionType' => is_string($value) ? $this->conditionType = \InfobipSDK\Enums\ConditionTypeEnum::from($value) : parent::assignMember($name, $value),
             'greetingMessage' => $value instanceof \stdClass ? $this->greetingMessage = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithFileOrTtsAudioSourceApiModel($value) : parent::assignMember($name, $value),
             'maximumWaitTime' => $value instanceof \stdClass ? $this->maximumWaitTime = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\DurationApiModel($value) : parent::assignMember($name, $value),
             'maximumWaitTimeMessage' => $value instanceof \stdClass ? $this->maximumWaitTimeMessage = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\OptionWithFileOrTtsAudioSourceApiModel($value) : parent::assignMember($name, $value),

@@ -12,7 +12,7 @@ final class Scenarios extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * This method allows you to search Voice IVR Scenarios by name. To get a list of all IVR Scenarios, make a request without any parameters.
      */
-    public static function get(?\InfobipSDK\Params\Query\Voice\Ivr\Resource1\Scenarios\Get $query = null): \InfobipSDK\Collections\Voice\Ivr\Resource1\Scenarios\Get\Resource1ScenariosCollection
+    public static function get(?\InfobipSDK\Params\Query\Voice\Ivr\Resource1\Scenarios\Get $query = null): \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\SearchResponseArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Voice\Ivr\Resource1\Scenarios::class)->get($query);
     }

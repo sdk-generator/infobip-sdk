@@ -38,20 +38,20 @@ final class ButtonComponent extends \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006
             $this->flex = $value;
         }
     }
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Gravity $gravity;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Height $height;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing $margin;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Style $style;
+    public \InfobipSDK\Enums\GravityEnum $gravity;
+    public \InfobipSDK\Enums\Height\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59Enum $height;
+    public \InfobipSDK\Enums\SpacingEnum $margin;
+    public \InfobipSDK\Enums\StyleEnum $style;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'color' => is_string($value) ? $this->color = $value : parent::assignMember($name, $value),
             'flex' => is_int($value) ? $this->flex = $value : parent::assignMember($name, $value),
-            'gravity' => is_string($value) ? $this->gravity = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Gravity::from($value) : parent::assignMember($name, $value),
-            'height' => is_string($value) ? $this->height = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Height::from($value) : parent::assignMember($name, $value),
-            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing::from($value) : parent::assignMember($name, $value),
-            'style' => is_string($value) ? $this->style = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Style::from($value) : parent::assignMember($name, $value),
+            'gravity' => is_string($value) ? $this->gravity = \InfobipSDK\Enums\GravityEnum::from($value) : parent::assignMember($name, $value),
+            'height' => is_string($value) ? $this->height = \InfobipSDK\Enums\Height\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59Enum::from($value) : parent::assignMember($name, $value),
+            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
+            'style' => is_string($value) ? $this->style = \InfobipSDK\Enums\StyleEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Payments\Br;
 
-final class ByPaymentId extends \SDKGenerator\Runtime\DTO
+final class ByPaymentId extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'paymentId',
         'sender',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'paymentId' => 'paymentId',
-            'sender' => 'sender',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -40,5 +32,12 @@ final class ByPaymentId extends \SDKGenerator\Runtime\DTO
             $this->assigning('sender', $value);
             $this->sender = $value;
         }
+    }
+
+    public function __construct(string $paymentId, string $sender)
+    {
+        $this->paymentId = $paymentId;
+        $this->sender = $sender;
+        $this->validateLevel('request');
     }
 }

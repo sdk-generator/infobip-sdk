@@ -37,6 +37,7 @@ final class TemplateFlowButtonContent extends \InfobipSDK\DTOs\F30d78c250ad1209a
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'data' => $value instanceof \stdClass ? $this->data = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateFlowButtonContent\DataMap($value) : parent::assignMember($name, $value),
             'flowToken' => is_string($value) ? $this->flowToken = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

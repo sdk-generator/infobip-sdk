@@ -23,12 +23,6 @@ final class Form extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\\StatusCodeResponse',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -78,13 +72,6 @@ final class Form extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\\StatusCodeResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\\StatusCodeResponse',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -145,13 +132,6 @@ final class Form extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\\StatusCodeResponse',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698ab\\StatusCodeResponse',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [

@@ -6,25 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Resource1\Conversations;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'agentId' => 'agentId',
-            'closedAfter' => 'closedAfter',
-            'closedBefore' => 'closedBefore',
-            'conversationIds' => 'conversationIds',
-            'createdAfter' => 'createdAfter',
-            'createdBefore' => 'createdBefore',
-            'limit' => 'limit',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-            'priority' => 'priority',
-            'queueIds' => 'queueIds',
-            'status' => 'status',
-            'tagNames' => 'tagNames',
-            'updatedAfter' => 'updatedAfter',
-            'updatedBefore' => 'updatedBefore',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'conversationIds' => 'multi',
@@ -71,10 +53,10 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     }
     public ?string $orderBy;
     public ?int $page;
-    public ?\InfobipSDK\Enums\Ccaas\Resource1\Conversations\Get\Query\QueryPriorityEnum $priority;
+    public ?\InfobipSDK\Enums\ConversationPriorityEnum $priority;
     /** @var list<string>|null */
     public ?array $queueIds;
-    public ?\InfobipSDK\Enums\Ccaas\Resource1\Conversations\Get\Query\QueryStatusEnum $status;
+    public ?\InfobipSDK\Enums\Status\ApiModelEnum $status;
     /** @var list<string>|null */
     public ?array $tagNames;
     public ?string $updatedAfter;
@@ -85,7 +67,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
      * @param list<string>|null|\SDKGenerator\Runtime\Omitted $queueIds
      * @param list<string>|null|\SDKGenerator\Runtime\Omitted $tagNames
      */
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $agentId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $closedAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $closedBefore = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $conversationIds = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdBefore = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $orderBy = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\Ccaas\Resource1\Conversations\Get\Query\QueryPriorityEnum|null|\SDKGenerator\Runtime\Omitted $priority = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $queueIds = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\Ccaas\Resource1\Conversations\Get\Query\QueryStatusEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $tagNames = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $updatedAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $updatedBefore = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $agentId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $closedAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $closedBefore = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $conversationIds = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdBefore = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $orderBy = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\ConversationPriorityEnum|null|\SDKGenerator\Runtime\Omitted $priority = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $queueIds = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\Status\ApiModelEnum|null|\SDKGenerator\Runtime\Omitted $status = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $tagNames = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $updatedAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $updatedBefore = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($agentId !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->agentId = $agentId;

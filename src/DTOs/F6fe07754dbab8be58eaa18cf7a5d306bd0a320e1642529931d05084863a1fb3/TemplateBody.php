@@ -23,7 +23,7 @@ final class TemplateBody extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d05084863a1fb3\TemplateLang $language;
+    public \InfobipSDK\Enums\TemplateLangEnum $language;
     /**
      * Template message text with optional placeholders for variables (e.g., {{1}}, {{2}}). Maximum 1000 characters. Last word in the template text cannot be a placeholder.
      * Example: "Your order {{orderId}} has been confirmed."
@@ -38,7 +38,7 @@ final class TemplateBody extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\F6fe07754dbab8be58eaa18cf7a5d306bd0a320e1642529931d05084863a1fb3\TemplateLang::from($value) : parent::assignMember($name, $value),
+            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\TemplateLangEnum::from($value) : parent::assignMember($name, $value),
             'template' => is_string($value) ? $this->template = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -22,7 +22,7 @@ final class PayloadConditionDto extends \SDKGenerator\Runtime\DTO
      * Example: "itemId"
      */
     public string $attribute;
-    public \InfobipSDK\Enums\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PayloadOperator $operator;
+    public \InfobipSDK\Enums\PayloadOperatorEnum $operator;
     /**
      * Payload condition value.
      * Example: "10001"
@@ -33,7 +33,7 @@ final class PayloadConditionDto extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'attribute' => is_string($value) ? $this->attribute = $value : parent::assignMember($name, $value),
-            'operator' => is_string($value) ? $this->operator = \InfobipSDK\Enums\D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91c\PayloadOperator::from($value) : parent::assignMember($name, $value),
+            'operator' => is_string($value) ? $this->operator = \InfobipSDK\Enums\PayloadOperatorEnum::from($value) : parent::assignMember($name, $value),
             'value' => is_string($value) ? $this->value = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

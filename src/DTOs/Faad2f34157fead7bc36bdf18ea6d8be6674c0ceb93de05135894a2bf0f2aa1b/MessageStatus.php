@@ -38,7 +38,7 @@ final class MessageStatus extends \SDKGenerator\Runtime\DTO
             $this->groupId = $value;
         }
     }
-    public \InfobipSDK\Enums\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MessageGeneralStatus $groupName;
+    public \InfobipSDK\Enums\IpCoreGeneralStatusEnum $groupName;
     /**
      * Status code ID.
      * Format: int32
@@ -60,7 +60,7 @@ final class MessageStatus extends \SDKGenerator\Runtime\DTO
             'action' => is_string($value) ? $this->action = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'groupId' => is_int($value) ? $this->groupId = $value : parent::assignMember($name, $value),
-            'groupName' => is_string($value) ? $this->groupName = \InfobipSDK\Enums\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MessageGeneralStatus::from($value) : parent::assignMember($name, $value),
+            'groupName' => is_string($value) ? $this->groupName = \InfobipSDK\Enums\IpCoreGeneralStatusEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

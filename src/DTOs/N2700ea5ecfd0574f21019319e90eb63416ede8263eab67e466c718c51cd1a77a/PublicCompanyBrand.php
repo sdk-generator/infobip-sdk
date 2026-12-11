@@ -148,7 +148,7 @@ final class PublicCompanyBrand extends \InfobipSDK\DTOs\N2700ea5ecfd0574f2101931
             $this->referenceId = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\StockExchange $stockExchange;
+    public \InfobipSDK\Enums\StockExchangeEnum $stockExchange;
     /**
      * The ticker symbol for the brand on the exchange where it is listed.
      */
@@ -189,7 +189,7 @@ final class PublicCompanyBrand extends \InfobipSDK\DTOs\N2700ea5ecfd0574f2101931
             $this->taxIdIssuingCountry = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Vertical $vertical;
+    public \InfobipSDK\Enums\VerticalEnum $vertical;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -202,13 +202,13 @@ final class PublicCompanyBrand extends \InfobipSDK\DTOs\N2700ea5ecfd0574f2101931
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
             'legalName' => is_string($value) ? $this->legalName = $value : parent::assignMember($name, $value),
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
-            'stockExchange' => is_string($value) ? $this->stockExchange = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\StockExchange::from($value) : parent::assignMember($name, $value),
+            'stockExchange' => is_string($value) ? $this->stockExchange = \InfobipSDK\Enums\StockExchangeEnum::from($value) : parent::assignMember($name, $value),
             'stockSymbol' => is_string($value) ? $this->stockSymbol = $value : parent::assignMember($name, $value),
             'supportEmail' => is_string($value) ? $this->supportEmail = $value : parent::assignMember($name, $value),
             'supportPhone' => is_string($value) ? $this->supportPhone = $value : parent::assignMember($name, $value),
             'taxId' => is_string($value) ? $this->taxId = $value : parent::assignMember($name, $value),
             'taxIdIssuingCountry' => is_string($value) ? $this->taxIdIssuingCountry = $value : parent::assignMember($name, $value),
-            'vertical' => is_string($value) ? $this->vertical = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Vertical::from($value) : parent::assignMember($name, $value),
+            'vertical' => is_string($value) ? $this->vertical = \InfobipSDK\Enums\VerticalEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

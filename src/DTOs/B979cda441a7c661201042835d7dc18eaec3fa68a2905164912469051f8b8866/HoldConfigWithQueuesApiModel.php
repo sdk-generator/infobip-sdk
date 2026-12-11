@@ -15,13 +15,6 @@ final class HoldConfigWithQueuesApiModel extends \SDKGenerator\Runtime\DTO
         'queueIds',
     ];
 
-    protected const array PROPERTY_MAP = [
-        'default' => 'default_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'default_' => 'default',
-    ];
-
     protected const array VALIDATION = [
         'name' => [
             'minLength' => 1,
@@ -40,7 +33,7 @@ final class HoldConfigWithQueuesApiModel extends \SDKGenerator\Runtime\DTO
      * Example: "2022-12-10T13:45:00.777+0000"
      */
     public string $createdAt;
-    public bool $default_;
+    public bool $default;
     public bool $enabled;
     /**
      * Unique id of the hold configuration.
@@ -59,7 +52,7 @@ final class HoldConfigWithQueuesApiModel extends \SDKGenerator\Runtime\DTO
     /**
      * Specifies which queues is the given hold config applied to. Empty list is supported for default config.
      */
-    public \InfobipSDK\Collections\StringCollection $queueIds;
+    public \TypedArray\StringArray $queueIds;
     /**
      * Example: "2022-12-10T13:45:00.777+0000"
      */
@@ -70,12 +63,12 @@ final class HoldConfigWithQueuesApiModel extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'announcementMessage' => $value instanceof \stdClass ? $this->announcementMessage = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\FileOrTtsAudioSourceWithRepeatIntervalApiModel($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'default' => is_bool($value) ? $this->default_ = $value : parent::assignMember($name, $value),
+            'default' => is_bool($value) ? $this->default = $value : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'onHoldMusic' => $value instanceof \stdClass ? $this->onHoldMusic = new \InfobipSDK\DTOs\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\FileAudioSourceWithDefaultOptionApiModel($value) : parent::assignMember($name, $value),
-            'queueIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->queueIds = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'queueIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->queueIds = $list : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

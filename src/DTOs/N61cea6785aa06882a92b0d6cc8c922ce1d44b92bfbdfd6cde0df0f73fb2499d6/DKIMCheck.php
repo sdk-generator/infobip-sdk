@@ -19,7 +19,7 @@ final class DKIMCheck extends \SDKGenerator\Runtime\DTO
     /**
      * List of domains which were used to validate DKIM.
      */
-    public \InfobipSDK\Collections\StringCollection $domains;
+    public \TypedArray\StringArray $domains;
     /**
      * Indicates whether the DKIM validation was successful.
      */
@@ -28,7 +28,7 @@ final class DKIMCheck extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'domains' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->domains = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'domains' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->domains = $list : parent::assignMember($name, $value),
             'result' => is_string($value) ? $this->result = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

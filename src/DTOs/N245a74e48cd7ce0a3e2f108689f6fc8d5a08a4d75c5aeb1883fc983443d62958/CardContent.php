@@ -33,7 +33,7 @@ final class CardContent extends \SDKGenerator\Runtime\DTO
     /**
      * List of buttons displayed on the card.
      */
-    public \InfobipSDK\Collections\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\CardContent\CardActionsCollection $cardActions {
+    public \InfobipSDK\Collections\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\CardActionArray $cardActions {
         set {
             $this->assigning('cardActions', $value);
             $this->cardActions = $value;

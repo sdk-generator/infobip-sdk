@@ -1,0 +1,14 @@
+<?php
+
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums;
+
+/**
+ * Used by:
+ * - 2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a.BrandRegistrar
+ */
+enum BrandRegistrarEnum: string
+{
+    case CAMPAIGNREGISTRY = 'CAMPAIGN_REGISTRY';
+}

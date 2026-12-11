@@ -25,7 +25,7 @@ final class MessagesApiMessageMixedBody extends \InfobipSDK\DTOs\N899caf445aab84
     /**
      * Mixed items.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageMixedBody\ItemsCollection $items {
+    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\OneOfMessagesApiMessageMixedItemArray $items {
         set {
             $this->assigning('items', $value);
             $this->items = $value;

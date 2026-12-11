@@ -31,7 +31,7 @@ final class ViberBotButtonGrid extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Collections\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonGrid\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;
@@ -59,7 +59,7 @@ final class ViberBotButtonGrid extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'buttons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->buttons = new \InfobipSDK\Collections\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonGrid\ButtonsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButton::class)) : parent::assignMember($name, $value),
+            'buttons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->buttons = new \InfobipSDK\Collections\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButton::class)) : parent::assignMember($name, $value),
             'buttonsGroupColumns' => is_int($value) ? $this->buttonsGroupColumns = $value : parent::assignMember($name, $value),
             'buttonsGroupRows' => is_int($value) ? $this->buttonsGroupRows = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

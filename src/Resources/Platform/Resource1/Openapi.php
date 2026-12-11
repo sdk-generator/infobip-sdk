@@ -9,10 +9,6 @@ final class Openapi extends \InfobipSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/platform/1/openapi',
-        'errors' => [
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             429 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -41,11 +37,6 @@ final class Openapi extends \InfobipSDK\Client
     private const array GET_BY_PRODUCT = [
         'method' => 'GET',
         'path' => '/platform/1/openapi/{product}',
-        'errors' => [
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             404 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',

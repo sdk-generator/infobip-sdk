@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\Forms\Resource1\Forms;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'formStatus' => 'formStatus',
-            'formType' => 'formType',
-            'limit' => 'limit',
-            'offset' => 'offset',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [
@@ -24,8 +17,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         ],
     ];
 
-    public ?\InfobipSDK\Enums\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormStatus $formStatus;
-    public ?\InfobipSDK\Enums\Forms\Resource1\Forms\Get\Query\FormTypeEnum $formType;
+    public ?\InfobipSDK\Enums\FormStatusEnum $formStatus;
+    public ?\InfobipSDK\Enums\FormType\Resource1FormsEnum $formType;
     public ?int $limit {
         set {
             $this->assigning('limit', $value);
@@ -39,7 +32,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         }
     }
 
-    public function __construct(\InfobipSDK\Enums\N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93\FormStatus|null|\SDKGenerator\Runtime\Omitted $formStatus = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\Forms\Resource1\Forms\Get\Query\FormTypeEnum|null|\SDKGenerator\Runtime\Omitted $formType = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\InfobipSDK\Enums\FormStatusEnum|null|\SDKGenerator\Runtime\Omitted $formStatus = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\FormType\Resource1FormsEnum|null|\SDKGenerator\Runtime\Omitted $formType = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($formStatus !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->formStatus = $formStatus;

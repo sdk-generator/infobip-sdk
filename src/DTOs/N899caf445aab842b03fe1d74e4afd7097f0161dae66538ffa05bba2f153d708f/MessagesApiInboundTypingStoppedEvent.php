@@ -20,7 +20,7 @@ final class MessagesApiInboundTypingStoppedEvent extends \InfobipSDK\DTOs\N899ca
      * Value of the `callbackData` field from the MT message (if exists) or from the MO Action setup (if exists).
      */
     public string $callbackData;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\InboundTypingStoppedChannel $channel;
+    public \InfobipSDK\Enums\InboundTypingStoppedChannelEnum $channel;
     /**
      * Sender provided during the activation process.
      */
@@ -48,7 +48,7 @@ final class MessagesApiInboundTypingStoppedEvent extends \InfobipSDK\DTOs\N899ca
     {
         match ($name) {
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\InboundTypingStoppedChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\InboundTypingStoppedChannelEnum::from($value) : parent::assignMember($name, $value),
             'destination' => is_string($value) ? $this->destination = $value : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'pairedMessageId' => is_string($value) ? $this->pairedMessageId = $value : parent::assignMember($name, $value),

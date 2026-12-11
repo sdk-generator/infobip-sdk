@@ -6,18 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Resource1\Conversations\ByConversationId
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'channel' => 'channel',
-            'createdAfter' => 'createdAfter',
-            'createdBefore' => 'createdBefore',
-            'direction' => 'direction',
-            'limit' => 'limit',
-            'messageIds' => 'messageIds',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'messageIds' => 'multi',
@@ -35,10 +24,10 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         ],
     ];
 
-    public ?\InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\Query\QueryChannelEnum $channel;
+    public ?\InfobipSDK\Enums\Channel\ApiRequestEnum $channel;
     public ?string $createdAfter;
     public ?string $createdBefore;
-    public ?\InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\Query\QueryDirectionEnum $direction;
+    public ?\InfobipSDK\Enums\CallDirectionEnum $direction;
     public ?int $limit {
         set {
             $this->assigning('limit', $value);
@@ -53,7 +42,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     /**
      * @param list<string>|null|\SDKGenerator\Runtime\Omitted $messageIds
      */
-    public function __construct(\InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\Query\QueryChannelEnum|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdBefore = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\Query\QueryDirectionEnum|null|\SDKGenerator\Runtime\Omitted $direction = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $messageIds = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $orderBy = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\InfobipSDK\Enums\Channel\ApiRequestEnum|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdAfter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdBefore = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\CallDirectionEnum|null|\SDKGenerator\Runtime\Omitted $direction = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, array|null|\SDKGenerator\Runtime\Omitted $messageIds = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $orderBy = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($channel !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->channel = $channel;

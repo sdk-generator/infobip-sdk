@@ -18,7 +18,7 @@ final class EventDefinitionResource extends \SDKGenerator\Runtime\DTO
     /**
      * Event definition category.
      */
-    public ?\InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource\CategoryDTO $category;
+    public ?\stdClass $category;
     /**
      * Event definition identifier.
      */
@@ -30,7 +30,7 @@ final class EventDefinitionResource extends \SDKGenerator\Runtime\DTO
     /**
      * Event definition fields describing the structure and data types of the event properties.
      */
-    public ?\InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionCreateResource\FieldsCollection $fields {
+    public ?\InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventFieldResourceArray $fields {
         set {
             $this->assigning('fields', $value);
             $this->fields = $value;
@@ -43,7 +43,7 @@ final class EventDefinitionResource extends \SDKGenerator\Runtime\DTO
     /**
      * Event definition subcategory, providing more granular classification within the main category.
      */
-    public ?\InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionResource\SubcategoryDTO $subcategory;
+    public ?\stdClass $subcategory;
     /**
      * Event definition title.
      */
@@ -54,7 +54,7 @@ final class EventDefinitionResource extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'definitionId' => $value === null || is_string($value) ? $this->definitionId = $value : parent::assignMember($name, $value),
             'description' => $value === null || is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'fields' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->fields = $value === null ? null : new \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventDefinitionCreateResource\FieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventFieldResource::class)) : parent::assignMember($name, $value),
+            'fields' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass)) ? $this->fields = $value === null ? null : new \InfobipSDK\Collections\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventFieldResourceArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventFieldResource::class)) : parent::assignMember($name, $value),
             'isInternalDefinition' => is_bool($value) ? $this->isInternalDefinition = $value : parent::assignMember($name, $value),
             'title' => $value === null || is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

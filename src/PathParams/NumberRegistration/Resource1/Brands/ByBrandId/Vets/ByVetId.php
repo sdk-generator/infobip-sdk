@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\NumberRegistration\Resource1\Brands\ByBrandId\Vets;
 
-final class ByVetId extends \SDKGenerator\Runtime\DTO
+final class ByVetId extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'brandId',
         'vetId',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'brandId' => 'brandId',
-            'vetId' => 'vetId',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
     public string $brandId;
     public string $vetId;
+
+    public function __construct(string $brandId, string $vetId)
+    {
+        $this->brandId = $brandId;
+        $this->vetId = $vetId;
+        $this->validateLevel('request');
+    }
 }

@@ -22,7 +22,7 @@ final class LiveChatInboundUserIdentity extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatInboundUserIdentityType $identityType;
+    public \InfobipSDK\Enums\LiveChatInboundUserIdentityTypeEnum $identityType;
     /**
      * Unique Person identifier.
      */
@@ -40,7 +40,7 @@ final class LiveChatInboundUserIdentity extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'identityType' => is_string($value) ? $this->identityType = \InfobipSDK\Enums\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatInboundUserIdentityType::from($value) : parent::assignMember($name, $value),
+            'identityType' => is_string($value) ? $this->identityType = \InfobipSDK\Enums\LiveChatInboundUserIdentityTypeEnum::from($value) : parent::assignMember($name, $value),
             'identityValue' => is_string($value) ? $this->identityValue = $value : parent::assignMember($name, $value),
             'pushRegistrationId' => is_string($value) ? $this->pushRegistrationId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

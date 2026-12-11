@@ -28,6 +28,7 @@ final class DtmfProperties extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\DtmfProperties\CustomDataMap($value) : parent::assignMember($name, $value),
             'dtmf' => is_string($value) ? $this->dtmf = $value : parent::assignMember($name, $value),
             'playedContentProperties' => $value instanceof \stdClass ? $this->playedContentProperties = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PlayedContentProperties($value) : parent::assignMember($name, $value),
             'timeout' => is_bool($value) ? $this->timeout = $value : parent::assignMember($name, $value),

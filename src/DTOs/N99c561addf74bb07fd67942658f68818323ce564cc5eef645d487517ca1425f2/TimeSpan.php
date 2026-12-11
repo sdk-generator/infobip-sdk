@@ -15,14 +15,14 @@ namespace InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487
  */
 final class TimeSpan extends \SDKGenerator\Runtime\DTO
 {
-    public \InfobipSDK\Enums\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeBucket $from;
-    public \InfobipSDK\Enums\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeBucket $to;
+    public \InfobipSDK\Enums\TimeBucketEnum $from;
+    public \InfobipSDK\Enums\TimeBucketEnum $to;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'from' => is_string($value) ? $this->from = \InfobipSDK\Enums\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeBucket::from($value) : parent::assignMember($name, $value),
-            'to' => is_string($value) ? $this->to = \InfobipSDK\Enums\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\TimeBucket::from($value) : parent::assignMember($name, $value),
+            'from' => is_string($value) ? $this->from = \InfobipSDK\Enums\TimeBucketEnum::from($value) : parent::assignMember($name, $value),
+            'to' => is_string($value) ? $this->to = \InfobipSDK\Enums\TimeBucketEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

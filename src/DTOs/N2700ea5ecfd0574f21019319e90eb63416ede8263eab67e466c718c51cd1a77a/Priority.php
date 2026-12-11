@@ -30,7 +30,7 @@ final class Priority extends \SDKGenerator\Runtime\DTO
      * Format: uuid
      */
     public string $priorityId;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PriorityType $priorityType;
+    public \InfobipSDK\Enums\PriorityTypeEnum $priorityType;
     public \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PriorityTimeData $reviewTime;
 
     protected function assignMember(string $name, mixed $value): void
@@ -38,7 +38,7 @@ final class Priority extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'dailySubmitLimit' => is_int($value) ? $this->dailySubmitLimit = $value : parent::assignMember($name, $value),
             'priorityId' => is_string($value) ? $this->priorityId = $value : parent::assignMember($name, $value),
-            'priorityType' => is_string($value) ? $this->priorityType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PriorityType::from($value) : parent::assignMember($name, $value),
+            'priorityType' => is_string($value) ? $this->priorityType = \InfobipSDK\Enums\PriorityTypeEnum::from($value) : parent::assignMember($name, $value),
             'reviewTime' => $value instanceof \stdClass ? $this->reviewTime = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PriorityTimeData($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

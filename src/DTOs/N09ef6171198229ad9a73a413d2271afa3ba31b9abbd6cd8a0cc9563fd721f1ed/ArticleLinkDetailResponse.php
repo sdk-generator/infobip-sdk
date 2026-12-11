@@ -28,14 +28,14 @@ final class ArticleLinkDetailResponse extends \SDKGenerator\Runtime\DTO
      * Example: "API Reference Guide.pdf"
      */
     public string $name;
-    public \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\InternalType $type;
+    public \InfobipSDK\Enums\InternalTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\InternalType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\InternalTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

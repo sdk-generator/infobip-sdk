@@ -6,19 +6,7 @@ namespace InfobipSDK\Params\Query\NumberRegistration\Resource1\Brands;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'entityId' => 'entityId',
-            'id' => 'id',
-            'nameLike' => 'nameLike',
-            'page' => 'page',
-            'referenceId' => 'referenceId',
-            'size' => 'size',
-            'sort' => 'sort',
-            'type' => 'type',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'id' => 'multi',

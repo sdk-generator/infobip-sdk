@@ -15,7 +15,7 @@ final class PersonBasicInfo extends \SDKGenerator\Runtime\DTO
      * Email addresses of the person.
      * Example: ["john.doe&#64;example.com","johndoe1&#64;domain.com"]
      */
-    public \InfobipSDK\Collections\StringCollection $email;
+    public \TypedArray\StringArray $email;
     /**
      * External system identifier for the person.
      * Example: "personExternalId"
@@ -40,17 +40,17 @@ final class PersonBasicInfo extends \SDKGenerator\Runtime\DTO
      * Phone numbers of the person.
      * Example: ["385123456789","385987654321"]
      */
-    public \InfobipSDK\Collections\StringCollection $phone;
+    public \TypedArray\StringArray $phone;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'email' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->email = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'email' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->email = $list : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'firstName' => is_string($value) ? $this->firstName = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'lastName' => is_string($value) ? $this->lastName = $value : parent::assignMember($name, $value),
-            'phone' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->phone = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'phone' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->phone = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

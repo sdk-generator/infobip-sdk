@@ -26,7 +26,7 @@ final class PersonSummaryApiResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Facts compiled across this person's interactions, holding the most recently observed value for each fact name. Empty list if no facts were extracted.
      */
-    public \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryApiResponse\FactsCollection $facts;
+    public \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryFactApiResponseArray $facts;
     /**
      * LLM-generated summary of this person's interaction history.
      * Example: "Returning customer who recently upgraded their mobile plan and has repeatedly asked about international roaming fees."
@@ -37,7 +37,7 @@ final class PersonSummaryApiResponse extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'facts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->facts = new \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryApiResponse\FactsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryFactApiResponse::class)) : parent::assignMember($name, $value),
+            'facts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->facts = new \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryFactApiResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\PersonSummaryFactApiResponse::class)) : parent::assignMember($name, $value),
             'summary' => is_string($value) ? $this->summary = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

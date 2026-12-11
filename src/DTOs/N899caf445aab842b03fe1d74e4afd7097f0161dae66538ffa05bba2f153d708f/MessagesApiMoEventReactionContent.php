@@ -16,7 +16,7 @@ final class MessagesApiMoEventReactionContent extends \InfobipSDK\DTOs\N899caf44
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ReactionActionType $action;
+    public \InfobipSDK\Enums\ReactionActionTypeEnum $action;
     /**
      * Emoji used in the reaction.
      */
@@ -25,7 +25,7 @@ final class MessagesApiMoEventReactionContent extends \InfobipSDK\DTOs\N899caf44
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ReactionActionType::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\ReactionActionTypeEnum::from($value) : parent::assignMember($name, $value),
             'emoji' => is_string($value) ? $this->emoji = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

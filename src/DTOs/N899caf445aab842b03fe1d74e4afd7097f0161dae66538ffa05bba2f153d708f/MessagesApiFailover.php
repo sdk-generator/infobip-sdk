@@ -15,7 +15,7 @@ final class MessagesApiFailover extends \SDKGenerator\Runtime\DTO
         'channel',
     ];
 
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\OutboundMessageChannel $channel;
+    public \InfobipSDK\Enums\OutboundMessageChannelEnum $channel;
     public \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageContent $content;
     /**
      * Sender for channel specified above.
@@ -26,7 +26,7 @@ final class MessagesApiFailover extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\OutboundMessageChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\OutboundMessageChannelEnum::from($value) : parent::assignMember($name, $value),
             'content' => $value instanceof \stdClass ? $this->content = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageContent($value) : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
             'validityPeriod' => $value instanceof \stdClass ? $this->validityPeriod = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\ValidityPeriod($value) : parent::assignMember($name, $value),

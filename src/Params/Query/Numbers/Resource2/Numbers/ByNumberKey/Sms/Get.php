@@ -6,12 +6,7 @@ namespace InfobipSDK\Params\Query\Numbers\Resource2\Numbers\ByNumberKey\Sms;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'limit' => 'limit',
-            'page' => 'page',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

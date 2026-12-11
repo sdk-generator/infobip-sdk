@@ -28,13 +28,13 @@ final class DeliveryTimeWindow extends \SDKGenerator\Runtime\DTO
     /**
      * Days which are included in the delivery time window.
      */
-    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\DeliveryTimeWindow\DaysCollection $days {
+    public \InfobipSDK\Collections\DeliveryDayEnumArray $days {
         set {
             $this->assigning('days', $value);
             $this->days = $value;
         }
     }
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\DeliveryTimeZone $deliveryTimeZone;
+    public \InfobipSDK\Enums\DeliveryTimeZoneEnum $deliveryTimeZone;
     /**
      * Exact time of day in which the sending can start. Consists of hour and minute properties, both mandatory. Time is expressed in the UTC time zone. Formatted as <code>HH:mm</code>.
      * Example: "08:35"
@@ -49,7 +49,7 @@ final class DeliveryTimeWindow extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'deliveryTimeZone' => is_string($value) ? $this->deliveryTimeZone = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\DeliveryTimeZone::from($value) : parent::assignMember($name, $value),
+            'deliveryTimeZone' => is_string($value) ? $this->deliveryTimeZone = \InfobipSDK\Enums\DeliveryTimeZoneEnum::from($value) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

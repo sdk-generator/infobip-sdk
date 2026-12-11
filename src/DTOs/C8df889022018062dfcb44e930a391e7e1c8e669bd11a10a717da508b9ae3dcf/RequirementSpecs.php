@@ -12,5 +12,5 @@ final class RequirementSpecs extends \SDKGenerator\Runtime\DTO
     /**
      * List of requirements needed for the resource request.
      */
-    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\AlphaResourceOrderApiDoc\AdditionalRequirementsCollection $requirements;
+    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\RequirementSpecArray $requirements;
 }

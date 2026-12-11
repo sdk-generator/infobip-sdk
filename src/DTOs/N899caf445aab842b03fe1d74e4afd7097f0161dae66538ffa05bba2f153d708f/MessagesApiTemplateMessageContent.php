@@ -15,7 +15,7 @@ final class MessagesApiTemplateMessageContent extends \SDKGenerator\Runtime\DTO
     /**
      * List of buttons of a template message. Supported `type` values depend on `channel`: `WHATSAPP` supports QUICK_REPLY, OPEN_URL, PHONE_NUMBER, FLOW, COPY_CODE, CATALOG, MULTI_PRODUCT; `KAKAO_ALIM` supports URL_WITH_TEXT, APP_LINK, BOT_KEYWORD, CHATBOT_SWITCH, DELIVERY_TRACKING, MESSAGE_DELIVERY, ADD_CHANNEL.
      */
-    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateMessageContent\ButtonsCollection $buttons;
+    public \InfobipSDK\Collections\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateButtonArray $buttons;
     /**
      * Expiration time of a limited-time offer template message. Has the following format: yyyy-MM-dd'T'HH:mm:ss.SSSZ.
      */

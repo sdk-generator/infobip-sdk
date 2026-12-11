@@ -57,6 +57,7 @@ final class SessionInformationExample extends \SDKGenerator\Runtime\DTO
             'componentSessionId' => is_string($value) ? $this->componentSessionId = $value : parent::assignMember($name, $value),
             'endUserDestination' => is_string($value) ? $this->endUserDestination = $value : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
+            'externalMetadata' => $value instanceof \stdClass ? $this->externalMetadata = new \InfobipSDK\DTOs\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\SessionInformationExample\ExternalMetadataMap($value) : parent::assignMember($name, $value),
             'sessionId' => is_string($value) ? $this->sessionId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

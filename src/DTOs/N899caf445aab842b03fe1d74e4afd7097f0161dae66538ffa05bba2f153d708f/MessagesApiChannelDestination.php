@@ -26,7 +26,7 @@ final class MessagesApiChannelDestination extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\Channel $channel;
+    public \InfobipSDK\Enums\Channel\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fEnum $channel;
     /**
      * The ID that uniquely identifies the message sent.
      *
@@ -51,7 +51,7 @@ final class MessagesApiChannelDestination extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\Channel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\Channel\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fEnum::from($value) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

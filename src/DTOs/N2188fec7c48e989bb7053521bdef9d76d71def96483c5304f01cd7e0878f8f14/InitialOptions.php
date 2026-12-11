@@ -15,7 +15,7 @@ final class InitialOptions extends \SDKGenerator\Runtime\DTO
      * User will be able to initiate the audio call.
      */
     public bool $audio;
-    public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CameraFacingMode $cameraFacingMode;
+    public \InfobipSDK\Enums\CameraFacingModeEnum $cameraFacingMode;
     /**
      * User will be muted once the call is established.
      */
@@ -33,7 +33,7 @@ final class InitialOptions extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'audio' => is_bool($value) ? $this->audio = $value : parent::assignMember($name, $value),
-            'cameraFacingMode' => is_string($value) ? $this->cameraFacingMode = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CameraFacingMode::from($value) : parent::assignMember($name, $value),
+            'cameraFacingMode' => is_string($value) ? $this->cameraFacingMode = \InfobipSDK\Enums\CameraFacingModeEnum::from($value) : parent::assignMember($name, $value),
             'muted' => is_bool($value) ? $this->muted = $value : parent::assignMember($name, $value),
             'settings' => is_bool($value) ? $this->settings = $value : parent::assignMember($name, $value),
             'video' => is_bool($value) ? $this->video = $value : parent::assignMember($name, $value),

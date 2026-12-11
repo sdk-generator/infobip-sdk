@@ -28,7 +28,7 @@ final class MmsOutboundContent extends \SDKGenerator\Runtime\DTO
     /**
      * Content of the message being sent.
      */
-    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MmsOutboundContent\MessageSegmentsCollection $messageSegments {
+    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MmsOutboundSegmentArray $messageSegments {
         set {
             $this->assigning('messageSegments', $value);
             $this->messageSegments = $value;

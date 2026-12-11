@@ -23,14 +23,6 @@ final class Items extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -101,14 +93,6 @@ final class Items extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -181,14 +165,6 @@ final class Items extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -225,7 +201,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Collections\\DeprecatedAppendListItemsBodyArray\\ItemsBodyCollection',
+            'type' => '\\InfobipSDK\\Collections\\OnDetectingArray',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -239,7 +215,7 @@ final class Items extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function post(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\Collections\DeprecatedAppendListItemsBodyArray\ItemsBodyCollection $body): mixed
+    public function post(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\Collections\OnDetectingArray $body): mixed
     {
         /** @var mixed $result */
         $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body);
@@ -263,14 +239,6 @@ final class Items extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -307,7 +275,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\DTOs\\People\\Resource2\\Persons\\ByPersonId\\Lists\\ByListName\\Items\\ByItemId\\Patch',
+            'type' => '\\stdClass',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -321,7 +289,7 @@ final class Items extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function patchByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Patch $body): mixed
+    public function patchByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \stdClass $body): mixed
     {
         /** @var mixed $result */
         $result = $this->executeInputs(self::operation(self::PATCH_BY_ITEM_ID), path: $identifier, body: $body);
@@ -345,14 +313,6 @@ final class Items extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -389,7 +349,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\DTOs\\People\\Resource2\\Persons\\ByPersonId\\Lists\\ByListName\\Items\\ByItemId\\Put',
+            'type' => '\\stdClass',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -403,7 +363,7 @@ final class Items extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function putByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Put $body): mixed
+    public function putByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \stdClass $body): mixed
     {
         /** @var mixed $result */
         $result = $this->executeInputs(self::operation(self::PUT_BY_ITEM_ID), path: $identifier, body: $body);

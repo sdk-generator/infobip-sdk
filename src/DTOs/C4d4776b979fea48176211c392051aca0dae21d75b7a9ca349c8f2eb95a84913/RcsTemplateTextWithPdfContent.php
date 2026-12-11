@@ -32,11 +32,11 @@ final class RcsTemplateTextWithPdfContent extends \InfobipSDK\DTOs\C4d4776b979fe
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\MessageOrder $messageOrder;
+    public \InfobipSDK\Enums\MessageOrderEnum $messageOrder;
     /**
      * List of suggestions.
      */
-    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateInnerCardContent\SuggestionsCollection $suggestions {
+    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsTemplateSuggestionArray $suggestions {
         set {
             $this->assigning('suggestions', $value);
             $this->suggestions = $value;
@@ -65,7 +65,7 @@ final class RcsTemplateTextWithPdfContent extends \InfobipSDK\DTOs\C4d4776b979fe
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'messageOrder' => is_string($value) ? $this->messageOrder = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\MessageOrder::from($value) : parent::assignMember($name, $value),
+            'messageOrder' => is_string($value) ? $this->messageOrder = \InfobipSDK\Enums\MessageOrderEnum::from($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

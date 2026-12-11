@@ -40,7 +40,7 @@ final class Routing extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * The order of rules inside routing is essential for proper routing, as rules match in the provided order. The first rule matching the message will be used.
      * <a href="https://www.infobip.com/docs/conversations/supervisor-guide#queues-and-routing" target="_blank">More info</a>
      */
-    public static function put(\InfobipSDK\Collections\RoutingBodyCollection $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
+    public static function put(\InfobipSDK\Collections\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\CreateRuleApiRequestArray $body): \InfobipSDK\DTOs\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\StatusCodeResponse
     {
         return self::client()->resource(\InfobipSDK\Resources\Ccaas\Resource1\Routing::class)->put($body);
     }

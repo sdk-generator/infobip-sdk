@@ -26,7 +26,7 @@ final class ResponseEnvelopeMessageResponseMessageResponseDetails extends \SDKGe
     /**
      * An array of message objects of a single message or multiple messages sent under one bulk ID.
      */
-    public \InfobipSDK\Collections\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ResponseEnvelopeMessageResponseMessageResponseDetails\MessagesCollection $messages {
+    public \InfobipSDK\Collections\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\MessageResponseMessageResponseDetailsArray $messages {
         set {
             $this->assigning('messages', $value);
             $this->messages = $value;
@@ -37,7 +37,7 @@ final class ResponseEnvelopeMessageResponseMessageResponseDetails extends \SDKGe
     {
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
-            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ResponseEnvelopeMessageResponseMessageResponseDetails\MessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\MessageResponseMessageResponseDetails::class)) : parent::assignMember($name, $value),
+            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\MessageResponseMessageResponseDetailsArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\MessageResponseMessageResponseDetails::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -15,26 +15,19 @@ final class PushDestinationMultiple extends \InfobipSDK\DTOs\Be899aa87631e28acaf
         'type',
     ];
 
-    protected const array PROPERTY_MAP = [
-        '$and' => 'And_',
-        '$or' => 'Or_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'And_' => '$and',
-        'Or_' => '$or',
-    ];
-
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
     /**
      * Segment recipients by including different filters by `and` operator, over multiple destination address types. Learn more about [custom attributes](https://www.infobip.com/docs/mobile-push/mobile-push-over-api#push-over-api-multiple-persons-device-attributes)
      */
-    public \InfobipSDK\Collections\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushDestinationMultiple\AndCollection $And_;
+    #[\SDKGenerator\Runtime\Wire('$and')]
+    public \InfobipSDK\Collections\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushDestinationMultiple\AndMapArray $And;
     /**
      * Segment recipients by including different filters by `or` operator, over multiple destination address types. Learn more about [custom attributes](https://www.infobip.com/docs/mobile-push/mobile-push-over-api#push-over-api-multiple-persons-device-attributes)
      */
-    public \InfobipSDK\Collections\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushDestinationMultiple\OrCollection $Or_;
+    #[\SDKGenerator\Runtime\Wire('$or')]
+    public \InfobipSDK\Collections\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushDestinationMultiple\OrMapArray $Or;
     /**
      * Set to true to only send messages to push devices which are marked as primary devices. By default, messages will be sent to all targeted devices, including both primary and non-primary.
      */

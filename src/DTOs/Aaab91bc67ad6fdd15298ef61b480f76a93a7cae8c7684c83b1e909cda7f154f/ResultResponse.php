@@ -15,11 +15,11 @@ final class ResultResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Advanced silent mobile verification request result.
      */
-    public \InfobipSDK\Enums\Aaab91bc67ad6fdd15298ef61b480f76a93a7cae8c7684c83b1e909cda7f154f\ResultResponse\ResultEnum $result;
+    public \InfobipSDK\Enums\Result\Aaab91bc67ad6fdd15298ef61b480f76a93a7cae8c7684c83b1e909cda7f154fResultResponseEnum $result;
     /**
      * Advanced silent mobile verification request status.
      */
-    public \InfobipSDK\Enums\Aaab91bc67ad6fdd15298ef61b480f76a93a7cae8c7684c83b1e909cda7f154f\ResultResponse\StatusEnum $status;
+    public \InfobipSDK\Enums\Status\ResultResponseEnum $status;
     /**
      * Unique request identifier. This value was returned on advanced silent mobile verification request.
      */
@@ -29,8 +29,8 @@ final class ResultResponse extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'error' => $value instanceof \stdClass ? $this->error = new \InfobipSDK\DTOs\N4503c9be2d8553d1e8648e283b9ba9017ae14f51177b500d7b5df7dc4842e4d2\ErrorInfoResponse($value) : parent::assignMember($name, $value),
-            'result' => is_string($value) ? $this->result = \InfobipSDK\Enums\Aaab91bc67ad6fdd15298ef61b480f76a93a7cae8c7684c83b1e909cda7f154f\ResultResponse\ResultEnum::from($value) : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Aaab91bc67ad6fdd15298ef61b480f76a93a7cae8c7684c83b1e909cda7f154f\ResultResponse\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'result' => is_string($value) ? $this->result = \InfobipSDK\Enums\Result\Aaab91bc67ad6fdd15298ef61b480f76a93a7cae8c7684c83b1e909cda7f154fResultResponseEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Status\ResultResponseEnum::from($value) : parent::assignMember($name, $value),
             'token' => is_string($value) ? $this->token = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

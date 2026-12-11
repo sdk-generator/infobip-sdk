@@ -44,7 +44,7 @@ final class RcsSenderBaseData extends \SDKGenerator\Runtime\DTO
             $this->bannerUrl = $value;
         }
     }
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderBillingCategory $billingCategory;
+    public \InfobipSDK\Enums\RcsSenderBillingCategoryEnum $billingCategory;
     public \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsBrand $brand;
     /**
      * Theme color of the sender that is visible to the user on mobile device. Must be in hex format and contrast ratio must be at least 4.5:1 for white.
@@ -62,7 +62,7 @@ final class RcsSenderBaseData extends \SDKGenerator\Runtime\DTO
      * Google Agent ID associated with this sender.
      */
     public string $googleAgentId;
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\HostingRegion $hostingRegion;
+    public \InfobipSDK\Enums\HostingRegionEnum $hostingRegion;
     /**
      * URL of the logo image associated with the sender and displayed to the user on mobile device. It must be in JPG / JPEG or PNG format and it must be in 224 x 224 resolution (width x height). Maximum 51,200 bytes. Maximum URL length is 2048 characters.
      */
@@ -76,30 +76,30 @@ final class RcsSenderBaseData extends \SDKGenerator\Runtime\DTO
      * Unique identifier of Sender entity for RCS channel within Infobip platform.
      */
     public string $senderName;
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderStatus $senderStatus;
+    public \InfobipSDK\Enums\RcsSenderStatusEnum $senderStatus;
     /**
      * Timestamp when sender has been updated last time. (ISO 8601-style timestamp)
      * Format: date-time
      */
     public string $updatedAt;
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsUseCase $useCase;
+    public \InfobipSDK\Enums\RcsUseCaseEnum $useCase;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'bannerUrl' => is_string($value) ? $this->bannerUrl = $value : parent::assignMember($name, $value),
-            'billingCategory' => is_string($value) ? $this->billingCategory = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderBillingCategory::from($value) : parent::assignMember($name, $value),
+            'billingCategory' => is_string($value) ? $this->billingCategory = \InfobipSDK\Enums\RcsSenderBillingCategoryEnum::from($value) : parent::assignMember($name, $value),
             'brand' => $value instanceof \stdClass ? $this->brand = new \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsBrand($value) : parent::assignMember($name, $value),
             'color' => is_string($value) ? $this->color = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
             'googleAgentId' => is_string($value) ? $this->googleAgentId = $value : parent::assignMember($name, $value),
-            'hostingRegion' => is_string($value) ? $this->hostingRegion = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\HostingRegion::from($value) : parent::assignMember($name, $value),
+            'hostingRegion' => is_string($value) ? $this->hostingRegion = \InfobipSDK\Enums\HostingRegionEnum::from($value) : parent::assignMember($name, $value),
             'logoUrl' => is_string($value) ? $this->logoUrl = $value : parent::assignMember($name, $value),
             'senderName' => is_string($value) ? $this->senderName = $value : parent::assignMember($name, $value),
-            'senderStatus' => is_string($value) ? $this->senderStatus = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderStatus::from($value) : parent::assignMember($name, $value),
+            'senderStatus' => is_string($value) ? $this->senderStatus = \InfobipSDK\Enums\RcsSenderStatusEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
-            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsUseCase::from($value) : parent::assignMember($name, $value),
+            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\RcsUseCaseEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

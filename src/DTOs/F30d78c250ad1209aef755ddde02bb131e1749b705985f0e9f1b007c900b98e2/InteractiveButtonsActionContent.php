@@ -25,7 +25,7 @@ final class InteractiveButtonsActionContent extends \SDKGenerator\Runtime\DTO
     /**
      * An array of buttons sent in a message. It can have up to three buttons.
      */
-    public \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveButtonsActionContent\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveButtonContentArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

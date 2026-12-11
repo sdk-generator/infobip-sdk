@@ -26,14 +26,6 @@ final class Nodes extends \InfobipSDK\Client
         'success' => [
             201,
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -101,14 +93,6 @@ final class Nodes extends \InfobipSDK\Client
         'success' => [
             204,
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -165,14 +149,6 @@ final class Nodes extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -199,7 +175,7 @@ final class Nodes extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\InfobipSDK\\Collections\\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\\PageTreeNodeResponse\\ResultsCollection',
+        'responseType' => '\\InfobipSDK\\Collections\\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\\TreeNodeResponseArray',
     ];
 
     /**
@@ -207,9 +183,9 @@ final class Nodes extends \InfobipSDK\Client
      *
      * Returns the direct children of a specific content tree node.
      */
-    public function getByNodeId(string $nodeId): \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTreeNodeResponse\ResultsCollection
+    public function getByNodeId(string $nodeId): \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponseArray
     {
-        /** @var \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\PageTreeNodeResponse\ResultsCollection $result */
+        /** @var \InfobipSDK\Collections\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\TreeNodeResponseArray $result */
         $result = $this->executeInputs(self::operation(self::GET_BY_NODE_ID), path: ['nodeId' => $nodeId]);
         return $result;
     }
@@ -230,14 +206,6 @@ final class Nodes extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [

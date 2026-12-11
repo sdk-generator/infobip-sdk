@@ -6,22 +6,7 @@ namespace InfobipSDK\Params\Query\Calls\Resource1\Recordings\Calls;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'callId' => 'callId',
-            'callsConfigurationId' => 'callsConfigurationId',
-            'direction' => 'direction',
-            'endTimeBefore' => 'endTimeBefore',
-            'endpointIdentifier' => 'endpointIdentifier',
-            'endpointType' => 'endpointType',
-            'entityId' => 'entityId',
-            'location' => 'location',
-            'page' => 'page',
-            'size' => 'size',
-            'startTimeAfter' => 'startTimeAfter',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [
@@ -38,12 +23,12 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?string $applicationId;
     public ?string $callId;
     public ?string $callsConfigurationId;
-    public ?\InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallDirection $direction;
+    public ?\InfobipSDK\Enums\CallDirectionEnum $direction;
     public ?string $endTimeBefore;
     public ?string $endpointIdentifier;
-    public ?\InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallEndpointType $endpointType;
+    public ?\InfobipSDK\Enums\CallEndpointTypeEnum $endpointType;
     public ?string $entityId;
-    public ?\InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingLocation $location;
+    public ?\InfobipSDK\Enums\RecordingLocation\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum $location;
     public ?int $page {
         set {
             $this->assigning('page', $value);
@@ -58,7 +43,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     }
     public ?string $startTimeAfter;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $applicationId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $callId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $callsConfigurationId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallDirection|null|\SDKGenerator\Runtime\Omitted $direction = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $endTimeBefore = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $endpointIdentifier = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallEndpointType|null|\SDKGenerator\Runtime\Omitted $endpointType = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingLocation|null|\SDKGenerator\Runtime\Omitted $location = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $startTimeAfter = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $applicationId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $callId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $callsConfigurationId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\CallDirectionEnum|null|\SDKGenerator\Runtime\Omitted $direction = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $endTimeBefore = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $endpointIdentifier = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\CallEndpointTypeEnum|null|\SDKGenerator\Runtime\Omitted $endpointType = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\RecordingLocation\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum|null|\SDKGenerator\Runtime\Omitted $location = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $startTimeAfter = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($applicationId !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->applicationId = $applicationId;

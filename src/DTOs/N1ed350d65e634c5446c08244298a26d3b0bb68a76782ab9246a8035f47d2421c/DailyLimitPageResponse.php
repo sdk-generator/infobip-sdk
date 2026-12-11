@@ -20,13 +20,13 @@ final class DailyLimitPageResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of daily limits.
      */
-    public \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse\LimitsCollection $results;
+    public \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'paging' => $value instanceof \stdClass ? $this->paging = new \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\PageInfo($value) : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitListResponse\LimitsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimit::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \InfobipSDK\Collections\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimitArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N1ed350d65e634c5446c08244298a26d3b0bb68a76782ab9246a8035f47d2421c\DailyLimit::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

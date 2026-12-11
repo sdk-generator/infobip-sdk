@@ -54,7 +54,7 @@ final class WhatsAppData extends \SDKGenerator\Runtime\DTO
      * URL of the audio file sent in the WhatsApp message. Max 2048 characters. Supported audio types are AAC, AMR, MP3, OPUS. Maximum audio size is 16MB.
      */
     public string $audioUrl;
-    public \InfobipSDK\Collections\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\WhatsAppData\ContactsCollection $contacts;
+    public \InfobipSDK\Collections\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ContactArray $contacts;
     /**
      * URL of the file sent in the WhatsApp message. Max 2048 characters. Supported file types are PDF, DOC(X), PPT(X), XLS(X). Maximum file size is 100MB.
      */
@@ -99,7 +99,7 @@ final class WhatsAppData extends \SDKGenerator\Runtime\DTO
     /**
      * Template parameters values ordered as registered in template
      */
-    public \InfobipSDK\Collections\StringCollection $templateData;
+    public \TypedArray\StringArray $templateData;
     /**
      * Template name
      */
@@ -127,7 +127,7 @@ final class WhatsAppData extends \SDKGenerator\Runtime\DTO
             $this->validityPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\TimeUnit $validityPeriodTimeUnit;
+    public \InfobipSDK\Enums\TimeUnit\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum $validityPeriodTimeUnit;
     /**
      * URL of the video sent in the WhatsApp message. Max 2048 characters. Supported video types are MP4, 3GPP. Maximum video size is 16MB.
      */
@@ -138,7 +138,7 @@ final class WhatsAppData extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'address' => is_string($value) ? $this->address = $value : parent::assignMember($name, $value),
             'audioUrl' => is_string($value) ? $this->audioUrl = $value : parent::assignMember($name, $value),
-            'contacts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts = new \InfobipSDK\Collections\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\WhatsAppData\ContactsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Contact::class)) : parent::assignMember($name, $value),
+            'contacts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contacts = new \InfobipSDK\Collections\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ContactArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Contact::class)) : parent::assignMember($name, $value),
             'fileUrl' => is_string($value) ? $this->fileUrl = $value : parent::assignMember($name, $value),
             'imageUrl' => is_string($value) ? $this->imageUrl = $value : parent::assignMember($name, $value),
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
@@ -147,12 +147,12 @@ final class WhatsAppData extends \SDKGenerator\Runtime\DTO
             'longitude' => is_float($value) ? $this->longitude = $value : parent::assignMember($name, $value),
             'mediaTemplateData' => $value instanceof \stdClass ? $this->mediaTemplateData = new \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\MediaTemplateData($value) : parent::assignMember($name, $value),
             'previewUrl' => is_bool($value) ? $this->previewUrl = $value : parent::assignMember($name, $value),
-            'templateData' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->templateData = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'templateData' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->templateData = $list : parent::assignMember($name, $value),
             'templateName' => is_string($value) ? $this->templateName = $value : parent::assignMember($name, $value),
             'templateNamespace' => is_string($value) ? $this->templateNamespace = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'validityPeriod' => is_int($value) ? $this->validityPeriod = $value : parent::assignMember($name, $value),
-            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\TimeUnit::from($value) : parent::assignMember($name, $value),
+            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\TimeUnit\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum::from($value) : parent::assignMember($name, $value),
             'videoUrl' => is_string($value) ? $this->videoUrl = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

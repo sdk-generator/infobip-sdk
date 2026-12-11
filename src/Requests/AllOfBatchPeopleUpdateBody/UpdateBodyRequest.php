@@ -9,5 +9,5 @@ final class UpdateBodyRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of people.
      */
-    public \InfobipSDK\Collections\AllOfBatchPeopleUpdateBody\UpdateBodyPeopleCollection $people;
+    public \InfobipSDK\Collections\Requests\AllOfBatchPeopleUpdateBody\UpdateBodyPeopleRequestArray $people;
 }

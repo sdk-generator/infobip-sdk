@@ -63,7 +63,7 @@ class CampaignBuilderRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Campaign type.
      */
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderRequest\CampaignTypeEnum $campaignType;
+    public \InfobipSDK\Enums\CampaignType\BuilderRequestEnum $campaignType;
     /**
      * Campaign contact email.
      * Format: email
@@ -77,7 +77,7 @@ class CampaignBuilderRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Campaign opt-in methods.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderRequest\InMethodsCollection $optInMethods {
+    public \InfobipSDK\Collections\CampaignBuilderOptInMethodEnumArray $optInMethods {
         set {
             $this->assigning('optInMethods', $value);
             $this->optInMethods = $value;
@@ -89,7 +89,7 @@ class CampaignBuilderRequest extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'brandId' => is_string($value) ? $this->brandId = $value : parent::assignMember($name, $value),
             'campaignIntent' => is_string($value) ? $this->campaignIntent = $value : parent::assignMember($name, $value),
-            'campaignType' => is_string($value) ? $this->campaignType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignBuilderRequest\CampaignTypeEnum::from($value) : parent::assignMember($name, $value),
+            'campaignType' => is_string($value) ? $this->campaignType = \InfobipSDK\Enums\CampaignType\BuilderRequestEnum::from($value) : parent::assignMember($name, $value),
             'contactEmail' => is_string($value) ? $this->contactEmail = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

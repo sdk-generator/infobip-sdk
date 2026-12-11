@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource1\Senders\BySender\Flows\ByFlowId;
 
-final class Preview extends \SDKGenerator\Runtime\DTO
+final class Preview extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'flowId',
         'sender',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'flowId' => 'flowId',
-            'sender' => 'sender',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -39,5 +31,12 @@ final class Preview extends \SDKGenerator\Runtime\DTO
             $this->assigning('sender', $value);
             $this->sender = $value;
         }
+    }
+
+    public function __construct(string $flowId, string $sender)
+    {
+        $this->flowId = $flowId;
+        $this->sender = $sender;
+        $this->validateLevel('request');
     }
 }

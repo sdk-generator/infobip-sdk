@@ -94,7 +94,7 @@ final class MergePersonV3DocsSchema extends \SDKGenerator\Runtime\DTO
     /**
      * List of phones, emails and other information how a person can be contacted.
      */
-    public \InfobipSDK\Collections\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergePersonV3DocsSchema\ContactInformationCollection $contactInformation;
+    public \InfobipSDK\Collections\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergeContactInformationV3DocsSchemaArray $contactInformation;
     /**
      * Person's country, 50 characters max.
      * Example: "United Kingdom"
@@ -115,7 +115,7 @@ final class MergePersonV3DocsSchema extends \SDKGenerator\Runtime\DTO
      * Example: "5"
      */
     public string $createdBy;
-    public \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\OriginV3 $createdFrom;
+    public \InfobipSDK\Enums\OriginV3Enum $createdFrom;
     /**
      * List of custom attributes for the person, 4096 characters max per value.
      * Example: {"Contract Expiry":"2024-06-12","Company":"ACME"}
@@ -141,7 +141,7 @@ final class MergePersonV3DocsSchema extends \SDKGenerator\Runtime\DTO
             $this->firstName = $value;
         }
     }
-    public \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonGenderV3 $gender;
+    public \InfobipSDK\Enums\PushApiGenderEnum $gender;
     /**
      * Unique id of the entity.
      * Example: 1
@@ -178,7 +178,7 @@ final class MergePersonV3DocsSchema extends \SDKGenerator\Runtime\DTO
      * Example: "5"
      */
     public string $modifiedBy;
-    public \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\OriginV3 $modifiedFrom;
+    public \InfobipSDK\Enums\OriginV3Enum $modifiedFrom;
     /**
      * Person's nick name, 50 characters max.
      * Example: "Janey"
@@ -209,13 +209,13 @@ final class MergePersonV3DocsSchema extends \SDKGenerator\Runtime\DTO
      * List of tags that this person has.
      * Example: ["tag1","tag2"]
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $tags {
+    public \TypedArray\StringArray $tags {
         set {
             $this->assigning('tags', $value);
             $this->tags = $value;
         }
     }
-    public \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonTypeV3 $type;
+    public \InfobipSDK\Enums\PersonTypeV3Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -223,25 +223,27 @@ final class MergePersonV3DocsSchema extends \SDKGenerator\Runtime\DTO
             'address' => is_string($value) ? $this->address = $value : parent::assignMember($name, $value),
             'birthDate' => is_string($value) ? $this->birthDate = $value : parent::assignMember($name, $value),
             'city' => is_string($value) ? $this->city = $value : parent::assignMember($name, $value),
-            'contactInformation' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contactInformation = new \InfobipSDK\Collections\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergePersonV3DocsSchema\ContactInformationCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergeContactInformationV3DocsSchema::class)) : parent::assignMember($name, $value),
+            'computedAttributes' => $value instanceof \stdClass ? $this->computedAttributes = new \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergePersonV3DocsSchema\ComputedAttributesMap($value) : parent::assignMember($name, $value),
+            'contactInformation' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->contactInformation = new \InfobipSDK\Collections\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergeContactInformationV3DocsSchemaArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergeContactInformationV3DocsSchema::class)) : parent::assignMember($name, $value),
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'createdBy' => is_string($value) ? $this->createdBy = $value : parent::assignMember($name, $value),
-            'createdFrom' => is_string($value) ? $this->createdFrom = \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\OriginV3::from($value) : parent::assignMember($name, $value),
+            'createdFrom' => is_string($value) ? $this->createdFrom = \InfobipSDK\Enums\OriginV3Enum::from($value) : parent::assignMember($name, $value),
+            'customAttributes' => $value instanceof \stdClass ? $this->customAttributes = new \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\MergePersonV3DocsSchema\CustomAttributesMap($value) : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'firstName' => is_string($value) ? $this->firstName = $value : parent::assignMember($name, $value),
-            'gender' => is_string($value) ? $this->gender = \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonGenderV3::from($value) : parent::assignMember($name, $value),
+            'gender' => is_string($value) ? $this->gender = \InfobipSDK\Enums\PushApiGenderEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'lastName' => is_string($value) ? $this->lastName = $value : parent::assignMember($name, $value),
             'middleName' => is_string($value) ? $this->middleName = $value : parent::assignMember($name, $value),
             'modifiedAt' => is_string($value) ? $this->modifiedAt = $value : parent::assignMember($name, $value),
             'modifiedBy' => is_string($value) ? $this->modifiedBy = $value : parent::assignMember($name, $value),
-            'modifiedFrom' => is_string($value) ? $this->modifiedFrom = \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\OriginV3::from($value) : parent::assignMember($name, $value),
+            'modifiedFrom' => is_string($value) ? $this->modifiedFrom = \InfobipSDK\Enums\OriginV3Enum::from($value) : parent::assignMember($name, $value),
             'nickName' => is_string($value) ? $this->nickName = $value : parent::assignMember($name, $value),
             'preferredLanguage' => is_string($value) ? $this->preferredLanguage = $value : parent::assignMember($name, $value),
             'profilePicture' => is_string($value) ? $this->profilePicture = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->tags = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonTypeV3::from($value) : parent::assignMember($name, $value),
+            'tags' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->tags = $list : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PersonTypeV3Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

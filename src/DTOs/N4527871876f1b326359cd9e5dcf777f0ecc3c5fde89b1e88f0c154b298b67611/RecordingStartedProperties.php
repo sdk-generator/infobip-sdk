@@ -28,15 +28,16 @@ final class RecordingStartedProperties extends \SDKGenerator\Runtime\DTO
      * Custom name for the recording's zip file.
      */
     public string $filePrefix;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingType $recordingType;
+    public \InfobipSDK\Enums\RecordingTypeEnum $recordingType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'composedFileId' => is_string($value) ? $this->composedFileId = $value : parent::assignMember($name, $value),
             'composition' => is_bool($value) ? $this->composition = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingStartedProperties\CustomDataMap($value) : parent::assignMember($name, $value),
             'filePrefix' => is_string($value) ? $this->filePrefix = $value : parent::assignMember($name, $value),
-            'recordingType' => is_string($value) ? $this->recordingType = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingType::from($value) : parent::assignMember($name, $value),
+            'recordingType' => is_string($value) ? $this->recordingType = \InfobipSDK\Enums\RecordingTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

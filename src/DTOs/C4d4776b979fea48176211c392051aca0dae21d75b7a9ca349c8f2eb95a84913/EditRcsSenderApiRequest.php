@@ -54,7 +54,7 @@ final class EditRcsSenderApiRequest extends \SDKGenerator\Runtime\DTO
             $this->bannerUrl = $value;
         }
     }
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderBillingCategory $billingCategory;
+    public \InfobipSDK\Enums\RcsSenderBillingCategoryEnum $billingCategory;
     /**
      * Theme color of the sender that is visible to the user on mobile device. Must be in hex format and contrast ratio must be at least 4.5:1 for white.
      */
@@ -85,7 +85,7 @@ final class EditRcsSenderApiRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of email contacts associated with the sender and displayed to the user on mobile device. Required if phone and website are not provided. Currently, only one entry is supported.
      */
-    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest\EmailsCollection $emails;
+    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\EmailArray $emails;
     /**
      * URL of the logo image associated with the sender and displayed to the user on mobile device. It must be in JPG / JPEG or PNG format and it must be in 224 x 224 resolution (width x height). Maximum 51,200 bytes. Maximum URL length is 2048 characters.
      */
@@ -98,32 +98,32 @@ final class EditRcsSenderApiRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of phone contacts associated with the sender and displayed to the user on mobile device. Required if email and website are not provided. Currently, only one entry is supported.
      */
-    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest\PhonesCollection $phones;
+    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\PhoneArray $phones;
     public \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\PlatformParameters $platform;
     public \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\PrivacyWebAddress $privacy;
     public \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\TermsWebAddress $termsOfService;
-    public \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsUseCase $useCase;
+    public \InfobipSDK\Enums\RcsUseCaseEnum $useCase;
     /**
      * List of websites associated with the sender and displayed to the user on mobile device. Required if phone and email are not provided. Currently, only one entry is supported.
      */
-    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest\WebsitesCollection $websites;
+    public \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\WebsiteWebAddressArray $websites;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'bannerUrl' => is_string($value) ? $this->bannerUrl = $value : parent::assignMember($name, $value),
-            'billingCategory' => is_string($value) ? $this->billingCategory = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsSenderBillingCategory::from($value) : parent::assignMember($name, $value),
+            'billingCategory' => is_string($value) ? $this->billingCategory = \InfobipSDK\Enums\RcsSenderBillingCategoryEnum::from($value) : parent::assignMember($name, $value),
             'color' => is_string($value) ? $this->color = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
-            'emails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->emails = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest\EmailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\Email::class)) : parent::assignMember($name, $value),
+            'emails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->emails = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\EmailArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\Email::class)) : parent::assignMember($name, $value),
             'logoUrl' => is_string($value) ? $this->logoUrl = $value : parent::assignMember($name, $value),
-            'phones' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->phones = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest\PhonesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\Phone::class)) : parent::assignMember($name, $value),
+            'phones' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->phones = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\PhoneArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\Phone::class)) : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\PlatformParameters($value) : parent::assignMember($name, $value),
             'privacy' => $value instanceof \stdClass ? $this->privacy = new \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\PrivacyWebAddress($value) : parent::assignMember($name, $value),
             'termsOfService' => $value instanceof \stdClass ? $this->termsOfService = new \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\TermsWebAddress($value) : parent::assignMember($name, $value),
-            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\RcsUseCase::from($value) : parent::assignMember($name, $value),
-            'websites' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->websites = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\CreateRcsSenderApiRequest\WebsitesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\WebsiteWebAddress::class)) : parent::assignMember($name, $value),
+            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\RcsUseCaseEnum::from($value) : parent::assignMember($name, $value),
+            'websites' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->websites = new \InfobipSDK\Collections\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\WebsiteWebAddressArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\C4d4776b979fea48176211c392051aca0dae21d75b7a9ca349c8f2eb95a84913\WebsiteWebAddress::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

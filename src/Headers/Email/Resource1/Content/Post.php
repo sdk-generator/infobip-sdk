@@ -10,27 +10,12 @@ final class Post extends \SDKGenerator\Runtime\Headers
         'XContentId',
         'XMediaType',
     ];
-    public const array OPERATION_FIELDS = [
-        'header' => [
-            'X-Content-Id' => 'XContentId',
-            'X-Media-Type' => 'XMediaType',
-            'X-Validity-Period-Minutes' => 'XValidityPeriodMinutes',
-        ],
-    ];
 
-    protected const array PROPERTY_MAP = [
-        'X-Content-Id' => 'XContentId',
-        'X-Media-Type' => 'XMediaType',
-        'X-Validity-Period-Minutes' => 'XValidityPeriodMinutes',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'XContentId' => 'X-Content-Id',
-        'XMediaType' => 'X-Media-Type',
-        'XValidityPeriodMinutes' => 'X-Validity-Period-Minutes',
-    ];
-
+    #[\SDKGenerator\Runtime\Wire('X-Content-Id')]
     public string $XContentId;
+    #[\SDKGenerator\Runtime\Wire('X-Media-Type')]
     public string $XMediaType;
+    #[\SDKGenerator\Runtime\Wire('X-Validity-Period-Minutes')]
     public ?string $XValidityPeriodMinutes;
 
     public function __construct(string $XContentId, string $XMediaType, string|null|\SDKGenerator\Runtime\Omitted $XValidityPeriodMinutes = \SDKGenerator\Runtime\Omitted::Value)

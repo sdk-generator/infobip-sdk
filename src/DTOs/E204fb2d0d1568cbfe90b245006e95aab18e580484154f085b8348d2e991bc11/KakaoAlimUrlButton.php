@@ -78,7 +78,7 @@ final class KakaoAlimUrlButton extends \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245
     /**
      * Launches web page in external browser when set to "out"
      */
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\KakaoAlimUrlButton\TargetEnum $target {
+    public \InfobipSDK\Enums\TargetEnum $target {
         set {
             $this->assigning('target', $value);
             $this->target = $value;
@@ -91,7 +91,7 @@ final class KakaoAlimUrlButton extends \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245
             'buttonUrl' => is_string($value) ? $this->buttonUrl = $value : parent::assignMember($name, $value),
             'buttonUrlMobile' => is_string($value) ? $this->buttonUrlMobile = $value : parent::assignMember($name, $value),
             'buttonUrlPc' => is_string($value) ? $this->buttonUrlPc = $value : parent::assignMember($name, $value),
-            'target' => is_string($value) ? $this->target = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\KakaoAlimUrlButton\TargetEnum::from($value) : parent::assignMember($name, $value),
+            'target' => is_string($value) ? $this->target = \InfobipSDK\Enums\TargetEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

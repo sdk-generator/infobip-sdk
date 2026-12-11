@@ -22,4 +22,13 @@ final class ResendPinRequestViaEmail extends \SDKGenerator\Runtime\DTO
      * Key value pairs that will be replaced during message sending. Placeholder keys should NOT contain curly brackets and should NOT contain a `pin` placeholder. Valid example: `"placeholders":{"firstName":"John"}`
      */
     public \InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa80deff7b6e\ResendPinRequestViaEmail\PlaceholdersMap $placeholders;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'landingPagePlaceholders' => $value instanceof \stdClass ? $this->landingPagePlaceholders = new \InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa80deff7b6e\ResendPinRequestViaEmail\PagePlaceholdersMap($value) : parent::assignMember($name, $value),
+            'placeholders' => $value instanceof \stdClass ? $this->placeholders = new \InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa80deff7b6e\ResendPinRequestViaEmail\PlaceholdersMap($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
 }

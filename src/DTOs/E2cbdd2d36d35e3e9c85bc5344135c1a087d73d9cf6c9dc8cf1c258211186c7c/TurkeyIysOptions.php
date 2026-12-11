@@ -31,13 +31,13 @@ final class TurkeyIysOptions extends \SDKGenerator\Runtime\DTO
             $this->brandCode = $value;
         }
     }
-    public \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\RecipientType $recipientType;
+    public \InfobipSDK\Enums\RecipientTypeEnum $recipientType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'brandCode' => is_int($value) ? $this->brandCode = $value : parent::assignMember($name, $value),
-            'recipientType' => is_string($value) ? $this->recipientType = \InfobipSDK\Enums\E2cbdd2d36d35e3e9c85bc5344135c1a087d73d9cf6c9dc8cf1c258211186c7c\RecipientType::from($value) : parent::assignMember($name, $value),
+            'recipientType' => is_string($value) ? $this->recipientType = \InfobipSDK\Enums\RecipientTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -34,7 +34,7 @@ final class DeletionAcceptedResponse extends \SDKGenerator\Runtime\DTO
     /**
      * All requested message IDs when more than one was supplied.
      */
-    public \InfobipSDK\Collections\StringCollection $messageIds;
+    public \TypedArray\StringArray $messageIds;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -43,7 +43,7 @@ final class DeletionAcceptedResponse extends \SDKGenerator\Runtime\DTO
             'campaignId' => is_string($value) ? $this->campaignId = $value : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
-            'messageIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->messageIds = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'messageIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->messageIds = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

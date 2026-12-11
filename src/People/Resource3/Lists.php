@@ -36,7 +36,7 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      * Missing items and fields will keep their values.
      * Returns all items of the updated list.
      */
-    public static function patchByListName(string $listName, \InfobipSDK\Collections\UpdateListBodyArray\ListBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Patch $query = null): mixed
+    public static function patchByListName(string $listName, \InfobipSDK\Collections\OnDetectingArray $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Patch $query = null): mixed
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->patchByListName($listName, $body, $query);
     }
@@ -47,7 +47,7 @@ final class Lists extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Replaces all items in a list attribute and returns all items of the updated list.
      */
-    public static function putByListName(string $listName, \InfobipSDK\Collections\ReplaceListBodyArray\ListBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Put $query = null): mixed
+    public static function putByListName(string $listName, \InfobipSDK\Collections\OnDetectingArray $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Put $query = null): mixed
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource3\Lists::class)->putByListName($listName, $body, $query);
     }

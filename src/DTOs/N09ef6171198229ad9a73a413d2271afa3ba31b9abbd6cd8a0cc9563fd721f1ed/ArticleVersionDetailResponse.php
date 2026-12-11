@@ -108,8 +108,8 @@ final class ArticleVersionDetailResponse extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $versionTimestamp;
-    public \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ContentVisibility $visibility;
-    public \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\WorkflowStatus $workflowStatus;
+    public \InfobipSDK\Enums\ContentVisibilityEnum $visibility;
+    public \InfobipSDK\Enums\WorkflowStatusEnum $workflowStatus;
     /**
      * Whether the workflow status was changed in this version.
      * Example: true
@@ -128,8 +128,8 @@ final class ArticleVersionDetailResponse extends \SDKGenerator\Runtime\DTO
             'tagsAdded' => is_int($value) ? $this->tagsAdded = $value : parent::assignMember($name, $value),
             'tagsRemoved' => is_int($value) ? $this->tagsRemoved = $value : parent::assignMember($name, $value),
             'versionTimestamp' => is_string($value) ? $this->versionTimestamp = $value : parent::assignMember($name, $value),
-            'visibility' => is_string($value) ? $this->visibility = \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ContentVisibility::from($value) : parent::assignMember($name, $value),
-            'workflowStatus' => is_string($value) ? $this->workflowStatus = \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\WorkflowStatus::from($value) : parent::assignMember($name, $value),
+            'visibility' => is_string($value) ? $this->visibility = \InfobipSDK\Enums\ContentVisibilityEnum::from($value) : parent::assignMember($name, $value),
+            'workflowStatus' => is_string($value) ? $this->workflowStatus = \InfobipSDK\Enums\WorkflowStatusEnum::from($value) : parent::assignMember($name, $value),
             'workflowStatusModified' => is_bool($value) ? $this->workflowStatusModified = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -37,6 +37,7 @@ final class SimulatorWebRTCEndpoint extends \InfobipSDK\DTOs\N287f18f04e9f129a7b
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SimulatorWebRTCEndpoint\CustomDataMap($value) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

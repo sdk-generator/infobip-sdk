@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\People\Resource2\Tags;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'includeTotalCount' => 'includeTotalCount',
-            'limit' => 'limit',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

@@ -59,7 +59,7 @@ final class SmsFailover extends \SDKGenerator\Runtime\DTO
             $this->validityPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ValidityPeriodTimeUnit $validityPeriodTimeUnit;
+    public \InfobipSDK\Enums\ValidityPeriodTimeUnitEnum $validityPeriodTimeUnit;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -67,7 +67,7 @@ final class SmsFailover extends \SDKGenerator\Runtime\DTO
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'validityPeriod' => is_int($value) ? $this->validityPeriod = $value : parent::assignMember($name, $value),
-            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ValidityPeriodTimeUnit::from($value) : parent::assignMember($name, $value),
+            'validityPeriodTimeUnit' => is_string($value) ? $this->validityPeriodTimeUnit = \InfobipSDK\Enums\ValidityPeriodTimeUnitEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

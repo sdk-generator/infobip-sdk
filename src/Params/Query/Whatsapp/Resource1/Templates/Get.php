@@ -6,20 +6,7 @@ namespace InfobipSDK\Params\Query\Whatsapp\Resource1\Templates;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'category' => 'category',
-            'entityId' => 'entityId',
-            'language' => 'language',
-            'name' => 'name',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-            'sender' => 'sender',
-            'size' => 'size',
-            'status' => 'status',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'category' => 'multi',

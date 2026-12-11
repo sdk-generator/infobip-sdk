@@ -24,7 +24,7 @@ final class Person extends \SDKGenerator\Runtime\DTO
     /**
      * Destinations (phone, email, ...) linked to the person.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $destinations {
+    public \TypedArray\StringArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;
@@ -40,7 +40,7 @@ final class Person extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->destinations = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'destinations' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->destinations = $list : parent::assignMember($name, $value),
             'personId' => is_int($value) ? $this->personId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -40,7 +40,7 @@ final class ViberMessageOptions extends \SDKGenerator\Runtime\DTO
         }
     }
     public \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\DeliveryTimeWindow $deliveryTimeWindow;
-    public \InfobipSDK\Enums\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\Label $label;
+    public \InfobipSDK\Enums\MessagesApiTrafficTypeEnum $label;
     public \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\Platform $platform;
     public \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\DefaultSmsFailover $smsFailover;
     /**
@@ -65,7 +65,7 @@ final class ViberMessageOptions extends \SDKGenerator\Runtime\DTO
             'applySessionRate' => is_bool($value) ? $this->applySessionRate = $value : parent::assignMember($name, $value),
             'campaignReferenceId' => is_string($value) ? $this->campaignReferenceId = $value : parent::assignMember($name, $value),
             'deliveryTimeWindow' => $value instanceof \stdClass ? $this->deliveryTimeWindow = new \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\DeliveryTimeWindow($value) : parent::assignMember($name, $value),
-            'label' => is_string($value) ? $this->label = \InfobipSDK\Enums\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\Label::from($value) : parent::assignMember($name, $value),
+            'label' => is_string($value) ? $this->label = \InfobipSDK\Enums\MessagesApiTrafficTypeEnum::from($value) : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\Platform($value) : parent::assignMember($name, $value),
             'smsFailover' => $value instanceof \stdClass ? $this->smsFailover = new \InfobipSDK\DTOs\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\DefaultSmsFailover($value) : parent::assignMember($name, $value),
             'toPrimaryDeviceOnly' => is_bool($value) ? $this->toPrimaryDeviceOnly = $value : parent::assignMember($name, $value),

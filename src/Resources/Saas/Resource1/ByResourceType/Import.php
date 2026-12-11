@@ -20,14 +20,6 @@ final class Import extends \InfobipSDK\Client
                 'OAuth2' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -69,7 +61,7 @@ final class Import extends \InfobipSDK\Client
      *
      * Import a SaaS resource to your account.
      */
-    public function post(\InfobipSDK\Enums\Saas\Resource1\ByResourceType\Import\Post\Path\ResourceTypeEnum $resourceType, \InfobipSDK\DTOs\Saas\Resource1\ByResourceType\Import\Post|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\ImportResponse
+    public function post(\InfobipSDK\Enums\ResourceType\TypeImportEnum $resourceType, \InfobipSDK\DTOs\Saas\Resource1\ByResourceType\Import\Post|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value): \InfobipSDK\DTOs\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\ImportResponse
     {
         /** @var \InfobipSDK\DTOs\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\ImportResponse $result */
         $result = $this->executeInputs(self::operation(self::POST), path: ['resourceType' => $resourceType], body: $body);

@@ -9,13 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'templateCode',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'sender' => 'sender',
-            'senderGroup' => 'senderGroup',
-            'templateCode' => 'templateCode',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'sender' => [

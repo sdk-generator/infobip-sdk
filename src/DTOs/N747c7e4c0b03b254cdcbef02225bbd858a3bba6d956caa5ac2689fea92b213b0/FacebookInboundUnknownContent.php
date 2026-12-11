@@ -15,4 +15,12 @@ final class FacebookInboundUnknownContent extends \InfobipSDK\DTOs\N747c7e4c0b03
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
     public \InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689fea92b213b0\FacebookInboundUnknownContent\RawMap $raw;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'raw' => $value instanceof \stdClass ? $this->raw = new \InfobipSDK\DTOs\N747c7e4c0b03b254cdcbef02225bbd858a3bba6d956caa5ac2689fea92b213b0\FacebookInboundUnknownContent\RawMap($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
 }

@@ -23,12 +23,6 @@ final class Reports extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N77db2635bc301813b34d9bf25b46b5eb0b93ccf4142ac82fa2d80980d0455beb\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N77db2635bc301813b34d9bf25b46b5eb0b93ccf4142ac82fa2d80980d0455beb\\ApiException',

@@ -14,7 +14,7 @@ final class AllowedTimeWindow extends \SDKGenerator\Runtime\DTO
     /**
      * Days for which to apply the `from` and `to` properties. If not set, defaults to all days.
      */
-    public \InfobipSDK\Collections\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AllowedTimeWindow\DaysCollection $days;
+    public \InfobipSDK\Collections\DeliveryDayEnumArray $days;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AllowedTimeFrom $from;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AllowedTimeTo $to;
 

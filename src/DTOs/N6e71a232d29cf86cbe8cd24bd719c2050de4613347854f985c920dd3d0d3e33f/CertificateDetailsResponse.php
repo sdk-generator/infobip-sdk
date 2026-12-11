@@ -13,7 +13,7 @@ final class CertificateDetailsResponse extends \SDKGenerator\Runtime\DTO
      * Certificate's identifier.
      */
     public string $certificateId;
-    public \InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatus $certificateStatus;
+    public \InfobipSDK\Enums\CertificateStatusEnum $certificateStatus;
     /**
      * Certificate's Issuer information.
      */
@@ -41,7 +41,7 @@ final class CertificateDetailsResponse extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'certificateId' => is_string($value) ? $this->certificateId = $value : parent::assignMember($name, $value),
-            'certificateStatus' => is_string($value) ? $this->certificateStatus = \InfobipSDK\Enums\N6e71a232d29cf86cbe8cd24bd719c2050de4613347854f985c920dd3d0d3e33f\CertificateStatus::from($value) : parent::assignMember($name, $value),
+            'certificateStatus' => is_string($value) ? $this->certificateStatus = \InfobipSDK\Enums\CertificateStatusEnum::from($value) : parent::assignMember($name, $value),
             'issuedBy' => is_string($value) ? $this->issuedBy = $value : parent::assignMember($name, $value),
             'issuedTo' => is_string($value) ? $this->issuedTo = $value : parent::assignMember($name, $value),
             'serialNumber' => is_string($value) ? $this->serialNumber = $value : parent::assignMember($name, $value),

@@ -6,19 +6,7 @@ namespace InfobipSDK\Params\Query\Numbers\Resource1\Numbers\Available;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'capabilities' => 'capabilities',
-            'country' => 'country',
-            'lata' => 'lata',
-            'limit' => 'limit',
-            'npa' => 'npa',
-            'number' => 'number',
-            'nxx' => 'nxx',
-            'rateCenter' => 'rateCenter',
-            'state' => 'state',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'capabilities' => 'multi',

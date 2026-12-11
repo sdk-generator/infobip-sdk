@@ -52,6 +52,7 @@ final class LiveChatInboundCustomDataContent extends \InfobipSDK\DTOs\N245a74e48
     {
         match ($name) {
             'agentMessage' => is_string($value) ? $this->agentMessage = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N245a74e48cd7ce0a3e2f108689f6fc8d5a08a4d75c5aeb1883fc983443d62958\LiveChatInboundCustomDataContent\CustomDataMap($value) : parent::assignMember($name, $value),
             'userMessage' => is_string($value) ? $this->userMessage = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

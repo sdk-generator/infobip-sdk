@@ -28,7 +28,7 @@ final class AggregateDataResponse extends \SDKGenerator\Runtime\DTO
     /**
      * List of columns available in the response data rows.
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataResponse\ColumnsCollection $columns {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\ColumnInfoArray $columns {
         set {
             $this->assigning('columns', $value);
             $this->columns = $value;
@@ -41,7 +41,7 @@ final class AggregateDataResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Array of data rows, where each row shows the aggregated data for one combination of the requested dimensions. Values map to the columns array by index. If a metric is not available for a given channel, the corresponding value is "N/A".
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataResponse\RowsArray\RowsCollection $rows;
+    public \InfobipSDK\Collections\OnDetectingArrayArray $rows;
     /**
      * Total number of data rows.
      * Format: int32
@@ -56,7 +56,8 @@ final class AggregateDataResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'columns' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->columns = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataResponse\ColumnsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\ColumnInfo::class)) : parent::assignMember($name, $value),
+            'columns' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->columns = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\ColumnInfoArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\ColumnInfo::class)) : parent::assignMember($name, $value),
+            'requestedPeriod' => $value instanceof \stdClass ? $this->requestedPeriod = new \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataResponse\RequestedPeriodDTO($value) : parent::assignMember($name, $value),
             'totalRows' => is_int($value) ? $this->totalRows = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

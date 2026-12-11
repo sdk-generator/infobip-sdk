@@ -23,13 +23,6 @@ final class Image extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N255235e6822dc92d5cc7957b8b662dded0a769ad7b7082a765f4f30895636e11\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N255235e6822dc92d5cc7957b8b662dded0a769ad7b7082a765f4f30895636e11\\ApiException',

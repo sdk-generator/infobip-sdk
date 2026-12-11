@@ -26,7 +26,7 @@ final class DialogParticipant extends \SDKGenerator\Runtime\DTO
      * Id of the call leg of this participant.
      */
     public string $callId;
-    public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallDirection $direction;
+    public \InfobipSDK\Enums\CallDirectionEnum $direction;
     /**
      * Number of seconds the participant spent in the call.
      * Format: int32
@@ -63,21 +63,21 @@ final class DialogParticipant extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $startTime;
-    public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\DialogFinalState $state;
-    public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\ParticipantType $type;
+    public \InfobipSDK\Enums\DialogFinalStateEnum $state;
+    public \InfobipSDK\Enums\ParticipantTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'callId' => is_string($value) ? $this->callId = $value : parent::assignMember($name, $value),
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\CallDirection::from($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\CallDirectionEnum::from($value) : parent::assignMember($name, $value),
             'duration' => is_int($value) ? $this->duration = $value : parent::assignMember($name, $value),
             'joinTime' => is_string($value) ? $this->joinTime = $value : parent::assignMember($name, $value),
             'leaveTime' => is_string($value) ? $this->leaveTime = $value : parent::assignMember($name, $value),
             'ringDuration' => is_int($value) ? $this->ringDuration = $value : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),
-            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\DialogFinalState::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\ParticipantType::from($value) : parent::assignMember($name, $value),
+            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\DialogFinalStateEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ParticipantTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -30,7 +30,7 @@ final class SMSAdvancedTextualRequest extends \SDKGenerator\Runtime\DTO
     /**
      * An array of message objects of a single message or multiple messages sent under one bulk ID.
      */
-    public \InfobipSDK\Collections\N1612e6f124bb6c5b1f4f7b12ca64104d59fdfdf779c97454e478b219583b9d48\SMSAdvancedTextualRequest\MessagesCollection $messages {
+    public \InfobipSDK\Collections\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SMSTextualMessageArray $messages {
         set {
             $this->assigning('messages', $value);
             $this->messages = $value;
@@ -45,7 +45,7 @@ final class SMSAdvancedTextualRequest extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'includeSmsCountInResponse' => is_bool($value) ? $this->includeSmsCountInResponse = $value : parent::assignMember($name, $value),
-            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N1612e6f124bb6c5b1f4f7b12ca64104d59fdfdf779c97454e478b219583b9d48\SMSAdvancedTextualRequest\MessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SMSTextualMessage::class)) : parent::assignMember($name, $value),
+            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SMSTextualMessageArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\SMSTextualMessage::class)) : parent::assignMember($name, $value),
             'sendingSpeedLimit' => $value instanceof \stdClass ? $this->sendingSpeedLimit = new \InfobipSDK\DTOs\N87cf6d665490382407be009353007f071b1d6d4a375e96d31d3bf0b04b7fb3c7\SendingSpeedLimit($value) : parent::assignMember($name, $value),
             'tracking' => $value instanceof \stdClass ? $this->tracking = new \InfobipSDK\DTOs\N87cf6d665490382407be009353007f071b1d6d4a375e96d31d3bf0b04b7fb3c7\Tracking($value) : parent::assignMember($name, $value),
             'urlOptions' => $value instanceof \stdClass ? $this->urlOptions = new \InfobipSDK\DTOs\N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630\UrlOptions($value) : parent::assignMember($name, $value),

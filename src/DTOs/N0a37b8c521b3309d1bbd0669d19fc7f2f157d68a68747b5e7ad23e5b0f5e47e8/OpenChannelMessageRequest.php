@@ -56,6 +56,7 @@ final class OpenChannelMessageRequest extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'content' => $value instanceof \stdClass ? $this->content = new \InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23e5b0f5e47e8\OpenChannelMessageContent($value) : parent::assignMember($name, $value),
             'destination' => is_string($value) ? $this->destination = $value : parent::assignMember($name, $value),
+            'metadata' => $value instanceof \stdClass ? $this->metadata = new \InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23e5b0f5e47e8\OpenChannelMessageRequest\MetadataMap($value) : parent::assignMember($name, $value),
             'responseWebhook' => $value instanceof \stdClass ? $this->responseWebhook = new \InfobipSDK\DTOs\N0a37b8c521b3309d1bbd0669d19fc7f2f157d68a68747b5e7ad23e5b0f5e47e8\OpenChannelWebhookData($value) : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

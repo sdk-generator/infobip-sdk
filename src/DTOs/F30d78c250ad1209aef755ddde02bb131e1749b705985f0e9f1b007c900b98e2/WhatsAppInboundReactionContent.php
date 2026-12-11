@@ -16,7 +16,7 @@ final class WhatsAppInboundReactionContent extends \InfobipSDK\DTOs\F30d78c250ad
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ReactionAction $action;
+    public \InfobipSDK\Enums\ReactionActionTypeEnum $action;
     public \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Context $context;
     /**
      * Emoji reaction.
@@ -26,7 +26,7 @@ final class WhatsAppInboundReactionContent extends \InfobipSDK\DTOs\F30d78c250ad
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ReactionAction::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\ReactionActionTypeEnum::from($value) : parent::assignMember($name, $value),
             'context' => $value instanceof \stdClass ? $this->context = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Context($value) : parent::assignMember($name, $value),
             'emoji' => is_string($value) ? $this->emoji = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

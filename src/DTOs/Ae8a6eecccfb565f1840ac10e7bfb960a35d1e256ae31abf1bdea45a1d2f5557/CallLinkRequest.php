@@ -53,6 +53,7 @@ final class CallLinkRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'callLinkConfigId' => is_string($value) ? $this->callLinkConfigId = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\Ae8a6eecccfb565f1840ac10e7bfb960a35d1e256ae31abf1bdea45a1d2f5557\CallLinkRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'destination' => $value instanceof \stdClass ? $this->destination = new \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\Destination($value) : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
             'identity' => is_string($value) ? $this->identity = $value : parent::assignMember($name, $value),

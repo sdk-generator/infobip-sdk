@@ -41,7 +41,7 @@ final class TenDlcCampaignBuilderRequest extends \InfobipSDK\DTOs\N2700ea5ecfd05
     /**
      * Campaign attributes indicating special content characteristics.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ShortCodeCampaignBuilderRequest\CampaignAttributesCollection $campaignAttributes {
+    public \InfobipSDK\Collections\CampaignBuilderCampaignAttributesEnumArray $campaignAttributes {
         set {
             $this->assigning('campaignAttributes', $value);
             $this->campaignAttributes = $value;

@@ -26,7 +26,7 @@ final class TemplateCardContent extends \SDKGenerator\Runtime\DTO
     /**
      * Card buttons. Define buttons only for `quick reply` or `dynamic URL` buttons (in the required order). For static URL button, omit the buttons section.
      */
-    public \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\TemplateCardContent\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\CardAllowedTemplateButtonContentArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

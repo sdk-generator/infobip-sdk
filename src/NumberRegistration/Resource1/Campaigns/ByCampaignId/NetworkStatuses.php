@@ -12,7 +12,7 @@ final class NetworkStatuses extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Retrieves status of a registered campaign for each network.
      */
-    public static function get(string $campaignId): \InfobipSDK\Collections\NumberRegistration\Resource1\Campaigns\ByCampaignId\NetworkStatuses\Get\ByCampaignIdNetworkStatusesCollection
+    public static function get(string $campaignId): \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NetworkStatusArray
     {
         return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Campaigns\ByCampaignId\NetworkStatuses::class)->get($campaignId);
     }

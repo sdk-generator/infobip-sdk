@@ -41,7 +41,7 @@ final class Icon extends \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690f
      * Offset from the top, applied relative to the reference given by position.
      */
     public string $offsetTop;
-    public \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Position $position;
+    public \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum $position;
     /**
      * Size of the icon, either a keyword such as xs, sm, md, lg or xl, or a value in pixels.
      */
@@ -65,7 +65,7 @@ final class Icon extends \InfobipSDK\DTOs\N267b6ecf9b18ace076c5287f2f55ab493690f
             'offsetEnd' => is_string($value) ? $this->offsetEnd = $value : parent::assignMember($name, $value),
             'offsetStart' => is_string($value) ? $this->offsetStart = $value : parent::assignMember($name, $value),
             'offsetTop' => is_string($value) ? $this->offsetTop = $value : parent::assignMember($name, $value),
-            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5\Position::from($value) : parent::assignMember($name, $value),
+            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum::from($value) : parent::assignMember($name, $value),
             'size' => is_string($value) ? $this->size = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -6,15 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Voice\Resource2\WaitingStrategies;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'pageNumber' => 'pageNumber',
-            'pageSize' => 'pageSize',
-            'queueId' => 'queueId',
-            'sortBy' => 'sortBy',
-            'sortDirection' => 'sortDirection',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?int $pageNumber;
     public ?int $pageSize;

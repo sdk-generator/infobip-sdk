@@ -26,7 +26,7 @@ final class BaselineBoxComponent extends \SDKGenerator\Runtime\DTO
     ];
 
     public \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ButtonAction $action;
-    public \InfobipSDK\Collections\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BaselineBoxComponent\ContentsCollection $contents {
+    public \InfobipSDK\Collections\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BaselineComponentArray $contents {
         set {
             $this->assigning('contents', $value);
             $this->contents = $value;
@@ -41,19 +41,19 @@ final class BaselineBoxComponent extends \SDKGenerator\Runtime\DTO
             $this->flex = $value;
         }
     }
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BoxLayout $layout;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing $margin;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing $spacing;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ComponentType $type;
+    public \InfobipSDK\Enums\BoxLayoutEnum $layout;
+    public \InfobipSDK\Enums\SpacingEnum $margin;
+    public \InfobipSDK\Enums\SpacingEnum $spacing;
+    public \InfobipSDK\Enums\ComponentType\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'flex' => is_int($value) ? $this->flex = $value : parent::assignMember($name, $value),
-            'layout' => is_string($value) ? $this->layout = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\BoxLayout::from($value) : parent::assignMember($name, $value),
-            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing::from($value) : parent::assignMember($name, $value),
-            'spacing' => is_string($value) ? $this->spacing = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Spacing::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\ComponentType::from($value) : parent::assignMember($name, $value),
+            'layout' => is_string($value) ? $this->layout = \InfobipSDK\Enums\BoxLayoutEnum::from($value) : parent::assignMember($name, $value),
+            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
+            'spacing' => is_string($value) ? $this->spacing = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ComponentType\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

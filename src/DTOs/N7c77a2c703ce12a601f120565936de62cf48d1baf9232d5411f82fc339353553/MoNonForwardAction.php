@@ -35,13 +35,13 @@ class MoNonForwardAction extends \SDKGenerator\Runtime\DTO
      * Flag which indicates if given action is editable. Ignored on POST/PUT requests.
      */
     public bool $editable;
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoActionType $type;
+    public \InfobipSDK\Enums\MoActionTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'editable' => is_bool($value) ? $this->editable = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoActionType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\MoActionTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

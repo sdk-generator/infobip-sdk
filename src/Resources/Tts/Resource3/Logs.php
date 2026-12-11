@@ -23,14 +23,6 @@ final class Logs extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N31756dca18d13ab491063defb0eba5e91f72bccd700f710f44794c6f1df9c9ea\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N31756dca18d13ab491063defb0eba5e91f72bccd700f710f44794c6f1df9c9ea\\ApiException',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',

@@ -22,7 +22,7 @@ final class DeliveryReport extends \SDKGenerator\Runtime\DTO
      */
     public string $bulkId;
     public string $callbackData;
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\OmniChannel $channel;
+    public \InfobipSDK\Enums\OMNIChannel\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum $channel;
     public \InfobipSDK\DTOs\N8a2ea8872469b182f7474a94d4bf931da42a6e2a1d1ba07898b1bc7dcdc85cd2\Contact $contact;
     /**
      * Tells when the message was finished processing by Infobip (ie. delivered to destination, delivered to destination network, etc.).
@@ -65,7 +65,7 @@ final class DeliveryReport extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\OmniChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\OMNIChannel\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11Enum::from($value) : parent::assignMember($name, $value),
             'contact' => $value instanceof \stdClass ? $this->contact = new \InfobipSDK\DTOs\N8a2ea8872469b182f7474a94d4bf931da42a6e2a1d1ba07898b1bc7dcdc85cd2\Contact($value) : parent::assignMember($name, $value),
             'doneAt' => is_string($value) ? $this->doneAt = $value : parent::assignMember($name, $value),
             'error' => $value instanceof \stdClass ? $this->error = new \InfobipSDK\DTOs\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\Error($value) : parent::assignMember($name, $value),

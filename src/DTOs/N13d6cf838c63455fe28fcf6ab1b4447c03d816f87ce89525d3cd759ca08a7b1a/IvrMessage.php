@@ -55,7 +55,7 @@ final class IvrMessage extends \SDKGenerator\Runtime\DTO
     /**
      * Array of message destination addresses. Maximum number of destination addresses is 20k.
      */
-    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IvrMessage\DestinationsCollection $destinations {
+    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DestinationArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;
@@ -135,11 +135,12 @@ final class IvrMessage extends \SDKGenerator\Runtime\DTO
             'callTimeout' => is_int($value) ? $this->callTimeout = $value : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'deliveryTimeWindow' => $value instanceof \stdClass ? $this->deliveryTimeWindow = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DeliveryTimeWindow($value) : parent::assignMember($name, $value),
-            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IvrMessage\DestinationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\Destination::class)) : parent::assignMember($name, $value),
+            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->destinations = new \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DestinationArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\Destination::class)) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'notifyContentType' => is_string($value) ? $this->notifyContentType = $value : parent::assignMember($name, $value),
             'notifyContentVersion' => is_int($value) ? $this->notifyContentVersion = $value : parent::assignMember($name, $value),
             'notifyUrl' => is_string($value) ? $this->notifyUrl = $value : parent::assignMember($name, $value),
+            'parameters' => $value instanceof \stdClass ? $this->parameters = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IvrMessage\ParametersMap($value) : parent::assignMember($name, $value),
             'pause' => is_int($value) ? $this->pause = $value : parent::assignMember($name, $value),
             'retry' => $value instanceof \stdClass ? $this->retry = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\Retry($value) : parent::assignMember($name, $value),
             'ringTimeout' => is_int($value) ? $this->ringTimeout = $value : parent::assignMember($name, $value),

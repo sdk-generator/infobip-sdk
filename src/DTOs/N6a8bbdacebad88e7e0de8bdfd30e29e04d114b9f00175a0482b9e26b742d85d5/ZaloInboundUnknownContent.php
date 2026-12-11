@@ -15,4 +15,12 @@ final class ZaloInboundUnknownContent extends \InfobipSDK\DTOs\N6a8bbdacebad88e7
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
     public \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\ZaloInboundUnknownContent\RawMap $raw;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'raw' => $value instanceof \stdClass ? $this->raw = new \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\ZaloInboundUnknownContent\RawMap($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
 }

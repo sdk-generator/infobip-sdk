@@ -4,21 +4,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items;
 
-final class ByItemId extends \SDKGenerator\Runtime\DTO
+final class ByItemId extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'itemId',
         'listName',
         'personId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'itemId' => 'itemId',
-            'listName' => 'listName',
-            'personId' => 'personId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -42,5 +33,13 @@ final class ByItemId extends \SDKGenerator\Runtime\DTO
             $this->assigning('personId', $value);
             $this->personId = $value;
         }
+    }
+
+    public function __construct(string $itemId, string $listName, int $personId)
+    {
+        $this->itemId = $itemId;
+        $this->listName = $listName;
+        $this->personId = $personId;
+        $this->validateLevel('request');
     }
 }

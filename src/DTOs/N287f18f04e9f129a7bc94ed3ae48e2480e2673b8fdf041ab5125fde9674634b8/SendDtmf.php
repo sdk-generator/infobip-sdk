@@ -25,7 +25,7 @@ final class SendDtmf extends \SDKGenerator\Runtime\DTO
     /**
      * Action discriminator.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SendDtmf\ActionEnum $action;
+    public \InfobipSDK\Enums\Action\SendDtmfEnum $action;
     /**
      * DTMF digits to send. `W` and `w` characters are supported to introduce one-second and half-second pause.
      */
@@ -39,7 +39,7 @@ final class SendDtmf extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\SendDtmf\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\Action\SendDtmfEnum::from($value) : parent::assignMember($name, $value),
             'dtmf' => is_string($value) ? $this->dtmf = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

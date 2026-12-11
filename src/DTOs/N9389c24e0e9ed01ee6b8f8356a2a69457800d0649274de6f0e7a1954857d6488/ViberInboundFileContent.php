@@ -25,7 +25,7 @@ final class ViberInboundFileContent extends \SDKGenerator\Runtime\DTO
      * Viber's tracking data from outgoing message that end user replies to. Might be random string of characters if not set explicitly in outgoing message.
      */
     public string $trackingData;
-    public \InfobipSDK\Enums\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberInboundMessageContentType $type;
+    public \InfobipSDK\Enums\Type\N450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6c579419dc38Enum $type;
     /**
      * URL of received file.
      */
@@ -37,7 +37,7 @@ final class ViberInboundFileContent extends \SDKGenerator\Runtime\DTO
             'fileName' => is_string($value) ? $this->fileName = $value : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'trackingData' => is_string($value) ? $this->trackingData = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N9389c24e0e9ed01ee6b8f8356a2a69457800d0649274de6f0e7a1954857d6488\ViberInboundMessageContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\N450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6c579419dc38Enum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

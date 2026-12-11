@@ -39,7 +39,7 @@ final class CaptureSpeech extends \SDKGenerator\Runtime\DTO
     /**
      * Action discriminator.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CaptureSpeech\ActionEnum $action;
+    public \InfobipSDK\Enums\Action\CaptureSpeechEnum $action;
     /**
      * Toggles enhanced text formatting features like punctuation, proper casing, numeral normalization, and disfluency filtering.
      */
@@ -48,11 +48,11 @@ final class CaptureSpeech extends \SDKGenerator\Runtime\DTO
     /**
      * Array of custom words (typically, industry-specific terms) used for improved speech capture.
      */
-    public \InfobipSDK\Collections\StringCollection $customDictionary;
+    public \TypedArray\StringArray $customDictionary;
     /**
      * Array of key-phrases used for matching capturing speech.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $keyPhrases {
+    public \TypedArray\StringArray $keyPhrases {
         set {
             $this->assigning('keyPhrases', $value);
             $this->keyPhrases = $value;
@@ -96,11 +96,11 @@ final class CaptureSpeech extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CaptureSpeech\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\Action\CaptureSpeechEnum::from($value) : parent::assignMember($name, $value),
             'advancedFormatting' => is_bool($value) ? $this->advancedFormatting = $value : parent::assignMember($name, $value),
             'callback' => $value instanceof \stdClass ? $this->callback = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackUrl($value) : parent::assignMember($name, $value),
-            'customDictionary' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->customDictionary = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
-            'keyPhrases' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->keyPhrases = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'customDictionary' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->customDictionary = $list : parent::assignMember($name, $value),
+            'keyPhrases' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->keyPhrases = $list : parent::assignMember($name, $value),
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
             'maxSilence' => is_int($value) ? $this->maxSilence = $value : parent::assignMember($name, $value),
             'terminateOnKeyPhrase' => is_bool($value) ? $this->terminateOnKeyPhrase = $value : parent::assignMember($name, $value),

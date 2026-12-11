@@ -6,18 +6,7 @@ namespace InfobipSDK\Params\Query\Calls\Resource1\Conferences\History;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'callId' => 'callId',
-            'callsConfigurationId' => 'callsConfigurationId',
-            'endTimeBefore' => 'endTimeBefore',
-            'name' => 'name',
-            'page' => 'page',
-            'size' => 'size',
-            'startTimeAfter' => 'startTimeAfter',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

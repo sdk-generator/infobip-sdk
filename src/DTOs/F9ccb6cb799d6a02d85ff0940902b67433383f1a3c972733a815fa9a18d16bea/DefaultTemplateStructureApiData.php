@@ -23,8 +23,8 @@ final class DefaultTemplateStructureApiData extends \SDKGenerator\Runtime\DTO
     /**
      * Template buttons. Can contain 1 to 10 buttons which include up to 2 URL buttons, one phone number button, one `copy code` button and one `flow` button. `quick reply` and non `quick reply` buttons have to be grouped together.
      */
-    public \InfobipSDK\Collections\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\CardApiData\ButtonsCollection $buttons;
-    public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\CallPermissionRequestApiData $callPermissionRequest;
+    public \InfobipSDK\Collections\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\ButtonApiDataArray $buttons;
+    public \stdClass $callPermissionRequest;
     public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\CarouselApiData $carousel;
     public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\FooterApiData $footer;
     public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\HeaderApiData $header;
@@ -33,7 +33,7 @@ final class DefaultTemplateStructureApiData extends \SDKGenerator\Runtime\DTO
     /**
      * Template structure type.
      */
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\DefaultTemplateStructureApiData\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\StructureApiDataEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -43,7 +43,7 @@ final class DefaultTemplateStructureApiData extends \SDKGenerator\Runtime\DTO
             'footer' => $value instanceof \stdClass ? $this->footer = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\FooterApiData($value) : parent::assignMember($name, $value),
             'limitedTimeOffer' => $value instanceof \stdClass ? $this->limitedTimeOffer = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\LimitedTimeOfferApiData($value) : parent::assignMember($name, $value),
             'shorteningOptions' => $value instanceof \stdClass ? $this->shorteningOptions = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\ShorteningOptionsApiData($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\DefaultTemplateStructureApiData\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\StructureApiDataEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

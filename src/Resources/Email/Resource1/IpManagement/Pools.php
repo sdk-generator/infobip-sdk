@@ -23,12 +23,6 @@ final class Pools extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -47,7 +41,7 @@ final class Pools extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\InfobipSDK\\Collections\\Email\\Resource1\\IpManagement\\Paginated\\Pools\\Get\\PoolsResultsCollection',
+        'responseType' => '\\InfobipSDK\\Collections\\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\\IpPoolDetailResponseArray',
     ];
 
     /**
@@ -55,9 +49,9 @@ final class Pools extends \InfobipSDK\Client
      *
      * Returns all the pools that are owned (created) by this account.
      */
-    public function get(?\InfobipSDK\Params\Query\Email\Resource1\IpManagement\Pools\Get $query = null): \InfobipSDK\Collections\Email\Resource1\IpManagement\Paginated\Pools\Get\PoolsResultsCollection
+    public function get(?\InfobipSDK\Params\Query\Email\Resource1\IpManagement\Pools\Get $query = null): \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolDetailResponseArray
     {
-        /** @var \InfobipSDK\Collections\Email\Resource1\IpManagement\Paginated\Pools\Get\PoolsResultsCollection $result */
+        /** @var \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolDetailResponseArray $result */
         $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
@@ -81,13 +75,6 @@ final class Pools extends \InfobipSDK\Client
         ],
         'success' => [
             201,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [
@@ -152,13 +139,6 @@ final class Pools extends \InfobipSDK\Client
         'success' => [
             204,
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Error',
@@ -210,13 +190,6 @@ final class Pools extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             401 => [
@@ -271,14 +244,6 @@ final class Pools extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Error',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Error',
         ],
         'errorResponses' => [
             400 => [

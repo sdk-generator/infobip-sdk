@@ -29,7 +29,7 @@ final class QueueApiModel extends \SDKGenerator\Runtime\DTO
         'updatedAt',
     ];
 
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AutoAssignmentAlgorithm $autoAssignmentAlgorithm;
+    public \InfobipSDK\Enums\AutoAssignmentAlgorithmEnum $autoAssignmentAlgorithm;
     /**
      * Format: date-time
      */
@@ -104,7 +104,7 @@ final class QueueApiModel extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'autoAssignmentAlgorithm' => is_string($value) ? $this->autoAssignmentAlgorithm = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\AutoAssignmentAlgorithm::from($value) : parent::assignMember($name, $value),
+            'autoAssignmentAlgorithm' => is_string($value) ? $this->autoAssignmentAlgorithm = \InfobipSDK\Enums\AutoAssignmentAlgorithmEnum::from($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'deletedAt' => is_string($value) ? $this->deletedAt = $value : parent::assignMember($name, $value),
             'enabledAgentsCount' => is_int($value) ? $this->enabledAgentsCount = $value : parent::assignMember($name, $value),

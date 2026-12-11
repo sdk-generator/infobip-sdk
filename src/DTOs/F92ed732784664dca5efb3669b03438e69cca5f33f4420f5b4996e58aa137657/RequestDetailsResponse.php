@@ -40,7 +40,7 @@ final class RequestDetailsResponse extends \SDKGenerator\Runtime\DTO
      * Error message.
      */
     public string $errorMessage;
-    public \InfobipSDK\Enums\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\StatusResponse $status;
+    public \InfobipSDK\Enums\StatusResponseEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -48,7 +48,7 @@ final class RequestDetailsResponse extends \SDKGenerator\Runtime\DTO
             'account' => is_string($value) ? $this->account = $value : parent::assignMember($name, $value),
             'errorCode' => is_int($value) ? $this->errorCode = $value : parent::assignMember($name, $value),
             'errorMessage' => is_string($value) ? $this->errorMessage = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\F92ed732784664dca5efb3669b03438e69cca5f33f4420f5b4996e58aa137657\StatusResponse::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\StatusResponseEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

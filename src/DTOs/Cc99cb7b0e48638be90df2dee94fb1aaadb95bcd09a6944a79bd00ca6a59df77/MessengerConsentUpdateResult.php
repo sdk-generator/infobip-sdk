@@ -31,7 +31,7 @@ final class MessengerConsentUpdateResult extends \SDKGenerator\Runtime\DTO
      * Example: "2024-01-14T12:00:00.000+0000"
      */
     public string $createdAt;
-    public \InfobipSDK\Enums\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\ConsentEvent $event;
+    public \InfobipSDK\Enums\ConsentEventEnum $event;
     /**
      * End-user identifier (page-scoped user ID).
      * Example: "6662136340512053"
@@ -49,7 +49,7 @@ final class MessengerConsentUpdateResult extends \SDKGenerator\Runtime\DTO
             'channel' => is_string($value) ? $this->channel = $value : parent::assignMember($name, $value),
             'channelData' => $value instanceof \stdClass ? $this->channelData = new \InfobipSDK\DTOs\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\MessengerConsentChannelData($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\ConsentEvent::from($value) : parent::assignMember($name, $value),
+            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\ConsentEventEnum::from($value) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

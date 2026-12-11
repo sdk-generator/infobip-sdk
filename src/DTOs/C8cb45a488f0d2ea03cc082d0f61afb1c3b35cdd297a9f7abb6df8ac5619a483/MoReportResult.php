@@ -86,6 +86,7 @@ final class MoReportResult extends \SDKGenerator\Runtime\DTO
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'cleanText' => is_string($value) ? $this->cleanText = $value : parent::assignMember($name, $value),
+            'customPayload' => $value instanceof \stdClass ? $this->customPayload = new \InfobipSDK\DTOs\C8cb45a488f0d2ea03cc082d0f61afb1c3b35cdd297a9f7abb6df8ac5619a483\MoReportResult\CustomPayloadMap($value) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'initialMessageId' => is_string($value) ? $this->initialMessageId = $value : parent::assignMember($name, $value),
             'keyword' => is_string($value) ? $this->keyword = $value : parent::assignMember($name, $value),

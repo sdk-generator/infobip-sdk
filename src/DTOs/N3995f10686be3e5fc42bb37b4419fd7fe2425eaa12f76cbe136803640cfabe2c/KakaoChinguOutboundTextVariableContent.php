@@ -48,6 +48,9 @@ final class KakaoChinguOutboundTextVariableContent extends \InfobipSDK\DTOs\N399
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'buttonData' => $value instanceof \stdClass ? $this->buttonData = new \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundTextVariableContent\ButtonDataMap($value) : parent::assignMember($name, $value),
+            'couponData' => $value instanceof \stdClass ? $this->couponData = new \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundTextVariableContent\CouponDataMap($value) : parent::assignMember($name, $value),
+            'messageData' => $value instanceof \stdClass ? $this->messageData = new \InfobipSDK\DTOs\N3995f10686be3e5fc42bb37b4419fd7fe2425eaa12f76cbe136803640cfabe2c\KakaoChinguOutboundTextVariableContent\MessageDataMap($value) : parent::assignMember($name, $value),
             'templateCode' => is_string($value) ? $this->templateCode = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

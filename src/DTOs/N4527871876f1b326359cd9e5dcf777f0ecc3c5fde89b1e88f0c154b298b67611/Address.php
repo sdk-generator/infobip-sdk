@@ -70,7 +70,7 @@ final class Address extends \SDKGenerator\Runtime\DTO
             $this->countryCode = $value;
         }
     }
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\Direction $direction;
+    public \InfobipSDK\Enums\DirectionEnum $direction;
     /**
      * Emergency Service address name.
      */
@@ -126,7 +126,7 @@ final class Address extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'city' => is_string($value) ? $this->city = $value : parent::assignMember($name, $value),
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\Direction::from($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\DirectionEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'stateCode' => is_string($value) ? $this->stateCode = $value : parent::assignMember($name, $value),
             'streetName' => is_string($value) ? $this->streetName = $value : parent::assignMember($name, $value),

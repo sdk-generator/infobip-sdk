@@ -33,7 +33,7 @@ final class CaptureDtmf extends \SDKGenerator\Runtime\DTO
     /**
      * Action discriminator.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CaptureDtmf\ActionEnum $action;
+    public \InfobipSDK\Enums\Action\CaptureDtmfEnum $action;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CaptureDtmfCallbackUrl $callback;
     /**
      * Maximum number of digits to capture.
@@ -65,7 +65,7 @@ final class CaptureDtmf extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CaptureDtmf\ActionEnum::from($value) : parent::assignMember($name, $value),
+            'action' => is_string($value) ? $this->action = \InfobipSDK\Enums\Action\CaptureDtmfEnum::from($value) : parent::assignMember($name, $value),
             'callback' => $value instanceof \stdClass ? $this->callback = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CaptureDtmfCallbackUrl($value) : parent::assignMember($name, $value),
             'maxLength' => is_int($value) ? $this->maxLength = $value : parent::assignMember($name, $value),
             'play' => $value instanceof \stdClass ? $this->play = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CapturePlayInstruction($value) : parent::assignMember($name, $value),

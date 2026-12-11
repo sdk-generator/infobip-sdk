@@ -182,7 +182,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
             $this->businessName = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BusinessRegistrationType $businessRegistrationType;
+    public \InfobipSDK\Enums\BusinessRegistrationTypeEnum $businessRegistrationType;
     /**
      * The website for the brand or business entity.
      */
@@ -247,7 +247,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
     /**
      * Legal entity type of the business.
      */
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeUnifiedNumberCampaignApiModel\EntityTypeEnum $legalEntityType;
+    public \InfobipSDK\Enums\LegalEntityTypeEnum $legalEntityType;
     /**
      * The legal name of the brand.
      */
@@ -257,7 +257,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
             $this->legalName = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeMessageVolume $messageVolume;
+    public \InfobipSDK\Enums\TollFreeMessageVolumeEnum $messageVolume;
     /**
      * The name of the campaign.
      */
@@ -270,7 +270,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
     /**
      * The numberKey(s) of the numbers to use with the campaign. Campaign must have at least one TFN number associated before it can be submitted for review. Alternatively, you can use the 'numbers' property to specify the numbers directly, but note that 'numberKeys' property takes precedence if both are specified.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $numberKeys {
+    public \TypedArray\StringArray $numberKeys {
         set {
             $this->assigning('numberKeys', $value);
             $this->numberKeys = $value;
@@ -279,7 +279,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
     /**
      * The number(s) to use with the campaign. This property is read-only and ignored in POST/PUT calls.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ExternalTenDlcCampaign\NumberPreviewsCollection $numberPreviews {
+    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreviewArray $numberPreviews {
         set {
             $this->assigning('numberPreviews', $value);
             $this->numberPreviews = $value;
@@ -288,7 +288,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
     /**
      * US TFN numbers to use with the campaign. Campaign must have at least one TFN number associated before it can be submitted for review. You may only use numbers that are associated with your account inside the Infobip platform. Numbers must be provided in international format including the country prefix, e.g. 18881234567. This property can be used instead of 'numberKeys' to specify the campaign numbers; it is not returned in the API response.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $numbers {
+    public \TypedArray\StringArray $numbers {
         set {
             $this->assigning('numbers', $value);
             $this->numbers = $value;
@@ -297,7 +297,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
     /**
      * List of URLs linking to screenshots that show how end-users opt in to receive messages.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeCampaign\ImageURLsCollection $optInImageURLs {
+    public \InfobipSDK\Collections\OptInImageURLsArray $optInImageURLs {
         set {
             $this->assigning('optInImageURLs', $value);
             $this->optInImageURLs = $value;
@@ -337,7 +337,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
             $this->referenceId = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStage $stage;
+    public \InfobipSDK\Enums\CampaignStageEnum $stage;
     /**
      * The business email address to contact about brand compliance issues. Must be a well formed email address that does not include a '=' character.
      */
@@ -383,8 +383,8 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
             $this->termsAndConditionsUrl = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeUnifiedNumberCampaignApiModel\TypeEnum $type;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeUseCase $useCase;
+    public \InfobipSDK\Enums\Type\ApiModelEnum $type;
+    public \InfobipSDK\Enums\TollFreeUseCaseEnum $useCase;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -396,7 +396,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
             'businessContactLastName' => is_string($value) ? $this->businessContactLastName = $value : parent::assignMember($name, $value),
             'businessDBA' => is_string($value) ? $this->businessDBA = $value : parent::assignMember($name, $value),
             'businessName' => is_string($value) ? $this->businessName = $value : parent::assignMember($name, $value),
-            'businessRegistrationType' => is_string($value) ? $this->businessRegistrationType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BusinessRegistrationType::from($value) : parent::assignMember($name, $value),
+            'businessRegistrationType' => is_string($value) ? $this->businessRegistrationType = \InfobipSDK\Enums\BusinessRegistrationTypeEnum::from($value) : parent::assignMember($name, $value),
             'businessWebsite' => is_string($value) ? $this->businessWebsite = $value : parent::assignMember($name, $value),
             'campaignFeedback' => $value instanceof \stdClass ? $this->campaignFeedback = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignFeedback($value) : parent::assignMember($name, $value),
             'campaignVerifyToken' => is_string($value) ? $this->campaignVerifyToken = $value : parent::assignMember($name, $value),
@@ -407,28 +407,28 @@ final class TollFreeUnifiedNumberCampaignApiModel extends \SDKGenerator\Runtime\
             'exampleMessage' => is_string($value) ? $this->exampleMessage = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'lastModifiedDate' => is_string($value) ? $this->lastModifiedDate = $value : parent::assignMember($name, $value),
-            'legalEntityType' => is_string($value) ? $this->legalEntityType = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeUnifiedNumberCampaignApiModel\EntityTypeEnum::from($value) : parent::assignMember($name, $value),
+            'legalEntityType' => is_string($value) ? $this->legalEntityType = \InfobipSDK\Enums\LegalEntityTypeEnum::from($value) : parent::assignMember($name, $value),
             'legalName' => is_string($value) ? $this->legalName = $value : parent::assignMember($name, $value),
-            'messageVolume' => is_string($value) ? $this->messageVolume = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeMessageVolume::from($value) : parent::assignMember($name, $value),
+            'messageVolume' => is_string($value) ? $this->messageVolume = \InfobipSDK\Enums\TollFreeMessageVolumeEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'numberKeys' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->numberKeys = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'numberPreviews' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->numberPreviews = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\ExternalTenDlcCampaign\NumberPreviewsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreview::class)) : parent::assignMember($name, $value),
-            'numbers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->numbers = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'optInImageURLs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->optInImageURLs = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeCampaign\ImageURLsCollection($value) : parent::assignMember($name, $value),
+            'numberKeys' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->numberKeys = $list : parent::assignMember($name, $value),
+            'numberPreviews' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->numberPreviews = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreviewArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NumberPreview::class)) : parent::assignMember($name, $value),
+            'numbers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->numbers = $list : parent::assignMember($name, $value),
+            'optInImageURLs' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \InfobipSDK\Collections\OptInImageURLsArray::class, 'string')) !== null ? $this->optInImageURLs = $list : parent::assignMember($name, $value),
             'optIns' => $value instanceof \stdClass ? $this->optIns = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\OptIns($value) : parent::assignMember($name, $value),
             'priority' => $value instanceof \stdClass ? $this->priority = new \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\PriorityInfo($value) : parent::assignMember($name, $value),
             'priorityId' => is_string($value) ? $this->priorityId = $value : parent::assignMember($name, $value),
             'privacyPolicyUrl' => is_string($value) ? $this->privacyPolicyUrl = $value : parent::assignMember($name, $value),
             'programSummary' => is_string($value) ? $this->programSummary = $value : parent::assignMember($name, $value),
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
-            'stage' => is_string($value) ? $this->stage = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignStage::from($value) : parent::assignMember($name, $value),
+            'stage' => is_string($value) ? $this->stage = \InfobipSDK\Enums\CampaignStageEnum::from($value) : parent::assignMember($name, $value),
             'supportEmail' => is_string($value) ? $this->supportEmail = $value : parent::assignMember($name, $value),
             'supportPhone' => is_string($value) ? $this->supportPhone = $value : parent::assignMember($name, $value),
             'taxId' => is_string($value) ? $this->taxId = $value : parent::assignMember($name, $value),
             'taxIdIssuingCountry' => is_string($value) ? $this->taxIdIssuingCountry = $value : parent::assignMember($name, $value),
             'termsAndConditionsUrl' => is_string($value) ? $this->termsAndConditionsUrl = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeUnifiedNumberCampaignApiModel\TypeEnum::from($value) : parent::assignMember($name, $value),
-            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\TollFreeUseCase::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\ApiModelEnum::from($value) : parent::assignMember($name, $value),
+            'useCase' => is_string($value) ? $this->useCase = \InfobipSDK\Enums\TollFreeUseCaseEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

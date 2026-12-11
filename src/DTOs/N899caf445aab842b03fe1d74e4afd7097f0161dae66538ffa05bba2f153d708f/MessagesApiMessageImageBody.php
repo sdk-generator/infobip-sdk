@@ -37,8 +37,8 @@ final class MessagesApiMessageImageBody extends \InfobipSDK\DTOs\N899caf445aab84
             $this->imageAction = $value;
         }
     }
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageImageFormat $imageFormat;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageImageRatio $ratio;
+    public \InfobipSDK\Enums\MessagesApiMessageImageFormatEnum $imageFormat;
+    public \InfobipSDK\Enums\MessagesApiMessageImageRatioEnum $ratio;
     /**
      * Image caption.
      */
@@ -57,8 +57,8 @@ final class MessagesApiMessageImageBody extends \InfobipSDK\DTOs\N899caf445aab84
     {
         match ($name) {
             'imageAction' => is_string($value) ? $this->imageAction = $value : parent::assignMember($name, $value),
-            'imageFormat' => is_string($value) ? $this->imageFormat = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageImageFormat::from($value) : parent::assignMember($name, $value),
-            'ratio' => is_string($value) ? $this->ratio = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessageImageRatio::from($value) : parent::assignMember($name, $value),
+            'imageFormat' => is_string($value) ? $this->imageFormat = \InfobipSDK\Enums\MessagesApiMessageImageFormatEnum::from($value) : parent::assignMember($name, $value),
+            'ratio' => is_string($value) ? $this->ratio = \InfobipSDK\Enums\MessagesApiMessageImageRatioEnum::from($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

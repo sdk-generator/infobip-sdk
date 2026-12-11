@@ -28,7 +28,7 @@ final class CardApiData extends \SDKGenerator\Runtime\DTO
     /**
      * Card buttons. Can contain 1 to 2 buttons.
      */
-    public \InfobipSDK\Collections\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\CardApiData\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\ButtonApiDataArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

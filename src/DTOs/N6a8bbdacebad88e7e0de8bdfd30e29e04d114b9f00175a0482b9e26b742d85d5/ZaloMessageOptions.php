@@ -36,7 +36,7 @@ final class ZaloMessageOptions extends \SDKGenerator\Runtime\DTO
     /**
      * Mode for sending Zalo messages. `REGULAR` - Zalo messages are sent in the usual manner. `OVER_THE_LIMIT` - Allows OA to send Zalo tag 3 messages exceeding the limit (more expensive). `AUTO` - use `REGULAR` with fallback to `OVER_THE_LIMIT` if needed. Over limit sending mode is not supported for sending messages tagged as CUSTOMER_CARE or TRANSACTION.
      */
-    public \InfobipSDK\Enums\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\ZaloMessageOptions\SendingModeEnum $sendingMode;
+    public \InfobipSDK\Enums\SendingModeEnum $sendingMode;
     public \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\NonMsisdnSmsFailover $smsFailover;
     public \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\ValidityPeriod $validityPeriod;
 
@@ -47,7 +47,7 @@ final class ZaloMessageOptions extends \SDKGenerator\Runtime\DTO
             'deliveryTimeWindow' => $value instanceof \stdClass ? $this->deliveryTimeWindow = new \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\DeliveryTimeWindow($value) : parent::assignMember($name, $value),
             'encrypted' => is_bool($value) ? $this->encrypted = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\Platform($value) : parent::assignMember($name, $value),
-            'sendingMode' => is_string($value) ? $this->sendingMode = \InfobipSDK\Enums\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\ZaloMessageOptions\SendingModeEnum::from($value) : parent::assignMember($name, $value),
+            'sendingMode' => is_string($value) ? $this->sendingMode = \InfobipSDK\Enums\SendingModeEnum::from($value) : parent::assignMember($name, $value),
             'smsFailover' => $value instanceof \stdClass ? $this->smsFailover = new \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\NonMsisdnSmsFailover($value) : parent::assignMember($name, $value),
             'validityPeriod' => $value instanceof \stdClass ? $this->validityPeriod = new \InfobipSDK\DTOs\N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5\ValidityPeriod($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

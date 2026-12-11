@@ -24,7 +24,7 @@ final class PublicCheckReputationRequest extends \SDKGenerator\Runtime\DTO
      * Phone numbers to query reputation for. Must be registered under the account.
      * Example: ["14155551234","14155551235"]
      */
-    public \InfobipSDK\Collections\StringCollection $phoneNumbers {
+    public \TypedArray\StringArray $phoneNumbers {
         set {
             $this->assigning('phoneNumbers', $value);
             $this->phoneNumbers = $value;
@@ -34,7 +34,7 @@ final class PublicCheckReputationRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'phoneNumbers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->phoneNumbers = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'phoneNumbers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->phoneNumbers = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

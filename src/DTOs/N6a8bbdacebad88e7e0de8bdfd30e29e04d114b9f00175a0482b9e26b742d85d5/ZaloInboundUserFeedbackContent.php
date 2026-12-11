@@ -35,7 +35,7 @@ final class ZaloInboundUserFeedbackContent extends \InfobipSDK\DTOs\N6a8bbdaceba
             $this->eventName = $value;
         }
     }
-    public \InfobipSDK\Collections\StringCollection $feedbacks;
+    public \TypedArray\StringArray $feedbacks;
     public string $msgId {
         set {
             $this->assigning('msgId', $value);
@@ -67,7 +67,7 @@ final class ZaloInboundUserFeedbackContent extends \InfobipSDK\DTOs\N6a8bbdaceba
     {
         match ($name) {
             'eventName' => is_string($value) ? $this->eventName = $value : parent::assignMember($name, $value),
-            'feedbacks' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->feedbacks = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'feedbacks' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->feedbacks = $list : parent::assignMember($name, $value),
             'msgId' => is_string($value) ? $this->msgId = $value : parent::assignMember($name, $value),
             'note' => is_string($value) ? $this->note = $value : parent::assignMember($name, $value),
             'rate' => is_int($value) ? $this->rate = $value : parent::assignMember($name, $value),

@@ -72,7 +72,7 @@ final class AggregateDataRequest extends \SDKGenerator\Runtime\DTO
      * * `ERROR_CODE` - groups response results by error code, showing corresponding error code values.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataRequest\AggregateByCollection $aggregateBy {
+    public \InfobipSDK\Collections\TrafficAggregateEnumArray $aggregateBy {
         set {
             $this->assigning('aggregateBy', $value);
             $this->aggregateBy = $value;
@@ -146,7 +146,7 @@ final class AggregateDataRequest extends \SDKGenerator\Runtime\DTO
      * - [Constraints](https://www.infobip.com/docs/reporting/metrics-api#time-granulation-constraints)
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataRequest\MetricsCollection $metrics {
+    public \InfobipSDK\Collections\MetricTypeEnumArray $metrics {
         set {
             $this->assigning('metrics', $value);
             $this->metrics = $value;

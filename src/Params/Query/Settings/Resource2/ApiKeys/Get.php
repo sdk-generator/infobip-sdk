@@ -6,18 +6,7 @@ namespace InfobipSDK\Params\Query\Settings\Resource2\ApiKeys;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'accountId' => 'accountId',
-            'apiKeySecret' => 'apiKeySecret',
-            'enabled' => 'enabled',
-            'name' => 'name',
-            'orderBy' => 'orderBy',
-            'orderDirection' => 'orderDirection',
-            'page' => 'page',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

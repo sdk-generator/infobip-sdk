@@ -64,7 +64,7 @@ final class PhoneNumberRequest extends \SDKGenerator\Runtime\DTO
             $this->phoneNumber = $value;
         }
     }
-    public \InfobipSDK\Enums\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\NumberType $type;
+    public \InfobipSDK\Enums\NumberType\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -73,7 +73,7 @@ final class PhoneNumberRequest extends \SDKGenerator\Runtime\DTO
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
             'locale' => is_string($value) ? $this->locale = $value : parent::assignMember($name, $value),
             'phoneNumber' => is_string($value) ? $this->phoneNumber = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75\NumberType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\NumberType\N30350ea3b42c85fe379e7561e2b43510ecd150d18a85f55710d4f6347f698f75Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

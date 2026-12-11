@@ -33,6 +33,7 @@ final class ErrorDetail extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
+            'payload' => $value instanceof \stdClass ? $this->payload = new \InfobipSDK\DTOs\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\ErrorDetail\PayloadMap($value) : parent::assignMember($name, $value),
             'property' => is_string($value) ? $this->property = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

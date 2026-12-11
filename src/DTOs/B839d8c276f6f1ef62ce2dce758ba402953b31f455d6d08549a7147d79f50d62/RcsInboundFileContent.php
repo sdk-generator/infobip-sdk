@@ -60,7 +60,7 @@ final class RcsInboundFileContent extends \SDKGenerator\Runtime\DTO
             $this->size = $value;
         }
     }
-    public \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsInboundContentType $type;
+    public \InfobipSDK\Enums\RcsInboundContentTypeEnum $type;
     /**
      * URL of the file which is sent in an incoming message.
      */
@@ -77,7 +77,7 @@ final class RcsInboundFileContent extends \SDKGenerator\Runtime\DTO
             'contentType' => is_string($value) ? $this->contentType = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'size' => is_int($value) ? $this->size = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsInboundContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\RcsInboundContentTypeEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

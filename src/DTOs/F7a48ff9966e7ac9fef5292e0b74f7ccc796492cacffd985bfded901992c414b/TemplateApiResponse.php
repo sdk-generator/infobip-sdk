@@ -35,7 +35,7 @@ class TemplateApiResponse extends \SDKGenerator\Runtime\DTO
      * Format: int64
      */
     public int $businessAccountId;
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\WhatsAppCategory $category;
+    public \InfobipSDK\Enums\NewTemplateCategoryEnum $category;
     /**
      * Creation date of the template.
      * Format: date-time
@@ -46,7 +46,7 @@ class TemplateApiResponse extends \SDKGenerator\Runtime\DTO
      * Example: "111"
      */
     public string $id;
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Language $language;
+    public \InfobipSDK\Enums\Language\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum $language;
     /**
      * Last update date of the template.
      * Format: date-time
@@ -66,8 +66,8 @@ class TemplateApiResponse extends \SDKGenerator\Runtime\DTO
      * Quality of the template.
      * Example: "HIGH"
      */
-    public \InfobipSDK\Enums\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse\QualityEnum $quality;
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Status $status;
+    public \InfobipSDK\Enums\ApiRiskEnum $quality;
+    public \InfobipSDK\Enums\Status\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum $status;
     public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\DefaultTemplateStructureApiData $structure;
     public \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\ValidityPeriodApiData $validityPeriod;
 
@@ -75,16 +75,16 @@ class TemplateApiResponse extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'businessAccountId' => is_int($value) ? $this->businessAccountId = $value : parent::assignMember($name, $value),
-            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\WhatsAppCategory::from($value) : parent::assignMember($name, $value),
+            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\NewTemplateCategoryEnum::from($value) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Language::from($value) : parent::assignMember($name, $value),
+            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\Language\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum::from($value) : parent::assignMember($name, $value),
             'lastUpdatedAt' => is_string($value) ? $this->lastUpdatedAt = $value : parent::assignMember($name, $value),
             'libraryTemplateName' => is_string($value) ? $this->libraryTemplateName = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Platform($value) : parent::assignMember($name, $value),
-            'quality' => is_string($value) ? $this->quality = \InfobipSDK\Enums\F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414b\TemplateApiResponse\QualityEnum::from($value) : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Status::from($value) : parent::assignMember($name, $value),
+            'quality' => is_string($value) ? $this->quality = \InfobipSDK\Enums\ApiRiskEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Status\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum::from($value) : parent::assignMember($name, $value),
             'structure' => $value instanceof \stdClass ? $this->structure = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\DefaultTemplateStructureApiData($value) : parent::assignMember($name, $value),
             'validityPeriod' => $value instanceof \stdClass ? $this->validityPeriod = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\ValidityPeriodApiData($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

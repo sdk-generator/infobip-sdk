@@ -39,8 +39,8 @@ final class GetPlaceholdersApiResponse extends \SDKGenerator\Runtime\DTO
      * Specifies whether this placeholder requires TTS voice to support SSML.
      */
     public bool $requiresSSML;
-    public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TtsPlaceholderSayAsApiModel $sayAs;
-    public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TtsPlaceholderTypeApiModel $type;
+    public \InfobipSDK\Enums\TtsPlaceholderSayAsApiModelEnum $sayAs;
+    public \InfobipSDK\Enums\TtsPlaceholderTypeApiModelEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -48,8 +48,8 @@ final class GetPlaceholdersApiResponse extends \SDKGenerator\Runtime\DTO
             'placeholderPaddingSize' => is_int($value) ? $this->placeholderPaddingSize = $value : parent::assignMember($name, $value),
             'placeholderValue' => is_string($value) ? $this->placeholderValue = $value : parent::assignMember($name, $value),
             'requiresSSML' => is_bool($value) ? $this->requiresSSML = $value : parent::assignMember($name, $value),
-            'sayAs' => is_string($value) ? $this->sayAs = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TtsPlaceholderSayAsApiModel::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\TtsPlaceholderTypeApiModel::from($value) : parent::assignMember($name, $value),
+            'sayAs' => is_string($value) ? $this->sayAs = \InfobipSDK\Enums\TtsPlaceholderSayAsApiModelEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\TtsPlaceholderTypeApiModelEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

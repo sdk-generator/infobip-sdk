@@ -1,0 +1,101 @@
+<?php
+
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums\Language;
+
+/**
+ * Text language. Must be defined for correct pronunciation. More info about available languages and voices can be found [here](https://www.infobip.com/docs/voice-and-video/getting-started#text-to-speech-add-ons-and-options).
+ *
+ * Used by:
+ * - 00a1f95ecbb89787a99eae13916106d1d4d9cc2934634cfbf0d16daa73fd2cf0.TextPlayContent.Language
+ * - 08fdb52de63aac13de3ed81c2cf06532bc7e9a861dae97f83fafd7a6d53a779e.PublicSayRequest.Language
+ * - 14b5f31f4f292db4a32c4e61928f9a47f8ff4c0a1c06a38af2c29ef9ca05095d.DialogSayRequest.Language
+ * - 4811a3a9108d5f90b8934012403f954f20270c436bdecbc318a80214cf54fc02.ConferenceSayRequest.Language
+ */
+enum PlayContentEnum: string
+{
+    case Ar = 'ar';
+    case ArMa = 'ar-ma';
+    case ArXa = 'ar_xa';
+    case Bg = 'bg';
+    case Bn = 'bn';
+    case BnIn = 'bn-in';
+    case BsBa = 'bs-ba';
+    case Ca = 'ca';
+    case CmnCn = 'cmn-cn';
+    case Cs = 'cs';
+    case Da = 'da';
+    case De = 'de';
+    case DeAt = 'de-at';
+    case DeCh = 'de-ch';
+    case El = 'el';
+    case En = 'en';
+    case EnAu = 'en-au';
+    case EnCa = 'en-ca';
+    case EnGb = 'en-gb';
+    case EnGbWls = 'en-gb-wls';
+    case EnIe = 'en-ie';
+    case EnIn = 'en-in';
+    case EnPh = 'en-ph';
+    case Es = 'es';
+    case Es419 = 'es-419';
+    case EsAr = 'es-ar';
+    case EsCo = 'es-co';
+    case EsEc = 'es-ec';
+    case EsMx = 'es-mx';
+    case EsUs = 'es-us';
+    case EsVe = 'es-ve';
+    case EtEe = 'et-ee';
+    case Fi = 'fi';
+    case FilPh = 'fil-ph';
+    case Fr = 'fr';
+    case FrCa = 'fr-ca';
+    case FrCh = 'fr-ch';
+    case Gu = 'gu';
+    case He = 'he';
+    case Hi = 'hi';
+    case Hr = 'hr';
+    case Hu = 'hu';
+    case Id = 'id';
+    case Is = 'is';
+    case It = 'it';
+    case Ja = 'ja';
+    case KkKz = 'kk-kz';
+    case Kn = 'kn';
+    case Ko = 'ko';
+    case Lt = 'lt';
+    case Lv = 'lv';
+    case Ml = 'ml';
+    case MrIn = 'mr-in';
+    case Ms = 'ms';
+    case NbNo = 'nb-no';
+    case Nl = 'nl';
+    case NlBe = 'nl-be';
+    case No = 'no';
+    case PaIn = 'pa-in';
+    case Pl = 'pl';
+    case PtBr = 'pt-br';
+    case PtPt = 'pt-pt';
+    case Ro = 'ro';
+    case Ru = 'ru';
+    case Sk = 'sk';
+    case Sl = 'sl';
+    case SrRs = 'sr-rs';
+    case Sv = 'sv';
+    case SwKe = 'sw-ke';
+    case SwTz = 'sw-tz';
+    case Ta = 'ta';
+    case Te = 'te';
+    case Th = 'th';
+    case Tr = 'tr';
+    case Uk = 'uk';
+    case UrIn = 'ur-in';
+    case UrPk = 'ur-pk';
+    case UzUz = 'uz-uz';
+    case Vi = 'vi';
+    case Wls = 'wls';
+    case YueHk = 'yue-hk';
+    case ZhCn = 'zh-cn';
+    case ZhTw = 'zh-tw';
+}

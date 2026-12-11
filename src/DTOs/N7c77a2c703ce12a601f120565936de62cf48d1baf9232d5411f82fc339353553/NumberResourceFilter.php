@@ -31,7 +31,7 @@ final class NumberResourceFilter extends \InfobipSDK\DTOs\N7c77a2c703ce12a601f12
     /**
      * Number capabilities
      */
-    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\NumberResourceFilter\CapabilitiesCollection $capabilities;
+    public \InfobipSDK\Collections\MessageTypeEnumArray $capabilities;
     /**
      * Country code in two-letter ISO standard. Required for identifying country specific resources (for instance, short code number types).
      * Example: "GB"

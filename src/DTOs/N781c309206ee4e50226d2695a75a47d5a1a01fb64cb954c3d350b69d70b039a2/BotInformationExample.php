@@ -32,7 +32,7 @@ final class BotInformationExample extends \SDKGenerator\Runtime\DTO
      * Bot sender.
      */
     public string $botSender;
-    public \InfobipSDK\Enums\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\TestingApiChannel $channel;
+    public \InfobipSDK\Enums\TestingApiChannelEnum $channel;
     /**
      * Test identifier.
      * Format: int64
@@ -45,7 +45,7 @@ final class BotInformationExample extends \SDKGenerator\Runtime\DTO
             'botId' => is_int($value) ? $this->botId = $value : parent::assignMember($name, $value),
             'botName' => is_string($value) ? $this->botName = $value : parent::assignMember($name, $value),
             'botSender' => is_string($value) ? $this->botSender = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\TestingApiChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\TestingApiChannelEnum::from($value) : parent::assignMember($name, $value),
             'testId' => is_int($value) ? $this->testId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

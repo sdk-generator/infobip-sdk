@@ -67,6 +67,7 @@ final class CampaignResponse extends \SDKGenerator\Runtime\DTO
             'dateCreated' => is_string($value) ? $this->dateCreated = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'imageUrl' => is_string($value) ? $this->imageUrl = $value : parent::assignMember($name, $value),
+            'keywordSpec' => $value instanceof \stdClass ? $this->keywordSpec = new \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignResponse\KeywordSpecMap($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'settings' => $value instanceof \stdClass ? $this->settings = new \InfobipSDK\DTOs\N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719\CampaignSettings($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Calls\Resource1\Calls\ByCallId\ApplicationTransfer\ByTransferId;
 
-final class Accept extends \SDKGenerator\Runtime\DTO
+final class Accept extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'callId',
         'transferId',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'callId' => 'callId',
-            'transferId' => 'transferId',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
     public string $callId;
     public string $transferId;
+
+    public function __construct(string $callId, string $transferId)
+    {
+        $this->callId = $callId;
+        $this->transferId = $transferId;
+        $this->validateLevel('request');
+    }
 }

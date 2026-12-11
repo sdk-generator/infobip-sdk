@@ -22,12 +22,12 @@ final class BlockAction extends \InfobipSDK\DTOs\N7c77a2c703ce12a601f120565936de
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\BlockActionType $blockType;
+    public \InfobipSDK\Enums\BlockActionTypeEnum $blockType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'blockType' => is_string($value) ? $this->blockType = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\BlockActionType::from($value) : parent::assignMember($name, $value),
+            'blockType' => is_string($value) ? $this->blockType = \InfobipSDK\Enums\BlockActionTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

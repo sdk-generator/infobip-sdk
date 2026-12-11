@@ -27,12 +27,12 @@ class EventDetails extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\Ff7f7515e81995b140ab1c879b88d9d297a14922c035a187e237cd81e7c216a0\WebhookNotificationType $type;
+    public \InfobipSDK\Enums\WebhookNotificationTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Ff7f7515e81995b140ab1c879b88d9d297a14922c035a187e237cd81e7c216a0\WebhookNotificationType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\WebhookNotificationTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

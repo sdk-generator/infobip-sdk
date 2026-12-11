@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Ccaas\Resource1\WorkingHours\ByWorkingHoursId\Holiday;
 
-final class ById extends \SDKGenerator\Runtime\DTO
+final class ById extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'id',
         'workingHoursId',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'id' => 'id',
-            'workingHoursId' => 'workingHoursId',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -39,5 +31,12 @@ final class ById extends \SDKGenerator\Runtime\DTO
             $this->assigning('workingHoursId', $value);
             $this->workingHoursId = $value;
         }
+    }
+
+    public function __construct(string $id, string $workingHoursId)
+    {
+        $this->id = $id;
+        $this->workingHoursId = $workingHoursId;
+        $this->validateLevel('request');
     }
 }

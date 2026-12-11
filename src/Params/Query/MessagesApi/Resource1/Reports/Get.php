@@ -6,17 +6,7 @@ namespace InfobipSDK\Params\Query\MessagesApi\Resource1\Reports;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'bulkId' => 'bulkId',
-            'campaignReferenceId' => 'campaignReferenceId',
-            'channel' => 'channel',
-            'entityId' => 'entityId',
-            'limit' => 'limit',
-            'messageId' => 'messageId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [
@@ -28,7 +18,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?string $applicationId;
     public ?string $bulkId;
     public ?string $campaignReferenceId;
-    public ?\InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\Channel $channel;
+    public ?\InfobipSDK\Enums\Channel\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fEnum $channel;
     public ?string $entityId;
     public ?int $limit {
         set {
@@ -38,7 +28,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     }
     public ?string $messageId;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $applicationId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $bulkId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $campaignReferenceId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\Channel|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $messageId = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $applicationId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $bulkId = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $campaignReferenceId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\Channel\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fEnum|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $messageId = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($applicationId !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->applicationId = $applicationId;

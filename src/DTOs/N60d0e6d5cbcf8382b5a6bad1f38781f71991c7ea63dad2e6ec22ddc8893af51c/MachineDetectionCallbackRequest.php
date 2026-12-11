@@ -21,14 +21,14 @@ final class MachineDetectionCallbackRequest extends \SDKGenerator\Runtime\DTO
      * Example: {"HUMAN":0.92,"MACHINE":0.08}
      */
     public \InfobipSDK\DTOs\N60d0e6d5cbcf8382b5a6bad1f38781f71991c7ea63dad2e6ec22ddc8893af51c\MachineDetectionCallbackRequest\ConfidenceRatingMap $confidenceRating;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallDirection $direction;
+    public \InfobipSDK\Enums\CallDirectionEnum $direction;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackEndpoint $endpoint;
     /**
      * The phone number of the caller in the [E.164](https://en.wikipedia.org/wiki/E.164) format.
      * Example: "41793026834"
      */
     public string $from;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AmdStatus $machineDetectionResult;
+    public \InfobipSDK\Enums\AmdStatusEnum $machineDetectionResult;
     /**
      * The timestamp when the call started, in ISO-8601 UTC format (yyyy-MM-dd'T'HH:mm:ss.SSSZ).
      * Example: "2025-04-04T11:38:01.724Z"
@@ -45,10 +45,11 @@ final class MachineDetectionCallbackRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'callId' => is_string($value) ? $this->callId = $value : parent::assignMember($name, $value),
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallDirection::from($value) : parent::assignMember($name, $value),
+            'confidenceRating' => $value instanceof \stdClass ? $this->confidenceRating = new \InfobipSDK\DTOs\N60d0e6d5cbcf8382b5a6bad1f38781f71991c7ea63dad2e6ec22ddc8893af51c\MachineDetectionCallbackRequest\ConfidenceRatingMap($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\CallDirectionEnum::from($value) : parent::assignMember($name, $value),
             'endpoint' => $value instanceof \stdClass ? $this->endpoint = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackEndpoint($value) : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
-            'machineDetectionResult' => is_string($value) ? $this->machineDetectionResult = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\AmdStatus::from($value) : parent::assignMember($name, $value),
+            'machineDetectionResult' => is_string($value) ? $this->machineDetectionResult = \InfobipSDK\Enums\AmdStatusEnum::from($value) : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

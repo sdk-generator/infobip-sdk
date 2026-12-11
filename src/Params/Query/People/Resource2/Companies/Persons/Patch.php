@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\People\Resource2\Companies\Persons;
 
 final class Patch extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'domain' => 'domain',
-            'externalId' => 'externalId',
-            'id' => 'id',
-            'name' => 'name',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $domain;
     public ?string $externalId;

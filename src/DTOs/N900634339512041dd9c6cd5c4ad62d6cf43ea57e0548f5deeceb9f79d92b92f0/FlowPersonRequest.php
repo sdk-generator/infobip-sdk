@@ -22,6 +22,7 @@ final class FlowPersonRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'flowVariables' => $value instanceof \stdClass ? $this->flowVariables = new \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\FlowPersonRequest\FlowVariablesMap($value) : parent::assignMember($name, $value),
             'personData' => $value instanceof \stdClass ? $this->personData = new \InfobipSDK\DTOs\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0\IamPersonV2($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

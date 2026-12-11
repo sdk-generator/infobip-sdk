@@ -10,18 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'domainName',
         'type',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'createdDateFrom' => 'createdDateFrom',
-            'createdDateTo' => 'createdDateTo',
-            'domainName' => 'domainName',
-            'emailAddress' => 'emailAddress',
-            'page' => 'page',
-            'recipientDomain' => 'recipientDomain',
-            'size' => 'size',
-            'type' => 'type',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [
@@ -50,9 +40,9 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->size = $value;
         }
     }
-    public \InfobipSDK\Enums\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\ApiSuppressionType $type;
+    public \InfobipSDK\Enums\ApiSuppressionTypeEnum $type;
 
-    public function __construct(string $domainName, \InfobipSDK\Enums\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\ApiSuppressionType $type, string|null|\SDKGenerator\Runtime\Omitted $createdDateFrom = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdDateTo = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $emailAddress = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $recipientDomain = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $domainName, \InfobipSDK\Enums\ApiSuppressionTypeEnum $type, string|null|\SDKGenerator\Runtime\Omitted $createdDateFrom = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $createdDateTo = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $emailAddress = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $recipientDomain = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($createdDateFrom !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->createdDateFrom = $createdDateFrom;

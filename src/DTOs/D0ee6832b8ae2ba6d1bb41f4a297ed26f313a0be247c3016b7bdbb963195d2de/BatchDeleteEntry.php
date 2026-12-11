@@ -10,4 +10,12 @@ namespace InfobipSDK\DTOs\D0ee6832b8ae2ba6d1bb41f4a297ed26f313a0be247c3016b7bdbb
 final class BatchDeleteEntry extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\D0ee6832b8ae2ba6d1bb41f4a297ed26f313a0be247c3016b7bdbb963195d2de\BatchDeleteEntry\QueryDTO $query;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'query' => $value instanceof \stdClass ? $this->query = new \InfobipSDK\DTOs\D0ee6832b8ae2ba6d1bb41f4a297ed26f313a0be247c3016b7bdbb963195d2de\BatchDeleteEntry\QueryDTO($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
 }

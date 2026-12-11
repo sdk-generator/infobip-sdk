@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Settings\Resource1\Accounts\ByAccountKey\ApiKeys;
 
-final class ByKey extends \SDKGenerator\Runtime\DTO
+final class ByKey extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'accountKey',
         'key',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'accountKey' => 'accountKey',
-            'key' => 'key',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
     public string $accountKey;
     public string $key;
+
+    public function __construct(string $accountKey, string $key)
+    {
+        $this->accountKey = $accountKey;
+        $this->key = $key;
+        $this->validateLevel('request');
+    }
 }

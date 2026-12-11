@@ -57,13 +57,13 @@ class KakaoAlimButton extends \SDKGenerator\Runtime\DTO
             $this->buttonText = $value;
         }
     }
-    public \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\KakaoAlimButtonType $type;
+    public \InfobipSDK\Enums\ButtonType\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'buttonText' => is_string($value) ? $this->buttonText = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11\KakaoAlimButtonType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\ButtonType\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

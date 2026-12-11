@@ -31,7 +31,7 @@ final class WebRtcCallDetails extends \InfobipSDK\DTOs\N2188fec7c48e989bb7053521
             $this->dialogId = $value;
         }
     }
-    public \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\HangupSource $hangupSource;
+    public \InfobipSDK\Enums\HangupSource\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum $hangupSource;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -39,7 +39,7 @@ final class WebRtcCallDetails extends \InfobipSDK\DTOs\N2188fec7c48e989bb7053521
             'callee' => $value instanceof \stdClass ? $this->callee = new \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\DialogParticipant($value) : parent::assignMember($name, $value),
             'caller' => $value instanceof \stdClass ? $this->caller = new \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\DialogParticipant($value) : parent::assignMember($name, $value),
             'dialogId' => is_string($value) ? $this->dialogId = $value : parent::assignMember($name, $value),
-            'hangupSource' => is_string($value) ? $this->hangupSource = \InfobipSDK\Enums\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\HangupSource::from($value) : parent::assignMember($name, $value),
+            'hangupSource' => is_string($value) ? $this->hangupSource = \InfobipSDK\Enums\HangupSource\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

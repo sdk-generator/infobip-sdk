@@ -6,15 +6,11 @@ namespace InfobipSDK\Params\Query\Calls\Resource1\Recordings\Calls\ByCallId;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'location' => 'location',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
-    public ?\InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingLocation $location;
+    public ?\InfobipSDK\Enums\RecordingLocation\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum $location;
 
-    public function __construct(\InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingLocation|null|\SDKGenerator\Runtime\Omitted $location = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\InfobipSDK\Enums\RecordingLocation\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum|null|\SDKGenerator\Runtime\Omitted $location = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($location !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->location = $location;

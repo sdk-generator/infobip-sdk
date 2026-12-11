@@ -41,9 +41,11 @@ final class IamPushContactV2 extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'additionalData' => $value instanceof \stdClass ? $this->additionalData = new \InfobipSDK\DTOs\N61aa42c3f981b5eedf39f88f62d783e335a4e6b75d3b1bbc6a07b0633bb93eb9\IamPushContactV2\AdditionalDataMap($value) : parent::assignMember($name, $value),
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
             'isPrimary' => is_bool($value) ? $this->isPrimary = $value : parent::assignMember($name, $value),
             'registrationId' => is_string($value) ? $this->registrationId = $value : parent::assignMember($name, $value),
+            'systemData' => $value instanceof \stdClass ? $this->systemData = new \InfobipSDK\DTOs\N61aa42c3f981b5eedf39f88f62d783e335a4e6b75d3b1bbc6a07b0633bb93eb9\IamPushContactV2\SystemDataMap($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -23,14 +23,6 @@ final class Items extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -96,14 +88,6 @@ final class Items extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -171,14 +155,6 @@ final class Items extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -212,7 +188,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Collections\\AppendListItemsBodyArray\\ItemsBodyCollection',
+            'type' => '\\InfobipSDK\\Collections\\OnDetectingArray',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -224,7 +200,7 @@ final class Items extends \InfobipSDK\Client
      *
      * Adds new items to a list attribute and returns all items of the updated list.
      */
-    public function post(string $listName, \InfobipSDK\Collections\AppendListItemsBodyArray\ItemsBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\Post $query = null): mixed
+    public function post(string $listName, \InfobipSDK\Collections\OnDetectingArray $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\Post $query = null): mixed
     {
         if ($query === null) {
             throw new \InvalidArgumentException('Required query parameters are absent.');
@@ -251,14 +227,6 @@ final class Items extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -292,7 +260,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\DTOs\\People\\Resource3\\Lists\\ByListName\\Items\\ByItemId\\Patch',
+            'type' => '\\stdClass',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -306,7 +274,7 @@ final class Items extends \InfobipSDK\Client
      * Missing fields will keep their values.
      * Returns all items of the updated list attribute.
      */
-    public function patchByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource3\Lists\ByListName\Items\ByItemId\Patch $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\ByItemId\Patch $query = null): mixed
+    public function patchByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \stdClass $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\ByItemId\Patch $query = null): mixed
     {
         if ($query === null) {
             throw new \InvalidArgumentException('Required query parameters are absent.');
@@ -333,14 +301,6 @@ final class Items extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -374,7 +334,7 @@ final class Items extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\DTOs\\People\\Resource3\\Lists\\ByListName\\Items\\ByItemId\\Put',
+            'type' => '\\stdClass',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -386,7 +346,7 @@ final class Items extends \InfobipSDK\Client
      *
      * Replaces an item of a list attribute and returns all items of the updated list.
      */
-    public function putByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource3\Lists\ByListName\Items\ByItemId\Put $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\ByItemId\Put $query = null): mixed
+    public function putByItemId(\InfobipSDK\PathParams\People\Resource3\Lists\ByListName\Items\ByItemId $identifier, \stdClass $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Items\ByItemId\Put $query = null): mixed
     {
         if ($query === null) {
             throw new \InvalidArgumentException('Required query parameters are absent.');

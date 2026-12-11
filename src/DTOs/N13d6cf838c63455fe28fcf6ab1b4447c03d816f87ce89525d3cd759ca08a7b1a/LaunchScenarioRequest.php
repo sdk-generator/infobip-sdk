@@ -26,7 +26,7 @@ final class LaunchScenarioRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Array of IVR messages to be sent, one object per every message.
      */
-    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\LaunchScenarioRequest\MessagesCollection $messages {
+    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IvrMessageArray $messages {
         set {
             $this->assigning('messages', $value);
             $this->messages = $value;
@@ -37,7 +37,7 @@ final class LaunchScenarioRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
-            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\LaunchScenarioRequest\MessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IvrMessage::class)) : parent::assignMember($name, $value),
+            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IvrMessageArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IvrMessage::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

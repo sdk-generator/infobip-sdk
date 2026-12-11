@@ -29,13 +29,13 @@ final class Separator extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805
             $this->color = $value;
         }
     }
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing $margin;
+    public \InfobipSDK\Enums\SpacingEnum $margin;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'color' => is_string($value) ? $this->color = $value : parent::assignMember($name, $value),
-            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing::from($value) : parent::assignMember($name, $value),
+            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

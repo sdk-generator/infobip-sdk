@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Rcs\Resource1\Senders\BySender\Templates\ByTemplateName;
 
-final class Register extends \SDKGenerator\Runtime\DTO
+final class Register extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'sender',
         'templateName',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'sender' => 'sender',
-            'templateName' => 'templateName',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -32,5 +24,12 @@ final class Register extends \SDKGenerator\Runtime\DTO
             $this->assigning('templateName', $value);
             $this->templateName = $value;
         }
+    }
+
+    public function __construct(string $sender, string $templateName)
+    {
+        $this->sender = $sender;
+        $this->templateName = $templateName;
+        $this->validateLevel('request');
     }
 }

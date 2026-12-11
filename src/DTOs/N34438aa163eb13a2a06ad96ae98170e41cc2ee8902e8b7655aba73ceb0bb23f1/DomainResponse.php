@@ -21,7 +21,7 @@ final class DomainResponse extends \SDKGenerator\Runtime\DTO
      * Example: false
      */
     public bool $blocked;
-    public \InfobipSDK\Enums\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BlocklistConfigurationLevel $blocklistConfigurationLevel;
+    public \InfobipSDK\Enums\BlocklistConfigurationLevelEnum $blocklistConfigurationLevel;
     /**
      * Branded tracking domain name assigned to the domain.
      * Example: "branded.example.com"
@@ -36,7 +36,7 @@ final class DomainResponse extends \SDKGenerator\Runtime\DTO
     /**
      * DNS records for the domain.
      */
-    public \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse\DnsRecordsCollection $dnsRecords;
+    public \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DnsRecordResponseArray $dnsRecords;
     /**
      * Id of the domain.
      * Example: 1
@@ -55,10 +55,10 @@ final class DomainResponse extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'active' => is_bool($value) ? $this->active = $value : parent::assignMember($name, $value),
             'blocked' => is_bool($value) ? $this->blocked = $value : parent::assignMember($name, $value),
-            'blocklistConfigurationLevel' => is_string($value) ? $this->blocklistConfigurationLevel = \InfobipSDK\Enums\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\BlocklistConfigurationLevel::from($value) : parent::assignMember($name, $value),
+            'blocklistConfigurationLevel' => is_string($value) ? $this->blocklistConfigurationLevel = \InfobipSDK\Enums\BlocklistConfigurationLevelEnum::from($value) : parent::assignMember($name, $value),
             'brandedDomainName' => is_string($value) ? $this->brandedDomainName = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
-            'dnsRecords' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dnsRecords = new \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DomainResponse\DnsRecordsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DnsRecordResponse::class)) : parent::assignMember($name, $value),
+            'dnsRecords' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dnsRecords = new \InfobipSDK\Collections\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DnsRecordResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\DnsRecordResponse::class)) : parent::assignMember($name, $value),
             'domainId' => is_int($value) ? $this->domainId = $value : parent::assignMember($name, $value),
             'domainName' => is_string($value) ? $this->domainName = $value : parent::assignMember($name, $value),
             'tracking' => $value instanceof \stdClass ? $this->tracking = new \InfobipSDK\DTOs\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\TrackingResponse($value) : parent::assignMember($name, $value),

@@ -33,7 +33,7 @@ final class AgentRecordingConfigApiModel extends \SDKGenerator\Runtime\DTO
      * Inbound record call direction enabled. At least one of the parameters 'inbound' or 'outbound' must be set to true.
      */
     public bool $inbound;
-    public \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\MediaTypeApiModel $mediaType;
+    public \InfobipSDK\Enums\RecordingTypeEnum $mediaType;
     /**
      * Outbound record call direction enabled. At least one of the parameters 'inbound' or 'outbound' must be set to true.
      */
@@ -50,7 +50,7 @@ final class AgentRecordingConfigApiModel extends \SDKGenerator\Runtime\DTO
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
             'enabledChangedAt' => is_int($value) ? $this->enabledChangedAt = $value : parent::assignMember($name, $value),
             'inbound' => is_bool($value) ? $this->inbound = $value : parent::assignMember($name, $value),
-            'mediaType' => is_string($value) ? $this->mediaType = \InfobipSDK\Enums\B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866\MediaTypeApiModel::from($value) : parent::assignMember($name, $value),
+            'mediaType' => is_string($value) ? $this->mediaType = \InfobipSDK\Enums\RecordingTypeEnum::from($value) : parent::assignMember($name, $value),
             'outbound' => is_bool($value) ? $this->outbound = $value : parent::assignMember($name, $value),
             'useDefault' => is_bool($value) ? $this->useDefault = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

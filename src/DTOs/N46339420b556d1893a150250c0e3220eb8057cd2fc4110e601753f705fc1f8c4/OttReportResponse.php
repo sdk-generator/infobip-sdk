@@ -28,5 +28,5 @@ final class OttReportResponse extends \InfobipSDK\DTOs\N3307df001c42dd833d79f33c
     /**
      * Collection of reports, one per every received message.
      */
-    public \InfobipSDK\Collections\N46339420b556d1893a150250c0e3220eb8057cd2fc4110e601753f705fc1f8c4\OttReportResponse\ResultsCollection $results;
+    public \InfobipSDK\Collections\N46339420b556d1893a150250c0e3220eb8057cd2fc4110e601753f705fc1f8c4\OneOfMoReportArray $results;
 }

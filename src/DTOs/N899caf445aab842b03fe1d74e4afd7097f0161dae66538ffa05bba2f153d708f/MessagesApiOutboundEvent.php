@@ -29,12 +29,12 @@ class MessagesApiOutboundEvent extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiOutboundEventType $event;
+    public \InfobipSDK\Enums\MessagesApiOutboundEventTypeEnum $event;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiOutboundEventType::from($value) : parent::assignMember($name, $value),
+            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\MessagesApiOutboundEventTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -12,7 +12,7 @@ namespace InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da5
 final class WebhookRequirementSpecApiDoc extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookAttachmentApiDoc $attachment;
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Category $category;
+    public \InfobipSDK\Enums\Category\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfEnum $category;
     /**
      * Description of the requirement.
      */
@@ -33,19 +33,19 @@ final class WebhookRequirementSpecApiDoc extends \SDKGenerator\Runtime\DTO
      * Flag that indicates if the requirement is required.
      */
     public bool $required;
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FieldType $type;
+    public \InfobipSDK\Enums\FieldTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'attachment' => $value instanceof \stdClass ? $this->attachment = new \InfobipSDK\DTOs\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\WebhookAttachmentApiDoc($value) : parent::assignMember($name, $value),
-            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\Category::from($value) : parent::assignMember($name, $value),
+            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\Category\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfEnum::from($value) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
             'multipleValuesSupported' => is_bool($value) ? $this->multipleValuesSupported = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'required' => is_bool($value) ? $this->required = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\FieldType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\FieldTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

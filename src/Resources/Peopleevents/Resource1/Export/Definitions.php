@@ -23,14 +23,6 @@ final class Definitions extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N4d8013f567a19c1659f9fa9ee91385e2997d2edc529631040fb843879960b1b6\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\N4d8013f567a19c1659f9fa9ee91385e2997d2edc529631040fb843879960b1b6\\ApiException',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N4d8013f567a19c1659f9fa9ee91385e2997d2edc529631040fb843879960b1b6\\ApiException',

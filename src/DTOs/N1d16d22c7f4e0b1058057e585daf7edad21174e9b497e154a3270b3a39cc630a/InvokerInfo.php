@@ -30,7 +30,7 @@ final class InvokerInfo extends \SDKGenerator\Runtime\DTO
      * Type of the invoker who triggered the event.
      * Example: "client"
      */
-    public \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\InvokerInfo\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\InvokerInfoEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -38,7 +38,7 @@ final class InvokerInfo extends \SDKGenerator\Runtime\DTO
             'email' => is_string($value) ? $this->email = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\InvokerInfo\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\InvokerInfoEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

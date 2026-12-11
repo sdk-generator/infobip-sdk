@@ -13,7 +13,7 @@ final class SipTrunkPage extends \SDKGenerator\Runtime\DTO
     /**
      * The list of the results for this page.
      */
-    public \InfobipSDK\Collections\F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71b\SipTrunkPage\ResultsCollection $results;
+    public \InfobipSDK\Collections\N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616f\SipTrunkResponseArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {

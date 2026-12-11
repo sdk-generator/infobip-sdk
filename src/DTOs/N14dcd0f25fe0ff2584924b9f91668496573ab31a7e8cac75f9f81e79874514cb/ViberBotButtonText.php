@@ -18,6 +18,14 @@ final class ViberBotButtonText extends \SDKGenerator\Runtime\DTO
             'maximum' => 100,
             'format' => 'int32',
         ],
+        'paddings' => [
+            'items' => [
+                'type' => 'int',
+                'rules' => [
+                    'format' => 'int32',
+                ],
+            ],
+        ],
     ];
 
     public string $backgroundGradientColor {
@@ -26,7 +34,7 @@ final class ViberBotButtonText extends \SDKGenerator\Runtime\DTO
             $this->backgroundGradientColor = $value;
         }
     }
-    public \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotTextHorizontalAlign $horizontalAlign;
+    public \InfobipSDK\Enums\ViberBotTextHorizontalAlignEnum $horizontalAlign;
     /**
      * Format: int32
      */
@@ -36,23 +44,28 @@ final class ViberBotButtonText extends \SDKGenerator\Runtime\DTO
             $this->opacity = $value;
         }
     }
-    public \InfobipSDK\Collections\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonText\PaddingsCollection $paddings;
+    public \TypedArray\IntegerArray $paddings {
+        set {
+            $this->assigning('paddings', $value);
+            $this->paddings = $value;
+        }
+    }
     public bool $shouldFit;
-    public \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotTextSize $size;
+    public \InfobipSDK\Enums\ViberBotTextSizeEnum $size;
     public string $text;
-    public \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotTextVerticalAlign $verticalAlign;
+    public \InfobipSDK\Enums\ViberBotTextVerticalAlignEnum $verticalAlign;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'backgroundGradientColor' => is_string($value) ? $this->backgroundGradientColor = $value : parent::assignMember($name, $value),
-            'horizontalAlign' => is_string($value) ? $this->horizontalAlign = \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotTextHorizontalAlign::from($value) : parent::assignMember($name, $value),
+            'horizontalAlign' => is_string($value) ? $this->horizontalAlign = \InfobipSDK\Enums\ViberBotTextHorizontalAlignEnum::from($value) : parent::assignMember($name, $value),
             'opacity' => is_int($value) ? $this->opacity = $value : parent::assignMember($name, $value),
-            'paddings' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->paddings = new \InfobipSDK\Collections\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonText\PaddingsCollection($value) : parent::assignMember($name, $value),
+            'paddings' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\IntegerArray::class, 'int')) !== null ? $this->paddings = $list : parent::assignMember($name, $value),
             'shouldFit' => is_bool($value) ? $this->shouldFit = $value : parent::assignMember($name, $value),
-            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotTextSize::from($value) : parent::assignMember($name, $value),
+            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\ViberBotTextSizeEnum::from($value) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
-            'verticalAlign' => is_string($value) ? $this->verticalAlign = \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotTextVerticalAlign::from($value) : parent::assignMember($name, $value),
+            'verticalAlign' => is_string($value) ? $this->verticalAlign = \InfobipSDK\Enums\ViberBotTextVerticalAlignEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

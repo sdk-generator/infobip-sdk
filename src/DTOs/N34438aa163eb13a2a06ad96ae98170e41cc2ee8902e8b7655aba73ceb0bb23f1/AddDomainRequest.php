@@ -36,7 +36,7 @@ final class AddDomainRequest extends \SDKGenerator\Runtime\DTO
      * Example: 1024
      * Format: int32
      */
-    public \InfobipSDK\Enums\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\AddDomainRequest\KeyLengthEnum $dkimKeyLength {
+    public \InfobipSDK\Enums\DkimKeyLengthEnum $dkimKeyLength {
         set {
             $this->assigning('dkimKeyLength', $value);
             $this->dkimKeyLength = $value;
@@ -72,7 +72,7 @@ final class AddDomainRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
-            'dkimKeyLength' => is_int($value) ? $this->dkimKeyLength = \InfobipSDK\Enums\N34438aa163eb13a2a06ad96ae98170e41cc2ee8902e8b7655aba73ceb0bb23f1\AddDomainRequest\KeyLengthEnum::from($value) : parent::assignMember($name, $value),
+            'dkimKeyLength' => is_int($value) ? $this->dkimKeyLength = \InfobipSDK\Enums\DkimKeyLengthEnum::from($value) : parent::assignMember($name, $value),
             'domainName' => is_string($value) ? $this->domainName = $value : parent::assignMember($name, $value),
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
             'targetedDailyTraffic' => is_int($value) ? $this->targetedDailyTraffic = $value : parent::assignMember($name, $value),

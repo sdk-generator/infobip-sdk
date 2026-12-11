@@ -17,15 +17,15 @@ final class CampaignNetworkStatusWebhookContent extends \SDKGenerator\Runtime\DT
      * Format: uuid
      */
     public string $campaignId;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignRegistrar $campaignNetwork;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\WebhookCampaignNetworkStatus $campaignNetworkStatus;
+    public \InfobipSDK\Enums\CampaignRegistrarEnum $campaignNetwork;
+    public \InfobipSDK\Enums\WebhookCampaignNetworkStatusEnum $campaignNetworkStatus;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'campaignId' => is_string($value) ? $this->campaignId = $value : parent::assignMember($name, $value),
-            'campaignNetwork' => is_string($value) ? $this->campaignNetwork = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\CampaignRegistrar::from($value) : parent::assignMember($name, $value),
-            'campaignNetworkStatus' => is_string($value) ? $this->campaignNetworkStatus = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\WebhookCampaignNetworkStatus::from($value) : parent::assignMember($name, $value),
+            'campaignNetwork' => is_string($value) ? $this->campaignNetwork = \InfobipSDK\Enums\CampaignRegistrarEnum::from($value) : parent::assignMember($name, $value),
+            'campaignNetworkStatus' => is_string($value) ? $this->campaignNetworkStatus = \InfobipSDK\Enums\WebhookCampaignNetworkStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -40,6 +40,7 @@ final class MessagesApiTemplateFlowButton extends \InfobipSDK\DTOs\N899caf445aab
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'data' => $value instanceof \stdClass ? $this->data = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiTemplateFlowButton\DataMap($value) : parent::assignMember($name, $value),
             'token' => is_string($value) ? $this->token = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

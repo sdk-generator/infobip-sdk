@@ -46,7 +46,7 @@ final class UpdateScenarioResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Array of IVR actions defining scenario. NOTE: Answering Machine Detection, Call Recording and Speech Recognition (used for Capture action) are add-on features. To enable these add-ons, please contact our [sales](https://www.infobip.com/contact) organisation.
      */
-    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse\ScriptCollection $script;
+    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\UpdateScenarioResponse\ScriptArray $script;
     /**
      * Update timestamp.
      * Format: date-time

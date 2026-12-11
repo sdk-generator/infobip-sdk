@@ -23,14 +23,6 @@ final class Applications extends \InfobipSDK\Client
                 'OAuth2' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\\ApiException',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -57,7 +49,7 @@ final class Applications extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\InfobipSDK\\Collections\\Resource2fa\\Resource2\\Applications\\Get\\Resource2ApplicationsCollection',
+        'responseType' => '\\InfobipSDK\\Collections\\N17363474057d152577564d8587b079aa7bdd070a3f49746aea3319eb57a5830c\\ApplicationResponseArray',
     ];
 
     /**
@@ -66,9 +58,9 @@ final class Applications extends \InfobipSDK\Client
      * An application is a container for 2FA message templates. Use this method to list your applications.
      * Documentation: https://www.infobip.com/docs/2fa-service/general-2fa-otp-setup
      */
-    public function get(): \InfobipSDK\Collections\Resource2fa\Resource2\Applications\Get\Resource2ApplicationsCollection
+    public function get(): \InfobipSDK\Collections\N17363474057d152577564d8587b079aa7bdd070a3f49746aea3319eb57a5830c\ApplicationResponseArray
     {
-        /** @var \InfobipSDK\Collections\Resource2fa\Resource2\Applications\Get\Resource2ApplicationsCollection $result */
+        /** @var \InfobipSDK\Collections\N17363474057d152577564d8587b079aa7bdd070a3f49746aea3319eb57a5830c\ApplicationResponseArray $result */
         $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
@@ -92,15 +84,6 @@ final class Applications extends \InfobipSDK\Client
         ],
         'success' => [
             201,
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\\ApiException',
         ],
         'errorResponses' => [
             400 => [
@@ -171,15 +154,6 @@ final class Applications extends \InfobipSDK\Client
                 'OAuth2' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\\ApiException',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -242,16 +216,6 @@ final class Applications extends \InfobipSDK\Client
             [
                 'OAuth2' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\\ApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\\ApiException',
         ],
         'errorResponses' => [
             400 => [

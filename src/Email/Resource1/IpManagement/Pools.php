@@ -12,7 +12,7 @@ final class Pools extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Returns all the pools that are owned (created) by this account.
      */
-    public static function get(?\InfobipSDK\Params\Query\Email\Resource1\IpManagement\Pools\Get $query = null): \InfobipSDK\Collections\Email\Resource1\IpManagement\Paginated\Pools\Get\PoolsResultsCollection
+    public static function get(?\InfobipSDK\Params\Query\Email\Resource1\IpManagement\Pools\Get $query = null): \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\IpPoolDetailResponseArray
     {
         return self::client()->resource(\InfobipSDK\Resources\Email\Resource1\IpManagement\Pools::class)->get($query);
     }

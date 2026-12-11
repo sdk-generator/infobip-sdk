@@ -52,19 +52,12 @@ class MoConfigurationRequest extends \SDKGenerator\Runtime\DTO
         'ZALO_ZNS' => 'InfobipSDK\\DTOs\\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\\ZaloZnsMoConfigurationRequest',
     ];
 
-    protected const array PROPERTY_MAP = [
-        'unset' => 'unset_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'unset_' => 'unset',
-    ];
-
     protected const array VALIDATION = [
         'keyword' => [
             'minLength' => 0,
             'maxLength' => 50,
         ],
-        'unset_' => [
+        'unset' => [
             'uniqueItems' => true,
         ],
         'username' => [
@@ -77,7 +70,7 @@ class MoConfigurationRequest extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ConfigurationType $channel;
+    public \InfobipSDK\Enums\ConfigurationTypeEnum $channel;
     /**
      * Omitting this value or sending <code>NULL</code> will set keyword to <code>NULL</code> because it is a valid keyword which will match all values.
      * Example: "STARTKW"
@@ -92,10 +85,10 @@ class MoConfigurationRequest extends \SDKGenerator\Runtime\DTO
      * Used for unsetting configuration options. <br /> <b>If a property appears both in unset, and in the body of the request, it will <u>FIRST</u> be removed, and then <u>UPDATED</u> with the value from the request body!</b>
      * Example: "FORWARDING"
      */
-    public \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationRequest\UnsetCollection $unset_ {
+    public \InfobipSDK\Collections\UnsetOptionEnumArray $unset {
         set {
-            $this->assigning('unset_', $value);
-            $this->unset_ = $value;
+            $this->assigning('unset', $value);
+            $this->unset = $value;
         }
     }
     /**
@@ -112,7 +105,7 @@ class MoConfigurationRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\ConfigurationType::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\ConfigurationTypeEnum::from($value) : parent::assignMember($name, $value),
             'keyword' => is_string($value) ? $this->keyword = $value : parent::assignMember($name, $value),
             'username' => is_string($value) ? $this->username = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

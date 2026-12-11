@@ -51,7 +51,7 @@ final class ApplePayLineItem extends \SDKGenerator\Runtime\DTO
     /**
      * Value that indicates whether the line item is final or pending.
      */
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\ApplePayLineItem\TypeEnum $type {
+    public \InfobipSDK\Enums\Type\PayLineEnum $type {
         set {
             $this->assigning('type', $value);
             $this->type = $value;
@@ -63,7 +63,7 @@ final class ApplePayLineItem extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'amount' => is_string($value) ? $this->amount = $value : parent::assignMember($name, $value),
             'label' => is_string($value) ? $this->label = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\ApplePayLineItem\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\PayLineEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

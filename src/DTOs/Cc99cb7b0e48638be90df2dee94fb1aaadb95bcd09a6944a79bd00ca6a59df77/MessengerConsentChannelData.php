@@ -40,7 +40,7 @@ final class MessengerConsentChannelData extends \SDKGenerator\Runtime\DTO
      * Example: "2030-01-01T00:00:00.000+0000"
      */
     public string $tokenExpiry;
-    public \InfobipSDK\Enums\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\UserTokenStatus $userTokenStatus;
+    public \InfobipSDK\Enums\UserTokenRefreshStatusEnum $userTokenStatus;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -50,7 +50,7 @@ final class MessengerConsentChannelData extends \SDKGenerator\Runtime\DTO
             'subscriptionPayload' => is_string($value) ? $this->subscriptionPayload = $value : parent::assignMember($name, $value),
             'subscriptionTitle' => is_string($value) ? $this->subscriptionTitle = $value : parent::assignMember($name, $value),
             'tokenExpiry' => is_string($value) ? $this->tokenExpiry = $value : parent::assignMember($name, $value),
-            'userTokenStatus' => is_string($value) ? $this->userTokenStatus = \InfobipSDK\Enums\Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77\UserTokenStatus::from($value) : parent::assignMember($name, $value),
+            'userTokenStatus' => is_string($value) ? $this->userTokenStatus = \InfobipSDK\Enums\UserTokenRefreshStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

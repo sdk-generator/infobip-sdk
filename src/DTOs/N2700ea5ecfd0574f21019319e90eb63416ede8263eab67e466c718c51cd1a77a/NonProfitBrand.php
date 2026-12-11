@@ -165,7 +165,7 @@ final class NonProfitBrand extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90
             $this->taxIdIssuingCountry = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Vertical $vertical;
+    public \InfobipSDK\Enums\VerticalEnum $vertical;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -182,7 +182,7 @@ final class NonProfitBrand extends \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90
             'taxExemptStatus' => is_string($value) ? $this->taxExemptStatus = $value : parent::assignMember($name, $value),
             'taxId' => is_string($value) ? $this->taxId = $value : parent::assignMember($name, $value),
             'taxIdIssuingCountry' => is_string($value) ? $this->taxIdIssuingCountry = $value : parent::assignMember($name, $value),
-            'vertical' => is_string($value) ? $this->vertical = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Vertical::from($value) : parent::assignMember($name, $value),
+            'vertical' => is_string($value) ? $this->vertical = \InfobipSDK\Enums\VerticalEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

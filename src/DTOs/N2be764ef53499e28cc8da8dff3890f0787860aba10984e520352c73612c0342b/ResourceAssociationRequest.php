@@ -39,7 +39,7 @@ final class ResourceAssociationRequest extends \SDKGenerator\Runtime\DTO
             $this->applicationId = $value;
         }
     }
-    public \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ChannelType $channel;
+    public \InfobipSDK\Enums\ChannelTypeEnum $channel;
     /**
      * The unique identifier of the entity. This ID will be a URL path parameter. We recommend using values that do not need URL encoding for easier interaction with other API endpoints. If no entity is associated with this resource, set the entityId to `null`.
      * Example: "test-entity"
@@ -60,16 +60,16 @@ final class ResourceAssociationRequest extends \SDKGenerator\Runtime\DTO
             $this->resourceId = $value;
         }
     }
-    public \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceType $resourceType;
+    public \InfobipSDK\Enums\ResourceType\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEnum $resourceType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ChannelType::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\ChannelTypeEnum::from($value) : parent::assignMember($name, $value),
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
             'resourceId' => is_string($value) ? $this->resourceId = $value : parent::assignMember($name, $value),
-            'resourceType' => is_string($value) ? $this->resourceType = \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceType::from($value) : parent::assignMember($name, $value),
+            'resourceType' => is_string($value) ? $this->resourceType = \InfobipSDK\Enums\ResourceType\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

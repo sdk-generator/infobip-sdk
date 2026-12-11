@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfUpdateCompanyBody;
 
-/** @extends \SDKGenerator\Runtime\Map<\InfobipSDK\Requests\AllOfUpdateCompanyBody\AttributesValueRequest> */
+/** @extends \SDKGenerator\Runtime\Map<\stdClass> */
 final class AttributesMapRequest extends \SDKGenerator\Runtime\Map
 {
-    protected const string VALUE_TYPE = '\\InfobipSDK\\Requests\\AllOfUpdateCompanyBody\\AttributesValueRequest';
+    protected const string VALUE_TYPE = '\\stdClass';
     protected const bool VALUE_NULLABLE = false;
 }

@@ -9,5 +9,5 @@ final class CompaniesBodyRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of companies.
      */
-    public \InfobipSDK\Collections\AllOfUpdateCompaniesBody\CompaniesBodyCompaniesCollection $companies;
+    public \InfobipSDK\Collections\Requests\AllOfUpdateCompaniesBody\CompaniesBodyCompaniesRequestArray $companies;
 }

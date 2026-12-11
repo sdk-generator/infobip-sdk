@@ -30,7 +30,7 @@ final class PushUnificationMessage extends \SDKGenerator\Runtime\DTO
     /**
      * An array of destination objects for where messages are being sent. A valid destination is required. When using a `MULTIPLE` type, at least one property is required.
      */
-    public \InfobipSDK\Collections\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushUnificationMessage\DestinationsCollection $destinations {
+    public \InfobipSDK\Collections\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushDestinationArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;

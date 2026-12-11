@@ -55,18 +55,19 @@ final class RecordingRequest extends \SDKGenerator\Runtime\DTO
             $this->maxSilence = $value;
         }
     }
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingType $recordingType;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\VideoRecordingQuality $videoRecordingQuality;
+    public \InfobipSDK\Enums\RecordingTypeEnum $recordingType;
+    public \InfobipSDK\Enums\VideoRecordingQualityEnum $videoRecordingQuality;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'beep' => is_bool($value) ? $this->beep = $value : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingRequest\CustomDataMap($value) : parent::assignMember($name, $value),
             'filePrefix' => is_string($value) ? $this->filePrefix = $value : parent::assignMember($name, $value),
             'maxDuration' => is_int($value) ? $this->maxDuration = $value : parent::assignMember($name, $value),
             'maxSilence' => is_int($value) ? $this->maxSilence = $value : parent::assignMember($name, $value),
-            'recordingType' => is_string($value) ? $this->recordingType = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\RecordingType::from($value) : parent::assignMember($name, $value),
-            'videoRecordingQuality' => is_string($value) ? $this->videoRecordingQuality = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\VideoRecordingQuality::from($value) : parent::assignMember($name, $value),
+            'recordingType' => is_string($value) ? $this->recordingType = \InfobipSDK\Enums\RecordingTypeEnum::from($value) : parent::assignMember($name, $value),
+            'videoRecordingQuality' => is_string($value) ? $this->videoRecordingQuality = \InfobipSDK\Enums\VideoRecordingQualityEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

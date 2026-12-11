@@ -30,13 +30,13 @@ final class NumberRequirementSpecsRequestApiDoc extends \SDKGenerator\Runtime\DT
     /**
      * Capabilities of the numbers.
      */
-    public \InfobipSDK\Collections\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\NumberRequirementSpecsRequestApiDoc\CapabilitiesCollection $capabilities;
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\NumberOfferClientType $clientType;
+    public \InfobipSDK\Collections\ResourceNumberCapabilityEnumArray $capabilities;
+    public \InfobipSDK\Enums\NumberOfferClientTypeEnum $clientType;
     /**
      * Country code in two-letter ISO standard.
      */
     public string $countryCode;
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceNumberType $numberType;
+    public \InfobipSDK\Enums\ResourceNumberTypeEnum $numberType;
     /**
      * Amount of numbers. Default value is 1.
      * Format: int32
@@ -50,16 +50,16 @@ final class NumberRequirementSpecsRequestApiDoc extends \SDKGenerator\Runtime\DT
     /**
      * Type of resource.
      */
-    public \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\NumberRequirementSpecsRequestApiDoc\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\NumberRequirementSpecsRequestApiDocEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'clientType' => is_string($value) ? $this->clientType = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\NumberOfferClientType::from($value) : parent::assignMember($name, $value),
+            'clientType' => is_string($value) ? $this->clientType = \InfobipSDK\Enums\NumberOfferClientTypeEnum::from($value) : parent::assignMember($name, $value),
             'countryCode' => is_string($value) ? $this->countryCode = $value : parent::assignMember($name, $value),
-            'numberType' => is_string($value) ? $this->numberType = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\ResourceNumberType::from($value) : parent::assignMember($name, $value),
+            'numberType' => is_string($value) ? $this->numberType = \InfobipSDK\Enums\ResourceNumberTypeEnum::from($value) : parent::assignMember($name, $value),
             'quantity' => is_int($value) ? $this->quantity = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcf\NumberRequirementSpecsRequestApiDoc\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\NumberRequirementSpecsRequestApiDocEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

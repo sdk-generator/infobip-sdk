@@ -33,13 +33,13 @@ final class TemplateOrderStatusActionContent extends \InfobipSDK\DTOs\F30d78c250
         }
     }
     public \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\InteractiveOrderPaymentStatus $payment;
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\OrderStatus $status;
+    public \InfobipSDK\Enums\MessagesApiMessageOrderStatusOrderStatusEnum $status;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\OrderStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\MessagesApiMessageOrderStatusOrderStatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

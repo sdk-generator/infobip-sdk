@@ -58,7 +58,7 @@ final class GenericSession extends \SDKGenerator\Runtime\DTO
      * Current session status.
      * Example: "ACTIVE"
      */
-    public \InfobipSDK\Enums\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\GenericSession\StatusEnum $status;
+    public \InfobipSDK\Enums\Status\GenericSessionEnum $status;
     /**
      * End user will be sent to this URL after the selected scenario has been successfully completed.
      * Example: "https://example.com/success"
@@ -83,7 +83,7 @@ final class GenericSession extends \SDKGenerator\Runtime\DTO
             'partnerReference' => is_string($value) ? $this->partnerReference = $value : parent::assignMember($name, $value),
             'retainData' => is_bool($value) ? $this->retainData = $value : parent::assignMember($name, $value),
             'scenarioName' => is_string($value) ? $this->scenarioName = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\GenericSession\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Status\GenericSessionEnum::from($value) : parent::assignMember($name, $value),
             'successUrl' => is_string($value) ? $this->successUrl = $value : parent::assignMember($name, $value),
             'validUntil' => is_string($value) ? $this->validUntil = $value : parent::assignMember($name, $value),
             'webhook' => $value instanceof \stdClass ? $this->webhook = new \InfobipSDK\DTOs\N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9\WebhookInfo($value) : parent::assignMember($name, $value),

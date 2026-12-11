@@ -6,17 +6,7 @@ namespace InfobipSDK\Params\Query\Ccaas\Resource1\Queues;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'agentId' => 'agentId',
-            'limit' => 'limit',
-            'name' => 'name',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-            'queueIds' => 'queueIds',
-            'workingHoursId' => 'workingHoursId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'queueIds' => 'multi',

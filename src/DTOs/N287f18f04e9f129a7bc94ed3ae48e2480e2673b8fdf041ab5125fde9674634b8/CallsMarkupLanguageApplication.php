@@ -42,7 +42,7 @@ final class CallsMarkupLanguageApplication extends \SDKGenerator\Runtime\DTO
     /**
      * Application type.
      */
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallsMarkupLanguageApplication\TypeEnum $type;
+    public \InfobipSDK\Enums\Type\LanguageApplicationEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -53,7 +53,7 @@ final class CallsMarkupLanguageApplication extends \SDKGenerator\Runtime\DTO
             'markupRecordingId' => is_string($value) ? $this->markupRecordingId = $value : parent::assignMember($name, $value),
             'markupUrl' => is_string($value) ? $this->markupUrl = $value : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallsMarkupLanguageApplication\TypeEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\LanguageApplicationEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

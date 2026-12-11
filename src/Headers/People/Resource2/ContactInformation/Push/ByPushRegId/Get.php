@@ -9,11 +9,8 @@ final class Get extends \SDKGenerator\Runtime\Headers
     public const array REQUIRED_FIELDS = [
         'AppCode',
     ];
-    public const array OPERATION_FIELDS = [
-        'header' => [
-            'AppCode' => 'AppCode',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public string $AppCode;
 

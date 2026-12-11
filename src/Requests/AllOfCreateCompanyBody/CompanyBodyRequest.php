@@ -95,7 +95,7 @@ final class CompanyBodyRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of domains for the company.
      */
-    public \InfobipSDK\Collections\StringCollection $domains;
+    public \TypedArray\StringArray $domains;
     /**
      * Unique ID for a company from your or another external system, 256 characters max
      */
@@ -121,7 +121,7 @@ final class CompanyBodyRequest extends \SDKGenerator\Runtime\DTO
     /**
      * The information which describes the source of the last modification of record.
      */
-    public \InfobipSDK\Enums\Bd4ede8ed45be5abed1981f01dd3d5e59730966bed7e4695994e920454030b86\IamOrigin $modifiedFrom;
+    public \InfobipSDK\Enums\PublicIamOriginEnum $modifiedFrom;
     /**
      * Company name.
      */
@@ -143,7 +143,7 @@ final class CompanyBodyRequest extends \SDKGenerator\Runtime\DTO
     /**
      * The information which describes the origin of the record.
      */
-    public \InfobipSDK\Enums\Bd4ede8ed45be5abed1981f01dd3d5e59730966bed7e4695994e920454030b86\IamOrigin $origin;
+    public \InfobipSDK\Enums\PublicIamOriginEnum $origin;
     /**
      * Region.
      */
@@ -169,7 +169,7 @@ final class CompanyBodyRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of tags for the company.
      */
-    public \InfobipSDK\Collections\StringCollection $tags;
+    public \TypedArray\StringArray $tags;
     /**
      * VAT number.
      */
@@ -186,19 +186,21 @@ final class CompanyBodyRequest extends \SDKGenerator\Runtime\DTO
             'accountManager' => is_string($value) ? $this->accountManager = $value : parent::assignMember($name, $value),
             'country' => is_string($value) ? $this->country = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
+            'customAttributes' => $value instanceof \stdClass ? $this->customAttributes = new \InfobipSDK\Requests\AllOfCreateCompanyBody\AttributesMapRequest($value) : parent::assignMember($name, $value),
             'customerStage' => is_string($value) ? $this->customerStage = $value : parent::assignMember($name, $value),
-            'domains' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->domains = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'domains' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->domains = $list : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'industry' => is_string($value) ? $this->industry = $value : parent::assignMember($name, $value),
             'modifiedAt' => is_string($value) ? $this->modifiedAt = $value : parent::assignMember($name, $value),
-            'modifiedFrom' => is_string($value) ? $this->modifiedFrom = \InfobipSDK\Enums\Bd4ede8ed45be5abed1981f01dd3d5e59730966bed7e4695994e920454030b86\IamOrigin::from($value) : parent::assignMember($name, $value),
+            'modifiedFrom' => is_string($value) ? $this->modifiedFrom = \InfobipSDK\Enums\PublicIamOriginEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'notes' => is_string($value) ? $this->notes = $value : parent::assignMember($name, $value),
-            'origin' => is_string($value) ? $this->origin = \InfobipSDK\Enums\Bd4ede8ed45be5abed1981f01dd3d5e59730966bed7e4695994e920454030b86\IamOrigin::from($value) : parent::assignMember($name, $value),
+            'origin' => is_string($value) ? $this->origin = \InfobipSDK\Enums\PublicIamOriginEnum::from($value) : parent::assignMember($name, $value),
             'region' => is_string($value) ? $this->region = $value : parent::assignMember($name, $value),
             'segment' => is_string($value) ? $this->segment = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->tags = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'serviceData' => $value instanceof \stdClass ? $this->serviceData = new \InfobipSDK\Requests\AllOfCreateCompanyBody\DataMapRequest($value) : parent::assignMember($name, $value),
+            'tags' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->tags = $list : parent::assignMember($name, $value),
             'vatNumber' => is_string($value) ? $this->vatNumber = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

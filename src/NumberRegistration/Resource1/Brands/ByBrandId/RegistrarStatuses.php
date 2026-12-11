@@ -12,7 +12,7 @@ final class RegistrarStatuses extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * Retrieves status of a registered brand for each registrar.
      */
-    public static function get(string $brandId): \InfobipSDK\Collections\NumberRegistration\Resource1\Brands\ByBrandId\RegistrarStatuses\Get\ByBrandIdRegistrarStatusesCollection
+    public static function get(string $brandId): \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandStatusArray
     {
         return self::client()->resource(\InfobipSDK\Resources\NumberRegistration\Resource1\Brands\ByBrandId\RegistrarStatuses::class)->get($brandId);
     }

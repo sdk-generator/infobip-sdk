@@ -32,7 +32,7 @@ final class DomainInfo extends \SDKGenerator\Runtime\DTO
      * Create complaints permission.
      */
     public bool $createComplaints;
-    public \InfobipSDK\Enums\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\ApiDomainAccess $dataAccess;
+    public \InfobipSDK\Enums\ApiDomainAccessEnum $dataAccess;
     /**
      * Delete bounces permission.
      */
@@ -67,7 +67,7 @@ final class DomainInfo extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'createBounces' => is_bool($value) ? $this->createBounces = $value : parent::assignMember($name, $value),
             'createComplaints' => is_bool($value) ? $this->createComplaints = $value : parent::assignMember($name, $value),
-            'dataAccess' => is_string($value) ? $this->dataAccess = \InfobipSDK\Enums\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1\ApiDomainAccess::from($value) : parent::assignMember($name, $value),
+            'dataAccess' => is_string($value) ? $this->dataAccess = \InfobipSDK\Enums\ApiDomainAccessEnum::from($value) : parent::assignMember($name, $value),
             'deleteBounces' => is_bool($value) ? $this->deleteBounces = $value : parent::assignMember($name, $value),
             'deleteComplaints' => is_bool($value) ? $this->deleteComplaints = $value : parent::assignMember($name, $value),
             'deleteOverquotas' => is_bool($value) ? $this->deleteOverquotas = $value : parent::assignMember($name, $value),

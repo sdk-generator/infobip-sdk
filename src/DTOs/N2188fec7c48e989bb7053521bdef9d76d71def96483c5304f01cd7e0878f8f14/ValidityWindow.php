@@ -14,7 +14,7 @@ final class ValidityWindow extends \SDKGenerator\Runtime\DTO
     /**
      * Specify the days a link can be used. It is every day of the week, by default.
      */
-    public \InfobipSDK\Collections\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\ValidityWindow\AcceptableDaysCollection $acceptableDays;
+    public \InfobipSDK\Collections\DeliveryDayEnumArray $acceptableDays;
     public \InfobipSDK\DTOs\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14\AcceptableHours $acceptableHours;
     /**
      * Specify ending moment in the UTC timezone for when a call link becomes invalid. Default value is 24 hours after a link was created. Has the following format: `yyyy-MM-dd'T'HH:mm:ss.SSS+ZZZZ`.

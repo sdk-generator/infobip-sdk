@@ -40,7 +40,7 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function post(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\Collections\DeprecatedAppendListItemsBodyArray\ItemsBodyCollection $body): mixed
+    public static function post(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items $identifier, \InfobipSDK\Collections\OnDetectingArray $body): mixed
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->post($identifier, $body);
     }
@@ -53,7 +53,7 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function patchByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Patch $body): mixed
+    public static function patchByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \stdClass $body): mixed
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->patchByItemId($identifier, $body);
     }
@@ -66,7 +66,7 @@ final class Items extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @deprecated
      */
-    public static function putByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \InfobipSDK\DTOs\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId\Put $body): mixed
+    public static function putByItemId(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items\ByItemId $identifier, \stdClass $body): mixed
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource2\Persons\ByPersonId\Lists\ByListName\Items::class)->putByItemId($identifier, $body);
     }

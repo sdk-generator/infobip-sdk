@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Whatsapp\Resource2\Senders\BySender\Templates;
 
-final class ById extends \SDKGenerator\Runtime\DTO
+final class ById extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'id',
         'sender',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'id' => 'id',
-            'sender' => 'sender',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
     public string $id;
     public string $sender;
+
+    public function __construct(string $id, string $sender)
+    {
+        $this->id = $id;
+        $this->sender = $sender;
+        $this->validateLevel('request');
+    }
 }

@@ -28,7 +28,7 @@ final class CapabilityCheckSyncRequest extends \SDKGenerator\Runtime\DTO
     /**
      * A list of phone numbers (1 to 5) to check for RCS capability (for example, `["441134960001", "441134960002"]`).
      */
-    public \InfobipSDK\Collections\StringCollection $phoneNumbers {
+    public \TypedArray\StringArray $phoneNumbers {
         set {
             $this->assigning('phoneNumbers', $value);
             $this->phoneNumbers = $value;
@@ -48,7 +48,7 @@ final class CapabilityCheckSyncRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'options' => $value instanceof \stdClass ? $this->options = new \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\CapabilityCheckOptions($value) : parent::assignMember($name, $value),
-            'phoneNumbers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->phoneNumbers = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'phoneNumbers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->phoneNumbers = $list : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

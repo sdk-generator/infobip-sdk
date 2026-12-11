@@ -10,13 +10,8 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
         'identifier',
         'type',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'identifier' => 'identifier',
-            'sender' => 'sender',
-            'type' => 'type',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'identifier' => [
@@ -31,9 +26,9 @@ final class Post extends \SDKGenerator\Runtime\QueryParams
         }
     }
     public ?string $sender;
-    public \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonUniqueFieldType $type;
+    public \InfobipSDK\Enums\PersonUniqueFieldType\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2Enum $type;
 
-    public function __construct(string $identifier, \InfobipSDK\Enums\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2\PersonUniqueFieldType $type, string|null|\SDKGenerator\Runtime\Omitted $sender = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $identifier, \InfobipSDK\Enums\PersonUniqueFieldType\N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2Enum $type, string|null|\SDKGenerator\Runtime\Omitted $sender = \SDKGenerator\Runtime\Omitted::Value)
     {
         $this->identifier = $identifier;
         if ($sender !== \SDKGenerator\Runtime\Omitted::Value) {

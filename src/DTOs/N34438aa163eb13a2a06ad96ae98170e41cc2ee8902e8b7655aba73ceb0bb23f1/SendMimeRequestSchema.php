@@ -45,7 +45,7 @@ final class SendMimeRequestSchema extends \SDKGenerator\Runtime\DTO
      * <br/>
      * Note: Maximum number of recipients per request is 1000 overall including to, cc and bcc field.
      */
-    public \InfobipSDK\Collections\StringCollection $destinations;
+    public \TypedArray\StringArray $destinations;
     /**
      * Required for entity use in a send request for outbound traffic. Returned in notification events.
      */
@@ -105,7 +105,7 @@ final class SendMimeRequestSchema extends \SDKGenerator\Runtime\DTO
             'bulkId' => is_string($value) ? $this->bulkId = $value : parent::assignMember($name, $value),
             'callbackData' => is_string($value) ? $this->callbackData = $value : parent::assignMember($name, $value),
             'clientPriority' => is_string($value) ? $this->clientPriority = $value : parent::assignMember($name, $value),
-            'destinations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->destinations = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'destinations' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->destinations = $list : parent::assignMember($name, $value),
             'entityId' => is_string($value) ? $this->entityId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
             'intermediateReport' => is_bool($value) ? $this->intermediateReport = $value : parent::assignMember($name, $value),

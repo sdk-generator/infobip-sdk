@@ -33,7 +33,7 @@ final class CreateApiKeyRequest extends \SDKGenerator\Runtime\DTO
      * List of IP addresses or IP ranges from which this API key will be used. Authentication will fail from any other IP not specified in this list.
      * Documentation: https://www.infobip.com/docs/essentials/security-recommendations#entry-point-specific-users
      */
-    public \InfobipSDK\Collections\StringCollection $allowedIPs;
+    public \TypedArray\StringArray $allowedIPs;
     /**
      * Name of this API Key.
      */
@@ -46,7 +46,7 @@ final class CreateApiKeyRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of permissions this API key has granted. Default permission is 'PUBLIC_API'. API key cannot be created with both 'PUBLIC_API' and 'WEB_SDK' permissions. API key cannot be created with both permissions and a collection of Applications and/or Entities in <code>platform</code>.
      */
-    public \InfobipSDK\Collections\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\CreateApiKeyRequest\PermissionsCollection $permissions {
+    public \InfobipSDK\Collections\PermissionsEnumArray $permissions {
         set {
             $this->assigning('permissions', $value);
             $this->permissions = $value;
@@ -56,11 +56,11 @@ final class CreateApiKeyRequest extends \SDKGenerator\Runtime\DTO
      * A collection of CPaaS X Applications and Entities that will be linked to the API Key. API key cannot be created with both permissions and a collection of Applications and/or Entities.
      * Documentation: https://www.infobip.com/docs/cpaas-x/application-and-entity-management#api-keys-endpoints-list-api-keys-with-application-and-entity
      */
-    public \InfobipSDK\Collections\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKey\PlatformCollection $platform;
+    public \InfobipSDK\Collections\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\PlatformArray $platform;
     /**
      * List of [API scopes](https://www.infobip.com/docs/essentials/api-essentials/api-authorization#available-api-scopes-api-scopes) that will be assigned to the API key.
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $scopeGuids {
+    public \TypedArray\StringArray $scopeGuids {
         set {
             $this->assigning('scopeGuids', $value);
             $this->scopeGuids = $value;
@@ -81,10 +81,10 @@ final class CreateApiKeyRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'accountId' => is_string($value) ? $this->accountId = $value : parent::assignMember($name, $value),
-            'allowedIPs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->allowedIPs = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'allowedIPs' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->allowedIPs = $list : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'platform' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->platform = new \InfobipSDK\Collections\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\ApiKey\PlatformCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\Platform::class)) : parent::assignMember($name, $value),
-            'scopeGuids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->scopeGuids = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'platform' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->platform = new \InfobipSDK\Collections\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\PlatformArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7\Platform::class)) : parent::assignMember($name, $value),
+            'scopeGuids' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->scopeGuids = $list : parent::assignMember($name, $value),
             'validFrom' => is_string($value) ? $this->validFrom = $value : parent::assignMember($name, $value),
             'validTo' => is_string($value) ? $this->validTo = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

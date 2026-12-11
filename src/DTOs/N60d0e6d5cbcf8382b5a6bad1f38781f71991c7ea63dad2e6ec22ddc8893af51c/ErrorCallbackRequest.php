@@ -16,7 +16,7 @@ final class ErrorCallbackRequest extends \SDKGenerator\Runtime\DTO
      * Example: "3fa85f64-5717-4562-b3fc-2c963f66afa6"
      */
     public string $callId;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallDirection $direction;
+    public \InfobipSDK\Enums\CallDirectionEnum $direction;
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackEndpoint $endpoint;
     /**
      * Error category code.
@@ -49,7 +49,7 @@ final class ErrorCallbackRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'callId' => is_string($value) ? $this->callId = $value : parent::assignMember($name, $value),
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallDirection::from($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\CallDirectionEnum::from($value) : parent::assignMember($name, $value),
             'endpoint' => $value instanceof \stdClass ? $this->endpoint = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\CallbackEndpoint($value) : parent::assignMember($name, $value),
             'errorCode' => is_string($value) ? $this->errorCode = $value : parent::assignMember($name, $value),
             'errorDetails' => is_string($value) ? $this->errorDetails = $value : parent::assignMember($name, $value),

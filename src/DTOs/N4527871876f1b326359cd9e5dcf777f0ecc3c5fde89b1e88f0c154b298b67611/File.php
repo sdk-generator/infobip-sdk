@@ -30,7 +30,7 @@ final class File extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $expirationTime;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\FileFormat $fileFormat;
+    public \InfobipSDK\Enums\FileFormat\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum $fileFormat;
     /**
      * File ID.
      * Example: "218eceba-c044-430d-9f26-8f1a7f0g2d03"
@@ -54,7 +54,7 @@ final class File extends \SDKGenerator\Runtime\DTO
             'creationTime' => is_string($value) ? $this->creationTime = $value : parent::assignMember($name, $value),
             'duration' => is_int($value) ? $this->duration = $value : parent::assignMember($name, $value),
             'expirationTime' => is_string($value) ? $this->expirationTime = $value : parent::assignMember($name, $value),
-            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\FileFormat::from($value) : parent::assignMember($name, $value),
+            'fileFormat' => is_string($value) ? $this->fileFormat = \InfobipSDK\Enums\FileFormat\N2188fec7c48e989bb7053521bdef9d76d71def96483c5304f01cd7e0878f8f14Enum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'size' => is_int($value) ? $this->size = $value : parent::assignMember($name, $value),

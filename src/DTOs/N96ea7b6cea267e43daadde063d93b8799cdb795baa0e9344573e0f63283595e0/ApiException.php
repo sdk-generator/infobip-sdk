@@ -10,4 +10,12 @@ namespace InfobipSDK\DTOs\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0
 final class ApiException extends \SDKGenerator\Runtime\DTO
 {
     public \InfobipSDK\DTOs\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\ApiException\ErrorDTO $requestError;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'requestError' => $value instanceof \stdClass ? $this->requestError = new \InfobipSDK\DTOs\N96ea7b6cea267e43daadde063d93b8799cdb795baa0e9344573e0f63283595e0\ApiException\ErrorDTO($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
 }

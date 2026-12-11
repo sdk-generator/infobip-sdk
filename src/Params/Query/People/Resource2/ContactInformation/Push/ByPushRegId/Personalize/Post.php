@@ -6,14 +6,7 @@ namespace InfobipSDK\Params\Query\People\Resource2\ContactInformation\Push\ByPus
 
 final class Post extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'forceDepersonalize' => 'forceDepersonalize',
-            'keepAsLead' => 'keepAsLead',
-            'returnPush' => 'returnPush',
-            'setDeviceAsPrimary' => 'setDeviceAsPrimary',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $forceDepersonalize;
     public ?bool $keepAsLead;

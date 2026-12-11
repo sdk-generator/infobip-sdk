@@ -45,7 +45,7 @@ final class Bot extends \SDKGenerator\Runtime\DTO
         'id',
     ];
 
-    public \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\MessageChannel $channel;
+    public \InfobipSDK\Enums\MessageChannelEnum $channel;
     /**
      * Bot destination phone number, FB messenger ID or live chat widget ID.
      */
@@ -69,7 +69,7 @@ final class Bot extends \SDKGenerator\Runtime\DTO
      */
     public bool $enabled;
     public string $id;
-    public \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\MessagePersistencePolicy $messagePersistencePolicy;
+    public \InfobipSDK\Enums\MessagePersistencePolicyEnum $messagePersistencePolicy;
     /**
      * Time elapsed from last client message, after which conversation will be closed. If not set, conversation will be closed after 24 hours.
      * Format: int64
@@ -104,14 +104,16 @@ final class Bot extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\MessageChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\MessageChannelEnum::from($value) : parent::assignMember($name, $value),
             'destination' => is_string($value) ? $this->destination = $value : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
             'enabled' => is_bool($value) ? $this->enabled = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'messagePersistencePolicy' => is_string($value) ? $this->messagePersistencePolicy = \InfobipSDK\Enums\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\MessagePersistencePolicy::from($value) : parent::assignMember($name, $value),
+            'messagePersistencePolicy' => is_string($value) ? $this->messagePersistencePolicy = \InfobipSDK\Enums\MessagePersistencePolicyEnum::from($value) : parent::assignMember($name, $value),
             'sessionTimeoutInSec' => is_int($value) ? $this->sessionTimeoutInSec = $value : parent::assignMember($name, $value),
+            'webhookEventHeaders' => $value instanceof \stdClass ? $this->webhookEventHeaders = new \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot\EventHeadersMap($value) : parent::assignMember($name, $value),
             'webhookEventUrl' => is_string($value) ? $this->webhookEventUrl = $value : parent::assignMember($name, $value),
+            'webhookHeaders' => $value instanceof \stdClass ? $this->webhookHeaders = new \InfobipSDK\DTOs\N59fee77911b10cc32daa4aa3591d8ca0b6f5fe540a80b499aee90c38ff11a187\Bot\WebhookHeadersMap($value) : parent::assignMember($name, $value),
             'webhookUrl' => is_string($value) ? $this->webhookUrl = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

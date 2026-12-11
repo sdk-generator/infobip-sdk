@@ -23,12 +23,6 @@ final class InboundMessageConfigurations extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             401 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',
@@ -47,7 +41,7 @@ final class InboundMessageConfigurations extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
         ],
-        'responseType' => '\\InfobipSDK\\Collections\\ResourceManagement\\Resource1\\InboundMessageConfigurations\\Get\\Resource1InboundMessageConfigurationsCollection',
+        'responseType' => '\\InfobipSDK\\Collections\\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\\MoConfigurationResponseArray',
     ];
 
     /**
@@ -58,12 +52,12 @@ final class InboundMessageConfigurations extends \InfobipSDK\Client
      * If you are using <code>configurationKey</code> none of previously mentioned parameters are needed.
      * Documentation: https://www.infobip.com/docs/numbers/keywords-and-actions
      */
-    public function get(?\InfobipSDK\Params\Query\ResourceManagement\Resource1\InboundMessageConfigurations\Get $query = null): \InfobipSDK\Collections\ResourceManagement\Resource1\InboundMessageConfigurations\Get\Resource1InboundMessageConfigurationsCollection
+    public function get(?\InfobipSDK\Params\Query\ResourceManagement\Resource1\InboundMessageConfigurations\Get $query = null): \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationResponseArray
     {
         if ($query === null) {
             throw new \InvalidArgumentException('Required query parameters are absent.');
         }
-        /** @var \InfobipSDK\Collections\ResourceManagement\Resource1\InboundMessageConfigurations\Get\Resource1InboundMessageConfigurationsCollection $result */
+        /** @var \InfobipSDK\Collections\N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553\MoConfigurationResponseArray $result */
         $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
@@ -84,14 +78,6 @@ final class InboundMessageConfigurations extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -160,13 +146,6 @@ final class InboundMessageConfigurations extends \InfobipSDK\Client
         ],
         'success' => [
             204,
-        ],
-        'errors' => [
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             401 => [

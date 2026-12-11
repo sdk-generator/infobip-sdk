@@ -35,7 +35,7 @@ final class TemplateUpdatePushEvent extends \SDKGenerator\Runtime\DTO
      * Example: "111"
      */
     public string $messageTemplateId;
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Language $messageTemplateLanguage;
+    public \InfobipSDK\Enums\Language\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum $messageTemplateLanguage;
     /**
      * Name of the template.
      * Example: "template_name"
@@ -53,7 +53,7 @@ final class TemplateUpdatePushEvent extends \SDKGenerator\Runtime\DTO
             'applicationId' => is_int($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
             'entityId' => is_int($value) ? $this->entityId = $value : parent::assignMember($name, $value),
             'messageTemplateId' => is_string($value) ? $this->messageTemplateId = $value : parent::assignMember($name, $value),
-            'messageTemplateLanguage' => is_string($value) ? $this->messageTemplateLanguage = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Language::from($value) : parent::assignMember($name, $value),
+            'messageTemplateLanguage' => is_string($value) ? $this->messageTemplateLanguage = \InfobipSDK\Enums\Language\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum::from($value) : parent::assignMember($name, $value),
             'messageTemplateName' => is_string($value) ? $this->messageTemplateName = $value : parent::assignMember($name, $value),
             'timestamp' => is_string($value) ? $this->timestamp = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -23,14 +23,6 @@ final class MatchResource extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => '\\InfobipSDK\\Responses\\Errors\\Status404Variant2Response',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -45,7 +37,7 @@ final class MatchResource extends \InfobipSDK\Client
                 'schemaNullable' => false,
             ],
             404 => [
-                'type' => '\\InfobipSDK\\Responses\\Errors\\Status404Variant2Response',
+                'type' => '\\stdClass',
                 'schemaNullable' => false,
             ],
             429 => [

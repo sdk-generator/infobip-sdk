@@ -12,18 +12,11 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 final class GoToN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
-        'goTo_',
-    ];
-
-    protected const array PROPERTY_MAP = [
-        'goTo' => 'goTo_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'goTo_' => 'goTo',
+        'goTo',
     ];
 
     protected const array VALIDATION = [
-        'goTo_' => [
+        'goTo' => [
             'format' => 'int32',
         ],
     ];
@@ -32,10 +25,10 @@ final class GoToN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1
      * The actionId of an action to which to jump
      * Format: int32
      */
-    public int $goTo_ {
+    public int $goTo {
         set {
-            $this->assigning('goTo_', $value);
-            $this->goTo_ = $value;
+            $this->assigning('goTo', $value);
+            $this->goTo = $value;
         }
     }
     public \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\GoToOptions $options;
@@ -43,7 +36,7 @@ final class GoToN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'goTo' => is_int($value) ? $this->goTo_ = $value : parent::assignMember($name, $value),
+            'goTo' => is_int($value) ? $this->goTo = $value : parent::assignMember($name, $value),
             'options' => $value instanceof \stdClass ? $this->options = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\GoToOptions($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

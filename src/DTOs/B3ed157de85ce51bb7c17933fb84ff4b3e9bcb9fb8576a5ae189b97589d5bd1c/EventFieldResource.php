@@ -38,12 +38,13 @@ final class EventFieldResource extends \SDKGenerator\Runtime\DTO
     /**
      * Field data type.
      */
-    public \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventFieldResource\TypeDTO $type;
+    public \stdClass $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
+            'schema' => $value instanceof \stdClass ? $this->schema = new \InfobipSDK\DTOs\B3ed157de85ce51bb7c17933fb84ff4b3e9bcb9fb8576a5ae189b97589d5bd1c\EventFieldResource\SchemaDTO($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

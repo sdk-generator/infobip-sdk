@@ -49,7 +49,9 @@ final class StartEmailAuthenticationRequest extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'applicationId' => is_string($value) ? $this->applicationId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
+            'landingPagePlaceholders' => $value instanceof \stdClass ? $this->landingPagePlaceholders = new \InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa80deff7b6e\StartEmailAuthenticationRequest\PagePlaceholdersMap($value) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
+            'placeholders' => $value instanceof \stdClass ? $this->placeholders = new \InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa80deff7b6e\StartEmailAuthenticationRequest\PlaceholdersMap($value) : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

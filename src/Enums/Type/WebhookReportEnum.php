@@ -1,0 +1,20 @@
+<?php
+
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums\Type;
+
+/**
+ * Defines the type of context event being delivered.
+ *
+ * Used by:
+ * - 1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a.ContextWebhookReport.Type
+ */
+enum WebhookReportEnum: string
+{
+    case CONTEXTMEMORYFACTSUPDATED = 'CONTEXT_MEMORY_FACTS_UPDATED';
+    case CONTEXTMEMORYSENTIMENTUPDATED = 'CONTEXT_MEMORY_SENTIMENT_UPDATED';
+    case CONTEXTMEMORYSUMMARYUPDATED = 'CONTEXT_MEMORY_SUMMARY_UPDATED';
+    case CONTEXTMEMORYTOPICUPDATED = 'CONTEXT_MEMORY_TOPIC_UPDATED';
+    case CONTEXTPERSONSUMMARYUPDATED = 'CONTEXT_PERSON_SUMMARY_UPDATED';
+}

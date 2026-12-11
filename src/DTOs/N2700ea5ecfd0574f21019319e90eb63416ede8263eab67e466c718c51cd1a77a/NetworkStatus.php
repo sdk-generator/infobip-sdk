@@ -24,8 +24,8 @@ final class NetworkStatus extends \SDKGenerator\Runtime\DTO
      * Refer to the [current documentation](https://www.infobip.com/docs/10dlc/throughput) for how to interpret these values as they may change over time.
      */
     public string $messageClass;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Network $network;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NetworkState $state;
+    public \InfobipSDK\Enums\NetworkEnum $network;
+    public \InfobipSDK\Enums\NetworkStateEnum $state;
     /**
      * This value represents the throughput limit, which is calculated based on the message class and brand tier.
      * Its meaning varies depending on the carrier: for AT&T, it denotes messages per minute, while for T-Mobile, it denotes messages per day.
@@ -44,8 +44,8 @@ final class NetworkStatus extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'brandTier' => is_string($value) ? $this->brandTier = $value : parent::assignMember($name, $value),
             'messageClass' => is_string($value) ? $this->messageClass = $value : parent::assignMember($name, $value),
-            'network' => is_string($value) ? $this->network = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\Network::from($value) : parent::assignMember($name, $value),
-            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\NetworkState::from($value) : parent::assignMember($name, $value),
+            'network' => is_string($value) ? $this->network = \InfobipSDK\Enums\NetworkEnum::from($value) : parent::assignMember($name, $value),
+            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\NetworkStateEnum::from($value) : parent::assignMember($name, $value),
             'throughput' => is_int($value) ? $this->throughput = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

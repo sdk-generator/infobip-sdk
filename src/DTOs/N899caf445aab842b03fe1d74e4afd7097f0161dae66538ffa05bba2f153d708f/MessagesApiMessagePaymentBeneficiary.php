@@ -33,7 +33,7 @@ final class MessagesApiMessagePaymentBeneficiary extends \SDKGenerator\Runtime\D
      * City name.
      */
     public string $city;
-    public \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessagePaymentBeneficiaryCountry $country;
+    public \InfobipSDK\Enums\MessagesApiMessagePaymentBeneficiaryCountryEnum $country;
     /**
      * First address line.
      */
@@ -79,7 +79,7 @@ final class MessagesApiMessagePaymentBeneficiary extends \SDKGenerator\Runtime\D
     {
         match ($name) {
             'city' => is_string($value) ? $this->city = $value : parent::assignMember($name, $value),
-            'country' => is_string($value) ? $this->country = \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMessagePaymentBeneficiaryCountry::from($value) : parent::assignMember($name, $value),
+            'country' => is_string($value) ? $this->country = \InfobipSDK\Enums\MessagesApiMessagePaymentBeneficiaryCountryEnum::from($value) : parent::assignMember($name, $value),
             'firstAddressLine' => is_string($value) ? $this->firstAddressLine = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'postalCode' => is_string($value) ? $this->postalCode = $value : parent::assignMember($name, $value),

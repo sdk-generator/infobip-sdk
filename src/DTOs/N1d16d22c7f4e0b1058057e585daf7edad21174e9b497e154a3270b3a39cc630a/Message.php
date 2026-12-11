@@ -28,7 +28,7 @@ final class Message extends \SDKGenerator\Runtime\DTO
     /**
      * Message content in various formats (text, image, etc.).
      */
-    public \InfobipSDK\DTOs\N1d16d22c7f4e0b1058057e585daf7edad21174e9b497e154a3270b3a39cc630a\Message\ContentDTO $content;
+    public \stdClass $content;
     /**
      * ID of conversation the message belongs to.
      * Example: "b9263ee4-93b9-4352-912a-3b558f751276"

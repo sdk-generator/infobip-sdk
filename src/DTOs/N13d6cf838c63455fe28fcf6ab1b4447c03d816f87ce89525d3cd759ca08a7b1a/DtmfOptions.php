@@ -35,6 +35,7 @@ final class DtmfOptions extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'mappedValues' => $value instanceof \stdClass ? $this->mappedValues = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DtmfOptions\MappedValuesMap($value) : parent::assignMember($name, $value),
             'maxInputLength' => is_int($value) ? $this->maxInputLength = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

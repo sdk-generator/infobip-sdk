@@ -44,12 +44,12 @@ final class CallLog extends \SDKGenerator\Runtime\DTO
      * IDs of the calls configurations used during the call.
      * Example: ["a1b06592152e08646b08c057"]
      */
-    public \InfobipSDK\Collections\StringCollection $callsConfigurationIds;
+    public \TypedArray\StringArray $callsConfigurationIds;
     /**
      * IDs of the conferences where the call was a participant.
      * Example: ["066675c6-0db6-0db9-b032-031964d09af4"]
      */
-    public \InfobipSDK\Collections\StringCollection $conferenceIds;
+    public \TypedArray\StringArray $conferenceIds;
     /**
      * Custom data.
      * Example: {"key1":"value1","key2":"value2"}
@@ -64,7 +64,7 @@ final class CallLog extends \SDKGenerator\Runtime\DTO
             $this->dialogId = $value;
         }
     }
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallDirection $direction;
+    public \InfobipSDK\Enums\CallDirectionEnum $direction;
     /**
      * Call duration in seconds.
      * Example: 5
@@ -87,7 +87,7 @@ final class CallLog extends \SDKGenerator\Runtime\DTO
      * Example: "44790123456"
      */
     public string $from;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\HangupSource $hangupSource;
+    public \InfobipSDK\Enums\HangupSource\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum $hangupSource;
     /**
      * Indicates if camera was enabled during the call.
      * Example: false
@@ -125,7 +125,7 @@ final class CallLog extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $startTime;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallState $state;
+    public \InfobipSDK\Enums\CallStateEnum $state;
     /**
      * Callee ID.
      * Example: "44790987654"
@@ -137,17 +137,18 @@ final class CallLog extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'answerTime' => is_string($value) ? $this->answerTime = $value : parent::assignMember($name, $value),
             'callId' => is_string($value) ? $this->callId = $value : parent::assignMember($name, $value),
-            'callsConfigurationIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->callsConfigurationIds = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
-            'conferenceIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->conferenceIds = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'callsConfigurationIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->callsConfigurationIds = $list : parent::assignMember($name, $value),
+            'conferenceIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->conferenceIds = $list : parent::assignMember($name, $value),
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N431fb79b0e816230968e14ba1e1c6fadb75cfde9cb3c381f4217b2777f48153f\CallLog\CustomDataMap($value) : parent::assignMember($name, $value),
             'dialogId' => is_string($value) ? $this->dialogId = $value : parent::assignMember($name, $value),
-            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallDirection::from($value) : parent::assignMember($name, $value),
+            'direction' => is_string($value) ? $this->direction = \InfobipSDK\Enums\CallDirectionEnum::from($value) : parent::assignMember($name, $value),
             'duration' => is_int($value) ? $this->duration = $value : parent::assignMember($name, $value),
             'endTime' => is_string($value) ? $this->endTime = $value : parent::assignMember($name, $value),
             'endpoint' => $value instanceof \stdClass ? $this->endpoint = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallEndpoint($value) : parent::assignMember($name, $value),
             'errorCode' => $value instanceof \stdClass ? $this->errorCode = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\ErrorCodeInfo($value) : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'from' => is_string($value) ? $this->from = $value : parent::assignMember($name, $value),
-            'hangupSource' => is_string($value) ? $this->hangupSource = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\HangupSource::from($value) : parent::assignMember($name, $value),
+            'hangupSource' => is_string($value) ? $this->hangupSource = \InfobipSDK\Enums\HangupSource\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum::from($value) : parent::assignMember($name, $value),
             'hasCameraVideo' => is_bool($value) ? $this->hasCameraVideo = $value : parent::assignMember($name, $value),
             'hasScreenshareVideo' => is_bool($value) ? $this->hasScreenshareVideo = $value : parent::assignMember($name, $value),
             'machineDetection' => $value instanceof \stdClass ? $this->machineDetection = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\MachineDetectionProperties($value) : parent::assignMember($name, $value),
@@ -156,7 +157,7 @@ final class CallLog extends \SDKGenerator\Runtime\DTO
             'ringDuration' => is_int($value) ? $this->ringDuration = $value : parent::assignMember($name, $value),
             'sender' => is_string($value) ? $this->sender = $value : parent::assignMember($name, $value),
             'startTime' => is_string($value) ? $this->startTime = $value : parent::assignMember($name, $value),
-            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\CallState::from($value) : parent::assignMember($name, $value),
+            'state' => is_string($value) ? $this->state = \InfobipSDK\Enums\CallStateEnum::from($value) : parent::assignMember($name, $value),
             'to' => is_string($value) ? $this->to = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

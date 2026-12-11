@@ -29,7 +29,7 @@ final class BrandAppealRequest extends \SDKGenerator\Runtime\DTO
     /**
      * List of supporting documents attached to the appeal.
      */
-    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealRequest\DocumentsCollection $documents {
+    public \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AppealDocumentArray $documents {
         set {
             $this->assigning('documents', $value);
             $this->documents = $value;
@@ -48,7 +48,7 @@ final class BrandAppealRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'documents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->documents = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandAppealRequest\DocumentsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AppealDocument::class)) : parent::assignMember($name, $value),
+            'documents' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->documents = new \InfobipSDK\Collections\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AppealDocumentArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\AppealDocument::class)) : parent::assignMember($name, $value),
             'explanation' => is_string($value) ? $this->explanation = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

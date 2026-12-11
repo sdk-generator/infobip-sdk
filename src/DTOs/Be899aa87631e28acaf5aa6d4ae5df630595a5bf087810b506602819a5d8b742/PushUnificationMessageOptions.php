@@ -61,7 +61,7 @@ final class PushUnificationMessageOptions extends \SDKGenerator\Runtime\DTO
      * Format: int64
      */
     public int $inboxMessageExpirationPeriod;
-    public \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushOutboundContentOptionsInboxMessageExpirationTimeUnit $inboxMessageExpirationTimeUnit;
+    public \InfobipSDK\Enums\PushOutboundContentOptionsInboxMessageExpirationTimeUnitEnum $inboxMessageExpirationTimeUnit;
     /**
      * A case sensitive topic name to save a message to an inbox. If the topic name does not exist for a specified account, message sending will be rejected. [A case sensitive topic name to save a message to an inbox](https://www.infobip.com/docs/mobile-push/inbox)
      */
@@ -84,12 +84,12 @@ final class PushUnificationMessageOptions extends \SDKGenerator\Runtime\DTO
             $this->mirroredPushExpirationPeriod = $value;
         }
     }
-    public \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushOutboundContentOptionsInAppExpirationTimeUnit $mirroredPushExpirationTimeUnit;
+    public \InfobipSDK\Enums\InAppExpirationTimeUnitEnum $mirroredPushExpirationTimeUnit;
     /**
      * Specifies custom title for `Open` button for mirrored push notification.
      */
     public string $mirroredPushOpenTitle;
-    public \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushOutboundContentOptionsInAppStyle $mirroredPushStyle;
+    public \InfobipSDK\Enums\InAppStyleEnum $mirroredPushStyle;
     public \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PrimaryButtonAction $onTapButtonAction;
     public \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\Platform $platform;
     /**
@@ -122,16 +122,17 @@ final class PushUnificationMessageOptions extends \SDKGenerator\Runtime\DTO
             'campaignReferenceId' => is_string($value) ? $this->campaignReferenceId = $value : parent::assignMember($name, $value),
             'category' => is_string($value) ? $this->category = $value : parent::assignMember($name, $value),
             'contentAvailable' => is_bool($value) ? $this->contentAvailable = $value : parent::assignMember($name, $value),
+            'customPayload' => $value instanceof \stdClass ? $this->customPayload = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushUnificationMessageOptions\CustomPayloadMap($value) : parent::assignMember($name, $value),
             'deliveryTimeWindow' => $value instanceof \stdClass ? $this->deliveryTimeWindow = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\DeliveryTimeWindow($value) : parent::assignMember($name, $value),
             'inboxMessageExpirationPeriod' => is_int($value) ? $this->inboxMessageExpirationPeriod = $value : parent::assignMember($name, $value),
-            'inboxMessageExpirationTimeUnit' => is_string($value) ? $this->inboxMessageExpirationTimeUnit = \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushOutboundContentOptionsInboxMessageExpirationTimeUnit::from($value) : parent::assignMember($name, $value),
+            'inboxMessageExpirationTimeUnit' => is_string($value) ? $this->inboxMessageExpirationTimeUnit = \InfobipSDK\Enums\PushOutboundContentOptionsInboxMessageExpirationTimeUnitEnum::from($value) : parent::assignMember($name, $value),
             'inboxTopic' => is_string($value) ? $this->inboxTopic = $value : parent::assignMember($name, $value),
             'isSilent' => is_bool($value) ? $this->isSilent = $value : parent::assignMember($name, $value),
             'mirroredPushDismissTitle' => is_string($value) ? $this->mirroredPushDismissTitle = $value : parent::assignMember($name, $value),
             'mirroredPushExpirationPeriod' => is_int($value) ? $this->mirroredPushExpirationPeriod = $value : parent::assignMember($name, $value),
-            'mirroredPushExpirationTimeUnit' => is_string($value) ? $this->mirroredPushExpirationTimeUnit = \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushOutboundContentOptionsInAppExpirationTimeUnit::from($value) : parent::assignMember($name, $value),
+            'mirroredPushExpirationTimeUnit' => is_string($value) ? $this->mirroredPushExpirationTimeUnit = \InfobipSDK\Enums\InAppExpirationTimeUnitEnum::from($value) : parent::assignMember($name, $value),
             'mirroredPushOpenTitle' => is_string($value) ? $this->mirroredPushOpenTitle = $value : parent::assignMember($name, $value),
-            'mirroredPushStyle' => is_string($value) ? $this->mirroredPushStyle = \InfobipSDK\Enums\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PushOutboundContentOptionsInAppStyle::from($value) : parent::assignMember($name, $value),
+            'mirroredPushStyle' => is_string($value) ? $this->mirroredPushStyle = \InfobipSDK\Enums\InAppStyleEnum::from($value) : parent::assignMember($name, $value),
             'onTapButtonAction' => $value instanceof \stdClass ? $this->onTapButtonAction = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\PrimaryButtonAction($value) : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\Be899aa87631e28acaf5aa6d4ae5df630595a5bf087810b506602819a5d8b742\Platform($value) : parent::assignMember($name, $value),
             'sendAt' => is_string($value) ? $this->sendAt = $value : parent::assignMember($name, $value),

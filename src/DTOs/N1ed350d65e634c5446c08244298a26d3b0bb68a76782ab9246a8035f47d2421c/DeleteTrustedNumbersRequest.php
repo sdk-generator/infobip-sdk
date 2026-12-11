@@ -27,7 +27,7 @@ final class DeleteTrustedNumbersRequest extends \SDKGenerator\Runtime\DTO
      * Phone numbers to remove from trusted phone number list for a given blocking configuration. A phone number must be in international format without the leading plus sign.
      * Example: ["385991234567","385991234568"]
      */
-    public \InfobipSDK\Collections\StringCollection $phoneNumbers {
+    public \TypedArray\StringArray $phoneNumbers {
         set {
             $this->assigning('phoneNumbers', $value);
             $this->phoneNumbers = $value;
@@ -37,7 +37,7 @@ final class DeleteTrustedNumbersRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'phoneNumbers' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->phoneNumbers = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'phoneNumbers' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->phoneNumbers = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

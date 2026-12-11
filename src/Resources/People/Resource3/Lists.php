@@ -26,14 +26,6 @@ final class Lists extends \InfobipSDK\Client
         'success' => [
             204,
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -92,14 +84,6 @@ final class Lists extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -162,14 +146,6 @@ final class Lists extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -203,7 +179,7 @@ final class Lists extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Collections\\UpdateListBodyArray\\ListBodyCollection',
+            'type' => '\\InfobipSDK\\Collections\\OnDetectingArray',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -217,7 +193,7 @@ final class Lists extends \InfobipSDK\Client
      * Missing items and fields will keep their values.
      * Returns all items of the updated list.
      */
-    public function patchByListName(string $listName, \InfobipSDK\Collections\UpdateListBodyArray\ListBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Patch $query = null): mixed
+    public function patchByListName(string $listName, \InfobipSDK\Collections\OnDetectingArray $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Patch $query = null): mixed
     {
         if ($query === null) {
             throw new \InvalidArgumentException('Required query parameters are absent.');
@@ -244,14 +220,6 @@ final class Lists extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -285,7 +253,7 @@ final class Lists extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Collections\\ReplaceListBodyArray\\ListBodyCollection',
+            'type' => '\\InfobipSDK\\Collections\\OnDetectingArray',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -297,7 +265,7 @@ final class Lists extends \InfobipSDK\Client
      *
      * Replaces all items in a list attribute and returns all items of the updated list.
      */
-    public function putByListName(string $listName, \InfobipSDK\Collections\ReplaceListBodyArray\ListBodyCollection $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Put $query = null): mixed
+    public function putByListName(string $listName, \InfobipSDK\Collections\OnDetectingArray $body, ?\InfobipSDK\Params\Query\People\Resource3\Lists\ByListName\Put $query = null): mixed
     {
         if ($query === null) {
             throw new \InvalidArgumentException('Required query parameters are absent.');

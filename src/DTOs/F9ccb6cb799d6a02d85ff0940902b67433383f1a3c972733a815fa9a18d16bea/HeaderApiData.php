@@ -31,12 +31,12 @@ class HeaderApiData extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\HeaderApiData\FormatEnum $format;
+    public \InfobipSDK\Enums\FormatEnum $format;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'format' => is_string($value) ? $this->format = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\HeaderApiData\FormatEnum::from($value) : parent::assignMember($name, $value),
+            'format' => is_string($value) ? $this->format = \InfobipSDK\Enums\FormatEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

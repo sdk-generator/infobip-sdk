@@ -200,7 +200,7 @@ class Event extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $timestamp;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\EventType $type;
+    public \InfobipSDK\Enums\EventType\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -212,7 +212,7 @@ class Event extends \SDKGenerator\Runtime\DTO
             'dialogId' => is_string($value) ? $this->dialogId = $value : parent::assignMember($name, $value),
             'platform' => $value instanceof \stdClass ? $this->platform = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\Platform($value) : parent::assignMember($name, $value),
             'timestamp' => is_string($value) ? $this->timestamp = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\EventType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\EventType\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

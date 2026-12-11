@@ -28,8 +28,8 @@ final class LineImage extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805
     ];
 
     public \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Action $action;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Alignment $align;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\AspectMode $aspectMode;
+    public \InfobipSDK\Enums\AlignmentEnum $align;
+    public \InfobipSDK\Enums\AspectModeEnum $aspectMode;
     /**
      * Aspect ratio of the image, expressed as width:height.
      * Example: "20:13"
@@ -56,8 +56,8 @@ final class LineImage extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805
             $this->flex = $value;
         }
     }
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Gravity $gravity;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing $margin;
+    public \InfobipSDK\Enums\GravityEnum $gravity;
+    public \InfobipSDK\Enums\SpacingEnum $margin;
     /**
      * Bottom offset from the reference position.
      * Example: "0px"
@@ -78,8 +78,8 @@ final class LineImage extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805
      * Example: "0px"
      */
     public string $offsetTop;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Position $position;
-    public \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ComponentImageSize $size;
+    public \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum $position;
+    public \InfobipSDK\Enums\ComponentImageSizeEnum $size;
     /**
      * URL of the image file.
      * Example: "https://example.com/image.jpg"
@@ -94,19 +94,19 @@ final class LineImage extends \InfobipSDK\DTOs\N53932f53b54839fd583eae39fe878805
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'align' => is_string($value) ? $this->align = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Alignment::from($value) : parent::assignMember($name, $value),
-            'aspectMode' => is_string($value) ? $this->aspectMode = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\AspectMode::from($value) : parent::assignMember($name, $value),
+            'align' => is_string($value) ? $this->align = \InfobipSDK\Enums\AlignmentEnum::from($value) : parent::assignMember($name, $value),
+            'aspectMode' => is_string($value) ? $this->aspectMode = \InfobipSDK\Enums\AspectModeEnum::from($value) : parent::assignMember($name, $value),
             'aspectRatio' => is_string($value) ? $this->aspectRatio = $value : parent::assignMember($name, $value),
             'backgroundColor' => is_string($value) ? $this->backgroundColor = $value : parent::assignMember($name, $value),
             'flex' => is_int($value) ? $this->flex = $value : parent::assignMember($name, $value),
-            'gravity' => is_string($value) ? $this->gravity = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Gravity::from($value) : parent::assignMember($name, $value),
-            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Spacing::from($value) : parent::assignMember($name, $value),
+            'gravity' => is_string($value) ? $this->gravity = \InfobipSDK\Enums\GravityEnum::from($value) : parent::assignMember($name, $value),
+            'margin' => is_string($value) ? $this->margin = \InfobipSDK\Enums\SpacingEnum::from($value) : parent::assignMember($name, $value),
             'offsetBottom' => is_string($value) ? $this->offsetBottom = $value : parent::assignMember($name, $value),
             'offsetEnd' => is_string($value) ? $this->offsetEnd = $value : parent::assignMember($name, $value),
             'offsetStart' => is_string($value) ? $this->offsetStart = $value : parent::assignMember($name, $value),
             'offsetTop' => is_string($value) ? $this->offsetTop = $value : parent::assignMember($name, $value),
-            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\Position::from($value) : parent::assignMember($name, $value),
-            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\N53932f53b54839fd583eae39fe878805e79c364296f164379eb97a5f2c4b6c59\ComponentImageSize::from($value) : parent::assignMember($name, $value),
+            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\Position\N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5Enum::from($value) : parent::assignMember($name, $value),
+            'size' => is_string($value) ? $this->size = \InfobipSDK\Enums\ComponentImageSizeEnum::from($value) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

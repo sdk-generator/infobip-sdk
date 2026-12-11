@@ -9,13 +9,6 @@ final class Token extends \InfobipSDK\Client
     private const array POST = [
         'method' => 'POST',
         'path' => '/auth/1/oauth2/token',
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '4XX' => '\\InfobipSDK\\DTOs\\B1075107f5bba728f6a701eb8a72357dfcf0d9c4405dd06e85e56496153a8d2f\\OAuthApiException',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            '5XX' => '\\InfobipSDK\\DTOs\\B1075107f5bba728f6a701eb8a72357dfcf0d9c4405dd06e85e56496153a8d2f\\OAuthApiException',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\Api\\Exception',

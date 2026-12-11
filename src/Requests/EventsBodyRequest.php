@@ -41,6 +41,7 @@ final class EventsBodyRequest extends \SDKGenerator\Runtime\DTO
             'definitionId' => is_string($value) ? $this->definitionId = $value : parent::assignMember($name, $value),
             'eventId' => $value === null || is_string($value) ? $this->eventId = $value : parent::assignMember($name, $value),
             'occurredTime' => is_string($value) ? $this->occurredTime = $value : parent::assignMember($name, $value),
+            'properties' => $value === null || $value instanceof \stdClass ? $this->properties = $value === null ? null : new \InfobipSDK\Requests\SendCustomEventsBodyItem\PropertiesMapRequest($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

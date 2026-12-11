@@ -29,7 +29,7 @@ final class PushApiInstanceSystemData extends \SDKGenerator\Runtime\DTO
      * The version of the application which SDK is embedded into
      */
     public string $appVersion;
-    public \InfobipSDK\Enums\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\CloudType $cloudType;
+    public \InfobipSDK\Enums\CloudTypeEnum $cloudType;
     /**
      * The manufacturer of the device as detected by the SDK
      */
@@ -60,7 +60,7 @@ final class PushApiInstanceSystemData extends \SDKGenerator\Runtime\DTO
      * Set to `true` if notifications are enabled on a device
      */
     public bool $notificationsEnabled;
-    public \InfobipSDK\Enums\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\OperatingSystem $os;
+    public \InfobipSDK\Enums\OperatingSystemEnum $os;
     /**
      * An identifier of the language used on a device
      */
@@ -82,7 +82,7 @@ final class PushApiInstanceSystemData extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'appVersion' => is_string($value) ? $this->appVersion = $value : parent::assignMember($name, $value),
-            'cloudType' => is_string($value) ? $this->cloudType = \InfobipSDK\Enums\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\CloudType::from($value) : parent::assignMember($name, $value),
+            'cloudType' => is_string($value) ? $this->cloudType = \InfobipSDK\Enums\CloudTypeEnum::from($value) : parent::assignMember($name, $value),
             'deviceManufacturer' => is_string($value) ? $this->deviceManufacturer = $value : parent::assignMember($name, $value),
             'deviceModel' => is_string($value) ? $this->deviceModel = $value : parent::assignMember($name, $value),
             'deviceName' => is_string($value) ? $this->deviceName = $value : parent::assignMember($name, $value),
@@ -90,7 +90,7 @@ final class PushApiInstanceSystemData extends \SDKGenerator\Runtime\DTO
             'deviceTimezoneOffset' => is_string($value) ? $this->deviceTimezoneOffset = $value : parent::assignMember($name, $value),
             'geofencingSdk' => is_bool($value) ? $this->geofencingSdk = $value : parent::assignMember($name, $value),
             'notificationsEnabled' => is_bool($value) ? $this->notificationsEnabled = $value : parent::assignMember($name, $value),
-            'os' => is_string($value) ? $this->os = \InfobipSDK\Enums\N0b965bbf4d30392749e4c8a67c9c9019687026499d9a24d369daabb6b31c98b8\OperatingSystem::from($value) : parent::assignMember($name, $value),
+            'os' => is_string($value) ? $this->os = \InfobipSDK\Enums\OperatingSystemEnum::from($value) : parent::assignMember($name, $value),
             'osLanguage' => is_string($value) ? $this->osLanguage = $value : parent::assignMember($name, $value),
             'osVersion' => is_string($value) ? $this->osVersion = $value : parent::assignMember($name, $value),
             'registrationEnabled' => is_bool($value) ? $this->registrationEnabled = $value : parent::assignMember($name, $value),

@@ -30,13 +30,13 @@ final class V1TemplatePublicApiRequest extends \SDKGenerator\Runtime\DTO
      * All listed categories will be available until May 1, 2023.
      * Example: "ACCOUNT_UPDATE"
      */
-    public \InfobipSDK\Enums\N8cb345d2b2e2a0cd5a7383bf2012768938eaa465c6e4f6554958ac7f4a58aa3f\V1TemplatePublicApiRequest\CategoryEnum $category {
+    public \InfobipSDK\Enums\Category\ApiRequestEnum $category {
         set {
             $this->assigning('category', $value);
             $this->category = $value;
         }
     }
-    public \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Language $language;
+    public \InfobipSDK\Enums\Language\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum $language;
     /**
      * Template name. Must only contain lowercase alphanumeric characters and underscores.
      */
@@ -51,8 +51,8 @@ final class V1TemplatePublicApiRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\N8cb345d2b2e2a0cd5a7383bf2012768938eaa465c6e4f6554958ac7f4a58aa3f\V1TemplatePublicApiRequest\CategoryEnum::from($value) : parent::assignMember($name, $value),
-            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\Language::from($value) : parent::assignMember($name, $value),
+            'category' => is_string($value) ? $this->category = \InfobipSDK\Enums\Category\ApiRequestEnum::from($value) : parent::assignMember($name, $value),
+            'language' => is_string($value) ? $this->language = \InfobipSDK\Enums\Language\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'structure' => $value instanceof \stdClass ? $this->structure = new \InfobipSDK\DTOs\F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16bea\V1TemplateStructureApiData($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

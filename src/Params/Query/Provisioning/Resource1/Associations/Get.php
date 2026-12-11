@@ -6,17 +6,7 @@ namespace InfobipSDK\Params\Query\Provisioning\Resource1\Associations;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'channel' => 'channel',
-            'entityId' => 'entityId',
-            'page' => 'page',
-            'resourceId' => 'resourceId',
-            'resourceType' => 'resourceType',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'applicationId' => [
@@ -45,7 +35,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->applicationId = $value;
         }
     }
-    public ?\InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ChannelType $channel;
+    public ?\InfobipSDK\Enums\ChannelTypeEnum $channel;
     public ?string $entityId {
         set {
             $this->assigning('entityId', $value);
@@ -64,7 +54,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->resourceId = $value;
         }
     }
-    public ?\InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceType $resourceType;
+    public ?\InfobipSDK\Enums\ResourceType\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEnum $resourceType;
     public ?int $size {
         set {
             $this->assigning('size', $value);
@@ -72,7 +62,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         }
     }
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $applicationId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ChannelType|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $resourceId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342b\ResourceType|null|\SDKGenerator\Runtime\Omitted $resourceType = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $applicationId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\ChannelTypeEnum|null|\SDKGenerator\Runtime\Omitted $channel = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $entityId = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $page = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $resourceId = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\ResourceType\N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEnum|null|\SDKGenerator\Runtime\Omitted $resourceType = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $size = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($applicationId !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->applicationId = $applicationId;

@@ -6,16 +6,7 @@ namespace InfobipSDK\Params\Query\Peopleevents\Resource2\Definitions;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'category' => 'category',
-            'limit' => 'limit',
-            'offset' => 'offset',
-            'orderField' => 'orderField',
-            'orderType' => 'orderType',
-            'searchText' => 'searchText',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'category' => 'multi',
@@ -63,14 +54,14 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
             $this->offset = $value;
         }
     }
-    public ?\InfobipSDK\Enums\Fadcd3a5e2560b383cc614bf34d902f536c2b4a12ddd61a5d337e7d4f40ab864\DefinitionOrderField $orderField;
-    public ?\InfobipSDK\Enums\Fadcd3a5e2560b383cc614bf34d902f536c2b4a12ddd61a5d337e7d4f40ab864\DefinitionOrderDirection $orderType;
+    public ?\InfobipSDK\Enums\DefinitionOrderFieldEnum $orderField;
+    public ?\InfobipSDK\Enums\DefinitionOrderDirectionEnum $orderType;
     public ?string $searchText;
 
     /**
      * @param list<string>|null|\SDKGenerator\Runtime\Omitted $category
      */
-    public function __construct(array|null|\SDKGenerator\Runtime\Omitted $category = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\Fadcd3a5e2560b383cc614bf34d902f536c2b4a12ddd61a5d337e7d4f40ab864\DefinitionOrderField|null|\SDKGenerator\Runtime\Omitted $orderField = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\Fadcd3a5e2560b383cc614bf34d902f536c2b4a12ddd61a5d337e7d4f40ab864\DefinitionOrderDirection|null|\SDKGenerator\Runtime\Omitted $orderType = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $searchText = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(array|null|\SDKGenerator\Runtime\Omitted $category = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $offset = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\DefinitionOrderFieldEnum|null|\SDKGenerator\Runtime\Omitted $orderField = \SDKGenerator\Runtime\Omitted::Value, \InfobipSDK\Enums\DefinitionOrderDirectionEnum|null|\SDKGenerator\Runtime\Omitted $orderType = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $searchText = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($category !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->category = $category;

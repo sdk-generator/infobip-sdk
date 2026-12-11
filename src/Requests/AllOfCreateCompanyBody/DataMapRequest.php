@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Requests\AllOfCreateCompanyBody;
 
-/** @extends \SDKGenerator\Runtime\Map<\InfobipSDK\Requests\AllOfCreateCompanyBody\DataValueRequest> */
+/** @extends \SDKGenerator\Runtime\Map<\stdClass> */
 final class DataMapRequest extends \SDKGenerator\Runtime\Map
 {
-    protected const string VALUE_TYPE = '\\InfobipSDK\\Requests\\AllOfCreateCompanyBody\\DataValueRequest';
+    protected const string VALUE_TYPE = '\\stdClass';
     protected const bool VALUE_NULLABLE = false;
 }

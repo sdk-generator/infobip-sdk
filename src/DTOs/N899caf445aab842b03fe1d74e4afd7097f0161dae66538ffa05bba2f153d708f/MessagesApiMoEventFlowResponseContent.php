@@ -20,4 +20,12 @@ final class MessagesApiMoEventFlowResponseContent extends \InfobipSDK\DTOs\N899c
      * Flow response payload.
      */
     public \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventFlowResponseContent\Map $response;
+
+    protected function assignMember(string $name, mixed $value): void
+    {
+        match ($name) {
+            'response' => $value instanceof \stdClass ? $this->response = new \InfobipSDK\DTOs\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708f\MessagesApiMoEventFlowResponseContent\Map($value) : parent::assignMember($name, $value),
+            default => parent::assignMember($name, $value),
+        };
+    }
 }

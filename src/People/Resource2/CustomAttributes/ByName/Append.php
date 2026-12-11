@@ -14,7 +14,7 @@ final class Append extends \InfobipSDK\InfobipOpenAPISpecificationSDK
      *
      * @return list<mixed>
      */
-    public static function post(string $name, \InfobipSDK\DTOs\People\Resource2\CustomAttributes\ByName\Append\ByNameAppendMap|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\CustomAttributes\ByName\Append\Post $query = null): array
+    public static function post(string $name, \stdClass|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\InfobipSDK\Params\Query\People\Resource2\CustomAttributes\ByName\Append\Post $query = null): array
     {
         return self::client()->resource(\InfobipSDK\Resources\People\Resource2\CustomAttributes\ByName\Append::class)->post($name, $body, $query);
     }

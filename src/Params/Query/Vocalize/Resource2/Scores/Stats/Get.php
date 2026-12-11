@@ -10,12 +10,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'campaignId',
         'userId',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'campaignId' => 'campaignId',
-            'userId' => 'userId',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'userId' => [

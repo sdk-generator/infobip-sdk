@@ -12,16 +12,7 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 final class IfThenElse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
-        'if_',
-    ];
-
-    protected const array PROPERTY_MAP = [
-        'else' => 'else_',
-        'if' => 'if_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'else_' => 'else',
-        'if_' => 'if',
+        'if',
     ];
 
     protected const array VALIDATION = [
@@ -43,21 +34,21 @@ final class IfThenElse extends \SDKGenerator\Runtime\DTO
     /**
      * The actions to execute if condition is evaluated to false.
      */
-    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IfThenElse\ElseCollection $else_;
+    public \InfobipSDK\Collections\OnDetectingArray $else;
     /**
      * The expression to evaluate
      */
-    public string $if_;
+    public string $if;
     /**
      * The actions to execute if condition is evaluated to true.
      */
-    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\IfThenElse\ThenCollection $then;
+    public \InfobipSDK\Collections\OnDetectingArray $then;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'actionId' => is_int($value) ? $this->actionId = $value : parent::assignMember($name, $value),
-            'if' => is_string($value) ? $this->if_ = $value : parent::assignMember($name, $value),
+            'if' => is_string($value) ? $this->if = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

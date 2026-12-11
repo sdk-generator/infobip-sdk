@@ -37,7 +37,7 @@ final class WhatsAppInboundOrderContent extends \InfobipSDK\DTOs\F30d78c250ad120
     /**
      * An array of selected products.
      */
-    public \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppInboundOrderContent\ProductItemsCollection $productItems {
+    public \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ProductItemArray $productItems {
         set {
             $this->assigning('productItems', $value);
             $this->productItems = $value;
@@ -52,7 +52,7 @@ final class WhatsAppInboundOrderContent extends \InfobipSDK\DTOs\F30d78c250ad120
     {
         match ($name) {
             'catalogId' => is_string($value) ? $this->catalogId = $value : parent::assignMember($name, $value),
-            'productItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->productItems = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\WhatsAppInboundOrderContent\ProductItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ProductItem::class)) : parent::assignMember($name, $value),
+            'productItems' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->productItems = new \InfobipSDK\Collections\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ProductItemArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\ProductItem::class)) : parent::assignMember($name, $value),
             'text' => is_string($value) ? $this->text = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

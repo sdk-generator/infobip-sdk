@@ -6,15 +6,7 @@ namespace InfobipSDK\Params\Query\Provisioning\Resource2\SendingStrategies;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'entityId' => 'entityId',
-            'page' => 'page',
-            'sendingStrategyId' => 'sendingStrategyId',
-            'size' => 'size',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'page' => [

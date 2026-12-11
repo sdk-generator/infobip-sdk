@@ -38,7 +38,7 @@ final class KakaoAlimOutboundTemplateContent extends \InfobipSDK\DTOs\N382231ebb
     /**
      * List of buttons attached to the message.
      */
-    public \InfobipSDK\Collections\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\KakaoAlimOutboundTemplateContent\ButtonsCollection $buttons {
+    public \InfobipSDK\Collections\N382231ebb2fc250c93965563ed41f4ba8228460e52f6052a582e69b931876454\ButtonArray $buttons {
         set {
             $this->assigning('buttons', $value);
             $this->buttons = $value;

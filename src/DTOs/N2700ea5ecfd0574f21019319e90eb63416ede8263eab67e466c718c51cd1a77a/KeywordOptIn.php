@@ -37,13 +37,13 @@ final class KeywordOptIn extends \SDKGenerator\Runtime\DTO
     /**
      * The keyword(s) the user will text to subscribe. Keyword(s) must include only uppercase letters and numbers.
      */
-    public \InfobipSDK\Collections\StringCollection $keywords;
+    public \TypedArray\StringArray $keywords;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'callToAction' => is_string($value) ? $this->callToAction = $value : parent::assignMember($name, $value),
-            'keywords' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->keywords = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'keywords' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->keywords = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -24,7 +24,7 @@ final class SpeechOptions extends \SDKGenerator\Runtime\DTO
     /**
      * Array of keyphrases used for matching capturing speech. If full captured text contains one of the specified phrases, that phrase will be set in variable specified in capture parameter. If keyphrases are not set or no matching is done, variable will be set to empty string. Every keyphrase can contain up to 5 words and number of keyphrases is not limited.
      */
-    public \InfobipSDK\Collections\StringCollection $keyPhrases;
+    public \TypedArray\StringArray $keyPhrases;
     /**
      * Language used in speech that needs to be captured. For full list of supported languages see [Supported languages](https://www.infobip.com/docs/voice-and-video/interactive-voice-response-ivr/supported-speech-languages).
      */
@@ -43,7 +43,7 @@ final class SpeechOptions extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'keyPhrases' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->keyPhrases = new \InfobipSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'keyPhrases' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->keyPhrases = $list : parent::assignMember($name, $value),
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
             'maxSilence' => is_int($value) ? $this->maxSilence = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

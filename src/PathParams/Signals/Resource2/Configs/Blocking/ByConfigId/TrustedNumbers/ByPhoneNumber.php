@@ -4,19 +4,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\PathParams\Signals\Resource2\Configs\Blocking\ByConfigId\TrustedNumbers;
 
-final class ByPhoneNumber extends \SDKGenerator\Runtime\DTO
+final class ByPhoneNumber extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'configId',
         'phoneNumber',
-    ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'configId' => 'configId',
-            'phoneNumber' => 'phoneNumber',
-        ],
-        'query' => [],
-        'header' => [],
     ];
 
     protected const array VALIDATION = [
@@ -33,4 +25,11 @@ final class ByPhoneNumber extends \SDKGenerator\Runtime\DTO
         }
     }
     public string $phoneNumber;
+
+    public function __construct(string $configId, string $phoneNumber)
+    {
+        $this->configId = $configId;
+        $this->phoneNumber = $phoneNumber;
+        $this->validateLevel('request');
+    }
 }

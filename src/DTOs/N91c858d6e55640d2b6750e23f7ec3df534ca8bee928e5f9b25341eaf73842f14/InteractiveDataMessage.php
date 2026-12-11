@@ -30,7 +30,7 @@ final class InteractiveDataMessage extends \SDKGenerator\Runtime\DTO
      * Identifier of the message's image.
      */
     public string $imageIdentifier;
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\InteractiveDataMessageStyle $style;
+    public \InfobipSDK\Enums\InteractiveDataMessageStyleEnum $style;
     /**
      * Subtitle of the message.
      */
@@ -54,7 +54,7 @@ final class InteractiveDataMessage extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'imageIdentifier' => is_string($value) ? $this->imageIdentifier = $value : parent::assignMember($name, $value),
-            'style' => is_string($value) ? $this->style = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\InteractiveDataMessageStyle::from($value) : parent::assignMember($name, $value),
+            'style' => is_string($value) ? $this->style = \InfobipSDK\Enums\InteractiveDataMessageStyleEnum::from($value) : parent::assignMember($name, $value),
             'subtitle' => is_string($value) ? $this->subtitle = $value : parent::assignMember($name, $value),
             'title' => is_string($value) ? $this->title = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

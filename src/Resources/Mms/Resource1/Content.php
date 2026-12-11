@@ -23,15 +23,9 @@ final class Content extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\Responses\\Errors\\Mms\\Resource1\\Content\\PostStatus400Response',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
-                'type' => '\\InfobipSDK\\Responses\\Errors\\Mms\\Resource1\\Content\\PostStatus400Response',
+                'type' => '\\stdClass',
                 'schemaNullable' => false,
             ],
             401 => [

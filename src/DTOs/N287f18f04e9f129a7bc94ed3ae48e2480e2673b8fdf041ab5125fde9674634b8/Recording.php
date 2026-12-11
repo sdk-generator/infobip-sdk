@@ -37,14 +37,15 @@ final class Recording extends \SDKGenerator\Runtime\DTO
         }
     }
     public \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingComposition $recordingComposition;
-    public \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingType $recordingType;
+    public \InfobipSDK\Enums\RecordingTypeEnum $recordingType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'customData' => $value instanceof \stdClass ? $this->customData = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\Recording\CustomDataMap($value) : parent::assignMember($name, $value),
             'filePrefix' => is_string($value) ? $this->filePrefix = $value : parent::assignMember($name, $value),
             'recordingComposition' => $value instanceof \stdClass ? $this->recordingComposition = new \InfobipSDK\DTOs\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingComposition($value) : parent::assignMember($name, $value),
-            'recordingType' => is_string($value) ? $this->recordingType = \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingType::from($value) : parent::assignMember($name, $value),
+            'recordingType' => is_string($value) ? $this->recordingType = \InfobipSDK\Enums\RecordingTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

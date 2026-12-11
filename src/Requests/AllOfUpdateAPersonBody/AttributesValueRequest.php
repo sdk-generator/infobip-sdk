@@ -1,9 +1,0 @@
-<?php
-
-declare(strict_types=1);
-
-namespace InfobipSDK\Requests\AllOfUpdateAPersonBody;
-
-final class AttributesValueRequest extends \SDKGenerator\Runtime\DTO
-{
-}

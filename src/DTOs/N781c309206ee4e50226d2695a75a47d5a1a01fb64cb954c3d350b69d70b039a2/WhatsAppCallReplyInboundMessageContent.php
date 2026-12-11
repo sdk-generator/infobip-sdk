@@ -15,7 +15,7 @@ final class WhatsAppCallReplyInboundMessageContent extends \InfobipSDK\DTOs\N781
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\CallResponseType $callResponseType;
+    public \InfobipSDK\Enums\CallResponseTypeEnum $callResponseType;
     /**
      * Format: date-time
      */
@@ -24,7 +24,7 @@ final class WhatsAppCallReplyInboundMessageContent extends \InfobipSDK\DTOs\N781
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'callResponseType' => is_string($value) ? $this->callResponseType = \InfobipSDK\Enums\N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2\CallResponseType::from($value) : parent::assignMember($name, $value),
+            'callResponseType' => is_string($value) ? $this->callResponseType = \InfobipSDK\Enums\CallResponseTypeEnum::from($value) : parent::assignMember($name, $value),
             'expiration' => is_string($value) ? $this->expiration = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

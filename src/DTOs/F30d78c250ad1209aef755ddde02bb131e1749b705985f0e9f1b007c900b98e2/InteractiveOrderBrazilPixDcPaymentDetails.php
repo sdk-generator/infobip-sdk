@@ -37,7 +37,7 @@ final class InteractiveOrderBrazilPixDcPaymentDetails extends \SDKGenerator\Runt
             $this->code = $value;
         }
     }
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PixFlowType $flowType;
+    public \InfobipSDK\Enums\PixFlowTypeEnum $flowType;
     /**
      * Unique identifier of the payment.
      */
@@ -56,7 +56,7 @@ final class InteractiveOrderBrazilPixDcPaymentDetails extends \SDKGenerator\Runt
             $this->key = $value;
         }
     }
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PixKeyType $keyType;
+    public \InfobipSDK\Enums\MessagesApiMessageBrazilPixDcPaymentContentKeyTypeEnum $keyType;
     /**
      * Pix account holder name.
      */
@@ -72,10 +72,10 @@ final class InteractiveOrderBrazilPixDcPaymentDetails extends \SDKGenerator\Runt
     {
         match ($name) {
             'code' => is_string($value) ? $this->code = $value : parent::assignMember($name, $value),
-            'flowType' => is_string($value) ? $this->flowType = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PixFlowType::from($value) : parent::assignMember($name, $value),
+            'flowType' => is_string($value) ? $this->flowType = \InfobipSDK\Enums\PixFlowTypeEnum::from($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'key' => is_string($value) ? $this->key = $value : parent::assignMember($name, $value),
-            'keyType' => is_string($value) ? $this->keyType = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PixKeyType::from($value) : parent::assignMember($name, $value),
+            'keyType' => is_string($value) ? $this->keyType = \InfobipSDK\Enums\MessagesApiMessageBrazilPixDcPaymentContentKeyTypeEnum::from($value) : parent::assignMember($name, $value),
             'merchantName' => is_string($value) ? $this->merchantName = $value : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

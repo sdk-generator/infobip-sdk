@@ -6,11 +6,7 @@ namespace InfobipSDK\Params\Query\KnowledgeBase\Resource1\Articles\ByArticleId;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'recordView' => 'recordView',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $recordView;
 

@@ -53,7 +53,7 @@ final class AppleMfbOutboundRichLinkContent extends \SDKGenerator\Runtime\DTO
             $this->linkUrl = $value;
         }
     }
-    public \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType $type;
+    public \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum $type;
     /**
      * URL of the video. Not applicable to Apple Maps or Apple Music linkUrls. Must use HTTPS protocol.
      */
@@ -70,7 +70,7 @@ final class AppleMfbOutboundRichLinkContent extends \SDKGenerator\Runtime\DTO
             'imageUrl' => is_string($value) ? $this->imageUrl = $value : parent::assignMember($name, $value),
             'linkTitle' => is_string($value) ? $this->linkTitle = $value : parent::assignMember($name, $value),
             'linkUrl' => is_string($value) ? $this->linkUrl = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N91c858d6e55640d2b6750e23f7ec3df534ca8bee928e5f9b25341eaf73842f14\AppleMfbOutboundMessageContentType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\AppleMfbOutboundMessageContentTypeEnum::from($value) : parent::assignMember($name, $value),
             'videoUrl' => is_string($value) ? $this->videoUrl = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

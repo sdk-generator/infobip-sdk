@@ -26,7 +26,7 @@ final class WhatsAppInboundPaymentConfirmationContent extends \InfobipSDK\DTOs\F
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
     public \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Context $context;
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PaymentCurrency $currency;
+    public \InfobipSDK\Enums\PaymentCurrencyEnum $currency;
     /**
      * Unique identifier of the payment.
      */
@@ -40,7 +40,7 @@ final class WhatsAppInboundPaymentConfirmationContent extends \InfobipSDK\DTOs\F
             $this->referenceId = $value;
         }
     }
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PaymentTransactionStatus $status;
+    public \InfobipSDK\Enums\PaymentTransactionStatusEnum $status;
     public \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PaymentAmount $totalAmount;
     /**
      * Unique identifier of the transaction.
@@ -51,19 +51,19 @@ final class WhatsAppInboundPaymentConfirmationContent extends \InfobipSDK\DTOs\F
             $this->transactionId = $value;
         }
     }
-    public \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PaymentTransactionType $transactionType;
+    public \InfobipSDK\Enums\PaymentTransactionTypeEnum $transactionType;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'context' => $value instanceof \stdClass ? $this->context = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\Context($value) : parent::assignMember($name, $value),
-            'currency' => is_string($value) ? $this->currency = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PaymentCurrency::from($value) : parent::assignMember($name, $value),
+            'currency' => is_string($value) ? $this->currency = \InfobipSDK\Enums\PaymentCurrencyEnum::from($value) : parent::assignMember($name, $value),
             'paymentId' => is_string($value) ? $this->paymentId = $value : parent::assignMember($name, $value),
             'referenceId' => is_string($value) ? $this->referenceId = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PaymentTransactionStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\PaymentTransactionStatusEnum::from($value) : parent::assignMember($name, $value),
             'totalAmount' => $value instanceof \stdClass ? $this->totalAmount = new \InfobipSDK\DTOs\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PaymentAmount($value) : parent::assignMember($name, $value),
             'transactionId' => is_string($value) ? $this->transactionId = $value : parent::assignMember($name, $value),
-            'transactionType' => is_string($value) ? $this->transactionType = \InfobipSDK\Enums\F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2\PaymentTransactionType::from($value) : parent::assignMember($name, $value),
+            'transactionType' => is_string($value) ? $this->transactionType = \InfobipSDK\Enums\PaymentTransactionTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

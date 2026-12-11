@@ -26,7 +26,7 @@ final class MmsUnificationMessage extends \SDKGenerator\Runtime\DTO
     /**
      * An array of destination objects for where messages are being sent. Each object in array can be one of available options. A valid destination is required.
      */
-    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\MmsUnificationMessage\DestinationsCollection $destinations {
+    public \InfobipSDK\Collections\Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1b\OneOfMmsUnificationDestinationArray $destinations {
         set {
             $this->assigning('destinations', $value);
             $this->destinations = $value;

@@ -6,19 +6,7 @@ namespace InfobipSDK\Params\Query\People\Resource2\Companies;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'domain' => 'domain',
-            'externalId' => 'externalId',
-            'filter' => 'filter',
-            'id' => 'id',
-            'includeTotalCount' => 'includeTotalCount',
-            'limit' => 'limit',
-            'name' => 'name',
-            'orderBy' => 'orderBy',
-            'page' => 'page',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array VALIDATION = [
         'limit' => [

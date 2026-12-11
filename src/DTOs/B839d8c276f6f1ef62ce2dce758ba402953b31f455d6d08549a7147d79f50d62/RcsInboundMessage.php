@@ -44,7 +44,7 @@ final class RcsInboundMessage extends \SDKGenerator\Runtime\DTO
      * Integration type.
      */
     public string $integrationType;
-    public \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsMessageInteractionType $interactionType;
+    public \InfobipSDK\Enums\RcsMessageInteractionTypeEnum $interactionType;
     /**
      * Keyword extracted from the message text.
      */
@@ -91,7 +91,7 @@ final class RcsInboundMessage extends \SDKGenerator\Runtime\DTO
             'campaignReferenceId' => is_string($value) ? $this->campaignReferenceId = $value : parent::assignMember($name, $value),
             'conversation' => $value instanceof \stdClass ? $this->conversation = new \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsConversationInfo($value) : parent::assignMember($name, $value),
             'integrationType' => is_string($value) ? $this->integrationType = $value : parent::assignMember($name, $value),
-            'interactionType' => is_string($value) ? $this->interactionType = \InfobipSDK\Enums\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsMessageInteractionType::from($value) : parent::assignMember($name, $value),
+            'interactionType' => is_string($value) ? $this->interactionType = \InfobipSDK\Enums\RcsMessageInteractionTypeEnum::from($value) : parent::assignMember($name, $value),
             'keyword' => is_string($value) ? $this->keyword = $value : parent::assignMember($name, $value),
             'message' => $value instanceof \stdClass ? $this->message = new \InfobipSDK\DTOs\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62\RcsInboundMessageContent($value) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),

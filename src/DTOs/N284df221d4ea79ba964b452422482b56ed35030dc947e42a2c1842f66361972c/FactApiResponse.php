@@ -48,7 +48,7 @@ final class FactApiResponse extends \SDKGenerator\Runtime\DTO
      * Format: date-time
      */
     public string $updatedAt;
-    public \InfobipSDK\Enums\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\ApiFactValueType $valueType;
+    public \InfobipSDK\Enums\ApiFactValueTypeEnum $valueType;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -58,7 +58,7 @@ final class FactApiResponse extends \SDKGenerator\Runtime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
-            'valueType' => is_string($value) ? $this->valueType = \InfobipSDK\Enums\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\ApiFactValueType::from($value) : parent::assignMember($name, $value),
+            'valueType' => is_string($value) ? $this->valueType = \InfobipSDK\Enums\ApiFactValueTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

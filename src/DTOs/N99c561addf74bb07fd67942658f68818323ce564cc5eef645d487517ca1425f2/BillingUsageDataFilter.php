@@ -70,7 +70,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      *
      * Example: ["account_key_1","account_key_2"]
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $accountKeys {
+    public \TypedArray\StringArray $accountKeys {
         set {
             $this->assigning('accountKeys', $value);
             $this->accountKeys = $value;
@@ -87,7 +87,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      *
      * Example: [12354646546,45534466546,754564654689]
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\CommunicationIdsCollection $campaignIds {
+    public \TypedArray\IntegerArray $campaignIds {
         set {
             $this->assigning('campaignIds', $value);
             $this->campaignIds = $value;
@@ -101,7 +101,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      *
      * Example: ["summer-sale","bf2026"]
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $campaignReferenceIds {
+    public \TypedArray\StringArray $campaignReferenceIds {
         set {
             $this->assigning('campaignReferenceIds', $value);
             $this->campaignReferenceIds = $value;
@@ -114,7 +114,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      * If not provided, all billing categories available to the authenticated account are included.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\BillingUsageDataFilter\CategoriesCollection $categories {
+    public \InfobipSDK\Collections\CategoriesEnumArray $categories {
         set {
             $this->assigning('categories', $value);
             $this->categories = $value;
@@ -126,7 +126,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      *
      * Example: ["US","DE","IN"]
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $countryCodes {
+    public \TypedArray\StringArray $countryCodes {
         set {
             $this->assigning('countryCodes', $value);
             $this->countryCodes = $value;
@@ -138,7 +138,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      * Specifies the direction of traffic, indicating whether the message was sent to the user (OUTBOUND) or received from the user (INBOUND).
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\DirectionsCollection $directions {
+    public \InfobipSDK\Collections\CallDirectionEnumArray $directions {
         set {
             $this->assigning('directions', $value);
             $this->directions = $value;
@@ -156,7 +156,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      * [CPaaSX overview](https://www.infobip.com/docs/cpaas-x/application-and-entity-management).
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\PlatformsCollection $platforms {
+    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\PlatformArray $platforms {
         set {
             $this->assigning('platforms', $value);
             $this->platforms = $value;
@@ -169,7 +169,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      *
      * Example: ["ALPHANUMERIC","SHORT_CODE","VIRTUAL_LONG_NUMBER","DOMAIN"]
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $senderTypes {
+    public \TypedArray\StringArray $senderTypes {
         set {
             $this->assigning('senderTypes', $value);
             $this->senderTypes = $value;
@@ -181,7 +181,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      *
      * Example: ["mySender","12345","15551234567","jane.smith&#64;somecompany.com"]
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $senders {
+    public \TypedArray\StringArray $senders {
         set {
             $this->assigning('senders', $value);
             $this->senders = $value;
@@ -192,7 +192,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      * Subcategories of categories (service variants). Applicable to Viber, Voice and Video and Kakao.
      *
      */
-    public \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\BillingUsageDataFilter\SubCategoriesCollection $subCategories {
+    public \InfobipSDK\Collections\SubCategoriesEnumArray $subCategories {
         set {
             $this->assigning('subCategories', $value);
             $this->subCategories = $value;
@@ -204,7 +204,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      *
      * Example: ["5653923468715475","5253923468715475"]
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $templateIds {
+    public \TypedArray\StringArray $templateIds {
         set {
             $this->assigning('templateIds', $value);
             $this->templateIds = $value;
@@ -217,7 +217,7 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
      *
      * Example: ["UTILITY","MARKETING"]
      */
-    public \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection $trafficTypes {
+    public \TypedArray\StringArray $trafficTypes {
         set {
             $this->assigning('trafficTypes', $value);
             $this->trafficTypes = $value;
@@ -227,16 +227,16 @@ final class BillingUsageDataFilter extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'accountKeys' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->accountKeys = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'campaignIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->campaignIds = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\CommunicationIdsCollection($value) : parent::assignMember($name, $value),
-            'campaignReferenceIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->campaignReferenceIds = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'countryCodes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->countryCodes = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'accountKeys' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->accountKeys = $list : parent::assignMember($name, $value),
+            'campaignIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\IntegerArray::class, 'int')) !== null ? $this->campaignIds = $list : parent::assignMember($name, $value),
+            'campaignReferenceIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->campaignReferenceIds = $list : parent::assignMember($name, $value),
+            'countryCodes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->countryCodes = $list : parent::assignMember($name, $value),
             'dateInterval' => $value instanceof \stdClass ? $this->dateInterval = new \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\DateInterval($value) : parent::assignMember($name, $value),
-            'platforms' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->platforms = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\AggregateDataFilter\PlatformsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\Platform::class)) : parent::assignMember($name, $value),
-            'senderTypes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->senderTypes = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'senders' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->senders = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'templateIds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->templateIds = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
-            'trafficTypes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->trafficTypes = new \InfobipSDK\Collections\N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19\FlowDataResponse\InitialScreensCollection($value) : parent::assignMember($name, $value),
+            'platforms' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->platforms = new \InfobipSDK\Collections\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\PlatformArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N99c561addf74bb07fd67942658f68818323ce564cc5eef645d487517ca1425f2\Platform::class)) : parent::assignMember($name, $value),
+            'senderTypes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->senderTypes = $list : parent::assignMember($name, $value),
+            'senders' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->senders = $list : parent::assignMember($name, $value),
+            'templateIds' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->templateIds = $list : parent::assignMember($name, $value),
+            'trafficTypes' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->trafficTypes = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

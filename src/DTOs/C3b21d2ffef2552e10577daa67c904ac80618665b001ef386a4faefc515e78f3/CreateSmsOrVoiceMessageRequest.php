@@ -53,7 +53,7 @@ final class CreateSmsOrVoiceMessageRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Type of PIN code that will be generated and sent as part of 2FA message.
      */
-    public \InfobipSDK\Enums\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3\PinType $pinType;
+    public \InfobipSDK\Enums\PinTypeEnum $pinType;
     /**
      * Region-specific parameters, often imposed by local laws. Use this, if country or region that you are sending a message to requires additional information.
      */
@@ -82,7 +82,7 @@ final class CreateSmsOrVoiceMessageRequest extends \SDKGenerator\Runtime\DTO
             'language' => is_string($value) ? $this->language = $value : parent::assignMember($name, $value),
             'messageText' => is_string($value) ? $this->messageText = $value : parent::assignMember($name, $value),
             'pinLength' => is_int($value) ? $this->pinLength = $value : parent::assignMember($name, $value),
-            'pinType' => is_string($value) ? $this->pinType = \InfobipSDK\Enums\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3\PinType::from($value) : parent::assignMember($name, $value),
+            'pinType' => is_string($value) ? $this->pinType = \InfobipSDK\Enums\PinTypeEnum::from($value) : parent::assignMember($name, $value),
             'regional' => $value instanceof \stdClass ? $this->regional = new \InfobipSDK\DTOs\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3\RegionalOptions($value) : parent::assignMember($name, $value),
             'repeatDTMF' => is_string($value) ? $this->repeatDTMF = $value : parent::assignMember($name, $value),
             'senderId' => is_string($value) ? $this->senderId = $value : parent::assignMember($name, $value),

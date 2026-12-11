@@ -23,12 +23,6 @@ final class Advanced extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => '\\InfobipSDK\\DTOs\\N8c0d480c425c41d88986e9a339e209ff8333292c731a8b410c00a517bc3a95fb\\ApiException',
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => '\\InfobipSDK\\DTOs\\N8c0d480c425c41d88986e9a339e209ff8333292c731a8b410c00a517bc3a95fb\\ApiException',

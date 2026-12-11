@@ -12,18 +12,9 @@ namespace InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd7
 final class ForEachN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
-        'do_',
-        'forEach_',
+        'do',
+        'forEach',
         'in',
-    ];
-
-    protected const array PROPERTY_MAP = [
-        'do' => 'do_',
-        'for-each' => 'forEach_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'do_' => 'do',
-        'forEach_' => 'for-each',
     ];
 
     /**
@@ -33,11 +24,12 @@ final class ForEachN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a
     /**
      * Array of actions to execute.
      */
-    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\ForEachN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DoCollection $do_;
+    public \InfobipSDK\Collections\OnDetectingArray $do;
     /**
      * Variable name that will be used inside the loop to represent single value from supplied list of values.
      */
-    public string $forEach_;
+    #[\SDKGenerator\Runtime\Wire('for-each')]
+    public string $forEach;
     /**
      * List of values that will be iterated over. Must be delimited with specified `delimiter`.
      */
@@ -47,7 +39,7 @@ final class ForEachN13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a
     {
         match ($name) {
             'delimiter' => is_string($value) ? $this->delimiter = $value : parent::assignMember($name, $value),
-            'for-each' => is_string($value) ? $this->forEach_ = $value : parent::assignMember($name, $value),
+            'for-each' => is_string($value) ? $this->forEach = $value : parent::assignMember($name, $value),
             'in' => is_string($value) ? $this->in = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

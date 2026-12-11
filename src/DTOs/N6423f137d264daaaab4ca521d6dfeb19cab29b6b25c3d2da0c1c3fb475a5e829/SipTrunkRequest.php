@@ -57,7 +57,7 @@ class SipTrunkRequest extends \SDKGenerator\Runtime\DTO
      * Indicates whether international calls should be allowed. Calls between different countries are considered international.
      */
     public bool $internationalCallsAllowed;
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkLocation $location;
+    public \InfobipSDK\Enums\SipTrunkLocationEnum $location;
     /**
      * SIP trunk name.
      */
@@ -67,7 +67,7 @@ class SipTrunkRequest extends \SDKGenerator\Runtime\DTO
             $this->name = $value;
         }
     }
-    public \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PegasusSipTrunkType $type;
+    public \InfobipSDK\Enums\PegasusSipTrunkTypeEnum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -75,9 +75,9 @@ class SipTrunkRequest extends \SDKGenerator\Runtime\DTO
             'billingPackage' => $value instanceof \stdClass ? $this->billingPackage = new \InfobipSDK\DTOs\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\BillingPackage($value) : parent::assignMember($name, $value),
             'channelLimit' => is_int($value) ? $this->channelLimit = $value : parent::assignMember($name, $value),
             'internationalCallsAllowed' => is_bool($value) ? $this->internationalCallsAllowed = $value : parent::assignMember($name, $value),
-            'location' => is_string($value) ? $this->location = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\SipTrunkLocation::from($value) : parent::assignMember($name, $value),
+            'location' => is_string($value) ? $this->location = \InfobipSDK\Enums\SipTrunkLocationEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611\PegasusSipTrunkType::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\PegasusSipTrunkTypeEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

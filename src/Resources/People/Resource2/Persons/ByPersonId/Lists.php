@@ -26,14 +26,6 @@ final class Lists extends \InfobipSDK\Client
         'success' => [
             204,
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -94,14 +86,6 @@ final class Lists extends \InfobipSDK\Client
             [
                 'Basic' => [],
             ],
-        ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
         ],
         'errorResponses' => [
             400 => [
@@ -171,14 +155,6 @@ final class Lists extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -215,7 +191,7 @@ final class Lists extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Collections\\ListBodyCollection',
+            'type' => '\\InfobipSDK\\Collections\\OnDetectingArray',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -229,7 +205,7 @@ final class Lists extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function patchByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\ListBodyCollection $body): mixed
+    public function patchByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\OnDetectingArray $body): mixed
     {
         /** @var mixed $result */
         $result = $this->executeInputs(self::operation(self::PATCH_BY_LIST_NAME), path: $identifier, body: $body);
@@ -253,14 +229,6 @@ final class Lists extends \InfobipSDK\Client
                 'Basic' => [],
             ],
         ],
-        'errors' => [
-            400 => null,
-            401 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            403 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            404 => null,
-            429 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-            500 => '\\InfobipSDK\\DTOs\\Api\\Exception',
-        ],
         'errorResponses' => [
             400 => [
                 'type' => 'mixed',
@@ -297,7 +265,7 @@ final class Lists extends \InfobipSDK\Client
             ],
         ],
         'requestBody' => [
-            'type' => '\\InfobipSDK\\Collections\\DeprecatedReplaceListBodyArray\\ListBodyCollection',
+            'type' => '\\InfobipSDK\\Collections\\OnDetectingArray',
             'nullable' => false,
             'required' => true,
             'rules' => [],
@@ -311,7 +279,7 @@ final class Lists extends \InfobipSDK\Client
      *
      * @deprecated
      */
-    public function putByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\DeprecatedReplaceListBodyArray\ListBodyCollection $body): mixed
+    public function putByListName(\InfobipSDK\PathParams\People\Resource2\Persons\ByPersonId\Lists\ByListName $identifier, \InfobipSDK\Collections\OnDetectingArray $body): mixed
     {
         /** @var mixed $result */
         $result = $this->executeInputs(self::operation(self::PUT_BY_LIST_NAME), path: $identifier, body: $body);

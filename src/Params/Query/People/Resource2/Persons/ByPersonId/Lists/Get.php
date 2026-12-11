@@ -9,11 +9,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'listNames',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'listNames' => 'listNames',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'listNames' => 'multi',

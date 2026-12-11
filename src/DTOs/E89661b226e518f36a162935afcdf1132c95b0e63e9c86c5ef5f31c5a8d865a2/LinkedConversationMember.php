@@ -15,7 +15,7 @@ final class LinkedConversationMember extends \SDKGenerator\Runtime\DTO
      * ID of the assigned agent.
      */
     public string $agentId;
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationChannel $channel;
+    public \InfobipSDK\Enums\ConversationChannelEnum $channel;
     /**
      * Conversation ID.
      */
@@ -29,7 +29,7 @@ final class LinkedConversationMember extends \SDKGenerator\Runtime\DTO
      * Display name of the customer.
      */
     public string $customerDisplayName;
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationStatus $status;
+    public \InfobipSDK\Enums\ConversationStatusEnum $status;
     /**
      * Conversation topic.
      */
@@ -44,11 +44,11 @@ final class LinkedConversationMember extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'agentId' => is_string($value) ? $this->agentId = $value : parent::assignMember($name, $value),
-            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationChannel::from($value) : parent::assignMember($name, $value),
+            'channel' => is_string($value) ? $this->channel = \InfobipSDK\Enums\ConversationChannelEnum::from($value) : parent::assignMember($name, $value),
             'conversationId' => is_string($value) ? $this->conversationId = $value : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'customerDisplayName' => is_string($value) ? $this->customerDisplayName = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationStatus::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\ConversationStatusEnum::from($value) : parent::assignMember($name, $value),
             'topic' => is_string($value) ? $this->topic = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -21,12 +21,12 @@ class MoMessage extends \SDKGenerator\Runtime\DTO
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
 
-    public \InfobipSDK\Enums\N450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6c579419dc38\Type $type;
+    public \InfobipSDK\Enums\Type\N450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6c579419dc38Enum $type;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6c579419dc38\Type::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\N450b8e1c5aa2576ea4225d97920eb07c6a588176f5f842cc401b6c579419dc38Enum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

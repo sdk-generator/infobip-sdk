@@ -21,7 +21,7 @@ final class ViberBotKeyboard extends \SDKGenerator\Runtime\DTO
         ],
     ];
 
-    public \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\InputFieldState $actionBarState;
+    public \InfobipSDK\Enums\InputFieldStateEnum $actionBarState;
     /**
      * Background color of the keyboard
      */
@@ -37,7 +37,7 @@ final class ViberBotKeyboard extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'actionBarState' => is_string($value) ? $this->actionBarState = \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\InputFieldState::from($value) : parent::assignMember($name, $value),
+            'actionBarState' => is_string($value) ? $this->actionBarState = \InfobipSDK\Enums\InputFieldStateEnum::from($value) : parent::assignMember($name, $value),
             'backgroundColor' => is_string($value) ? $this->backgroundColor = $value : parent::assignMember($name, $value),
             'buttonGrid' => $value instanceof \stdClass ? $this->buttonGrid = new \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotButtonGrid($value) : parent::assignMember($name, $value),
             'keyboardDisplay' => $value instanceof \stdClass ? $this->keyboardDisplay = new \InfobipSDK\DTOs\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cb\ViberBotKeyboardDisplay($value) : parent::assignMember($name, $value),

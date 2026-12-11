@@ -38,7 +38,7 @@ final class PatchConversationApiRequest extends \SDKGenerator\Runtime\DTO
             $this->agentId = $value;
         }
     }
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationPriority $priority;
+    public \InfobipSDK\Enums\ConversationPriorityEnum $priority;
     /**
      * Id of the queue conversation belongs to.
      */
@@ -51,7 +51,7 @@ final class PatchConversationApiRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Conversation status.
      */
-    public \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\PatchConversationApiRequest\StatusEnum $status;
+    public \InfobipSDK\Enums\Status\ApiModelEnum $status;
     /**
      * Short description of the conversation.
      */
@@ -75,9 +75,9 @@ final class PatchConversationApiRequest extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'agentId' => is_string($value) ? $this->agentId = $value : parent::assignMember($name, $value),
-            'priority' => is_string($value) ? $this->priority = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\ConversationPriority::from($value) : parent::assignMember($name, $value),
+            'priority' => is_string($value) ? $this->priority = \InfobipSDK\Enums\ConversationPriorityEnum::from($value) : parent::assignMember($name, $value),
             'queueId' => is_string($value) ? $this->queueId = $value : parent::assignMember($name, $value),
-            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2\PatchConversationApiRequest\StatusEnum::from($value) : parent::assignMember($name, $value),
+            'status' => is_string($value) ? $this->status = \InfobipSDK\Enums\Status\ApiModelEnum::from($value) : parent::assignMember($name, $value),
             'summary' => is_string($value) ? $this->summary = $value : parent::assignMember($name, $value),
             'topic' => is_string($value) ? $this->topic = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

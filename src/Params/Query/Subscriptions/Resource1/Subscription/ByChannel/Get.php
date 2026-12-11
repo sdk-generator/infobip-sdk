@@ -6,18 +6,7 @@ namespace InfobipSDK\Params\Query\Subscriptions\Resource1\Subscription\ByChannel
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'applicationId' => 'applicationId',
-            'callsConfigurationId' => 'callsConfigurationId',
-            'channel' => 'channel',
-            'entityId' => 'entityId',
-            'page' => 'page',
-            'resource' => 'resource',
-            'size' => 'size',
-            'user' => 'user',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'applicationId' => 'multi',

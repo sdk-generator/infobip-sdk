@@ -6,13 +6,7 @@ namespace InfobipSDK\Params\Query\Voice\Resource1\Reports;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'bulkId' => 'bulkId',
-            'limit' => 'limit',
-            'messageId' => 'messageId',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $bulkId;
     public ?int $limit;

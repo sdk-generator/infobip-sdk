@@ -10,7 +10,7 @@ final class PostStatus422Response extends \SDKGenerator\Runtime\DTO
     /**
      * Network information (may be empty on error).
      */
-    public \InfobipSDK\Responses\Errors\Mi\Simswap\Resource1\Check\PostStatus422\NetworkInfoResponse $networkInfo;
+    public \stdClass $networkInfo;
     /**
      * Unique request identifier.
      * Format: uuid

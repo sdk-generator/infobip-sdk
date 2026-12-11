@@ -30,14 +30,14 @@ final class MemoryTopicApiResponse extends \SDKGenerator\Runtime\DTO
     /**
      * Individual topics classified within this interaction.
      */
-    public \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\MemoryTopicApiResponse\TopicsCollection $topics;
+    public \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\TopicApiResponseArray $topics;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'outcome' => is_string($value) ? $this->outcome = $value : parent::assignMember($name, $value),
             'outcomeReason' => is_string($value) ? $this->outcomeReason = $value : parent::assignMember($name, $value),
-            'topics' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->topics = new \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\MemoryTopicApiResponse\TopicsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\TopicApiResponse::class)) : parent::assignMember($name, $value),
+            'topics' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->topics = new \InfobipSDK\Collections\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\TopicApiResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N284df221d4ea79ba964b452422482b56ed35030dc947e42a2c1842f66361972c\TopicApiResponse::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

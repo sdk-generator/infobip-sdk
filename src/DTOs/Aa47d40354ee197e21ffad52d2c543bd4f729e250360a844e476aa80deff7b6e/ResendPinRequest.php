@@ -26,6 +26,7 @@ final class ResendPinRequest extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
+            'placeholders' => $value instanceof \stdClass ? $this->placeholders = new \InfobipSDK\DTOs\Aa47d40354ee197e21ffad52d2c543bd4f729e250360a844e476aa80deff7b6e\ResendPinRequest\PlaceholdersMap($value) : parent::assignMember($name, $value),
             'trackDelivery' => is_bool($value) ? $this->trackDelivery = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

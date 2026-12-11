@@ -83,8 +83,8 @@ class Brand extends \SDKGenerator\Runtime\DTO
             $this->name = $value;
         }
     }
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandStage $stage;
-    public \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandType $type;
+    public \InfobipSDK\Enums\BrandStageEnum $stage;
+    public \InfobipSDK\Enums\BrandTypeEnum $type;
     /**
      * The website for the brand.
      */
@@ -104,8 +104,8 @@ class Brand extends \SDKGenerator\Runtime\DTO
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'lastModifiedDate' => is_string($value) ? $this->lastModifiedDate = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'stage' => is_string($value) ? $this->stage = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandStage::from($value) : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77a\BrandType::from($value) : parent::assignMember($name, $value),
+            'stage' => is_string($value) ? $this->stage = \InfobipSDK\Enums\BrandStageEnum::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\BrandTypeEnum::from($value) : parent::assignMember($name, $value),
             'website' => is_string($value) ? $this->website = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

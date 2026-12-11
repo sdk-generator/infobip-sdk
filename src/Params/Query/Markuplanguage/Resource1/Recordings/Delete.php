@@ -9,17 +9,13 @@ final class Delete extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'markupRecordingId',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'location' => 'location',
-            'markupRecordingId' => 'markupRecordingId',
-        ],
-    ];
 
-    public ?\InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingLocation $location;
+    protected const bool USES_WIRE_ATTRIBUTES = false;
+
+    public ?\InfobipSDK\Enums\RecordingLocation\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8Enum $location;
     public string $markupRecordingId;
 
-    public function __construct(string $markupRecordingId, \InfobipSDK\Enums\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8\RecordingLocation|null|\SDKGenerator\Runtime\Omitted $location = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string $markupRecordingId, \InfobipSDK\Enums\RecordingLocation\N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8Enum|null|\SDKGenerator\Runtime\Omitted $location = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($location !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->location = $location;

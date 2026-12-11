@@ -34,7 +34,7 @@ final class WebhookPayload extends \SDKGenerator\Runtime\DTO
     /**
      * Attachments are received as variables named attachment1, attachment2, attachment3, etc. Each variable contains one part of the attachment in a byte array. The variable names are based on the “attachmentInfo” part of the inbound email.
      */
-    public \InfobipSDK\Collections\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6\WebhookPayload\AttachmentCollection $attachment {
+    public \InfobipSDK\Collections\AttachmentArray $attachment {
         set {
             $this->assigning('attachment', $value);
             $this->attachment = $value;

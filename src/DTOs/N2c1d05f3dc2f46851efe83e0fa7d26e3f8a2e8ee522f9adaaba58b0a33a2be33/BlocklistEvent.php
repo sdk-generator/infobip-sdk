@@ -19,7 +19,7 @@ final class BlocklistEvent extends \SDKGenerator\Runtime\DTO
     ];
 
     public \InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\Content $content;
-    public \InfobipSDK\Enums\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistEventType $event;
+    public \InfobipSDK\Enums\BlocklistEventTypeEnum $event;
     /**
      * The ID that uniquely identifies the event sent.
      */
@@ -34,7 +34,7 @@ final class BlocklistEvent extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'content' => $value instanceof \stdClass ? $this->content = new \InfobipSDK\DTOs\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\Content($value) : parent::assignMember($name, $value),
-            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\N2c1d05f3dc2f46851efe83e0fa7d26e3f8a2e8ee522f9adaaba58b0a33a2be33\BlocklistEventType::from($value) : parent::assignMember($name, $value),
+            'event' => is_string($value) ? $this->event = \InfobipSDK\Enums\BlocklistEventTypeEnum::from($value) : parent::assignMember($name, $value),
             'messageId' => is_string($value) ? $this->messageId = $value : parent::assignMember($name, $value),
             'receivedAt' => is_string($value) ? $this->receivedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

@@ -32,7 +32,7 @@ final class CreateTreeNodeRequest extends \SDKGenerator\Runtime\DTO
             $this->name = $value;
         }
     }
-    public \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\Position $position;
+    public \InfobipSDK\Enums\Position\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edEnum $position;
     /**
      * Target node identifier. Omit or set null for CATEGORY with APPEND; required otherwise.
      * Example: "3fa85f64-5717-4562-b3fc-2c963f66afa6"
@@ -43,17 +43,17 @@ final class CreateTreeNodeRequest extends \SDKGenerator\Runtime\DTO
      * Type of tree node to create.
      * Example: "FOLDER"
      */
-    public \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateTreeNodeRequest\TypeEnum $type;
-    public \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ContentVisibility $visibility;
+    public \InfobipSDK\Enums\Type\NodeRequestEnum $type;
+    public \InfobipSDK\Enums\ContentVisibilityEnum $visibility;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\Position::from($value) : parent::assignMember($name, $value),
+            'position' => is_string($value) ? $this->position = \InfobipSDK\Enums\Position\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edEnum::from($value) : parent::assignMember($name, $value),
             'targetId' => $value === null || is_string($value) ? $this->targetId = $value : parent::assignMember($name, $value),
-            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\CreateTreeNodeRequest\TypeEnum::from($value) : parent::assignMember($name, $value),
-            'visibility' => is_string($value) ? $this->visibility = \InfobipSDK\Enums\N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1ed\ContentVisibility::from($value) : parent::assignMember($name, $value),
+            'type' => is_string($value) ? $this->type = \InfobipSDK\Enums\Type\NodeRequestEnum::from($value) : parent::assignMember($name, $value),
+            'visibility' => is_string($value) ? $this->visibility = \InfobipSDK\Enums\ContentVisibilityEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

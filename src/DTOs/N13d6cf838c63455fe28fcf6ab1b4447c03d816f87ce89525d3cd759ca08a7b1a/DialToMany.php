@@ -32,14 +32,14 @@ final class DialToMany extends \SDKGenerator\Runtime\DTO
             $this->actionId = $value;
         }
     }
-    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DialToMany\ToManyCollection $dialToMany;
+    public \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\NumbersArray $dialToMany;
     public \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DialToManyOptions $options;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'actionId' => is_int($value) ? $this->actionId = $value : parent::assignMember($name, $value),
-            'dialToMany' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dialToMany = new \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DialToMany\ToManyCollection(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\Numbers::class)) : parent::assignMember($name, $value),
+            'dialToMany' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->dialToMany = new \InfobipSDK\Collections\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\NumbersArray(\SDKGenerator\Runtime\Hydrator::models($value, \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\Numbers::class)) : parent::assignMember($name, $value),
             'options' => $value instanceof \stdClass ? $this->options = new \InfobipSDK\DTOs\N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1a\DialToManyOptions($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
