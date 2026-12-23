@@ -1,0 +1,14 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\InstagramDmInboundContentType;
+use \SDKRuntime\Models\DTO;
+
+final class InstagramDmInboundFileContent extends DTO
+{
+    public InstagramDmInboundContentType $type;
+
+    public string $url;
+}

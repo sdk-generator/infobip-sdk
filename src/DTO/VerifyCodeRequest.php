@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Pattern, Required};
+use \SDKRuntime\Models\DTO;
+
+final class VerifyCodeRequest extends DTO
+{
+    #[Required, Pattern('\\d+')]
+    public string $code;
+}

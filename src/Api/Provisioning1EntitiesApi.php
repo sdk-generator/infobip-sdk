@@ -5,12 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, E35a706fc99c4749296ef942f9e5af764730e23804a8d85886e3d0a3e3fc2340ApiException,
-    N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEntity,
-    N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bModifyEntity,
-    N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bPageEntity
-};
+use \InfobipSDK\DTO\{ApiException, Entity, ModifyEntity, PageEntity};
 use \InfobipSDK\Path\EntityIdPath;
 use \InfobipSDK\Query\{FailOnLinkedResourcesQuery, PageSizeQuery1ef9c95f};
 use \SDKClient\Methods;
@@ -21,8 +16,8 @@ final class Provisioning1EntitiesApi extends InfobipSDK
     public static function get(
         ?PageSizeQuery1ef9c95f $query = null,
         ?Connector $connector = null,
-    ): N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bPageEntity {
-        /** @var N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bPageEntity $result */
+    ): PageEntity {
+        /** @var PageEntity $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/provisioning/1/entities',
@@ -41,14 +36,14 @@ final class Provisioning1EntitiesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bPageEntity::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => PageEntity::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEntity $body,
+        Entity $body,
         ?Connector $connector = null,
     ): mixed {
         return self::call(
@@ -70,7 +65,7 @@ final class Provisioning1EntitiesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [201 => 'mixed', 400 => E35a706fc99c4749296ef942f9e5af764730e23804a8d85886e3d0a3e3fc2340ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 409 => E35a706fc99c4749296ef942f9e5af764730e23804a8d85886e3d0a3e3fc2340ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => 'mixed', 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 409 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }
@@ -99,7 +94,7 @@ final class Provisioning1EntitiesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => 'mixed', 400 => E35a706fc99c4749296ef942f9e5af764730e23804a8d85886e3d0a3e3fc2340ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => 'mixed', 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }
@@ -107,8 +102,8 @@ final class Provisioning1EntitiesApi extends InfobipSDK
     public static function getByEntityId(
         EntityIdPath $path,
         ?Connector $connector = null,
-    ): N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEntity {
-        /** @var N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEntity $result */
+    ): Entity {
+        /** @var Entity $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/provisioning/1/entities/{entityId}',
@@ -127,7 +122,7 @@ final class Provisioning1EntitiesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bEntity::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => E35a706fc99c4749296ef942f9e5af764730e23804a8d85886e3d0a3e3fc2340ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => Entity::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -135,7 +130,7 @@ final class Provisioning1EntitiesApi extends InfobipSDK
 
     public static function putByEntityId(
         EntityIdPath $path,
-        N2be764ef53499e28cc8da8dff3890f0787860aba10984e520352c73612c0342bModifyEntity $body,
+        ModifyEntity $body,
         ?Connector $connector = null,
     ): void {
         self::call(
@@ -158,7 +153,7 @@ final class Provisioning1EntitiesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [204 => null, 400 => E35a706fc99c4749296ef942f9e5af764730e23804a8d85886e3d0a3e3fc2340ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => E35a706fc99c4749296ef942f9e5af764730e23804a8d85886e3d0a3e3fc2340ApiException::class, 409 => E35a706fc99c4749296ef942f9e5af764730e23804a8d85886e3d0a3e3fc2340ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [204 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 409 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }

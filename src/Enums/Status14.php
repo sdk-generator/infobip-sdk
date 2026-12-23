@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum Status14: string
+enum Status14: int
 {
-    case REDIRECT = 'REDIRECT';
+    case N409 = 409;
 }

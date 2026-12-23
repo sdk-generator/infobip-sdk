@@ -5,9 +5,9 @@ namespace InfobipSDK\Enums;
 
 enum Status2: string
 {
-    case ACTIVE = 'ACTIVE';
-    case CANCELED = 'CANCELED';
-    case CREATED = 'CREATED';
-    case EXPIRED = 'EXPIRED';
-    case SUCCESS = 'SUCCESS';
+    case BLOCKED = 'BLOCKED';
+    case DEPRECATED = 'DEPRECATED';
+    case DRAFT = 'DRAFT';
+    case PUBLISHED = 'PUBLISHED';
+    case THROTTLED = 'THROTTLED';
 }

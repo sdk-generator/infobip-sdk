@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\MessagesApiTemplateCarouselCardHeaderType;
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
+use \SDKRuntime\Models\DTO;
+
+final class MessagesApiTemplateCarouselCardVideoHeader extends DTO
+{
+    #[Required]
+    public MessagesApiTemplateCarouselCardHeaderType $type;
+
+    #[Pattern(''), Length(min: 1)]
+    public string $url;
+}

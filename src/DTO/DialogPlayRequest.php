@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Discriminator, Format, Required};
+use \SDKRuntime\Models\DTO;
+
+final class DialogPlayRequest extends DTO
+{
+    #[Discriminator('type', ['FILE' => FilePlayContent2::class, 'RECORDING' => RecordingPlayContent2::class, 'TEXT' => TextPlayContent::class, 'TTY' => TtyPlayContent::class, 'URL' => UrlPlayContent2::class]), Required]
+    public TextPlayContent|FilePlayContent2|RecordingPlayContent2|TtyPlayContent|UrlPlayContent2 $content;
+
+    #[Format('int32')]
+    public int $loopCount;
+}

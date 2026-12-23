@@ -5,10 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N4171c7b532e904c90fa2d755f583a0120bed3adbb383ab2309fddb57ee41f476SingleTtsApiRequest,
-    N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8StandardVoiceResponse
-};
+use \InfobipSDK\DTO\{ApiException, SingleTtsApiRequest, StandardVoiceResponse2};
 use \InfobipSDK\Enums\SendSingleVoiceTtsContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -17,13 +14,13 @@ use \SDKRuntime\Request\Headers;
 final class Tts3SingleApi extends InfobipSDK
 {
     public static function post(
-        N4171c7b532e904c90fa2d755f583a0120bed3adbb383ab2309fddb57ee41f476SingleTtsApiRequest $body,
+        SingleTtsApiRequest $body,
         ?SendSingleVoiceTtsContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8StandardVoiceResponse {
+    ): StandardVoiceResponse2 {
         $connector = self::connection($connector);
-        /** @var N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8StandardVoiceResponse $result */
+        /** @var StandardVoiceResponse2 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/tts/3/single',
@@ -43,7 +40,7 @@ final class Tts3SingleApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8StandardVoiceResponse::class, 'application/xml' => N97cb4ba23432eb0e600ef0617ae1982d499839ef41226973c71dfb335b3071b8StandardVoiceResponse::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ['application/json' => StandardVoiceResponse2::class, 'application/xml' => StandardVoiceResponse2::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

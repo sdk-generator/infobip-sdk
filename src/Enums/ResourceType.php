@@ -5,5 +5,9 @@ namespace InfobipSDK\Enums;
 
 enum ResourceType: string
 {
-    case Bot = 'bot';
+    case ALPHA = 'ALPHA';
+    case APPLERESOURCE = 'APPLE_RESOURCE';
+    case DOMAIN = 'DOMAIN';
+    case NUMBER = 'NUMBER';
+    case RCSRESOURCE = 'RCS_RESOURCE';
 }

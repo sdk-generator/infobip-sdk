@@ -6,11 +6,8 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    ApiError, N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aCampaignBuilderResponse,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aCampaignBuilderResult,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aShortCodeCampaignBuilderRequest,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaignBuilderRequest,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaignBuilderRequest
+    ApiError, CampaignBuilderResponse, CampaignBuilderResult, ShortCodeCampaignBuilderRequest,
+    TenDlcCampaignBuilderRequest, TollFreeCampaignBuilderRequest
 };
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -19,10 +16,10 @@ use \SDKRuntime\Request\UriParams;
 final class NumberRegistration1CampaignBuilderApi extends InfobipSDK
 {
     public static function post(
-        N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aShortCodeCampaignBuilderRequest|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaignBuilderRequest|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaignBuilderRequest $body,
+        ShortCodeCampaignBuilderRequest|TenDlcCampaignBuilderRequest|TollFreeCampaignBuilderRequest $body,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aCampaignBuilderResponse {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aCampaignBuilderResponse $result */
+    ): CampaignBuilderResponse {
+        /** @var CampaignBuilderResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/number-registration/1/campaign-builder',
@@ -42,7 +39,7 @@ final class NumberRegistration1CampaignBuilderApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [202 => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aCampaignBuilderResponse::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [202 => CampaignBuilderResponse::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -51,8 +48,8 @@ final class NumberRegistration1CampaignBuilderApi extends InfobipSDK
     public static function getByRequestUuid(
         string $requestUuid,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aCampaignBuilderResult {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aCampaignBuilderResult $result */
+    ): CampaignBuilderResult {
+        /** @var CampaignBuilderResult $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/number-registration/1/campaign-builder/{requestUuid}',
@@ -71,7 +68,7 @@ final class NumberRegistration1CampaignBuilderApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aCampaignBuilderResult::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => CampaignBuilderResult::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

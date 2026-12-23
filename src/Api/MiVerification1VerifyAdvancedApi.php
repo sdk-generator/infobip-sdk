@@ -7,9 +7,8 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
     AdvancedSilentMobileVerificationResponse200, AdvancedSilentMobileVerificationResponse400,
-    AdvancedSilentMobileVerificationResponse422, AdvancedSilentMobileVerificationResponse500,
-    C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aePlatformErrorResponse,
-    C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aeSmvVerifyAdvancedRequestDto
+    AdvancedSilentMobileVerificationResponse422, AdvancedSilentMobileVerificationResponse500, PlatformErrorResponse,
+    SmvVerifyAdvancedRequestDto
 };
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -17,7 +16,7 @@ use \SDKRuntime\Connector;
 final class MiVerification1VerifyAdvancedApi extends InfobipSDK
 {
     public static function post(
-        C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aeSmvVerifyAdvancedRequestDto $body,
+        SmvVerifyAdvancedRequestDto $body,
         ?Connector $connector = null,
     ): AdvancedSilentMobileVerificationResponse200 {
         /** @var AdvancedSilentMobileVerificationResponse200 $result */
@@ -40,7 +39,7 @@ final class MiVerification1VerifyAdvancedApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => AdvancedSilentMobileVerificationResponse200::class, 400 => AdvancedSilentMobileVerificationResponse400::class, 401 => C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aePlatformErrorResponse::class, 403 => C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aePlatformErrorResponse::class, 422 => AdvancedSilentMobileVerificationResponse422::class, 500 => AdvancedSilentMobileVerificationResponse500::class],
+            responses: [200 => AdvancedSilentMobileVerificationResponse200::class, 400 => AdvancedSilentMobileVerificationResponse400::class, 401 => PlatformErrorResponse::class, 403 => PlatformErrorResponse::class, 422 => AdvancedSilentMobileVerificationResponse422::class, 500 => AdvancedSilentMobileVerificationResponse500::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

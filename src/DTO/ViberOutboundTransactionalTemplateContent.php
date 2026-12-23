@@ -1,0 +1,22 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\StringMap;
+use \InfobipSDK\Enums\ViberOutboundContentType;
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class ViberOutboundTransactionalTemplateContent extends DTO
+{
+    #[Required]
+    public ViberOutboundContentType $type;
+
+    public string $language;
+
+    public StringMap $parameters;
+
+    #[Length(min: 1)]
+    public string $templateId;
+}

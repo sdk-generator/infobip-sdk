@@ -5,17 +5,14 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, MergePersonsResponse207,
-    N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2MergeRequestDocsSchema
-};
+use \InfobipSDK\DTO\{ApiException, MergePersonsResponse207, MergeRequestDocsSchema};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class People3PersonsMergeApi extends InfobipSDK
 {
     public static function post(
-        N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2MergeRequestDocsSchema $body,
+        MergeRequestDocsSchema $body,
         ?Connector $connector = null,
     ): MergePersonsResponse207 {
         /** @var MergePersonsResponse207 $result */

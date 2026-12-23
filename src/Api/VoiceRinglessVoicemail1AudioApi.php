@@ -5,10 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7AudioListResponse,
-    C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7AudioUploadResponse, UploadRinglessAudioBody
-};
+use \InfobipSDK\DTO\{ApiError, AudioListResponse, AudioUploadResponse, UploadRinglessAudioBody};
 use \InfobipSDK\Query\GetRinglessAudioFilesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -19,8 +16,8 @@ final class VoiceRinglessVoicemail1AudioApi extends InfobipSDK
     public static function get(
         ?GetRinglessAudioFilesQuery $query = null,
         ?Connector $connector = null,
-    ): C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7AudioListResponse {
-        /** @var C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7AudioListResponse $result */
+    ): AudioListResponse {
+        /** @var AudioListResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/voice/ringless-voicemail/1/audio',
@@ -39,7 +36,7 @@ final class VoiceRinglessVoicemail1AudioApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7AudioListResponse::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => AudioListResponse::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -48,8 +45,8 @@ final class VoiceRinglessVoicemail1AudioApi extends InfobipSDK
     public static function post(
         UploadRinglessAudioBody $body,
         ?Connector $connector = null,
-    ): C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7AudioUploadResponse {
-        /** @var C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7AudioUploadResponse $result */
+    ): AudioUploadResponse {
+        /** @var AudioUploadResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/voice/ringless-voicemail/1/audio',
@@ -69,7 +66,7 @@ final class VoiceRinglessVoicemail1AudioApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => C458987719005e1c822046538c51d16d2c79d2de6023cbe1c10ca159b32352d7AudioUploadResponse::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => AudioUploadResponse::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -5,12 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cPageSegmentResponseDto,
-    D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentCreateDto,
-    D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto,
-    D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentUpdateDto
-};
+use \InfobipSDK\DTO\{ApiError, PageSegmentResponseDto, SegmentCreateDto, SegmentResponseDto, SegmentUpdateDto};
 use \InfobipSDK\Query\PageSizeSortQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -21,8 +16,8 @@ final class People3SegmentsApi extends InfobipSDK
     public static function get(
         ?PageSizeSortQuery $query = null,
         ?Connector $connector = null,
-    ): D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cPageSegmentResponseDto {
-        /** @var D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cPageSegmentResponseDto $result */
+    ): PageSegmentResponseDto {
+        /** @var PageSegmentResponseDto $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/people/3/segments',
@@ -41,17 +36,17 @@ final class People3SegmentsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cPageSegmentResponseDto::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => PageSegmentResponseDto::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentCreateDto $body,
+        SegmentCreateDto $body,
         ?Connector $connector = null,
-    ): D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto {
-        /** @var D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto $result */
+    ): SegmentResponseDto {
+        /** @var SegmentResponseDto $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/people/3/segments',
@@ -71,7 +66,7 @@ final class People3SegmentsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => SegmentResponseDto::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -107,8 +102,8 @@ final class People3SegmentsApi extends InfobipSDK
     public static function getBySegmentId(
         int $segmentId,
         ?Connector $connector = null,
-    ): D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto {
-        /** @var D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto $result */
+    ): SegmentResponseDto {
+        /** @var SegmentResponseDto $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/people/3/segments/{segmentId}',
@@ -127,7 +122,7 @@ final class People3SegmentsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => SegmentResponseDto::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -135,10 +130,10 @@ final class People3SegmentsApi extends InfobipSDK
 
     public static function putBySegmentId(
         int $segmentId,
-        D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentUpdateDto $body,
+        SegmentUpdateDto $body,
         ?Connector $connector = null,
-    ): D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto {
-        /** @var D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto $result */
+    ): SegmentResponseDto {
+        /** @var SegmentResponseDto $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/people/3/segments/{segmentId}',
@@ -159,7 +154,7 @@ final class People3SegmentsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => D76a8e2b7d80b5cb0751e11a31b96eabeaf6b2ec1de2932507f7f2749e61e91cSegmentResponseDto::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => SegmentResponseDto::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7Account,
-    Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7AccountsResponse,
-    Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7UpdateAccountRequest
-};
+use \InfobipSDK\DTO\{Account, AccountsResponse, ApiException, UpdateAccountRequest};
 use \InfobipSDK\Query\GetAllAccountsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,8 +16,8 @@ final class Settings1AccountsApi extends InfobipSDK
     public static function get(
         ?GetAllAccountsQuery $query = null,
         ?Connector $connector = null,
-    ): Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7AccountsResponse {
-        /** @var Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7AccountsResponse $result */
+    ): AccountsResponse {
+        /** @var AccountsResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/settings/1/accounts',
@@ -40,7 +36,7 @@ final class Settings1AccountsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7AccountsResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => AccountsResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -48,10 +44,10 @@ final class Settings1AccountsApi extends InfobipSDK
 
     public static function putByAccountKey(
         string $accountKey,
-        Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7UpdateAccountRequest $body,
+        UpdateAccountRequest $body,
         ?Connector $connector = null,
-    ): Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7Account {
-        /** @var Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7Account $result */
+    ): Account {
+        /** @var Account $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/settings/1/accounts/{accountKey}',
@@ -72,7 +68,7 @@ final class Settings1AccountsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => Bb8af9c2d2d4d677e25555100e31662e23d86ede8b5d73bbf4974b4decdd08d7Account::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => Account::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

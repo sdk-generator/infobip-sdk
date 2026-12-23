@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\Priority2;
+use \TypedArray\TypedCollection;
+
+final class SssV2Priorities extends TypedCollection
+{
+    protected Priority2 $type;
+}

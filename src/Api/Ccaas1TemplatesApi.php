@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2StatusCodeResponse,
-    E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2TemplateApiResponse,
-    E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2TemplateResultPage
-};
+use \InfobipSDK\DTO\{ApiException, StatusCodeResponse, TemplateApiResponse, TemplateResultPage};
 use \InfobipSDK\Path\TemplateIdPath5113ca7d;
 use \InfobipSDK\Query\GetTemplatesQuery;
 use \SDKClient\Methods;
@@ -20,8 +16,8 @@ final class Ccaas1TemplatesApi extends InfobipSDK
     public static function get(
         ?GetTemplatesQuery $query = null,
         ?Connector $connector = null,
-    ): E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2TemplateResultPage {
-        /** @var E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2TemplateResultPage $result */
+    ): TemplateResultPage {
+        /** @var TemplateResultPage $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/1/templates',
@@ -40,7 +36,7 @@ final class Ccaas1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2TemplateResultPage::class, 400 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TemplateResultPage::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -49,8 +45,8 @@ final class Ccaas1TemplatesApi extends InfobipSDK
     public static function getByTemplateId(
         TemplateIdPath5113ca7d $path,
         ?Connector $connector = null,
-    ): E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2TemplateApiResponse {
-        /** @var E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2TemplateApiResponse $result */
+    ): TemplateApiResponse {
+        /** @var TemplateApiResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/1/templates/{templateId}',
@@ -69,7 +65,7 @@ final class Ccaas1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2TemplateApiResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TemplateApiResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

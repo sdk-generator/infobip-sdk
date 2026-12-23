@@ -1,0 +1,36 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\EndedByType;
+use \SDKRuntime\Models\DTO;
+
+final class EventPayloadSessionEndedRawPayload extends DTO
+{
+    public EndedByType $endedByType;
+
+    public InvokerInfo $invoker;
+
+    public PersonBasicInfo $person;
+
+    public string $sessionEnd;
+
+    public string $sessionId;
+
+    public string $sessionLength;
+
+    public string $sessionStart;
+
+    public string $sessionType;
+
+    public string $utmCampaign;
+
+    public string $utmContent;
+
+    public string $utmMedium;
+
+    public string $utmSource;
+
+    public string $utmTerm;
+}

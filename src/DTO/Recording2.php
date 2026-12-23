@@ -1,0 +1,22 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\StringMap;
+use \InfobipSDK\Enums\RecordingType;
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
+use \SDKRuntime\Models\DTO;
+
+final class Recording2 extends DTO
+{
+    public StringMap $customData;
+
+    #[Pattern('^[a-zA-Z0-9_\\-]*$'), Length(min: 1, max: 100)]
+    public string $filePrefix;
+
+    public RecordingComposition $recordingComposition;
+
+    #[Required]
+    public RecordingType $recordingType;
+}

@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Status16: string
 {
-    case ACCEPTED = 'ACCEPTED';
+    case ERROR = 'ERROR';
 }

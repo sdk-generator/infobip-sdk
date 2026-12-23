@@ -1,0 +1,38 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\{Strings, Whatsapp2Criteria, Whatsapp2Events};
+use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class Whatsapp2 extends DTO
+{
+    #[Items(min: 0, max: 255)]
+    public Whatsapp2Criteria $criteria;
+
+    #[Required, Items(min: 0, max: 255)]
+    public Whatsapp2Events $events;
+
+    #[Items(min: 0, max: 255)]
+    public Strings $keywords;
+
+    #[Length(min: 1, max: 255)]
+    public string $name;
+
+    #[Required]
+    public Profile4 $profile;
+
+    #[Items(min: 0, max: 255)]
+    public Strings $resources;
+
+    #[Length(min: 0, max: 255)]
+    public string $subscriptionGroupId;
+
+    #[Required, Length(min: 1, max: 255)]
+    public string $subscriptionId;
+
+    #[Items(min: 0, max: 255)]
+    public Strings $users;
+}

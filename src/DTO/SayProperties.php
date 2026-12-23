@@ -1,0 +1,18 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\StringMap;
+use \SDKRuntime\Models\DTO;
+
+final class SayProperties extends DTO
+{
+    public string $capturedDtmf;
+
+    public StringMap $customData;
+
+    public int $duration;
+
+    public bool $playedCompletely;
+}

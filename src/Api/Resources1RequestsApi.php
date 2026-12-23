@@ -6,15 +6,8 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    ApiError, C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderApiDoc,
-    C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderRequestApiDoc,
-    C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderApiDoc,
-    C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderRequestApiDoc,
-    C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfPageResourceOrderApiDoc,
-    C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderApiDoc,
-    C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderRequestApiDoc,
-    C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfResourceOrderIdentifier,
-    C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfUpdateResourceOrderRequest
+    ALPHANUMERICREGISTRATION2, ALPHANUMERICREGISTRATION3, ApiError, NUMBERPURCHASE2, NUMBERPURCHASE3,
+    PageResourceOrderApiDoc, RCSSENDERLAUNCH2, RCSSENDERLAUNCH3, ResourceOrderIdentifier, UpdateResourceOrderRequest
 };
 use \InfobipSDK\Query\GetResourceRequestsQuery;
 use \SDKClient\Methods;
@@ -27,8 +20,8 @@ final class Resources1RequestsApi extends InfobipSDK
     public static function get(
         ?GetResourceRequestsQuery $query = null,
         ?Connector $connector = null,
-    ): C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfPageResourceOrderApiDoc {
-        /** @var C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfPageResourceOrderApiDoc $result */
+    ): PageResourceOrderApiDoc {
+        /** @var PageResourceOrderApiDoc $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/resources/1/requests',
@@ -47,17 +40,17 @@ final class Resources1RequestsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfPageResourceOrderApiDoc::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => PageResourceOrderApiDoc::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderRequestApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderRequestApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderRequestApiDoc $body,
+        ALPHANUMERICREGISTRATION3|NUMBERPURCHASE3|RCSSENDERLAUNCH3 $body,
         ?Connector $connector = null,
-    ): C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfResourceOrderIdentifier {
-        /** @var C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfResourceOrderIdentifier $result */
+    ): ResourceOrderIdentifier {
+        /** @var ResourceOrderIdentifier $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/resources/1/requests',
@@ -77,7 +70,7 @@ final class Resources1RequestsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [201 => C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfResourceOrderIdentifier::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => ResourceOrderIdentifier::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -86,8 +79,8 @@ final class Resources1RequestsApi extends InfobipSDK
     public static function getById(
         string $id,
         ?Connector $connector = null,
-    ): C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderApiDoc {
-        /** @var C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderApiDoc $result */
+    ): ALPHANUMERICREGISTRATION2|NUMBERPURCHASE2|RCSSENDERLAUNCH2 {
+        /** @var ALPHANUMERICREGISTRATION2|NUMBERPURCHASE2|RCSSENDERLAUNCH2 $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/resources/1/requests/{id}',
@@ -106,7 +99,7 @@ final class Resources1RequestsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['ALPHANUMERIC_REGISTRATION' => C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderApiDoc::class, 'NUMBER_PURCHASE' => C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderApiDoc::class, 'RCS_SENDER_LAUNCH' => C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderApiDoc::class]), 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => new Discriminator('type', ['ALPHANUMERIC_REGISTRATION' => ALPHANUMERICREGISTRATION2::class, 'NUMBER_PURCHASE' => NUMBERPURCHASE2::class, 'RCS_SENDER_LAUNCH' => RCSSENDERLAUNCH2::class]), 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -114,10 +107,10 @@ final class Resources1RequestsApi extends InfobipSDK
 
     public static function patchById(
         string $id,
-        C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfUpdateResourceOrderRequest $body,
+        UpdateResourceOrderRequest $body,
         ?Connector $connector = null,
-    ): C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderApiDoc {
-        /** @var C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderApiDoc|C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderApiDoc $result */
+    ): ALPHANUMERICREGISTRATION2|NUMBERPURCHASE2|RCSSENDERLAUNCH2 {
+        /** @var ALPHANUMERICREGISTRATION2|NUMBERPURCHASE2|RCSSENDERLAUNCH2 $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/resources/1/requests/{id}',
@@ -138,7 +131,7 @@ final class Resources1RequestsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['ALPHANUMERIC_REGISTRATION' => C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfAlphaResourceOrderApiDoc::class, 'NUMBER_PURCHASE' => C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfNumberResourceOrderApiDoc::class, 'RCS_SENDER_LAUNCH' => C8df889022018062dfcb44e930a391e7e1c8e669bd11a10a717da508b9ae3dcfRcsSenderResourceOrderApiDoc::class]), 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => new Discriminator('type', ['ALPHANUMERIC_REGISTRATION' => ALPHANUMERICREGISTRATION2::class, 'NUMBER_PURCHASE' => NUMBERPURCHASE2::class, 'RCS_SENDER_LAUNCH' => RCSSENDERLAUNCH2::class]), 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

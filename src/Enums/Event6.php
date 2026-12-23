@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Event6: string
 {
-    case CAMPAIGNNETWORKSTATUSUPDATE = 'CAMPAIGN_NETWORK_STATUS_UPDATE';
+    case DELIVERY = 'DELIVERY';
 }

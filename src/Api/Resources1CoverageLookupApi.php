@@ -7,12 +7,8 @@ use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    ApiException, N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553AlphaCoverageKey,
-    N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553AppleCoverageKey,
-    N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553NumberCoverageKey,
-    N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553OpenChannelCoverageKey,
-    N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553RcsCoverageKey,
-    N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553ViberCoverageKey
+    AlphaCoverageKey, ApiException, AppleCoverageKey, NumberCoverageKey, OpenChannelCoverageKey, RcsCoverageKey,
+    ViberCoverageKey
 };
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,7 +16,7 @@ use \SDKRuntime\Connector;
 final class Resources1CoverageLookupApi extends InfobipSDK
 {
     public static function post(
-        N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553AlphaCoverageKey|N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553AppleCoverageKey|N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553NumberCoverageKey|N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553OpenChannelCoverageKey|N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553RcsCoverageKey|N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553ViberCoverageKey $body,
+        AlphaCoverageKey|AppleCoverageKey|NumberCoverageKey|OpenChannelCoverageKey|RcsCoverageKey|ViberCoverageKey $body,
         ?Connector $connector = null,
     ): stdClass {
         /** @var stdClass $result */

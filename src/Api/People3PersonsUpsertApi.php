@@ -6,8 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    ApiException, N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2UpsertRequestDocsSchema,
-    UpsertPersonsFullResponse207, UpsertPersonsPartialResponse207
+    ApiException, UpsertPersonsFullResponse207, UpsertPersonsPartialResponse207, UpsertRequestDocsSchema
 };
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,7 +14,7 @@ use \SDKRuntime\Connector;
 final class People3PersonsUpsertApi extends InfobipSDK
 {
     public static function patch(
-        N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2UpsertRequestDocsSchema $body,
+        UpsertRequestDocsSchema $body,
         ?Connector $connector = null,
     ): UpsertPersonsPartialResponse207 {
         /** @var UpsertPersonsPartialResponse207 $result */
@@ -45,7 +44,7 @@ final class People3PersonsUpsertApi extends InfobipSDK
     }
 
     public static function put(
-        N41037c0c5bdf4509c49aaf5c9a141a8857afc7b3859839aa4c690d84fb75d2e2UpsertRequestDocsSchema $body,
+        UpsertRequestDocsSchema $body,
         ?Connector $connector = null,
     ): UpsertPersonsFullResponse207 {
         /** @var UpsertPersonsFullResponse207 $result */

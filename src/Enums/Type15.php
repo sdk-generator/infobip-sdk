@@ -5,6 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type15: string
 {
-    case ATTACHMENT = 'ATTACHMENT';
-    case INTERNAL = 'INTERNAL';
+    case RCSSENDERLAUNCH = 'RCS_SENDER_LAUNCH';
 }

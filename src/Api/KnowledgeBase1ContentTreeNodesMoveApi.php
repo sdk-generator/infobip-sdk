@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edMoveTreeNodeRequest};
+use \InfobipSDK\DTO\{ApiError, MoveTreeNodeRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -13,7 +13,7 @@ final class KnowledgeBase1ContentTreeNodesMoveApi extends InfobipSDK
 {
     public static function postByNodeId(
         string $nodeId,
-        N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edMoveTreeNodeRequest $body,
+        MoveTreeNodeRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(

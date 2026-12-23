@@ -6,15 +6,9 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    ApiException, F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414bTemplateEditPublicApiRequest,
-    F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414bTemplatesApiResponse,
-    F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse,
-    F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplatePublicApiRequest,
-    F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse,
-    F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplatePublicApiRequest,
-    F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse,
-    F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplatePublicApiRequest,
-    N8ea2c7a3b5efbaf9015a5275da389c3449f0ab4f7dfbf8f3f925836e68df04d6ApiException
+    ApiException, AuthenticationTemplateApiResponse, AuthenticationTemplatePublicApiRequest,
+    DefaultMarketingTemplateApiResponse, DefaultMarketingTemplatePublicApiRequest, DefaultTemplateApiResponse,
+    DefaultTemplatePublicApiRequest, TemplateEditRequest, TemplatesResponse2
 };
 use \InfobipSDK\Path\{IdSenderPath1041a888, IdSenderPath1815d127};
 use \SDKClient\Methods;
@@ -27,8 +21,8 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
     public static function getBySender(
         string $sender,
         ?Connector $connector = null,
-    ): F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414bTemplatesApiResponse {
-        /** @var F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414bTemplatesApiResponse $result */
+    ): TemplatesResponse2 {
+        /** @var TemplatesResponse2 $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/whatsapp/2/senders/{sender}/templates',
@@ -47,7 +41,7 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414bTemplatesApiResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TemplatesResponse2::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -55,10 +49,10 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
 
     public static function postBySender(
         string $sender,
-        F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplatePublicApiRequest|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplatePublicApiRequest|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplatePublicApiRequest $body,
+        AuthenticationTemplatePublicApiRequest|DefaultMarketingTemplatePublicApiRequest|DefaultTemplatePublicApiRequest $body,
         ?Connector $connector = null,
-    ): F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse {
-        /** @var F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse $result */
+    ): AuthenticationTemplateApiResponse|DefaultMarketingTemplateApiResponse|DefaultTemplateApiResponse {
+        /** @var AuthenticationTemplateApiResponse|DefaultMarketingTemplateApiResponse|DefaultTemplateApiResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/whatsapp/2/senders/{sender}/templates',
@@ -79,7 +73,7 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => new Discriminator('category', ['AUTHENTICATION' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse::class, 'MARKETING' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse::class, 'UTILITY' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse::class]), 400 => N8ea2c7a3b5efbaf9015a5275da389c3449f0ab4f7dfbf8f3f925836e68df04d6ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N8ea2c7a3b5efbaf9015a5275da389c3449f0ab4f7dfbf8f3f925836e68df04d6ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => new Discriminator('category', ['AUTHENTICATION' => AuthenticationTemplateApiResponse::class, 'MARKETING' => DefaultMarketingTemplateApiResponse::class, 'UTILITY' => DefaultTemplateApiResponse::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -107,7 +101,7 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [204 => null, 400 => N8ea2c7a3b5efbaf9015a5275da389c3449f0ab4f7dfbf8f3f925836e68df04d6ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [204 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }
@@ -115,8 +109,8 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
     public static function getBySenderAndId(
         IdSenderPath1041a888 $path,
         ?Connector $connector = null,
-    ): F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse {
-        /** @var F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse $result */
+    ): AuthenticationTemplateApiResponse|DefaultMarketingTemplateApiResponse|DefaultTemplateApiResponse {
+        /** @var AuthenticationTemplateApiResponse|DefaultMarketingTemplateApiResponse|DefaultTemplateApiResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/whatsapp/2/senders/{sender}/templates/{id}',
@@ -135,7 +129,7 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('category', ['AUTHENTICATION' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse::class, 'MARKETING' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse::class, 'UTILITY' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse::class]), 400 => N8ea2c7a3b5efbaf9015a5275da389c3449f0ab4f7dfbf8f3f925836e68df04d6ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N8ea2c7a3b5efbaf9015a5275da389c3449f0ab4f7dfbf8f3f925836e68df04d6ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('category', ['AUTHENTICATION' => AuthenticationTemplateApiResponse::class, 'MARKETING' => DefaultMarketingTemplateApiResponse::class, 'UTILITY' => DefaultTemplateApiResponse::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -143,10 +137,10 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
 
     public static function patchBySenderAndId(
         IdSenderPath1041a888 $path,
-        F7a48ff9966e7ac9fef5292e0b74f7ccc796492cacffd985bfded901992c414bTemplateEditPublicApiRequest $body,
+        TemplateEditRequest $body,
         ?Connector $connector = null,
-    ): F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse {
-        /** @var F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse|F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse $result */
+    ): AuthenticationTemplateApiResponse|DefaultMarketingTemplateApiResponse|DefaultTemplateApiResponse {
+        /** @var AuthenticationTemplateApiResponse|DefaultMarketingTemplateApiResponse|DefaultTemplateApiResponse $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/whatsapp/2/senders/{sender}/templates/{id}',
@@ -167,7 +161,7 @@ final class Whatsapp2SendersTemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('category', ['AUTHENTICATION' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaAuthenticationTemplateApiResponse::class, 'MARKETING' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultMarketingTemplateApiResponse::class, 'UTILITY' => F9ccb6cb799d6a02d85ff0940902b67433383f1a3c972733a815fa9a18d16beaDefaultTemplateApiResponse::class]), 400 => N8ea2c7a3b5efbaf9015a5275da389c3449f0ab4f7dfbf8f3f925836e68df04d6ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N8ea2c7a3b5efbaf9015a5275da389c3449f0ab4f7dfbf8f3f925836e68df04d6ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('category', ['AUTHENTICATION' => AuthenticationTemplateApiResponse::class, 'MARKETING' => DefaultMarketingTemplateApiResponse::class, 'UTILITY' => DefaultTemplateApiResponse::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

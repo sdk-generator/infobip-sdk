@@ -1,0 +1,20 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\AudioSourceTypeApiModel;
+use \SDKRuntime\Attributes\Wire;
+use \SDKRuntime\Models\DTO;
+
+final class OptionWithFileOrTtsAudioSourceApiModel extends DTO
+{
+    #[Wire('Audio source type')]
+    public AudioSourceTypeApiModel $AudioSourceType;
+
+    public bool $enabled;
+
+    public FileAudioSourceApiModel $fileAudioSource;
+
+    public TtsAudioSourceApiModel $ttsAudioSource;
+}

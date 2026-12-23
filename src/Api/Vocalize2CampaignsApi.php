@@ -5,12 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError400,
-    N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError404,
-    N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignCreatePayload,
-    N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignResponse
-};
+use \InfobipSDK\DTO\{APIError400, APIError404, ApiError, CampaignCreatePayload, CampaignResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -18,10 +13,10 @@ use \SDKRuntime\Request\UriParams;
 final class Vocalize2CampaignsApi extends InfobipSDK
 {
     public static function post(
-        N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignCreatePayload $body,
+        CampaignCreatePayload $body,
         ?Connector $connector = null,
-    ): N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignResponse {
-        /** @var N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignResponse $result */
+    ): CampaignResponse {
+        /** @var CampaignResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/vocalize/2/campaigns',
@@ -32,7 +27,7 @@ final class Vocalize2CampaignsApi extends InfobipSDK
                     'APIKeyHeader' => [],
                 ],
             ],
-            responses: [201 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignResponse::class, 400 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError400::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => CampaignResponse::class, 400 => APIError400::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -51,7 +46,7 @@ final class Vocalize2CampaignsApi extends InfobipSDK
                     'APIKeyHeader' => [],
                 ],
             ],
-            responses: [204 => null, 400 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError400::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError404::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [204 => null, 400 => APIError400::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => APIError404::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         );
     }
@@ -59,8 +54,8 @@ final class Vocalize2CampaignsApi extends InfobipSDK
     public static function getByCampaignId(
         string $campaignId,
         ?Connector $connector = null,
-    ): N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignResponse {
-        /** @var N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignResponse $result */
+    ): CampaignResponse {
+        /** @var CampaignResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/vocalize/2/campaigns/{campaignId}',
@@ -70,7 +65,7 @@ final class Vocalize2CampaignsApi extends InfobipSDK
                     'APIKeyHeader' => [],
                 ],
             ],
-            responses: [200 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719CampaignResponse::class, 400 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError400::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError404::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => CampaignResponse::class, 400 => APIError400::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => APIError404::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

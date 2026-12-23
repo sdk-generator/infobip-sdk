@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\FormFieldApiResponse;
+use \TypedArray\TypedCollection;
+
+final class FormApiResponseFields extends TypedCollection
+{
+    protected FormFieldApiResponse $type;
+}

@@ -11,6 +11,27 @@ More than a thousand operations generated from the platform OpenAPI document Inf
 
 > Unofficial. Not affiliated with, endorsed by or supported by Infobip. See [NOTICE.md](NOTICE.md).
 
+## Runtime 4 preview
+
+With a configured `$connector`, pass conversation metadata as an object. An empty object fails validation before the request is sent.
+
+```php
+use \InfobipSDK\Api\Ccaas1ConversationsMetadataApi;
+use \InfobipSDK\Enums\StatusCode;
+
+$response = Ccaas1ConversationsMetadataApi::patchByConversationId(
+    '123',
+    (object) ['department' => 'support'],
+    connector: $connector,
+);
+
+$updated = $response->statusCode === StatusCode::SUCCESS;
+```
+
+PATCH and PUT return [StatusCodeResponse](src/DTO/StatusCodeResponse.php). See the [generated operations](src/Api) for current signatures and the [file upload test](Tests/CallsFilesMigrationTest.php) for connector setup.
+
+The rest of this guide describes the published 0.6.0 package on Runtime 3.
+
 ## Why this SDK
 
 - 1,001 operations behind one configuration object.

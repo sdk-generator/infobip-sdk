@@ -1,0 +1,22 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\Type4;
+use \SDKRuntime\Models\DTO;
+
+final class ChannelDataUpdated extends DTO
+{
+    public string $from;
+
+    public string $property;
+
+    public string $source;
+
+    public string $sourceId;
+
+    public string $to;
+
+    public Type4 $type;
+}

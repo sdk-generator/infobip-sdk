@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Collections\C33895ecf7bbac41312b872d159ba76eaa0387a04e1ff6d8280d7b04d6e7955cBatchCreateResponseResults;
+use \InfobipSDK\Collections\BatchCreateResponse2Results;
 use \SDKRuntime\Models\DTO;
 
 final class BatchPeopleCreateResponse2072 extends DTO
 {
-    public C33895ecf7bbac41312b872d159ba76eaa0387a04e1ff6d8280d7b04d6e7955cBatchCreateResponseResults $results;
+    public BatchCreateResponse2Results $results;
 }

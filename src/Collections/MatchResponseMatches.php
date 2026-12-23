@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\MatchAmgModel;
+use \TypedArray\TypedCollection;
+
+final class MatchResponseMatches extends TypedCollection
+{
+    protected MatchAmgModel $type;
+}

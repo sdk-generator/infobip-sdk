@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\TimeUnit;
+use \SDKRuntime\Attributes\Format;
+use \SDKRuntime\Models\DTO;
+
+final class CallRate extends DTO
+{
+    #[Format('int32')]
+    public int $maxCalls;
+
+    public TimeUnit $timeUnit;
+}

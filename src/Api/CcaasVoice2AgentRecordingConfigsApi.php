@@ -5,10 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel,
-    B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse
-};
+use \InfobipSDK\DTO\{AgentRecordingConfigApiModel, ApiException, StatusResponse2};
 use \InfobipSDK\Query\GetConversationsAgentRecordingConfigsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -19,8 +16,8 @@ final class CcaasVoice2AgentRecordingConfigsApi extends InfobipSDK
     public static function get(
         ?GetConversationsAgentRecordingConfigsQuery $query = null,
         ?Connector $connector = null,
-    ): B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel {
-        /** @var B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel $result */
+    ): AgentRecordingConfigApiModel {
+        /** @var AgentRecordingConfigApiModel $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/voice/2/agent-recording-configs',
@@ -39,7 +36,7 @@ final class CcaasVoice2AgentRecordingConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => AgentRecordingConfigApiModel::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -48,8 +45,8 @@ final class CcaasVoice2AgentRecordingConfigsApi extends InfobipSDK
     public static function getByAgentId(
         string $agentId,
         ?Connector $connector = null,
-    ): B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel {
-        /** @var B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel $result */
+    ): AgentRecordingConfigApiModel {
+        /** @var AgentRecordingConfigApiModel $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/voice/2/agent-recording-configs/{agentId}',
@@ -68,7 +65,7 @@ final class CcaasVoice2AgentRecordingConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => AgentRecordingConfigApiModel::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusResponse2::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -76,10 +73,10 @@ final class CcaasVoice2AgentRecordingConfigsApi extends InfobipSDK
 
     public static function postByAgentId(
         string $agentId,
-        B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel $body,
+        AgentRecordingConfigApiModel $body,
         ?Connector $connector = null,
-    ): B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel {
-        /** @var B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel $result */
+    ): AgentRecordingConfigApiModel {
+        /** @var AgentRecordingConfigApiModel $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/ccaas/voice/2/agent-recording-configs/{agentId}',
@@ -100,7 +97,7 @@ final class CcaasVoice2AgentRecordingConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel::class, 400 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => AgentRecordingConfigApiModel::class, 400 => StatusResponse2::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusResponse2::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -108,10 +105,10 @@ final class CcaasVoice2AgentRecordingConfigsApi extends InfobipSDK
 
     public static function putByAgentId(
         string $agentId,
-        B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel $body,
+        AgentRecordingConfigApiModel $body,
         ?Connector $connector = null,
-    ): B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel {
-        /** @var B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel $result */
+    ): AgentRecordingConfigApiModel {
+        /** @var AgentRecordingConfigApiModel $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/ccaas/voice/2/agent-recording-configs/{agentId}',
@@ -132,7 +129,7 @@ final class CcaasVoice2AgentRecordingConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866AgentRecordingConfigApiModel::class, 400 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => AgentRecordingConfigApiModel::class, 400 => StatusResponse2::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusResponse2::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

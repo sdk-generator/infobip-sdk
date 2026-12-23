@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class ButtonWithOptionalAction extends DTO
+{
+    #[Length(min: 0, max: 1000)]
+    public string $action;
+
+    #[Required, Length(min: 1, max: 30)]
+    public string $title;
+}

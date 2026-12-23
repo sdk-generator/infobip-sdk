@@ -10,7 +10,7 @@ use \SDKRuntime\Models\DTO;
 final class GetAllIpsPaginatedResponse200 extends DTO
 {
     #[Required]
-    public N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6PageInfo $paging;
+    public PageInfo4 $paging;
 
     #[Required]
     public GetAllIpsPaginatedResponse200Results $results;

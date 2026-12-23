@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException,
-    N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611ActionResponse,
-    N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611OnDemandComposition
-};
+use \InfobipSDK\DTO\{ActionResponse, ApiException, OnDemandComposition};
 use \InfobipSDK\Query\LocationQuery2a282591;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -19,11 +15,11 @@ final class Calls1RecordingsConferencesComposeApi extends InfobipSDK
 {
     public static function postByConferenceId(
         string $conferenceId,
-        N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611OnDemandComposition|null $body = null,
+        OnDemandComposition|null $body = null,
         ?LocationQuery2a282591 $query = null,
         ?Connector $connector = null,
-    ): N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611ActionResponse {
-        /** @var N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611ActionResponse $result */
+    ): ActionResponse {
+        /** @var ActionResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/calls/1/recordings/conferences/{conferenceId}/compose',
@@ -45,7 +41,7 @@ final class Calls1RecordingsConferencesComposeApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611ActionResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ActionResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

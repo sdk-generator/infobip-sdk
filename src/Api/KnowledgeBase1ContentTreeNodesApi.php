@@ -7,10 +7,7 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetContentTreeNodeResponse200;
 use \InfobipSDK\DTO\{
-    ApiError, CreateContentTreeNodeResponse201,
-    N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCreateTreeNodeRequest,
-    N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edTreeNodeResponse,
-    N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edUpdateTreeNodeRequest
+    ApiError, CreateContentTreeNodeResponse201, CreateTreeNodeRequest, TreeNodeResponse, UpdateTreeNodeRequest
 };
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -19,7 +16,7 @@ use \SDKRuntime\Request\UriParams;
 final class KnowledgeBase1ContentTreeNodesApi extends InfobipSDK
 {
     public static function post(
-        N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCreateTreeNodeRequest $body,
+        CreateTreeNodeRequest $body,
         ?Connector $connector = null,
     ): CreateContentTreeNodeResponse201 {
         /** @var CreateContentTreeNodeResponse201 $result */
@@ -106,10 +103,10 @@ final class KnowledgeBase1ContentTreeNodesApi extends InfobipSDK
 
     public static function putByNodeId(
         string $nodeId,
-        N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edUpdateTreeNodeRequest $body,
+        UpdateTreeNodeRequest $body,
         ?Connector $connector = null,
-    ): N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edTreeNodeResponse {
-        /** @var N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edTreeNodeResponse $result */
+    ): TreeNodeResponse {
+        /** @var TreeNodeResponse $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/knowledge-base/1/content-tree/nodes/{nodeId}',
@@ -130,7 +127,7 @@ final class KnowledgeBase1ContentTreeNodesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edTreeNodeResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => TreeNodeResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

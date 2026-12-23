@@ -6,10 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    ApiError, N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleDetailResponse,
-    N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleRefResponse,
-    N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCreateUpdateArticleRequest,
-    N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edPageArticleListItemResponse
+    ApiError, ArticleDetailResponse, ArticleRefResponse, CreateUpdateArticleRequest, PageArticleListItemResponse
 };
 use \InfobipSDK\Query\{GetArticleQuery, GetArticlesQuery};
 use \SDKClient\Methods;
@@ -21,8 +18,8 @@ final class KnowledgeBase1ArticlesApi extends InfobipSDK
     public static function get(
         ?GetArticlesQuery $query = null,
         ?Connector $connector = null,
-    ): N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edPageArticleListItemResponse {
-        /** @var N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edPageArticleListItemResponse $result */
+    ): PageArticleListItemResponse {
+        /** @var PageArticleListItemResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/knowledge-base/1/articles',
@@ -41,17 +38,17 @@ final class KnowledgeBase1ArticlesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edPageArticleListItemResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => PageArticleListItemResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCreateUpdateArticleRequest $body,
+        CreateUpdateArticleRequest $body,
         ?Connector $connector = null,
-    ): N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleRefResponse {
-        /** @var N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleRefResponse $result */
+    ): ArticleRefResponse {
+        /** @var ArticleRefResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/knowledge-base/1/articles',
@@ -71,7 +68,7 @@ final class KnowledgeBase1ArticlesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleRefResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => ArticleRefResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -108,8 +105,8 @@ final class KnowledgeBase1ArticlesApi extends InfobipSDK
         string $articleId,
         ?GetArticleQuery $query = null,
         ?Connector $connector = null,
-    ): N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleDetailResponse {
-        /** @var N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleDetailResponse $result */
+    ): ArticleDetailResponse {
+        /** @var ArticleDetailResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/knowledge-base/1/articles/{articleId}',
@@ -129,7 +126,7 @@ final class KnowledgeBase1ArticlesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleDetailResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => ArticleDetailResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -137,10 +134,10 @@ final class KnowledgeBase1ArticlesApi extends InfobipSDK
 
     public static function putByArticleId(
         string $articleId,
-        N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCreateUpdateArticleRequest $body,
+        CreateUpdateArticleRequest $body,
         ?Connector $connector = null,
-    ): N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleRefResponse {
-        /** @var N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleRefResponse $result */
+    ): ArticleRefResponse {
+        /** @var ArticleRefResponse $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/knowledge-base/1/articles/{articleId}',
@@ -161,7 +158,7 @@ final class KnowledgeBase1ArticlesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edArticleRefResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => ArticleRefResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbCreateTemplateRequest,
-    N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbCreateTemplateResponse,
-    N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbModifiedTemplateResponse
-};
+use \InfobipSDK\DTO\{ApiError, CreateTemplateRequest, CreateTemplateResponse, ModifiedTemplateResponse};
 use \InfobipSDK\Query\GetBrandMessageTemplatesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,8 +16,8 @@ final class KakaoBrandMessages1TemplatesApi extends InfobipSDK
     public static function get(
         ?GetBrandMessageTemplatesQuery $query = null,
         ?Connector $connector = null,
-    ): N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbModifiedTemplateResponse {
-        /** @var N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbModifiedTemplateResponse $result */
+    ): ModifiedTemplateResponse {
+        /** @var ModifiedTemplateResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/kakao-brand-messages/1/templates',
@@ -40,17 +36,17 @@ final class KakaoBrandMessages1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbModifiedTemplateResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => ModifiedTemplateResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbCreateTemplateRequest $body,
+        CreateTemplateRequest $body,
         ?Connector $connector = null,
-    ): N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbCreateTemplateResponse {
-        /** @var N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbCreateTemplateResponse $result */
+    ): CreateTemplateResponse {
+        /** @var CreateTemplateResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/kakao-brand-messages/1/templates',
@@ -70,7 +66,7 @@ final class KakaoBrandMessages1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbCreateTemplateResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => CreateTemplateResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -78,7 +74,7 @@ final class KakaoBrandMessages1TemplatesApi extends InfobipSDK
 
     public static function putByTemplateCode(
         string $templateCode,
-        N58b7723d552ea7166ae4b26f13a2e9dab0154f96a724621e17ccb41009cc81fbCreateTemplateRequest $body,
+        CreateTemplateRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(

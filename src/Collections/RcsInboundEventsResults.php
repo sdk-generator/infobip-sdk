@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\RcsInboundEvent;
+use \TypedArray\TypedCollection;
+
+final class RcsInboundEventsResults extends TypedCollection
+{
+    protected RcsInboundEvent $type;
+}

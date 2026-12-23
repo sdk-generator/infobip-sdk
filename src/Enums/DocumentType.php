@@ -5,7 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum DocumentType: string
 {
-    case IRSCP575 = 'IRS_CP575';
-    case IRSTAXEXEMPTSTATUSLETTER = 'IRS_TAX_EXEMPT_STATUS_LETTER';
-    case OTHER = 'OTHER';
+    case PREFILLEDDOCUMENT = 'PREFILLED_DOCUMENT';
+    case SAMPLE = 'SAMPLE';
+    case TEMPLATE = 'TEMPLATE';
 }

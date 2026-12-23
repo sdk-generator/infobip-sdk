@@ -1,0 +1,15 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Models\DTO;
+
+final class ScenarioDescription extends DTO
+{
+    public string $applicationType;
+
+    public string $description;
+
+    public string $name;
+}

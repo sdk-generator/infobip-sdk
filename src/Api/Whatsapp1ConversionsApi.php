@@ -4,14 +4,14 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc0942f51132c33ConversionEventRequest};
+use \InfobipSDK\DTO\{ApiError, ConversionEventRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class Whatsapp1ConversionsApi extends InfobipSDK
 {
     public static function post(
-        D787c8758e54290e2bc82a005b86f9050517ec4ab2e17f0a4cc0942f51132c33ConversionEventRequest $body,
+        ConversionEventRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(

@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9CreatedSessionResponse,
-    N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9EnrollmentSessionRequest,
-    N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9GetSessionResponse
-};
+use \InfobipSDK\DTO\{ApiException, CreatedSessionResponse, EnrollmentSessionRequest, GetSessionResponse};
 use \InfobipSDK\Headers\XSessionIdHeaders;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -46,8 +42,8 @@ final class Biometrics1EnrollmentSessionsApi extends InfobipSDK
     public static function get(
         XSessionIdHeaders $headers = new XSessionIdHeaders(),
         ?Connector $connector = null,
-    ): N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9GetSessionResponse {
-        /** @var N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9GetSessionResponse $result */
+    ): GetSessionResponse {
+        /** @var GetSessionResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/biometrics/1/enrollment/sessions',
@@ -66,17 +62,17 @@ final class Biometrics1EnrollmentSessionsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9GetSessionResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => GetSessionResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9EnrollmentSessionRequest $body,
+        EnrollmentSessionRequest $body,
         ?Connector $connector = null,
-    ): N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9CreatedSessionResponse {
-        /** @var N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9CreatedSessionResponse $result */
+    ): CreatedSessionResponse {
+        /** @var CreatedSessionResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/biometrics/1/enrollment/sessions',
@@ -96,7 +92,7 @@ final class Biometrics1EnrollmentSessionsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => N8a19359d3a412667abbd2d38733e247b91417d2a845ae41758328736ea0ecce9CreatedSessionResponse::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => CreatedSessionResponse::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

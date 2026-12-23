@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
+use \SDKRuntime\Models\DTO;
+
+final class CertificateConnectionTestRequest extends DTO
+{
+    #[Required, Pattern('^[a-zA-Z0-9._-]+$'), Length(min: 1, max: 255)]
+    public string $certificateId;
+
+    #[Required, Length(min: 1)]
+    public string $webhookUrl;
+}

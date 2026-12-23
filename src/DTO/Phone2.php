@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
+use \SDKRuntime\Models\DTO;
+
+final class Phone2 extends DTO
+{
+    #[Required, Length(min: 1, max: 25)]
+    public string $label;
+
+    #[Required, Pattern('^\\+?[0-9 \\-().]{1,30}$')]
+    public string $phoneNumber;
+}

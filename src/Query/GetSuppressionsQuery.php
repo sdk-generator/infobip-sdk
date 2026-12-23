@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1ApiSuppressionType;
+use \InfobipSDK\Enums\ApiSuppressionType;
 use \SDKRuntime\Attributes\{Range, Required};
 use \SDKRuntime\Request\QueryParams;
 
@@ -27,5 +27,5 @@ final class GetSuppressionsQuery extends QueryParams
     public int $size;
 
     #[Required]
-    public N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1ApiSuppressionType $type;
+    public ApiSuppressionType $type;
 }

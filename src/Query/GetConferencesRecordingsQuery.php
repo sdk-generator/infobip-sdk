@@ -3,10 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\{
-    N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8CallEndpointType,
-    N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611RecordingLocation
-};
+use \InfobipSDK\Enums\{CallEndpointType, RecordingLocation3};
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 
@@ -16,7 +13,7 @@ final class GetConferencesRecordingsQuery extends QueryParams
 
     public string $callEndpointIdentifier;
 
-    public N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8CallEndpointType $callEndpointType;
+    public CallEndpointType $callEndpointType;
 
     public string $callId;
 
@@ -32,7 +29,7 @@ final class GetConferencesRecordingsQuery extends QueryParams
 
     public string $entityId;
 
-    public N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611RecordingLocation $location;
+    public RecordingLocation3 $location;
 
     #[Format('int32'), Range(min: 0)]
     public int $page;

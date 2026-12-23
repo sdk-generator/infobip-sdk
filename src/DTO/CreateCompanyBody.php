@@ -3,11 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Collections\{
-    F1f4d23441e1a2e5d9e00e8bea59bdb50b3ee0c91558c0dac55f3a711b5f2d3fIamCompanyV2CustomAttributes,
-    F1f4d23441e1a2e5d9e00e8bea59bdb50b3ee0c91558c0dac55f3a711b5f2d3fIamCompanyV2ServiceData, Strings
-};
-use \InfobipSDK\Enums\N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0PublicIamOrigin;
+use \InfobipSDK\Collections\{IamCompanyV2CustomAttributes, IamCompanyV2ServiceData, Strings};
+use \InfobipSDK\Enums\PublicIamOrigin;
 use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -22,7 +19,7 @@ final class CreateCompanyBody extends DTO
     #[ResponseOnly]
     public string $createdAt;
 
-    public F1f4d23441e1a2e5d9e00e8bea59bdb50b3ee0c91558c0dac55f3a711b5f2d3fIamCompanyV2CustomAttributes $customAttributes;
+    public IamCompanyV2CustomAttributes $customAttributes;
 
     #[Length(min: 0, max: 255)]
     public string $customerStage;
@@ -41,7 +38,7 @@ final class CreateCompanyBody extends DTO
     public string $modifiedAt;
 
     #[ResponseOnly]
-    public N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0PublicIamOrigin $modifiedFrom;
+    public PublicIamOrigin $modifiedFrom;
 
     #[Required, Length(min: 0, max: 255)]
     public string $name;
@@ -50,7 +47,7 @@ final class CreateCompanyBody extends DTO
     public string $notes;
 
     #[ResponseOnly]
-    public N900634339512041dd9c6cd5c4ad62d6cf43ea57e0548f5deeceb9f79d92b92f0PublicIamOrigin $origin;
+    public PublicIamOrigin $origin;
 
     #[Length(min: 0, max: 255)]
     public string $region;
@@ -58,7 +55,7 @@ final class CreateCompanyBody extends DTO
     #[Length(min: 0, max: 255)]
     public string $segment;
 
-    public F1f4d23441e1a2e5d9e00e8bea59bdb50b3ee0c91558c0dac55f3a711b5f2d3fIamCompanyV2ServiceData $serviceData;
+    public IamCompanyV2ServiceData $serviceData;
 
     public Strings $tags;
 

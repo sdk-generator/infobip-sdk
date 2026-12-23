@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type8: string
 {
-    case CALLSMARKUPLANGUAGE = 'CALLS_MARKUP_LANGUAGE';
+    case TOLLFREEUNIFIEDNUMBER = 'TOLL_FREE_UNIFIED_NUMBER';
 }

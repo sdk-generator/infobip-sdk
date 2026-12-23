@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type13: string
 {
-    case RCSSENDERLAUNCH = 'RCS_SENDER_LAUNCH';
+    case ALPHANUMERICREGISTRATION = 'ALPHANUMERIC_REGISTRATION';
 }

@@ -5,5 +5,6 @@ namespace InfobipSDK\Enums;
 
 enum Event5: string
 {
-    case AICAMPAIGNFEEDBACK = 'AI_CAMPAIGN_FEEDBACK';
+    case DELIVERY = 'DELIVERY';
+    case INBOUNDMESSAGE = 'INBOUND_MESSAGE';
 }

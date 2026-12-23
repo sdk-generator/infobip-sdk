@@ -5,7 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum DocumentType2: string
 {
-    case CC = 'CC';
-    case CE = 'CE';
-    case NIT = 'NIT';
+    case IRSCP575 = 'IRS_CP575';
+    case IRSTAXEXEMPTSTATUSLETTER = 'IRS_TAX_EXEMPT_STATUS_LETTER';
+    case OTHER = 'OTHER';
 }

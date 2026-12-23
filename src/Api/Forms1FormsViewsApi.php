@@ -5,10 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93ApiStatusResponse,
-    N265dbb28cc1ed1396ae9d1feb97047d1e9ccf99987cba8dbae6c3a765606751cApiException
-};
+use \InfobipSDK\DTO\{ApiException, ApiStatusResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -19,9 +16,9 @@ final class Forms1FormsViewsApi extends InfobipSDK
         string $id,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93ApiStatusResponse {
+    ): ApiStatusResponse {
         $connector = self::connection($connector);
-        /** @var N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93ApiStatusResponse $result */
+        /** @var ApiStatusResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/forms/1/forms/{id}/views',
@@ -31,7 +28,7 @@ final class Forms1FormsViewsApi extends InfobipSDK
                     'APIKeyHeader' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93ApiStatusResponse::class, 'application/xml' => N082acced121042a63992bde26d4dd141353f7b2633c33f797139d71d4bef2a93ApiStatusResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => N265dbb28cc1ed1396ae9d1feb97047d1e9ccf99987cba8dbae6c3a765606751cApiException::class, 'application/xml' => N265dbb28cc1ed1396ae9d1feb97047d1e9ccf99987cba8dbae6c3a765606751cApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ['application/json' => ApiStatusResponse::class, 'application/xml' => ApiStatusResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

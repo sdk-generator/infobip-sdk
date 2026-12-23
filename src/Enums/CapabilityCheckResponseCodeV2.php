@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums;
+
+enum CapabilityCheckResponseCodeV2: string
+{
+    case ENABLED = 'ENABLED';
+    case INVALIDDESTINATIONADDRESS = 'INVALID_DESTINATION_ADDRESS';
+    case PROCESSINGERROR = 'PROCESSING_ERROR';
+    case REJECTEDNETWORK = 'REJECTED_NETWORK';
+    case REJECTEDROUTENOTAVAILABLE = 'REJECTED_ROUTE_NOT_AVAILABLE';
+    case REQUESTFAILED = 'REQUEST_FAILED';
+    case UNKNOWNCODE = 'UNKNOWN_CODE';
+    case UNREACHABLE = 'UNREACHABLE';
+}

@@ -1,0 +1,11 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Models\DTO;
+
+final class DialogCompositionFinishedProperties extends DTO
+{
+    public DialogRecording $recording;
+}

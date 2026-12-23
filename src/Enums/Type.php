@@ -5,6 +5,19 @@ namespace InfobipSDK\Enums;
 
 enum Type: string
 {
-    case CATEGORY = 'CATEGORY';
-    case FOLDER = 'FOLDER';
+    case AUDIO = 'AUDIO';
+    case BUTTON = 'BUTTON';
+    case CONTACT = 'CONTACT';
+    case DOCUMENT = 'DOCUMENT';
+    case IMAGE = 'IMAGE';
+    case INTERACTIVEBUTTONREPLY = 'INTERACTIVE_BUTTON_REPLY';
+    case INTERACTIVELISTREPLY = 'INTERACTIVE_LIST_REPLY';
+    case INTERACTIVEPAYMENTCONFIRMATION = 'INTERACTIVE_PAYMENT_CONFIRMATION';
+    case LOCATION = 'LOCATION';
+    case ORDER = 'ORDER';
+    case STICKER = 'STICKER';
+    case TEXT = 'TEXT';
+    case UNSUPPORTED = 'UNSUPPORTED';
+    case VIDEO = 'VIDEO';
+    case VOICE = 'VOICE';
 }

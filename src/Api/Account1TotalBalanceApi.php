@@ -5,9 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N66067ae938b1b756af79ad29184e7a22de98929ca991ca01a0c74d258f22a0b6BalanceInfoResponse
-};
+use \InfobipSDK\DTO\{ApiException, BalanceInfoResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -15,8 +13,8 @@ final class Account1TotalBalanceApi extends InfobipSDK
 {
     public static function get(
         ?Connector $connector = null,
-    ): N66067ae938b1b756af79ad29184e7a22de98929ca991ca01a0c74d258f22a0b6BalanceInfoResponse {
-        /** @var N66067ae938b1b756af79ad29184e7a22de98929ca991ca01a0c74d258f22a0b6BalanceInfoResponse $result */
+    ): BalanceInfoResponse {
+        /** @var BalanceInfoResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/account/1/total-balance',
@@ -34,7 +32,7 @@ final class Account1TotalBalanceApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => N66067ae938b1b756af79ad29184e7a22de98929ca991ca01a0c74d258f22a0b6BalanceInfoResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => BalanceInfoResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

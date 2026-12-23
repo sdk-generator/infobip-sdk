@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Collections\N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79fa96c6ddca1IamCustomAttributeObjectSchema;
-use \InfobipSDK\Enums\N9a0795f64a40f2cbc302ee52c186009a1de422921e2055e9284671cdc2107f5bIamAdditionalFieldDataType;
+use \InfobipSDK\Collections\IamCustomAttributeObjectSchema;
+use \InfobipSDK\Enums\IamAdditionalFieldDataType;
 use \SDKRuntime\Attributes\{Length, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class CreateACustomAttributeResponse200 extends DTO
     #[ResponseOnly]
     public string $createdAt;
 
-    public N9a0795f64a40f2cbc302ee52c186009a1de422921e2055e9284671cdc2107f5bIamAdditionalFieldDataType $dataType;
+    public IamAdditionalFieldDataType $dataType;
 
     #[Length(min: 0, max: 2048)]
     public string $description;
@@ -23,5 +23,5 @@ final class CreateACustomAttributeResponse200 extends DTO
 
     public string $name;
 
-    public N0797f98960a9d1f4df946ffe53c3c4e3e5cdc1dc56732cd123c79fa96c6ddca1IamCustomAttributeObjectSchema $objectSchema;
+    public IamCustomAttributeObjectSchema $objectSchema;
 }

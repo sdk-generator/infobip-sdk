@@ -4,10 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6DomainIpPoolAssignApiRequest,
-    N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6DomainIpPoolUpdateApiRequest
-};
+use \InfobipSDK\DTO\{ApiError, DomainIpPoolAssignApiRequest, DomainIpPoolUpdateApiRequest};
 use \InfobipSDK\Path\{DomainIdPath, DomainIdPoolIdPath};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -16,7 +13,7 @@ final class Email1IpManagementDomainsPoolsApi extends InfobipSDK
 {
     public static function postByDomainId(
         DomainIdPath $path,
-        N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6DomainIpPoolAssignApiRequest $body,
+        DomainIpPoolAssignApiRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(
@@ -73,7 +70,7 @@ final class Email1IpManagementDomainsPoolsApi extends InfobipSDK
 
     public static function putByDomainIdAndPoolId(
         DomainIdPoolIdPath $path,
-        N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6DomainIpPoolUpdateApiRequest $body,
+        DomainIpPoolUpdateApiRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(

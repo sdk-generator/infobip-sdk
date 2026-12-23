@@ -5,10 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07IdentityConfirmation,
-    Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07IdentityInfo, ApiException
-};
+use \InfobipSDK\DTO\{ApiException, IdentityConfirmation, IdentityInfo};
 use \InfobipSDK\Path\SenderUserIdentifierPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -45,8 +42,8 @@ final class Whatsapp1ContactsIdentityApi extends InfobipSDK
     public static function getBySenderAndUserIdentifier(
         SenderUserIdentifierPath $path,
         ?Connector $connector = null,
-    ): Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07IdentityInfo {
-        /** @var Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07IdentityInfo $result */
+    ): IdentityInfo {
+        /** @var IdentityInfo $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/whatsapp/1/{sender}/contacts/{userIdentifier}/identity',
@@ -65,7 +62,7 @@ final class Whatsapp1ContactsIdentityApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07IdentityInfo::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => IdentityInfo::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -73,7 +70,7 @@ final class Whatsapp1ContactsIdentityApi extends InfobipSDK
 
     public static function putBySenderAndUserIdentifier(
         SenderUserIdentifierPath $path,
-        Ab7498b77a5058e37557279988a806092938b5b30ecbfd39229d94cbcf4bdc07IdentityConfirmation $body,
+        IdentityConfirmation $body,
         ?Connector $connector = null,
     ): void {
         self::call(

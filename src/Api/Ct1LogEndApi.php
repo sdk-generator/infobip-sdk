@@ -5,10 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    Afc47ed3ecce0d042db7648b2699b209de7fd712b3df90ffbf75e4058f683890ApiException, ApiException, LogEndTagResponse200,
-    LogEndTagResponse2002
-};
+use \InfobipSDK\DTO\{ApiException, ApiException5, LogEndTagResponse200, LogEndTagResponse2002};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -40,7 +37,7 @@ final class Ct1LogEndApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => LogEndTagResponse200::class, 'application/xml' => LogEndTagResponse2002::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => Afc47ed3ecce0d042db7648b2699b209de7fd712b3df90ffbf75e4058f683890ApiException::class, 'application/xml' => Afc47ed3ecce0d042db7648b2699b209de7fd712b3df90ffbf75e4058f683890ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => Afc47ed3ecce0d042db7648b2699b209de7fd712b3df90ffbf75e4058f683890ApiException::class, 'application/xml' => Afc47ed3ecce0d042db7648b2699b209de7fd712b3df90ffbf75e4058f683890ApiException::class]],
+            responses: [200 => ['application/json' => LogEndTagResponse200::class, 'application/xml' => LogEndTagResponse2002::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException5::class, 'application/xml' => ApiException5::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException5::class, 'application/xml' => ApiException5::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

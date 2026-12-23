@@ -1,0 +1,25 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\ZaloInboundContentType;
+use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Models\DTO;
+
+final class ZaloInboundFileContent extends DTO
+{
+    public ZaloInboundContentType $type;
+
+    public string $checksum;
+
+    public string $fileType;
+
+    #[Length(min: 1)]
+    public string $name;
+
+    public int $size;
+
+    #[Length(min: 1)]
+    public string $url;
+}

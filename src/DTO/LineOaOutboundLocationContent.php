@@ -1,0 +1,26 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\LineOaOutboundContentType;
+use \SDKRuntime\Attributes\{Length, Range, Required};
+use \SDKRuntime\Models\DTO;
+
+final class LineOaOutboundLocationContent extends DTO
+{
+    #[Required]
+    public LineOaOutboundContentType $type;
+
+    #[Length(min: 1)]
+    public string $address;
+
+    #[Range(min: -90, max: 90)]
+    public float $latitude;
+
+    #[Range(min: -180, max: 180)]
+    public float $longitude;
+
+    #[Length(min: 1)]
+    public string $title;
+}

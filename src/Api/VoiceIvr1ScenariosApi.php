@@ -6,10 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\SearchVoiceIvrScenariosResponse200;
-use \InfobipSDK\DTO\{
-    ApiException, N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioRequest,
-    N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse
-};
+use \InfobipSDK\DTO\{ApiException, UpdateScenarioRequest, UpdateScenarioResponse};
 use \InfobipSDK\Query\SearchVoiceIvrScenariosQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -47,10 +44,10 @@ final class VoiceIvr1ScenariosApi extends InfobipSDK
     }
 
     public static function post(
-        N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioRequest $body,
+        UpdateScenarioRequest $body,
         ?Connector $connector = null,
-    ): N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse {
-        /** @var N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse $result */
+    ): UpdateScenarioResponse {
+        /** @var UpdateScenarioResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/voice/ivr/1/scenarios',
@@ -70,7 +67,7 @@ final class VoiceIvr1ScenariosApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => UpdateScenarioResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -106,8 +103,8 @@ final class VoiceIvr1ScenariosApi extends InfobipSDK
     public static function getById(
         string $id,
         ?Connector $connector = null,
-    ): N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse {
-        /** @var N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse $result */
+    ): UpdateScenarioResponse {
+        /** @var UpdateScenarioResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/voice/ivr/1/scenarios/{id}',
@@ -126,7 +123,7 @@ final class VoiceIvr1ScenariosApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => UpdateScenarioResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -134,10 +131,10 @@ final class VoiceIvr1ScenariosApi extends InfobipSDK
 
     public static function putById(
         string $id,
-        N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioRequest $body,
+        UpdateScenarioRequest $body,
         ?Connector $connector = null,
-    ): N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse {
-        /** @var N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse $result */
+    ): UpdateScenarioResponse {
+        /** @var UpdateScenarioResponse $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/voice/ivr/1/scenarios/{id}',
@@ -158,7 +155,7 @@ final class VoiceIvr1ScenariosApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aUpdateScenarioResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => UpdateScenarioResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException,
-    F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bDialogLogPage,
-    N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bdDialogLogResponse
-};
+use \InfobipSDK\DTO\{ApiException, DialogLogPage, DialogLogResponse};
 use \InfobipSDK\Query\GetDialogsHistoryQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,8 +16,8 @@ final class Calls1DialogsHistoryApi extends InfobipSDK
     public static function get(
         ?GetDialogsHistoryQuery $query = null,
         ?Connector $connector = null,
-    ): F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bDialogLogPage {
-        /** @var F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bDialogLogPage $result */
+    ): DialogLogPage {
+        /** @var DialogLogPage $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/calls/1/dialogs/history',
@@ -40,7 +36,7 @@ final class Calls1DialogsHistoryApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bDialogLogPage::class, 400 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => DialogLogPage::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -49,8 +45,8 @@ final class Calls1DialogsHistoryApi extends InfobipSDK
     public static function getByDialogId(
         string $dialogId,
         ?Connector $connector = null,
-    ): N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bdDialogLogResponse {
-        /** @var N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bdDialogLogResponse $result */
+    ): DialogLogResponse {
+        /** @var DialogLogResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/calls/1/dialogs/{dialogId}/history',
@@ -69,7 +65,7 @@ final class Calls1DialogsHistoryApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => N5fc49137a7b003ca1d8c4957601417b8ed884356b7fbc49afe416dd5c098a0bdDialogLogResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => DialogLogResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException,
-    Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3PublicRegisterPhoneNumbersRequest,
-    F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bHiyaPhoneNumberPage
-};
+use \InfobipSDK\DTO\{ApiException, HiyaPhoneNumberPage, PublicRegisterPhoneNumbersRequest};
 use \InfobipSDK\Query\{
     DeletePhoneNumbersQuery,
     JobNameLastUpdatedFromLastUpdatedToPagePhoneNumbersRegisteredFromRegisteredToReputationAvailableSizeStatusQuery
@@ -44,7 +40,7 @@ final class NumberReputation1BusinessesNumbersApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [202 => null, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class],
+            responses: [202 => null, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => ApiException::class],
             connector: self::connection($connector),
         );
     }
@@ -53,8 +49,8 @@ final class NumberReputation1BusinessesNumbersApi extends InfobipSDK
         string $businessId,
         ?JobNameLastUpdatedFromLastUpdatedToPagePhoneNumbersRegisteredFromRegisteredToReputationAvailableSizeStatusQuery $query = null,
         ?Connector $connector = null,
-    ): F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bHiyaPhoneNumberPage {
-        /** @var F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bHiyaPhoneNumberPage $result */
+    ): HiyaPhoneNumberPage {
+        /** @var HiyaPhoneNumberPage $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/number-reputation/1/businesses/{businessId}/numbers',
@@ -74,7 +70,7 @@ final class NumberReputation1BusinessesNumbersApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bHiyaPhoneNumberPage::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class],
+            responses: [200 => HiyaPhoneNumberPage::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => ApiException::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -82,7 +78,7 @@ final class NumberReputation1BusinessesNumbersApi extends InfobipSDK
 
     public static function postByBusinessId(
         string $businessId,
-        Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3PublicRegisterPhoneNumbersRequest $body,
+        PublicRegisterPhoneNumbersRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(
@@ -105,7 +101,7 @@ final class NumberReputation1BusinessesNumbersApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [202 => null, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => E8b4ac5a98b4fdd5509637ee70be50d1c508e5a4c9ac2c19485e7cdc7eb9bd4eApiException::class],
+            responses: [202 => null, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => ApiException::class],
             connector: self::connection($connector),
         );
     }

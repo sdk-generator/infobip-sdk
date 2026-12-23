@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\Log2;
+use \TypedArray\TypedCollection;
+
+final class LogsResponse2Results extends TypedCollection
+{
+    protected Log2 $type;
+}

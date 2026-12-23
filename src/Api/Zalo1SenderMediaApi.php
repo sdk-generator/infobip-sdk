@@ -6,9 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5MediaUploadResponse, UploadZaloMediaBody
-};
+use \InfobipSDK\DTO\{ApiError, MediaUploadResponse, UploadZaloMediaBody};
 use \InfobipSDK\Headers\GetZaloMediaResponse302Headers;
 use \InfobipSDK\Path\MediaIdSenderPath759ea917;
 use \Psr\Http\Message\ResponseInterface;
@@ -22,8 +20,8 @@ final class Zalo1SenderMediaApi extends InfobipSDK
         string $sender,
         UploadZaloMediaBody|null $body = null,
         ?Connector $connector = null,
-    ): N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5MediaUploadResponse {
-        /** @var N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5MediaUploadResponse $result */
+    ): MediaUploadResponse {
+        /** @var MediaUploadResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/zalo/1/sender/{sender}/media',
@@ -44,7 +42,7 @@ final class Zalo1SenderMediaApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N6a8bbdacebad88e7e0de8bdfd30e29e04d114b9f00175a0482b9e26b742d85d5MediaUploadResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 502 => ApiError::class],
+            responses: [201 => MediaUploadResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 502 => ApiError::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -1,0 +1,36 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\StringMap;
+use \InfobipSDK\Enums\{FileFormat, RecordingFileLocation, SftpUploadStatus};
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class PublicRecordingFile extends DTO
+{
+    public string $creationTime;
+
+    public StringMap $customData;
+
+    public int $duration;
+
+    public string $endTime;
+
+    #[Required]
+    public FileFormat $fileFormat;
+
+    public string $id;
+
+    public RecordingFileLocation $location;
+
+    #[Required]
+    public string $name;
+
+    public SftpUploadStatus $sftpUploadStatus;
+
+    public int $size;
+
+    public string $startTime;
+}

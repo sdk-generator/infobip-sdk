@@ -5,21 +5,17 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    A0adf300db6deef82e7c0136cd925a42b10c902181badc6843c98dba155015ccApiException, ApiException,
-    F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2BulkMessage,
-    F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2BulkMessageInfo
-};
+use \InfobipSDK\DTO\{ApiException, BulkMessage, BulkMessageInfo2};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class Whatsapp1MessageTemplateApi extends InfobipSDK
 {
     public static function post(
-        F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2BulkMessage $body,
+        BulkMessage $body,
         ?Connector $connector = null,
-    ): F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2BulkMessageInfo {
-        /** @var F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2BulkMessageInfo $result */
+    ): BulkMessageInfo2 {
+        /** @var BulkMessageInfo2 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/whatsapp/1/message/template',
@@ -39,7 +35,7 @@ final class Whatsapp1MessageTemplateApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2BulkMessageInfo::class, 400 => A0adf300db6deef82e7c0136cd925a42b10c902181badc6843c98dba155015ccApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => BulkMessageInfo2::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

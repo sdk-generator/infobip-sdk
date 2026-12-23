@@ -1,0 +1,20 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\ZaloInboundContentType;
+use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Models\DTO;
+
+final class ZaloInboundLinkContent extends DTO
+{
+    public ZaloInboundContentType $type;
+
+    public string $description;
+
+    public string $thumbnail;
+
+    #[Length(min: 1)]
+    public string $url;
+}

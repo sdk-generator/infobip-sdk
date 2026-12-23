@@ -5,12 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19CreateFlowRequest,
-    N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19FlowDataResponse,
-    N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19GetSenderFlowsResponse,
-    N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19UpdateFlowRequest
-};
+use \InfobipSDK\DTO\{ApiError, CreateFlowRequest, FlowDataResponse, GetSenderFlowsResponse, UpdateFlowRequest};
 use \InfobipSDK\Path\{FlowIdSenderPath30da7724, FlowIdSenderPath774b2201, SenderPath6780785b};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,8 +15,8 @@ final class Whatsapp1SendersFlowsApi extends InfobipSDK
     public static function getBySender(
         SenderPath6780785b $path,
         ?Connector $connector = null,
-    ): N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19GetSenderFlowsResponse {
-        /** @var N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19GetSenderFlowsResponse $result */
+    ): GetSenderFlowsResponse {
+        /** @var GetSenderFlowsResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/whatsapp/1/senders/{sender}/flows',
@@ -40,7 +35,7 @@ final class Whatsapp1SendersFlowsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19GetSenderFlowsResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => GetSenderFlowsResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -48,10 +43,10 @@ final class Whatsapp1SendersFlowsApi extends InfobipSDK
 
     public static function postBySender(
         SenderPath6780785b $path,
-        N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19CreateFlowRequest $body,
+        CreateFlowRequest $body,
         ?Connector $connector = null,
-    ): N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19FlowDataResponse {
-        /** @var N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19FlowDataResponse $result */
+    ): FlowDataResponse {
+        /** @var FlowDataResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/whatsapp/1/senders/{sender}/flows',
@@ -72,7 +67,7 @@ final class Whatsapp1SendersFlowsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19FlowDataResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => FlowDataResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -107,7 +102,7 @@ final class Whatsapp1SendersFlowsApi extends InfobipSDK
 
     public static function patchBySenderAndFlowId(
         FlowIdSenderPath774b2201 $path,
-        N0089ea7cf06f0b77e4c88a7276c6f25dd5c0c5bbab819756fc42c548980cae19UpdateFlowRequest $body,
+        UpdateFlowRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(

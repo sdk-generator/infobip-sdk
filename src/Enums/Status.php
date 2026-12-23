@@ -5,9 +5,17 @@ namespace InfobipSDK\Enums;
 
 enum Status: string
 {
-    case BLOCKED = 'BLOCKED';
-    case DEPRECATED = 'DEPRECATED';
-    case DRAFT = 'DRAFT';
-    case PUBLISHED = 'PUBLISHED';
-    case THROTTLED = 'THROTTLED';
+    case APPROVED = 'APPROVED';
+    case ARCHIVED = 'ARCHIVED';
+    case DELETED = 'DELETED';
+    case DISABLED = 'DISABLED';
+    case FIRSTPAUSED = 'FIRST_PAUSED';
+    case FLAGGED = 'FLAGGED';
+    case INAPPEAL = 'IN_APPEAL';
+    case PENDING = 'PENDING';
+    case PENDINGDELETION = 'PENDING_DELETION';
+    case REINSTATED = 'REINSTATED';
+    case REJECTED = 'REJECTED';
+    case SECONDPAUSED = 'SECOND_PAUSED';
+    case UNKNOWN = 'UNKNOWN';
 }

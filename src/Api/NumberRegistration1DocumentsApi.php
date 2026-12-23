@@ -6,11 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aDocumentUploadMetadata,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aUploadDocumentApiDoc,
-    N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException
-};
+use \InfobipSDK\DTO\{ApiException, DocumentUploadMetadata, UploadDocumentApiDoc};
 use \InfobipSDK\Headers\DownloadDocumentContentResponse200Headers;
 use \InfobipSDK\Query\UploadDocumentMetadataQuery;
 use \Psr\Http\Message\ResponseInterface;
@@ -21,11 +17,11 @@ use \SDKRuntime\Request\UriParams;
 final class NumberRegistration1DocumentsApi extends InfobipSDK
 {
     public static function post(
-        N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aUploadDocumentApiDoc|null $body = null,
+        UploadDocumentApiDoc|null $body = null,
         ?UploadDocumentMetadataQuery $query = null,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aDocumentUploadMetadata {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aDocumentUploadMetadata $result */
+    ): DocumentUploadMetadata {
+        /** @var DocumentUploadMetadata $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/number-registration/1/documents',
@@ -46,7 +42,7 @@ final class NumberRegistration1DocumentsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aDocumentUploadMetadata::class, 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => DocumentUploadMetadata::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -9,7 +9,7 @@ use \SDKRuntime\Models\DTO;
 final class Create2faApplicationBody extends DTO
 {
     #[RequestOnly]
-    public N17363474057d152577564d8587b079aa7bdd070a3f49746aea3319eb57a5830cApplicationConfiguration $configuration;
+    public ApplicationConfiguration $configuration;
 
     #[RequestOnly]
     public bool $enabled;

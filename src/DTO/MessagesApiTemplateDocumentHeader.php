@@ -1,0 +1,20 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\MessagesApiTemplateHeaderType;
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
+use \SDKRuntime\Models\DTO;
+
+final class MessagesApiTemplateDocumentHeader extends DTO
+{
+    #[Required]
+    public MessagesApiTemplateHeaderType $type;
+
+    #[Length(min: 1)]
+    public string $filename;
+
+    #[Pattern(''), Length(min: 1)]
+    public string $url;
+}

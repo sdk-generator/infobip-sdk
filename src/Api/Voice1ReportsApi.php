@@ -5,10 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aReportResponse,
-    N31756dca18d13ab491063defb0eba5e91f72bccd700f710f44794c6f1df9c9eaApiException
-};
+use \InfobipSDK\DTO\{ApiException, ReportResponse};
 use \InfobipSDK\Query\BulkIdLimitMessageIdQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,9 +17,9 @@ final class Voice1ReportsApi extends InfobipSDK
         ?BulkIdLimitMessageIdQuery $query = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aReportResponse {
+    ): ReportResponse {
         $connector = self::connection($connector);
-        /** @var N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aReportResponse $result */
+        /** @var ReportResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/voice/1/reports',
@@ -41,7 +38,7 @@ final class Voice1ReportsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aReportResponse::class, 'application/xml' => N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aReportResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => N31756dca18d13ab491063defb0eba5e91f72bccd700f710f44794c6f1df9c9eaApiException::class, 'application/xml' => N31756dca18d13ab491063defb0eba5e91f72bccd700f710f44794c6f1df9c9eaApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => N31756dca18d13ab491063defb0eba5e91f72bccd700f710f44794c6f1df9c9eaApiException::class, 'application/xml' => N31756dca18d13ab491063defb0eba5e91f72bccd700f710f44794c6f1df9c9eaApiException::class]],
+            responses: [200 => ['application/json' => ReportResponse::class, 'application/xml' => ReportResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

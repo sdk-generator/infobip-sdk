@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFilePageResponse,
-    Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFileResponse,
-    N394de68b2af4916e47f48a4cc3026c2ec4c22342d1304c00a584d14a92a333c1ApiException
-};
+use \InfobipSDK\DTO\{ApiException, FilePageResponse, FileResponse};
 use \InfobipSDK\Query\GetFilesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,8 +16,8 @@ final class Webrtc1FilesApi extends InfobipSDK
     public static function get(
         ?GetFilesQuery $query = null,
         ?Connector $connector = null,
-    ): Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFilePageResponse {
-        /** @var Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFilePageResponse $result */
+    ): FilePageResponse {
+        /** @var FilePageResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/webrtc/1/files',
@@ -40,7 +36,7 @@ final class Webrtc1FilesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFilePageResponse::class, 400 => N394de68b2af4916e47f48a4cc3026c2ec4c22342d1304c00a584d14a92a333c1ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => FilePageResponse::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -49,8 +45,8 @@ final class Webrtc1FilesApi extends InfobipSDK
     public static function deleteById(
         string $id,
         ?Connector $connector = null,
-    ): Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFileResponse {
-        /** @var Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFileResponse $result */
+    ): FileResponse {
+        /** @var FileResponse $result */
         $result = self::call(
             method: Methods::DELETE,
             uri: '/webrtc/1/files/{id}',
@@ -69,7 +65,7 @@ final class Webrtc1FilesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFileResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N394de68b2af4916e47f48a4cc3026c2ec4c22342d1304c00a584d14a92a333c1ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => FileResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -78,8 +74,8 @@ final class Webrtc1FilesApi extends InfobipSDK
     public static function getById(
         string $id,
         ?Connector $connector = null,
-    ): Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFileResponse {
-        /** @var Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFileResponse $result */
+    ): FileResponse {
+        /** @var FileResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/webrtc/1/files/{id}',
@@ -98,7 +94,7 @@ final class Webrtc1FilesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => Ffb4c29a0ab7c4ca15544ca9d6ceffaf3e8b394d7fc1a53728ba61496b4513fcFileResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N394de68b2af4916e47f48a4cc3026c2ec4c22342d1304c00a584d14a92a333c1ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => FileResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

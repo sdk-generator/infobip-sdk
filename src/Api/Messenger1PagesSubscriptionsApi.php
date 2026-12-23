@@ -6,9 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetMessengerMarketingSubscriptionsResponse200List;
-use \InfobipSDK\DTO\{
-    ApiError, Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77PagedMarketingSubscriptionsResponse
-};
+use \InfobipSDK\DTO\{ApiError, PagedMarketingSubscriptionsResponse};
 use \InfobipSDK\Path\NotificationMessagesTokenPageIdPath;
 use \InfobipSDK\Query\GetMessengerMarketingSubscriptionsQuery;
 use \SDKClient\Methods;
@@ -21,8 +19,8 @@ final class Messenger1PagesSubscriptionsApi extends InfobipSDK
         string $pageId,
         ?GetMessengerMarketingSubscriptionsQuery $query = null,
         ?Connector $connector = null,
-    ): Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77PagedMarketingSubscriptionsResponse|GetMessengerMarketingSubscriptionsResponse200List {
-        /** @var Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77PagedMarketingSubscriptionsResponse|GetMessengerMarketingSubscriptionsResponse200List $result */
+    ): PagedMarketingSubscriptionsResponse|GetMessengerMarketingSubscriptionsResponse200List {
+        /** @var PagedMarketingSubscriptionsResponse|GetMessengerMarketingSubscriptionsResponse200List $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/messenger/1/pages/{pageId}/subscriptions',
@@ -42,7 +40,7 @@ final class Messenger1PagesSubscriptionsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['object' => Cc99cb7b0e48638be90df2dee94fb1aaadb95bcd09a6944a79bd00ca6a59df77PagedMarketingSubscriptionsResponse::class, 'array' => GetMessengerMarketingSubscriptionsResponse200List::class], 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => null, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => ['object' => PagedMarketingSubscriptionsResponse::class, 'array' => GetMessengerMarketingSubscriptionsResponse200List::class], 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => null, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

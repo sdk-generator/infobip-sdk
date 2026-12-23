@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class UpdateTreeNodeRequest extends DTO
+{
+    #[Required, Length(min: 1, max: 40)]
+    public string $name;
+}

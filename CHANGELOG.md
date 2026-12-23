@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Use `InfobipSDK\Api` operations and Runtime 4. PATCH and PUT conversation metadata accept a non-empty `stdClass` and return `InfobipSDK\DTO\StatusCodeResponse`.
+- Share equivalent status responses across qualified schema names. Preserve distinct types for incompatible schemas and union branches.
+
 ## [0.6.0] — 2026-12-11
 
 Regenerated with `sdk-generator` 4.0.0. The package requires `sdk-runtime` 3.x and `typed-array` 1.5 or later. Review the generated enum and collection names, and use named arguments for grouped path parameters. [Runtime migration](https://github.com/sdk-generator/sdk-runtime/blob/v3.0.0/docs/MIGRATING.md) · [Generated collections](https://github.com/sdk-generator/sdk-generator/blob/v4.0.0/docs/COLLECTIONS.md)

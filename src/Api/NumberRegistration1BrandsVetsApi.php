@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseBrandVet,
-    N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException
-};
+use \InfobipSDK\DTO\{ApiException, BrandVet, PageResponseBrandVet};
 use \InfobipSDK\Path\{BrandIdVetIdPath80227f5d, BrandIdVetIdPathcc6fc6b1};
 use \InfobipSDK\Query\GetBrandVetsQuery;
 use \SDKClient\Methods;
@@ -22,8 +18,8 @@ final class NumberRegistration1BrandsVetsApi extends InfobipSDK
         string $brandId,
         ?GetBrandVetsQuery $query = null,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseBrandVet {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseBrandVet $result */
+    ): PageResponseBrandVet {
+        /** @var PageResponseBrandVet $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/number-registration/1/brands/{brandId}/vets',
@@ -43,7 +39,7 @@ final class NumberRegistration1BrandsVetsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseBrandVet::class, 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => PageResponseBrandVet::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -51,10 +47,10 @@ final class NumberRegistration1BrandsVetsApi extends InfobipSDK
 
     public static function postByBrandId(
         string $brandId,
-        N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet $body,
+        BrandVet $body,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet $result */
+    ): BrandVet {
+        /** @var BrandVet $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/number-registration/1/brands/{brandId}/vets',
@@ -75,7 +71,7 @@ final class NumberRegistration1BrandsVetsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [202 => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet::class, 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [202 => BrandVet::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -84,8 +80,8 @@ final class NumberRegistration1BrandsVetsApi extends InfobipSDK
     public static function getByBrandIdAndVetId(
         BrandIdVetIdPath80227f5d $path,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet $result */
+    ): BrandVet {
+        /** @var BrandVet $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/number-registration/1/brands/{brandId}/vets/{vetId}',
@@ -104,7 +100,7 @@ final class NumberRegistration1BrandsVetsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet::class, 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => BrandVet::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -112,10 +108,10 @@ final class NumberRegistration1BrandsVetsApi extends InfobipSDK
 
     public static function putByBrandIdAndVetId(
         BrandIdVetIdPathcc6fc6b1 $path,
-        N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet $body,
+        BrandVet $body,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet $result */
+    ): BrandVet {
+        /** @var BrandVet $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/number-registration/1/brands/{brandId}/vets/{vetId}',
@@ -136,7 +132,7 @@ final class NumberRegistration1BrandsVetsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aBrandVet::class, 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => BrandVet::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

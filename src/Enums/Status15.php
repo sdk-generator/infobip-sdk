@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Status15: string
 {
-    case ERROR = 'ERROR';
+    case REDIRECT = 'REDIRECT';
 }

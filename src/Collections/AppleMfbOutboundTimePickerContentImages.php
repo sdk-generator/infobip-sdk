@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\Image4;
+use \TypedArray\TypedCollection;
+
+final class AppleMfbOutboundTimePickerContentImages extends TypedCollection
+{
+    protected Image4 $type;
+}

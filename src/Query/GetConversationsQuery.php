@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\{E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2ConversationPriority, Status8};
+use \InfobipSDK\Enums\{ConversationPriority, Status9};
 use \SDKRuntime\Attributes\Range;
 use \SDKRuntime\Request\QueryParams;
 
@@ -29,11 +29,11 @@ final class GetConversationsQuery extends QueryParams
 
     public int $page;
 
-    public E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2ConversationPriority $priority;
+    public ConversationPriority $priority;
 
     public Strings $queueIds;
 
-    public Status8 $status;
+    public Status9 $status;
 
     public Strings $tagNames;
 

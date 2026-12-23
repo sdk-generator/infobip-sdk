@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\FailoverMessage;
+use \TypedArray\TypedCollection;
+
+final class BulkMessageMessages extends TypedCollection
+{
+    protected FailoverMessage $type;
+}

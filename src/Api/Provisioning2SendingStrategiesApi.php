@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1PageResponse,
-    N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1SendingStrategyId,
-    N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1SssRequestV2
-};
+use \InfobipSDK\DTO\{ApiError, PageResponse, SendingStrategyId, SssRequestV2};
 use \InfobipSDK\Path\SendingStrategyIdPath;
 use \InfobipSDK\Query\GetSendingStrategiesV2Query;
 use \SDKClient\Methods;
@@ -20,8 +16,8 @@ final class Provisioning2SendingStrategiesApi extends InfobipSDK
     public static function get(
         ?GetSendingStrategiesV2Query $query = null,
         ?Connector $connector = null,
-    ): N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1PageResponse {
-        /** @var N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1PageResponse $result */
+    ): PageResponse {
+        /** @var PageResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/provisioning/2/sending-strategies',
@@ -40,17 +36,17 @@ final class Provisioning2SendingStrategiesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1PageResponse::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => PageResponse::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1SssRequestV2 $body,
+        SssRequestV2 $body,
         ?Connector $connector = null,
-    ): N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1SendingStrategyId {
-        /** @var N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1SendingStrategyId $result */
+    ): SendingStrategyId {
+        /** @var SendingStrategyId $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/provisioning/2/sending-strategies',
@@ -70,7 +66,7 @@ final class Provisioning2SendingStrategiesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N5929f45c31f06c29ab1bc6e26caa01575484225e5ef99a2512bee829b646f1c1SendingStrategyId::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => SendingStrategyId::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

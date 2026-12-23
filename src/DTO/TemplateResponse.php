@@ -1,0 +1,24 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\{Category2, Language2, Status};
+use \SDKRuntime\Models\DTO;
+
+final class TemplateResponse extends DTO
+{
+    public int $businessAccountId;
+
+    public Category2 $category;
+
+    public string $id;
+
+    public Language2 $language;
+
+    public string $name;
+
+    public Status $status;
+
+    public V1TemplateStructureApiData $structure;
+}

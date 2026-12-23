@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\TagListItemResponse;
+use \TypedArray\TypedCollection;
+
+final class PageTagListItemResponseResults extends TypedCollection
+{
+    protected TagListItemResponse $type;
+}

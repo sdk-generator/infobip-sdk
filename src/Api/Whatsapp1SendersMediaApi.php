@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \Closure;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2UrlDeletionRequest};
+use \InfobipSDK\DTO\{ApiException, UrlDeletionRequest};
 use \InfobipSDK\Headers\GetWhatsappMediaMetadataResponse200Headers;
 use \InfobipSDK\Path\MediaIdSenderPath81ad1408;
 use \Psr\Http\Message\ResponseInterface;
@@ -17,7 +17,7 @@ final class Whatsapp1SendersMediaApi extends InfobipSDK
 {
     public static function deleteBySender(
         string $sender,
-        N43838506232bad6c43fa70e5764e200c02c98fad735eeaad33d3b47abc8da5d2UrlDeletionRequest $body,
+        UrlDeletionRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(

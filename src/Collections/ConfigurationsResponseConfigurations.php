@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\ConfigurationResponse;
+use \TypedArray\TypedCollection;
+
+final class ConfigurationsResponseConfigurations extends TypedCollection
+{
+    protected ConfigurationResponse $type;
+}

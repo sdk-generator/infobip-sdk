@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630SmsResponseEnvelope};
+use \InfobipSDK\DTO\{ApiError, SmsResponseEnvelope};
 use \InfobipSDK\Query\SendSmsMessagesOverQueryParametersQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -17,9 +17,9 @@ final class Sms3TextQueryApi extends InfobipSDK
         SendSmsMessagesOverQueryParametersQuery $query,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630SmsResponseEnvelope {
+    ): SmsResponseEnvelope {
         $connector = self::connection($connector);
-        /** @var N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630SmsResponseEnvelope $result */
+        /** @var SmsResponseEnvelope $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/sms/3/text/query',
@@ -38,7 +38,7 @@ final class Sms3TextQueryApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630SmsResponseEnvelope::class, 'application/xml' => N20085a4036d67f66ebf204560d55d58a7c131c15d42c8ed9442747c488e08630SmsResponseEnvelope::class], 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => ['application/json' => SmsResponseEnvelope::class, 'application/xml' => SmsResponseEnvelope::class], 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

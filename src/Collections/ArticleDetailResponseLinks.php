@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\ArticleLinkDetailResponse;
+use \TypedArray\TypedCollection;
+
+final class ArticleDetailResponseLinks extends TypedCollection
+{
+    protected ArticleLinkDetailResponse $type;
+}

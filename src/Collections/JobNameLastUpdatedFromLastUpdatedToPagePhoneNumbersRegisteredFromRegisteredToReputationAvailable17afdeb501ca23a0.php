@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611PublicHiyaReputationAvailability;
+use \InfobipSDK\Enums\PublicHiyaReputationAvailability;
 use \TypedArray\TypedCollection;
 
 final class JobNameLastUpdatedFromLastUpdatedToPagePhoneNumbersRegisteredFromRegisteredToReputationAvailable17afdeb501ca23a0 extends TypedCollection
 {
-    protected N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611PublicHiyaReputationAvailability $type;
+    protected PublicHiyaReputationAvailability $type;
 }

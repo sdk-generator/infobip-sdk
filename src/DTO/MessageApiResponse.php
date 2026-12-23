@@ -1,0 +1,35 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \stdClass;
+use \InfobipSDK\Enums\{AuthorType, CallDirection, ContentType2, MessageChannel};
+use \SDKRuntime\Models\DTO;
+
+final class MessageApiResponse extends DTO
+{
+    public string $authorId;
+
+    public AuthorType $authorType;
+
+    public MessageChannel $channel;
+
+    public stdClass $content;
+
+    public ContentType2 $contentType;
+
+    public string $conversationId;
+
+    public string $createdAt;
+
+    public CallDirection $direction;
+
+    public string $from;
+
+    public string $id;
+
+    public string $to;
+
+    public string $updatedAt;
+}

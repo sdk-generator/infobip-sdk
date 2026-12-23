@@ -1,0 +1,22 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\ThemeLayouts;
+use \SDKRuntime\Attributes\Discriminator;
+use \SDKRuntime\Models\DTO;
+
+final class Theme extends DTO
+{
+    public Colors $colors;
+
+    public Images $images;
+
+    public ThemeLayouts $layouts;
+
+    #[Discriminator('type', ['BROWSER_DETECTED' => BrowserDetectedLocalization::class, 'PRESET' => PresetLocalization::class])]
+    public BrowserDetectedLocalization|PresetLocalization $localization;
+
+    public Messages $messages;
+}

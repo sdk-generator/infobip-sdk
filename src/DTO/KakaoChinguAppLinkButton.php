@@ -1,0 +1,22 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\KakaoChinguButtonType;
+use \SDKRuntime\Attributes\{Length, RequestOnly, Required};
+use \SDKRuntime\Models\DTO;
+
+final class KakaoChinguAppLinkButton extends DTO
+{
+    #[RequestOnly, Required, Length(min: 1, max: 28)]
+    public string $buttonText;
+
+    public KakaoChinguButtonType $type;
+
+    #[RequestOnly, Length(min: 1, max: 500)]
+    public string $androidScheme;
+
+    #[RequestOnly, Length(min: 1, max: 500)]
+    public string $iosScheme;
+}

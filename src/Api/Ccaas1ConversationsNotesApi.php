@@ -5,12 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2CreateNoteApiRequest,
-    E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteApiResponse,
-    E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteResultPage,
-    E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2StatusCodeResponse
-};
+use \InfobipSDK\DTO\{ApiException, CreateNoteApiRequest, NoteApiResponse, NoteResultPage, StatusCodeResponse};
 use \InfobipSDK\Path\ConversationIdNoteIdPath;
 use \InfobipSDK\Query\LimitOrderByPageQuery;
 use \SDKClient\Methods;
@@ -23,8 +18,8 @@ final class Ccaas1ConversationsNotesApi extends InfobipSDK
         string $conversationId,
         ?LimitOrderByPageQuery $query = null,
         ?Connector $connector = null,
-    ): E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteResultPage {
-        /** @var E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteResultPage $result */
+    ): NoteResultPage {
+        /** @var NoteResultPage $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/1/conversations/{conversationId}/notes',
@@ -44,7 +39,7 @@ final class Ccaas1ConversationsNotesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteResultPage::class, 400 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => NoteResultPage::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -52,10 +47,10 @@ final class Ccaas1ConversationsNotesApi extends InfobipSDK
 
     public static function postByConversationId(
         string $conversationId,
-        E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2CreateNoteApiRequest $body,
+        CreateNoteApiRequest $body,
         ?Connector $connector = null,
-    ): E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteApiResponse {
-        /** @var E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteApiResponse $result */
+    ): NoteApiResponse {
+        /** @var NoteApiResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/ccaas/1/conversations/{conversationId}/notes',
@@ -76,7 +71,7 @@ final class Ccaas1ConversationsNotesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteApiResponse::class, 400 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => NoteApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -85,8 +80,8 @@ final class Ccaas1ConversationsNotesApi extends InfobipSDK
     public static function getByConversationIdAndNoteId(
         ConversationIdNoteIdPath $path,
         ?Connector $connector = null,
-    ): E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteApiResponse {
-        /** @var E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteApiResponse $result */
+    ): NoteApiResponse {
+        /** @var NoteApiResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/1/conversations/{conversationId}/notes/{noteId}',
@@ -105,7 +100,7 @@ final class Ccaas1ConversationsNotesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2NoteApiResponse::class, 400 => E89661b226e518f36a162935afcdf1132c95b0e63e9c86c5ef5f31c5a8d865a2StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => NoteApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

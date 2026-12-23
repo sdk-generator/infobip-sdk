@@ -5,6 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type10: string
 {
-    case FinalModel = 'final';
-    case Pending = 'pending';
+    case CALLSMARKUPLANGUAGE = 'CALLS_MARKUP_LANGUAGE';
 }

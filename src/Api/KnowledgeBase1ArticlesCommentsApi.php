@@ -6,10 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetArticleCommentsResponse200;
-use \InfobipSDK\DTO\{
-    ApiError, N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentCreateUpdateRequest,
-    N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentRefResponse
-};
+use \InfobipSDK\DTO\{ApiError, CommentCreateUpdateRequest, CommentRefResponse};
 use \InfobipSDK\Path\ArticleIdCommentIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -48,10 +45,10 @@ final class KnowledgeBase1ArticlesCommentsApi extends InfobipSDK
 
     public static function postByArticleId(
         string $articleId,
-        N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentCreateUpdateRequest $body,
+        CommentCreateUpdateRequest $body,
         ?Connector $connector = null,
-    ): N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentRefResponse {
-        /** @var N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentRefResponse $result */
+    ): CommentRefResponse {
+        /** @var CommentRefResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/knowledge-base/1/articles/{articleId}/comments',
@@ -72,7 +69,7 @@ final class KnowledgeBase1ArticlesCommentsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentRefResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => CommentRefResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -107,10 +104,10 @@ final class KnowledgeBase1ArticlesCommentsApi extends InfobipSDK
 
     public static function putByArticleIdAndCommentId(
         ArticleIdCommentIdPath $path,
-        N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentCreateUpdateRequest $body,
+        CommentCreateUpdateRequest $body,
         ?Connector $connector = null,
-    ): N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentRefResponse {
-        /** @var N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentRefResponse $result */
+    ): CommentRefResponse {
+        /** @var CommentRefResponse $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/knowledge-base/1/articles/{articleId}/comments/{commentId}',
@@ -131,7 +128,7 @@ final class KnowledgeBase1ArticlesCommentsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N09ef6171198229ad9a73a413d2271afa3ba31b9abbd6cd8a0cc9563fd721f1edCommentRefResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => CommentRefResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

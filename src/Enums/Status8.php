@@ -5,8 +5,6 @@ namespace InfobipSDK\Enums;
 
 enum Status8: string
 {
-    case CLOSED = 'CLOSED';
-    case OPEN = 'OPEN';
-    case SOLVED = 'SOLVED';
-    case WAITING = 'WAITING';
+    case UPDATEREQUESTED = 'UPDATE_REQUESTED';
+    case UPDATEREQUESTEDBYINTERNALREVIEWER = 'UPDATE_REQUESTED_BY_INTERNAL_REVIEWER';
 }

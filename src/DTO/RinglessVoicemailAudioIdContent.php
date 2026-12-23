@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\RinglessVoicemailContentType;
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class RinglessVoicemailAudioIdContent extends DTO
+{
+    #[Required]
+    public RinglessVoicemailContentType $type;
+
+    #[Length(min: 1)]
+    public string $audioId;
+}

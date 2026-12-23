@@ -5,9 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aRecordedAudioFilesResponse
-};
+use \InfobipSDK\DTO\{ApiException, RecordedAudioFilesResponse};
 use \InfobipSDK\Query\SearchVoiceIvrRecordedFilesQuery;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;
@@ -20,9 +18,9 @@ final class VoiceIvr1FilesApi extends InfobipSDK
         ?SearchVoiceIvrRecordedFilesQuery $query = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aRecordedAudioFilesResponse {
+    ): RecordedAudioFilesResponse {
         $connector = self::connection($connector);
-        /** @var N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aRecordedAudioFilesResponse $result */
+        /** @var RecordedAudioFilesResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/voice/ivr/1/files',
@@ -41,7 +39,7 @@ final class VoiceIvr1FilesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aRecordedAudioFilesResponse::class, 'application/xml' => N13d6cf838c63455fe28fcf6ab1b4447c03d816f87ce89525d3cd759ca08a7b1aRecordedAudioFilesResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ['application/json' => RecordedAudioFilesResponse::class, 'application/xml' => RecordedAudioFilesResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

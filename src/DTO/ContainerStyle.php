@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Models\DTO;
+
+final class ContainerStyle extends DTO
+{
+    public BlockStyle2 $body;
+
+    public BlockStyle2 $footer;
+
+    public BlockStyle2 $header;
+
+    public BlockStyle2 $hero;
+}

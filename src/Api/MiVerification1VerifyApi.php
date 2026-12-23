@@ -6,10 +6,8 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aePlatformErrorResponse,
-    C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aeSmvVerifyRequestDto,
-    SilentMobileVerificationResponse200, SilentMobileVerificationResponse400, SilentMobileVerificationResponse422,
-    SilentMobileVerificationResponse500
+    PlatformErrorResponse, SilentMobileVerificationResponse200, SilentMobileVerificationResponse400,
+    SilentMobileVerificationResponse422, SilentMobileVerificationResponse500, SmvVerifyRequestDto
 };
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -17,7 +15,7 @@ use \SDKRuntime\Connector;
 final class MiVerification1VerifyApi extends InfobipSDK
 {
     public static function post(
-        C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aeSmvVerifyRequestDto $body,
+        SmvVerifyRequestDto $body,
         ?Connector $connector = null,
     ): SilentMobileVerificationResponse200 {
         /** @var SilentMobileVerificationResponse200 $result */
@@ -40,7 +38,7 @@ final class MiVerification1VerifyApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => SilentMobileVerificationResponse200::class, 400 => SilentMobileVerificationResponse400::class, 401 => C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aePlatformErrorResponse::class, 403 => C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aePlatformErrorResponse::class, 422 => SilentMobileVerificationResponse422::class, 500 => SilentMobileVerificationResponse500::class],
+            responses: [200 => SilentMobileVerificationResponse200::class, 400 => SilentMobileVerificationResponse400::class, 401 => PlatformErrorResponse::class, 403 => PlatformErrorResponse::class, 422 => SilentMobileVerificationResponse422::class, 500 => SilentMobileVerificationResponse500::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

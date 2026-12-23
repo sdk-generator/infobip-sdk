@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\BatchOperationError;
+use \TypedArray\TypedCollection;
+
+final class BatchUpdateResultErrors extends TypedCollection
+{
+    protected BatchOperationError $type;
+}

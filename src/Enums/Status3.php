@@ -5,6 +5,9 @@ namespace InfobipSDK\Enums;
 
 enum Status3: string
 {
-    case COMPLETED = 'COMPLETED';
-    case DEVICEREDIRECT = 'DEVICE_REDIRECT';
+    case ACTIVE = 'ACTIVE';
+    case CANCELED = 'CANCELED';
+    case CREATED = 'CREATED';
+    case EXPIRED = 'EXPIRED';
+    case SUCCESS = 'SUCCESS';
 }

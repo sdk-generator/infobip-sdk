@@ -5,7 +5,6 @@ namespace InfobipSDK\Enums;
 
 enum Type17: string
 {
-    case MEDIA = 'MEDIA';
-    case TEXT = 'TEXT';
-    case UNSUPPORTED = 'UNSUPPORTED';
+    case ATTACHMENT = 'ATTACHMENT';
+    case INTERNAL = 'INTERNAL';
 }

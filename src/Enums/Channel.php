@@ -5,7 +5,8 @@ namespace InfobipSDK\Enums;
 
 enum Channel: string
 {
-    case MMS = 'MMS';
     case RCS = 'RCS';
-    case SMS = 'SMS';
+    case UNKNOWN = 'UNKNOWN';
+    case WEB = 'WEB';
+    case WHATSAPP = 'WHATSAPP';
 }

@@ -7,9 +7,8 @@ use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aeDcqlUseCaseRequestDto,
-    C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aePlatformErrorResponse,
-    CreateVerifyDcqlRequestResponse400, CreateVerifyDcqlRequestResponse422, CreateVerifyDcqlRequestResponse500
+    CreateVerifyDcqlRequestResponse400, CreateVerifyDcqlRequestResponse422, CreateVerifyDcqlRequestResponse500,
+    DcqlUseCaseRequestDto, PlatformErrorResponse
 };
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -17,7 +16,7 @@ use \SDKRuntime\Connector;
 final class CamaraNumberVerificationV2DcqlVerifyApi extends InfobipSDK
 {
     public static function post(
-        C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aeDcqlUseCaseRequestDto $body,
+        DcqlUseCaseRequestDto $body,
         ?Connector $connector = null,
     ): stdClass {
         /** @var stdClass $result */
@@ -40,7 +39,7 @@ final class CamaraNumberVerificationV2DcqlVerifyApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => stdClass::class, 400 => CreateVerifyDcqlRequestResponse400::class, 401 => C4fb96364cd87b1d1d15720880c5153ef26f58342e4ec03b9d5896f2251f17aePlatformErrorResponse::class, 403 => stdClass::class, 422 => CreateVerifyDcqlRequestResponse422::class, 500 => CreateVerifyDcqlRequestResponse500::class],
+            responses: [200 => stdClass::class, 400 => CreateVerifyDcqlRequestResponse400::class, 401 => PlatformErrorResponse::class, 403 => stdClass::class, 422 => CreateVerifyDcqlRequestResponse422::class, 500 => CreateVerifyDcqlRequestResponse500::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

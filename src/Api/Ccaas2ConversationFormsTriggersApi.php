@@ -6,12 +6,8 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    ApiException, N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abCreateTriggerApiRequest,
-    N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abPatchTriggerApiRequest,
-    N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse,
-    N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse,
-    N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResultPage,
-    N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abUpdateTriggerApiRequest
+    ApiException, CreateTriggerApiRequest, PatchTriggerApiRequest, StatusCodeResponse, TriggerApiResponse,
+    TriggerApiResultPage, UpdateTriggerApiRequest
 };
 use \InfobipSDK\Query\GetConversationFormTriggersQuery;
 use \SDKClient\Methods;
@@ -23,8 +19,8 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
     public static function get(
         ?GetConversationFormTriggersQuery $query = null,
         ?Connector $connector = null,
-    ): N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResultPage {
-        /** @var N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResultPage $result */
+    ): TriggerApiResultPage {
+        /** @var TriggerApiResultPage $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/2/conversation-forms/triggers',
@@ -43,17 +39,17 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResultPage::class, 400 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TriggerApiResultPage::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abCreateTriggerApiRequest $body,
+        CreateTriggerApiRequest $body,
         ?Connector $connector = null,
-    ): N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse {
-        /** @var N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse $result */
+    ): TriggerApiResponse {
+        /** @var TriggerApiResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/ccaas/2/conversation-forms/triggers',
@@ -73,7 +69,7 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse::class, 400 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TriggerApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -82,8 +78,8 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
     public static function deleteById(
         string $id,
         ?Connector $connector = null,
-    ): N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse {
-        /** @var N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse $result */
+    ): StatusCodeResponse {
+        /** @var StatusCodeResponse $result */
         $result = self::call(
             method: Methods::DELETE,
             uri: '/ccaas/2/conversation-forms/triggers/{id}',
@@ -102,7 +98,7 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -111,8 +107,8 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
     public static function getById(
         string $id,
         ?Connector $connector = null,
-    ): N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse {
-        /** @var N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse $result */
+    ): TriggerApiResponse {
+        /** @var TriggerApiResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/2/conversation-forms/triggers/{id}',
@@ -131,7 +127,7 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TriggerApiResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -139,10 +135,10 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
 
     public static function patchById(
         string $id,
-        N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abPatchTriggerApiRequest $body,
+        PatchTriggerApiRequest $body,
         ?Connector $connector = null,
-    ): N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse {
-        /** @var N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse $result */
+    ): TriggerApiResponse {
+        /** @var TriggerApiResponse $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/ccaas/2/conversation-forms/triggers/{id}',
@@ -163,7 +159,7 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse::class, 400 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TriggerApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -171,10 +167,10 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
 
     public static function putById(
         string $id,
-        N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abUpdateTriggerApiRequest $body,
+        UpdateTriggerApiRequest $body,
         ?Connector $connector = null,
-    ): N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse {
-        /** @var N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse $result */
+    ): TriggerApiResponse {
+        /** @var TriggerApiResponse $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/ccaas/2/conversation-forms/triggers/{id}',
@@ -195,7 +191,7 @@ final class Ccaas2ConversationFormsTriggersApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abTriggerApiResponse::class, 400 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N9620629c173fbd1e947e2693ffe57e0c353c3961ef0ef2018c058c14e6f698abStatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TriggerApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

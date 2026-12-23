@@ -5,5 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum Event2: string
 {
-    case BRANDSTATUSUPDATE = 'BRAND_STATUS_UPDATE';
+    case DELIVERY = 'DELIVERY';
+    case INBOUNDMESSAGE = 'INBOUND_MESSAGE';
+    case TYPINGINDICATOR = 'TYPING_INDICATOR';
 }

@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553MoConfiguration,
-    N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553MoConfigurations,
-    N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration
-};
+use \InfobipSDK\DTO\{ApiException, MoConfiguration, MoConfigurations, StoredMoConfiguration};
 use \InfobipSDK\Path\ConfigurationKeyNumberKeyPath;
 use \InfobipSDK\Query\ListConfigurationsForNumberQuery;
 use \SDKClient\Methods;
@@ -22,8 +18,8 @@ final class Numbers2NumbersSmsApi extends InfobipSDK
         string $numberKey,
         ?ListConfigurationsForNumberQuery $query = null,
         ?Connector $connector = null,
-    ): N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553MoConfigurations {
-        /** @var N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553MoConfigurations $result */
+    ): MoConfigurations {
+        /** @var MoConfigurations $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/numbers/2/numbers/{numberKey}/sms',
@@ -43,7 +39,7 @@ final class Numbers2NumbersSmsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553MoConfigurations::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => MoConfigurations::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -51,10 +47,10 @@ final class Numbers2NumbersSmsApi extends InfobipSDK
 
     public static function postByNumberKey(
         string $numberKey,
-        N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553MoConfiguration $body,
+        MoConfiguration $body,
         ?Connector $connector = null,
-    ): N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration {
-        /** @var N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration $result */
+    ): StoredMoConfiguration {
+        /** @var StoredMoConfiguration $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/numbers/2/numbers/{numberKey}/sms',
@@ -75,7 +71,7 @@ final class Numbers2NumbersSmsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => StoredMoConfiguration::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -83,10 +79,10 @@ final class Numbers2NumbersSmsApi extends InfobipSDK
 
     public static function putByNumberKey(
         string $numberKey,
-        N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration $body,
+        StoredMoConfiguration $body,
         ?Connector $connector = null,
-    ): N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration {
-        /** @var N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration $result */
+    ): StoredMoConfiguration {
+        /** @var StoredMoConfiguration $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/numbers/2/numbers/{numberKey}/sms',
@@ -107,7 +103,7 @@ final class Numbers2NumbersSmsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => StoredMoConfiguration::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -143,8 +139,8 @@ final class Numbers2NumbersSmsApi extends InfobipSDK
     public static function getByNumberKeyAndConfigurationKey(
         ConfigurationKeyNumberKeyPath $path,
         ?Connector $connector = null,
-    ): N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration {
-        /** @var N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration $result */
+    ): StoredMoConfiguration {
+        /** @var StoredMoConfiguration $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/numbers/2/numbers/{numberKey}/sms/{configurationKey}',
@@ -163,7 +159,7 @@ final class Numbers2NumbersSmsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N7c77a2c703ce12a601f120565936de62cf48d1baf9232d5411f82fc339353553StoredMoConfiguration::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => StoredMoConfiguration::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => null, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

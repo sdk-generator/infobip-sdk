@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\{
+    DocumentRequirementSpec, EmailRequirementSpec, GsmRequirementSpec, IntegerRequirementSpec, TextRequirementSpec,
+    UrlRequirementSpec
+};
+use \SDKRuntime\Attributes\Discriminator;
+use \TypedArray\TypedCollection;
+
+final class ALPHANUMERICREGISTRATION2AdditionalRequirements extends TypedCollection
+{
+    #[Discriminator('type', ['DOCUMENT' => DocumentRequirementSpec::class, 'EMAIL' => EmailRequirementSpec::class, 'GSM' => GsmRequirementSpec::class, 'INTEGER' => IntegerRequirementSpec::class, 'TEXT' => TextRequirementSpec::class, 'URL' => UrlRequirementSpec::class])]
+    protected DocumentRequirementSpec|EmailRequirementSpec|GsmRequirementSpec|IntegerRequirementSpec|TextRequirementSpec|UrlRequirementSpec $type;
+}

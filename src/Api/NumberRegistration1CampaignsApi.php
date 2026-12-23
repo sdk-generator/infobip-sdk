@@ -6,13 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseCampaign,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign,
-    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign,
-    N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException
-};
+use \InfobipSDK\DTO\{ApiException, ExternalTenDlcCampaign, PageResponseCampaign, TenDlcCampaign, TollFreeCampaign};
 use \InfobipSDK\Headers\{CreateCampaignResponse201Headers, UpdateCampaignResponse200Headers, XResourceRequestIdHeaders};
 use \InfobipSDK\Query\GetCampaignsQuery;
 use \Psr\Http\Message\ResponseInterface;
@@ -26,8 +20,8 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
     public static function get(
         ?GetCampaignsQuery $query = null,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseCampaign {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseCampaign $result */
+    ): PageResponseCampaign {
+        /** @var PageResponseCampaign $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/number-registration/1/campaigns',
@@ -46,7 +40,7 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseCampaign::class, 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => PageResponseCampaign::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -57,12 +51,12 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
      * @see CreateCampaignResponse201Headers::fromResponse() HTTP 201
      */
     public static function post(
-        N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign $body,
+        ExternalTenDlcCampaign|TenDlcCampaign|TollFreeCampaign $body,
         XResourceRequestIdHeaders $headers = new XResourceRequestIdHeaders(),
         ?Closure $onResponse = null,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign $result */
+    ): ExternalTenDlcCampaign|TenDlcCampaign|TollFreeCampaign {
+        /** @var ExternalTenDlcCampaign|TenDlcCampaign|TollFreeCampaign $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/number-registration/1/campaigns',
@@ -83,7 +77,7 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign::class, 'TOLL_FREE_NUMBER' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign::class]), 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             onResponse: $onResponse,
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -112,7 +106,7 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [204 => null, 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [204 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }
@@ -120,8 +114,8 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
     public static function getByCampaignId(
         string $campaignId,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign $result */
+    ): ExternalTenDlcCampaign|TenDlcCampaign|TollFreeCampaign {
+        /** @var ExternalTenDlcCampaign|TenDlcCampaign|TollFreeCampaign $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/number-registration/1/campaigns/{campaignId}',
@@ -140,7 +134,7 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign::class, 'TOLL_FREE_NUMBER' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign::class]), 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -152,11 +146,11 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
      */
     public static function putByCampaignId(
         string $campaignId,
-        N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign $body,
+        ExternalTenDlcCampaign|TenDlcCampaign|TollFreeCampaign $body,
         ?Closure $onResponse = null,
         ?Connector $connector = null,
-    ): N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign {
-        /** @var N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign $result */
+    ): ExternalTenDlcCampaign|TenDlcCampaign|TollFreeCampaign {
+        /** @var ExternalTenDlcCampaign|TenDlcCampaign|TollFreeCampaign $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/number-registration/1/campaigns/{campaignId}',
@@ -177,7 +171,7 @@ final class NumberRegistration1CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign::class, 'TOLL_FREE_NUMBER' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign::class]), 400 => N8b2121dcd8344af6f8ffd883d0b652fbff554e4dff3cace0de1953d2985a5758ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             onResponse: $onResponse,
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');

@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\VettingProvider;
+use \SDKRuntime\Attributes\{Pattern, Required};
+use \SDKRuntime\Models\DTO;
+
+final class CvVetImportRequest extends DTO
+{
+    #[Required]
+    public VettingProvider $type;
+
+    #[Pattern('^cv(\\|[^|]+){5}$')]
+    public string $authorizationToken;
+}

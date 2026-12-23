@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\Type18;
+use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Models\DTO;
+
+final class QuickReplyButtonApiData extends DTO
+{
+    public Type18 $type;
+
+    #[Length(min: 0, max: 25)]
+    public string $text;
+}

@@ -1,0 +1,26 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Format, Required};
+use \SDKRuntime\Models\DTO;
+
+final class SmvVerifyRequestDto extends DTO
+{
+    #[Required]
+    public string $callbackUrl;
+
+    #[Required]
+    public bool $consentGranted;
+
+    public string $deviceIp;
+
+    #[Format('int32')]
+    public int $devicePort;
+
+    #[Required]
+    public string $phoneNumber;
+
+    public string $returnUrl;
+}

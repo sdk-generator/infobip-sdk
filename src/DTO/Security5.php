@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \stdClass;
+use \InfobipSDK\Enums\CredentialsType;
+use \SDKRuntime\Models\DTO;
+
+final class Security5 extends DTO
+{
+    public string $authId;
+
+    public stdClass $credentials;
+
+    public CredentialsType $type;
+}

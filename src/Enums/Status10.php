@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Status10: int
 {
-    case N404 = 404;
+    case N400 = 400;
 }

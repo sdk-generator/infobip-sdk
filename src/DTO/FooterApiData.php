@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class FooterApiData extends DTO
+{
+    #[Required, Length(min: 0, max: 60)]
+    public string $text;
+}

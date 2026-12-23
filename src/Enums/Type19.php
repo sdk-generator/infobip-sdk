@@ -5,7 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum Type19: string
 {
-    case PHONENUMBER = 'PHONE_NUMBER';
-    case QUICKREPLY = 'QUICK_REPLY';
-    case URL = 'URL';
+    case MEDIA = 'MEDIA';
+    case TEXT = 'TEXT';
+    case UNSUPPORTED = 'UNSUPPORTED';
 }

@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError400,
-    N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError404,
-    N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719LeaderboardResponse
-};
+use \InfobipSDK\DTO\{APIError400, APIError404, ApiError, LeaderboardResponse};
 use \InfobipSDK\Query\VocalizeGetCampaignLeaderboardQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -21,8 +17,8 @@ final class Vocalize2CampaignsLeaderboardApi extends InfobipSDK
         string $campaignId,
         ?VocalizeGetCampaignLeaderboardQuery $query = null,
         ?Connector $connector = null,
-    ): N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719LeaderboardResponse {
-        /** @var N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719LeaderboardResponse $result */
+    ): LeaderboardResponse {
+        /** @var LeaderboardResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/vocalize/2/campaigns/{campaignId}/leaderboard',
@@ -33,7 +29,7 @@ final class Vocalize2CampaignsLeaderboardApi extends InfobipSDK
                     'APIKeyHeader' => [],
                 ],
             ],
-            responses: [200 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719LeaderboardResponse::class, 400 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError400::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => N1e177a7c00f43fb0cfaf8876573312572061d384022066ddec32b06770199719APIError404::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => LeaderboardResponse::class, 400 => APIError400::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => APIError404::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

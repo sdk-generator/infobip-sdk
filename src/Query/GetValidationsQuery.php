@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffffApiRisk;
+use \InfobipSDK\Enums\ApiRisk;
 use \SDKRuntime\Attributes\{Format, Items, Length, Pattern, Range};
 use \SDKRuntime\Request\QueryParams;
 
@@ -19,7 +19,7 @@ final class GetValidationsQuery extends QueryParams
 
     public bool $disposable;
 
-    public N45c843446703ba5f4438a6f721c629420452796de20bd3dd9adfccde3ed2ffffApiRisk $risk;
+    public ApiRisk $risk;
 
     public bool $roleBased;
 

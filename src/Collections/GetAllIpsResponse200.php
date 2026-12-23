@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpDetailResponse;
+use \InfobipSDK\DTO\IpDetailResponse;
 use \TypedArray\TypedCollection;
 
 final class GetAllIpsResponse200 extends TypedCollection
 {
-    protected N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpDetailResponse $type;
+    protected IpDetailResponse $type;
 }

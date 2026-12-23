@@ -1,0 +1,19 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums;
+
+enum TollFreeMessageVolume: string
+{
+    case FIVEHUNDREDTHOUSAND = 'FIVE_HUNDRED_THOUSAND';
+    case FIVEMILLION = 'FIVE_MILLION';
+    case HUNDRED = 'HUNDRED';
+    case HUNDREDTHOUSAND = 'HUNDRED_THOUSAND';
+    case ONEMILLION = 'ONE_MILLION';
+    case SEVENHUNDREDFIFTYTHOUSAND = 'SEVEN_HUNDRED_FIFTY_THOUSAND';
+    case TEN = 'TEN';
+    case TENMILLIONPLUS = 'TEN_MILLION_PLUS';
+    case TENTHOUSAND = 'TEN_THOUSAND';
+    case THOUSAND = 'THOUSAND';
+    case TWOHUNDREDFIFTYTHOUSAND = 'TWO_HUNDRED_FIFTY_THOUSAND';
+}

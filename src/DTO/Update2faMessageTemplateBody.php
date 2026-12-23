@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3PinType;
+use \InfobipSDK\Enums\PinType;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -19,10 +19,10 @@ final class Update2faMessageTemplateBody extends DTO
     public int $pinLength;
 
     #[RequestOnly]
-    public C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3PinType $pinType;
+    public PinType $pinType;
 
     #[RequestOnly]
-    public C3b21d2ffef2552e10577daa67c904ac80618665b001ef386a4faefc515e78f3RegionalOptions $regional;
+    public RegionalOptions15 $regional;
 
     #[RequestOnly]
     public string $repeatDTMF;

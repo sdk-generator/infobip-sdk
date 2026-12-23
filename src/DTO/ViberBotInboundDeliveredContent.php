@@ -1,0 +1,18 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\ViberBotInboundContentType;
+use \SDKRuntime\Models\DTO;
+
+final class ViberBotInboundDeliveredContent extends DTO
+{
+    public ViberBotInboundContentType $type;
+
+    public string $messageToken;
+
+    public int $timestamp;
+
+    public string $userId;
+}

@@ -4,9 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolAssignIpApiRequest
-};
+use \InfobipSDK\DTO\{ApiError, IpPoolAssignIpApiRequest};
 use \InfobipSDK\Path\IpIdPoolIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -16,7 +14,7 @@ final class Email1IpManagementPoolsIpsApi extends InfobipSDK
 {
     public static function postByPoolId(
         string $poolId,
-        N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolAssignIpApiRequest $body,
+        IpPoolAssignIpApiRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(

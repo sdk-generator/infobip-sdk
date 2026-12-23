@@ -1,0 +1,14 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums;
+
+enum RequestStatus: string
+{
+    case CANCELLEDBYCUSTOMER = 'CANCELLED_BY_CUSTOMER';
+    case COMPLETEDSUCCESSFULLY = 'COMPLETED_SUCCESSFULLY';
+    case FAILEDAFTERMAXRETRIES = 'FAILED_AFTER_MAX_RETRIES';
+    case FAILEDAWAITINGRETRY = 'FAILED_AWAITING_RETRY';
+    case INPROGRESS = 'IN_PROGRESS';
+    case SUBMITTED = 'SUBMITTED';
+}

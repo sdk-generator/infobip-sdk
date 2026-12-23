@@ -5,12 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, ApiException, N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteOrderRequest,
-    N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteRequest,
-    N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse,
-    N5cb8669321a9b28a95445a23a292423b19c28f831eda62032aef9c6b53da7813RouteResponsePage
-};
+use \InfobipSDK\DTO\{ApiError, ApiException, RouteOrderRequest, RouteRequest, RouteResponse, RouteResponsePage};
 use \InfobipSDK\Query\GetCallRoutesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -21,8 +16,8 @@ final class Callrouting1RoutesApi extends InfobipSDK
     public static function get(
         ?GetCallRoutesQuery $query = null,
         ?Connector $connector = null,
-    ): N5cb8669321a9b28a95445a23a292423b19c28f831eda62032aef9c6b53da7813RouteResponsePage {
-        /** @var N5cb8669321a9b28a95445a23a292423b19c28f831eda62032aef9c6b53da7813RouteResponsePage $result */
+    ): RouteResponsePage {
+        /** @var RouteResponsePage $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/callrouting/1/routes',
@@ -41,17 +36,17 @@ final class Callrouting1RoutesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N5cb8669321a9b28a95445a23a292423b19c28f831eda62032aef9c6b53da7813RouteResponsePage::class, 400 => ApiError::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => RouteResponsePage::class, 400 => ApiError::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteRequest $body,
+        RouteRequest $body,
         ?Connector $connector = null,
-    ): N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse {
-        /** @var N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse $result */
+    ): RouteResponse {
+        /** @var RouteResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/callrouting/1/routes',
@@ -71,7 +66,7 @@ final class Callrouting1RoutesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => RouteResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -80,8 +75,8 @@ final class Callrouting1RoutesApi extends InfobipSDK
     public static function deleteByRouteId(
         string $routeId,
         ?Connector $connector = null,
-    ): N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse {
-        /** @var N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse $result */
+    ): RouteResponse {
+        /** @var RouteResponse $result */
         $result = self::call(
             method: Methods::DELETE,
             uri: '/callrouting/1/routes/{routeId}',
@@ -100,7 +95,7 @@ final class Callrouting1RoutesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiError::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => RouteResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiError::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -109,8 +104,8 @@ final class Callrouting1RoutesApi extends InfobipSDK
     public static function getByRouteId(
         string $routeId,
         ?Connector $connector = null,
-    ): N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse {
-        /** @var N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse $result */
+    ): RouteResponse {
+        /** @var RouteResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/callrouting/1/routes/{routeId}',
@@ -129,7 +124,7 @@ final class Callrouting1RoutesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiError::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => RouteResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiError::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -137,10 +132,10 @@ final class Callrouting1RoutesApi extends InfobipSDK
 
     public static function patchByRouteId(
         string $routeId,
-        N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteOrderRequest $body,
+        RouteOrderRequest $body,
         ?Connector $connector = null,
-    ): N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse {
-        /** @var N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse $result */
+    ): RouteResponse {
+        /** @var RouteResponse $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/callrouting/1/routes/{routeId}',
@@ -161,7 +156,7 @@ final class Callrouting1RoutesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiError::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => RouteResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiError::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -169,10 +164,10 @@ final class Callrouting1RoutesApi extends InfobipSDK
 
     public static function putByRouteId(
         string $routeId,
-        N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteRequest $body,
+        RouteRequest $body,
         ?Connector $connector = null,
-    ): N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse {
-        /** @var N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse $result */
+    ): RouteResponse {
+        /** @var RouteResponse $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/callrouting/1/routes/{routeId}',
@@ -193,7 +188,7 @@ final class Callrouting1RoutesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N1e938b22275568ebc747d21724b50c9be18ff5770eb33c37b76fda4633c14bdeRouteResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiError::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => RouteResponse::class, 400 => ApiError::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiError::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

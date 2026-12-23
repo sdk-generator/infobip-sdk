@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Pattern, Required};
+use \SDKRuntime\Models\DTO;
+
+final class InteractiveOrderUPIPGPayUPaymentStatus extends DTO
+{
+    #[Required]
+    public string $type;
+
+    #[Pattern('[A-Za-z0-9\\-_.]{1,35}')]
+    public string $id;
+}

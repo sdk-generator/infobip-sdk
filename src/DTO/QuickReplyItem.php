@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class QuickReplyItem extends DTO
+{
+    #[Required, Length(min: 1)]
+    public string $identifier;
+
+    #[Required, Length(min: 0, max: 200)]
+    public string $title;
+}

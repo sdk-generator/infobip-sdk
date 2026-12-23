@@ -5,6 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type9: string
 {
-    case ONEND = 'ON_END';
-    case ONSTATUSCHANGE = 'ON_STATUS_CHANGE';
+    case CALLROUTING = 'CALL_ROUTING';
 }

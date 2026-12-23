@@ -5,11 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0CreateEmailTemplateRequest,
-    N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate,
-    N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplateListPage
-};
+use \InfobipSDK\DTO\{ApiError, CreateEmailTemplateRequest, EmailTemplate, EmailTemplateListPage};
 use \InfobipSDK\Query\GetEmailTemplatesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,8 +16,8 @@ final class Email1TemplatesApi extends InfobipSDK
     public static function get(
         ?GetEmailTemplatesQuery $query = null,
         ?Connector $connector = null,
-    ): N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplateListPage {
-        /** @var N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplateListPage $result */
+    ): EmailTemplateListPage {
+        /** @var EmailTemplateListPage $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/email/1/templates',
@@ -40,17 +36,17 @@ final class Email1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplateListPage::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => EmailTemplateListPage::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0CreateEmailTemplateRequest|null $body = null,
+        CreateEmailTemplateRequest|null $body = null,
         ?Connector $connector = null,
-    ): N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate {
-        /** @var N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate $result */
+    ): EmailTemplate {
+        /** @var EmailTemplate $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/email/1/templates',
@@ -70,7 +66,7 @@ final class Email1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => EmailTemplate::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -106,8 +102,8 @@ final class Email1TemplatesApi extends InfobipSDK
     public static function getByTemplateId(
         int $templateId,
         ?Connector $connector = null,
-    ): N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate {
-        /** @var N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate $result */
+    ): EmailTemplate {
+        /** @var EmailTemplate $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/email/1/templates/{templateId}',
@@ -126,7 +122,7 @@ final class Email1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => EmailTemplate::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -134,10 +130,10 @@ final class Email1TemplatesApi extends InfobipSDK
 
     public static function patchByTemplateId(
         int $templateId,
-        N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0CreateEmailTemplateRequest|null $body = null,
+        CreateEmailTemplateRequest|null $body = null,
         ?Connector $connector = null,
-    ): N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate {
-        /** @var N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate $result */
+    ): EmailTemplate {
+        /** @var EmailTemplate $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/email/1/templates/{templateId}',
@@ -158,7 +154,7 @@ final class Email1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => EmailTemplate::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -166,10 +162,10 @@ final class Email1TemplatesApi extends InfobipSDK
 
     public static function putByTemplateId(
         int $templateId,
-        N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0CreateEmailTemplateRequest|null $body = null,
+        CreateEmailTemplateRequest|null $body = null,
         ?Connector $connector = null,
-    ): N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate {
-        /** @var N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate $result */
+    ): EmailTemplate {
+        /** @var EmailTemplate $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/email/1/templates/{templateId}',
@@ -190,7 +186,7 @@ final class Email1TemplatesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplate::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => EmailTemplate::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

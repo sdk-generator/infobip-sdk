@@ -5,10 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse,
-    B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866TransferToExternalConfigApiModel
-};
+use \InfobipSDK\DTO\{ApiException, StatusResponse2, TransferToExternalConfigApiModel};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -16,8 +13,8 @@ final class CcaasVoice2TransferConfigsExternalNumberApi extends InfobipSDK
 {
     public static function get(
         ?Connector $connector = null,
-    ): B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866TransferToExternalConfigApiModel {
-        /** @var B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866TransferToExternalConfigApiModel $result */
+    ): TransferToExternalConfigApiModel {
+        /** @var TransferToExternalConfigApiModel $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/voice/2/transfer-configs/external-number',
@@ -35,17 +32,17 @@ final class CcaasVoice2TransferConfigsExternalNumberApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866TransferToExternalConfigApiModel::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TransferToExternalConfigApiModel::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusResponse2::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function put(
-        B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866TransferToExternalConfigApiModel $body,
+        TransferToExternalConfigApiModel $body,
         ?Connector $connector = null,
-    ): B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866TransferToExternalConfigApiModel {
-        /** @var B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866TransferToExternalConfigApiModel $result */
+    ): TransferToExternalConfigApiModel {
+        /** @var TransferToExternalConfigApiModel $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/ccaas/voice/2/transfer-configs/external-number',
@@ -65,7 +62,7 @@ final class CcaasVoice2TransferConfigsExternalNumberApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866TransferToExternalConfigApiModel::class, 400 => B979cda441a7c661201042835d7dc18eaec3fa68a2905164912469051f8b8866StatusResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => TransferToExternalConfigApiModel::class, 400 => StatusResponse2::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

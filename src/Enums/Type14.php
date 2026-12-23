@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type14: string
 {
-    case UserIdentityChanged = 'user_identity_changed';
+    case NUMBERPURCHASE = 'NUMBER_PURCHASE';
 }

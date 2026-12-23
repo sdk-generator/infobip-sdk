@@ -1,0 +1,18 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\Event20;
+use \SDKRuntime\Models\DTO;
+
+final class BrandVetStatusWebhookMessage extends DTO
+{
+    public BrandVetStatusWebhookContent $content;
+
+    public Event20 $event;
+
+    public BrandWebhookPlatform $platform;
+
+    public string $receivedAt;
+}

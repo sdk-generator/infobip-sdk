@@ -6,10 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{
-    ApiException, N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse,
-    N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiRequest,
-    N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse,
-    N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursResultPageApiResponse
+    ApiException, StatusCodeResponse, WorkingHoursApiRequest, WorkingHoursApiResponse, WorkingHoursResultPageApiResponse
 };
 use \InfobipSDK\Path\{IdPath0a6ac936, IdPathbd904b3b, IdPathe9fb55e6};
 use \InfobipSDK\Query\GetFilteredWorkingHoursQuery;
@@ -21,8 +18,8 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
     public static function get(
         ?GetFilteredWorkingHoursQuery $query = null,
         ?Connector $connector = null,
-    ): N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursResultPageApiResponse {
-        /** @var N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursResultPageApiResponse $result */
+    ): WorkingHoursResultPageApiResponse {
+        /** @var WorkingHoursResultPageApiResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/1/working-hours',
@@ -41,17 +38,17 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursResultPageApiResponse::class, 400 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => WorkingHoursResultPageApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
     }
 
     public static function post(
-        N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiRequest $body,
+        WorkingHoursApiRequest $body,
         ?Connector $connector = null,
-    ): N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse {
-        /** @var N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse $result */
+    ): WorkingHoursApiResponse {
+        /** @var WorkingHoursApiResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/ccaas/1/working-hours',
@@ -71,7 +68,7 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse::class, 400 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => WorkingHoursApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -80,8 +77,8 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
     public static function deleteById(
         IdPathe9fb55e6 $path,
         ?Connector $connector = null,
-    ): N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse {
-        /** @var N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse $result */
+    ): StatusCodeResponse {
+        /** @var StatusCodeResponse $result */
         $result = self::call(
             method: Methods::DELETE,
             uri: '/ccaas/1/working-hours/{id}',
@@ -100,7 +97,7 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -109,8 +106,8 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
     public static function getById(
         IdPathbd904b3b $path,
         ?Connector $connector = null,
-    ): N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse {
-        /** @var N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse $result */
+    ): WorkingHoursApiResponse {
+        /** @var WorkingHoursApiResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/ccaas/1/working-hours/{id}',
@@ -129,7 +126,7 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => WorkingHoursApiResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -137,10 +134,10 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
 
     public static function patchById(
         IdPath0a6ac936 $path,
-        N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiRequest $body,
+        WorkingHoursApiRequest $body,
         ?Connector $connector = null,
-    ): N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse {
-        /** @var N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse $result */
+    ): WorkingHoursApiResponse {
+        /** @var WorkingHoursApiResponse $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/ccaas/1/working-hours/{id}',
@@ -161,7 +158,7 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse::class, 400 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => WorkingHoursApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -169,10 +166,10 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
 
     public static function putById(
         IdPath0a6ac936 $path,
-        N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiRequest $body,
+        WorkingHoursApiRequest $body,
         ?Connector $connector = null,
-    ): N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse {
-        /** @var N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse $result */
+    ): WorkingHoursApiResponse {
+        /** @var WorkingHoursApiResponse $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/ccaas/1/working-hours/{id}',
@@ -193,7 +190,7 @@ final class Ccaas1WorkingHoursApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fWorkingHoursApiResponse::class, 400 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => N25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233fStatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => WorkingHoursApiResponse::class, 400 => StatusCodeResponse::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => StatusCodeResponse::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

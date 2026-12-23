@@ -5,7 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum Type5: string
 {
-    case ATTACHMENT = 'ATTACHMENT';
-    case INTERNAL = 'INTERNAL';
-    case JIRACOMMENT = 'JIRA_COMMENT';
+    case Client = 'client';
+    case System = 'system';
+    case User = 'user';
 }

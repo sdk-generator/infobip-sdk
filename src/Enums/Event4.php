@@ -5,5 +5,10 @@ namespace InfobipSDK\Enums;
 
 enum Event4: string
 {
-    case AICAMPAIGNBUILDER = 'AI_CAMPAIGN_BUILDER';
+    case AUDIENCEUPLOADSTATUS = 'AUDIENCE_UPLOAD_STATUS';
+    case CLICK = 'CLICK';
+    case CONSENTUPDATE = 'CONSENT_UPDATE';
+    case DELIVERY = 'DELIVERY';
+    case INBOUNDMESSAGE = 'INBOUND_MESSAGE';
+    case SEEN = 'SEEN';
 }

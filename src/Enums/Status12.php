@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Status12: int
 {
-    case N500 = 500;
+    case N422 = 422;
 }

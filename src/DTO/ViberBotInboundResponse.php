@@ -1,0 +1,19 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\ViberBotInboundResponseResults;
+use \SDKRuntime\Attributes\Format;
+use \SDKRuntime\Models\DTO;
+
+final class ViberBotInboundResponse extends DTO
+{
+    #[Format('int32')]
+    public int $messageCount;
+
+    #[Format('int32')]
+    public int $pendingMessageCount;
+
+    public ViberBotInboundResponseResults $results;
+}

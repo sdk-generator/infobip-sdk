@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1bUploadBinaryResult};
+use \InfobipSDK\DTO\{ApiException, UploadBinaryResult2};
 use \InfobipSDK\Headers\XContentIdXMediaTypeXValidityPeriodMinutesHeaders8fab959f;
 use \Psr\Http\Message\StreamInterface;
 use \SDKClient\Methods;
@@ -18,8 +18,8 @@ final class Mms1ContentApi extends InfobipSDK
         string|StreamInterface $body,
         XContentIdXMediaTypeXValidityPeriodMinutesHeaders8fab959f $headers = new XContentIdXMediaTypeXValidityPeriodMinutesHeaders8fab959f(),
         ?Connector $connector = null,
-    ): Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1bUploadBinaryResult {
-        /** @var Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1bUploadBinaryResult $result */
+    ): UploadBinaryResult2 {
+        /** @var UploadBinaryResult2 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/mms/1/content',
@@ -40,7 +40,7 @@ final class Mms1ContentApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => Faad2f34157fead7bc36bdf18ea6d8be6674c0ceb93de05135894a2bf0f2aa1bUploadBinaryResult::class, 400 => stdClass::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => UploadBinaryResult2::class, 400 => stdClass::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

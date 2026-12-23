@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2InboundTestingRequest};
+use \InfobipSDK\DTO\{ApiError, InboundTestingRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -13,7 +13,7 @@ final class Bots1TestingSendMessageApi extends InfobipSDK
 {
     public static function postByTestId(
         int $testId,
-        N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2InboundTestingRequest $body,
+        InboundTestingRequest $body,
         ?Connector $connector = null,
     ): void {
         self::call(

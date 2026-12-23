@@ -5,9 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiError, N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplatePreviewRequest
-};
+use \InfobipSDK\DTO\{ApiError, EmailTemplatePreviewRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -16,7 +14,7 @@ final class Email1TemplatesPreviewApi extends InfobipSDK
 {
     public static function postByTemplateId(
         int $templateId,
-        N39bb6975d36d214ea076d974c69ec0b82edda805f4c6bf36a3f6f7d154c98fa0EmailTemplatePreviewRequest|null $body = null,
+        EmailTemplatePreviewRequest|null $body = null,
         ?Connector $connector = null,
     ): string {
         /** @var string $result */

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fChannel;
+use \InfobipSDK\Enums\Channel2;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 
@@ -15,7 +15,7 @@ final class GetMessagesApiDeliveryReportsQuery extends QueryParams
 
     public string $campaignReferenceId;
 
-    public N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fChannel $channel;
+    public Channel2 $channel;
 
     public string $entityId;
 

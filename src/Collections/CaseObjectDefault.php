@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \stdClass;
+use \TypedArray\TypedCollection;
+
+final class CaseObjectDefault extends TypedCollection
+{
+    protected stdClass $type;
+}

@@ -6,11 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetIpPoolsResponse200;
-use \InfobipSDK\DTO\{
-    ApiError, N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolCreateApiRequest,
-    N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolDetailResponse,
-    N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolResponse
-};
+use \InfobipSDK\DTO\{ApiError, IpPoolCreateApiRequest, IpPoolDetailResponse, IpPoolResponse};
 use \InfobipSDK\Query\GetIpPoolsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -48,10 +44,10 @@ final class Email1IpManagementPoolsApi extends InfobipSDK
     }
 
     public static function post(
-        N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolCreateApiRequest $body,
+        IpPoolCreateApiRequest $body,
         ?Connector $connector = null,
-    ): N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolResponse {
-        /** @var N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolResponse $result */
+    ): IpPoolResponse {
+        /** @var IpPoolResponse $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/email/1/ip-management/pools',
@@ -71,7 +67,7 @@ final class Email1IpManagementPoolsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolResponse::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => IpPoolResponse::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -107,8 +103,8 @@ final class Email1IpManagementPoolsApi extends InfobipSDK
     public static function getByPoolId(
         string $poolId,
         ?Connector $connector = null,
-    ): N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolDetailResponse {
-        /** @var N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolDetailResponse $result */
+    ): IpPoolDetailResponse {
+        /** @var IpPoolDetailResponse $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/email/1/ip-management/pools/{poolId}',
@@ -127,7 +123,7 @@ final class Email1IpManagementPoolsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolDetailResponse::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => IpPoolDetailResponse::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -135,10 +131,10 @@ final class Email1IpManagementPoolsApi extends InfobipSDK
 
     public static function putByPoolId(
         string $poolId,
-        N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolCreateApiRequest $body,
+        IpPoolCreateApiRequest $body,
         ?Connector $connector = null,
-    ): N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolResponse {
-        /** @var N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolResponse $result */
+    ): IpPoolResponse {
+        /** @var IpPoolResponse $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/email/1/ip-management/pools/{poolId}',
@@ -159,7 +155,7 @@ final class Email1IpManagementPoolsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => N61cea6785aa06882a92b0d6cc8c922ce1d44b92bfbdfd6cde0df0f73fb2499d6IpPoolResponse::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => IpPoolResponse::class, 400 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

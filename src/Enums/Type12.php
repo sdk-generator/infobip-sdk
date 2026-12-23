@@ -5,5 +5,6 @@ namespace InfobipSDK\Enums;
 
 enum Type12: string
 {
-    case NUMBERPURCHASE = 'NUMBER_PURCHASE';
+    case FinalModel = 'final';
+    case Pending = 'pending';
 }

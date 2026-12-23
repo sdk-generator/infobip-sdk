@@ -1,0 +1,34 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\{CallDirection, RcsConvStartedTrafficType};
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class RcsConversationStartedEvent extends DTO
+{
+    #[Required]
+    public RcsConversationStartedInfo $conversation;
+
+    #[Required]
+    public CallDirection $direction;
+
+    #[Required]
+    public RcsConversationStartedEventContent $event;
+
+    #[Required]
+    public string $messageId;
+
+    #[Required]
+    public Platform $platform;
+
+    #[Required]
+    public string $sender;
+
+    #[Required]
+    public string $to;
+
+    public RcsConvStartedTrafficType $trafficType;
+}

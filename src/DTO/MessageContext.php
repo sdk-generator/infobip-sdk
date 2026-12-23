@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class MessageContext extends DTO
+{
+    #[Required, Length(min: 1)]
+    public string $replyToMessageId;
+}

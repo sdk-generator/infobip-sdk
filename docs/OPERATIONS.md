@@ -1,5 +1,9 @@
 # Infobip SDK for PHP: operations
 
+For the Runtime 4 preview, see the [generated API classes](../src/Api) and [conversation metadata example](../README.md#runtime-4-preview).
+
+## Published 0.6.0 operations
+
 1,001 operations. Each is a static method of a facade class (`InfobipSDK\...`); configure the SDK once with `InfobipOpenAPISpecificationSDK::configure()`, then call them. The same operations are available on a connection object: `Client::connect($configuration)->resource(ResourceClass::class)`.
 
 | Operation | HTTP | Path | Call |
