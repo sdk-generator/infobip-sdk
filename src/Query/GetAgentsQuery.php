@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\{AgentRole, AgentStatusGroup};
+use \InfobipSDK\Enums\{Availability, Role2, Status20};
 use \SDKRuntime\Attributes\Range;
 use \SDKRuntime\Request\QueryParams;
 
@@ -12,7 +12,7 @@ final class GetAgentsQuery extends QueryParams
 {
     public Strings $agentIds;
 
-    public AgentStatusGroup $availability;
+    public Availability $availability;
 
     public string $createdAfter;
 
@@ -33,9 +33,9 @@ final class GetAgentsQuery extends QueryParams
 
     public Strings $queueIds;
 
-    public AgentRole $role;
+    public Role2 $role;
 
-    public AgentStatusGroup $status;
+    public Status20 $status;
 
     public string $updatedAfter;
 

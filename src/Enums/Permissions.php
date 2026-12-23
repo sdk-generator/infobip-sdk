@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum CreateApiKeyRequestPermissionsItem: string
+enum Permissions: string
 {
     case N2FACLIENT = '2FA_CLIENT';
     case PUBLICAPI = 'PUBLIC_API';

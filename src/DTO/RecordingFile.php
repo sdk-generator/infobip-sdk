@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\Enums\{FileFormat, RecordingFileLocation2};
+use \InfobipSDK\Enums\{FileFormat, Location};
 use \SDKRuntime\Models\DTO;
 
 final class RecordingFile extends DTO
@@ -21,7 +21,7 @@ final class RecordingFile extends DTO
 
     public string $id;
 
-    public RecordingFileLocation2 $location;
+    public Location $location;
 
     public string $name;
 

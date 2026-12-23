@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiError, SmsRequestEnvelope, SmsResponseEnvelope};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\SendSmsMessagesContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Sms3MessagesApi extends InfobipSDK
 {
     public static function post(
         SmsRequestEnvelope $body,
-        ?Create2faApplicationContentType $contentType = null,
+        ?SendSmsMessagesContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): SmsResponseEnvelope {

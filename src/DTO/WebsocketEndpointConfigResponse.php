@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\RequestMediaStreamConfigType;
+use \InfobipSDK\Enums\ResponseMediaStreamConfigType;
 use \SDKRuntime\Models\DTO;
 
 final class WebsocketEndpointConfigResponse extends DTO
@@ -12,7 +12,7 @@ final class WebsocketEndpointConfigResponse extends DTO
 
     public string $name;
 
-    public RequestMediaStreamConfigType $type;
+    public ResponseMediaStreamConfigType $type;
 
     public string $url;
 

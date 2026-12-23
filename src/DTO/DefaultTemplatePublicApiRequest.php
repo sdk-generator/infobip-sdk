@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{EditSubCategory, Language2, NewTemplateCategory};
+use \InfobipSDK\Enums\{Category4, Language2, SubCategory};
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class DefaultTemplatePublicApiRequest extends DTO
 {
     #[Required, Length(min: 1)]
-    public NewTemplateCategory $category;
+    public Category4 $category;
 
     #[Required]
     public Language2 $language;
@@ -25,5 +25,5 @@ final class DefaultTemplatePublicApiRequest extends DTO
 
     public ValidityPeriodApiData $validityPeriod;
 
-    public EditSubCategory $subCategory;
+    public SubCategory $subCategory;
 }

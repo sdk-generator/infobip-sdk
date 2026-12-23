@@ -10,7 +10,7 @@ use \InfobipSDK\DTO\{
     Create2faEmailMessageTemplateResponse2002, Update2faEmailMessageTemplateBody,
     Update2faEmailMessageTemplateResponse200, Update2faEmailMessageTemplateResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{Create2faEmailMessageTemplateContentType, Update2faEmailMessageTemplateContentType};
 use \InfobipSDK\Path\AppIdMsgIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -21,7 +21,7 @@ final class N2fa2ApplicationsEmailMessagesApi extends InfobipSDK
     public static function postByAppId(
         string $appId,
         Create2faEmailMessageTemplateBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?Create2faEmailMessageTemplateContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Create2faEmailMessageTemplateResponse200|Create2faEmailMessageTemplateResponse2002 {
@@ -57,7 +57,7 @@ final class N2fa2ApplicationsEmailMessagesApi extends InfobipSDK
     public static function putByAppIdAndMsgId(
         AppIdMsgIdPath $path,
         Update2faEmailMessageTemplateBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?Update2faEmailMessageTemplateContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Update2faEmailMessageTemplateResponse200|Update2faEmailMessageTemplateResponse2002 {

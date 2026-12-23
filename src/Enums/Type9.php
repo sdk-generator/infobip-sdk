@@ -5,5 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum Type9: string
 {
-    case CALLROUTING = 'CALL_ROUTING';
+    case Client = 'client';
+    case System = 'system';
+    case User = 'user';
 }

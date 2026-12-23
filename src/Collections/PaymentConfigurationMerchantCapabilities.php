@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\MessagesApiMessageApplePayPaymentConfigurationMerchantCapability;
+use \InfobipSDK\Enums\MerchantCapability;
 use \TypedArray\TypedCollection;
 
 final class PaymentConfigurationMerchantCapabilities extends TypedCollection
 {
-    protected MessagesApiMessageApplePayPaymentConfigurationMerchantCapability $type;
+    protected MerchantCapability $type;
 }

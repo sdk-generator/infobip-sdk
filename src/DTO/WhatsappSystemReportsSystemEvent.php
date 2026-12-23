@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Type16;
+use \InfobipSDK\Enums\Type24;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class WhatsappSystemReportsSystemEvent extends DTO
     public string $hash;
 
     #[RequestOnly]
-    public Type16 $type;
+    public Type24 $type;
 
     #[RequestOnly]
     public string $userId;

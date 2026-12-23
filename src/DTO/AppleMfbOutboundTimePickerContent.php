@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\AppleMfbOutboundTimePickerContentImages;
-use \InfobipSDK\Enums\AppleMfbOutboundMessageContentType;
+use \InfobipSDK\Enums\Type18;
 use \SDKRuntime\Attributes\Pattern;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundTimePickerContent extends DTO
 {
-    public AppleMfbOutboundMessageContentType $type;
+    public Type18 $type;
 
     public Event $event;
 

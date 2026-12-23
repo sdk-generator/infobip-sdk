@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Type18;
+use \InfobipSDK\Enums\Type26;
 use \SDKRuntime\Attributes\{Format, Length, Range};
 use \SDKRuntime\Models\DTO;
 
 final class VoiceCallButtonApiData extends DTO
 {
-    public Type18 $type;
+    public Type26 $type;
 
     #[Format('int32'), Range(min: 1440, max: 43200)]
     public int $callValidityPeriod;

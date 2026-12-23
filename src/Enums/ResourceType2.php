@@ -5,5 +5,12 @@ namespace InfobipSDK\Enums;
 
 enum ResourceType2: string
 {
-    case Bot = 'bot';
+    case ALPHANUMERIC = 'ALPHANUMERIC';
+    case APPLERESOURCE = 'APPLE_RESOURCE';
+    case FACEBOOKRESOURCE = 'FACEBOOK_RESOURCE';
+    case KAKAORESOURCE = 'KAKAO_RESOURCE';
+    case NUMBER = 'NUMBER';
+    case OPENCHANNELRESOURCE = 'OPEN_CHANNEL_RESOURCE';
+    case RCSRESOURCE = 'RCS_RESOURCE';
+    case VIBERRESOURCE = 'VIBER_RESOURCE';
 }

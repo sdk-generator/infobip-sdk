@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{RCSSENDERLAUNCH3Requirements, Strings};
-use \InfobipSDK\Enums\NumberOfferClientType;
+use \InfobipSDK\Enums\TrafficOrigin;
 use \SDKRuntime\Attributes\{Items, Length, Required, Wire};
 use \SDKRuntime\Models\DTO;
 
@@ -29,7 +29,7 @@ final class RCSSENDERLAUNCH3 extends DTO
     public string $senderName;
 
     #[Required]
-    public NumberOfferClientType $trafficOrigin;
+    public TrafficOrigin $trafficOrigin;
 
     #[Wire('type')]
     public const string TYPE = 'RCS_SENDER_LAUNCH';

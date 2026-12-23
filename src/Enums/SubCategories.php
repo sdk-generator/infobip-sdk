@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum BillingUsageDataFilterSubCategoriesItem: string
+enum SubCategories: string
 {
     case AUDIOSTREAMING = 'AUDIO_STREAMING';
     case CONFERENCING = 'CONFERENCING';

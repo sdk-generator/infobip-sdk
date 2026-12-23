@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\TreeNodeResponseChildList;
-use \InfobipSDK\Enums\{ContentScope, ContentSource, ContentVisibility, TreeNodeType};
+use \InfobipSDK\Enums\{ContentScope, ContentSource, ContentVisibility, Type30};
 use \SDKRuntime\Attributes\{Format, NullableField, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -38,7 +38,7 @@ final class CreateContentTreeNodeResponse201 extends DTO
     public ContentSource $source;
 
     #[Required]
-    public TreeNodeType $type;
+    public Type30 $type;
 
     public ContentVisibility $visibility;
 }

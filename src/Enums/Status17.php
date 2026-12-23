@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum Status17: string
+enum Status17: int
 {
-    case ACCEPTED = 'ACCEPTED';
+    case N422 = 422;
 }

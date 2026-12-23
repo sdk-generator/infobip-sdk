@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\Event14;
+use \InfobipSDK\Enums\Event15;
 use \TypedArray\TypedCollection;
 
 final class ViberEvents extends TypedCollection
 {
-    protected Event14 $type;
+    protected Event15 $type;
 }

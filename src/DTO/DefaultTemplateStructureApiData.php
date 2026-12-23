@@ -5,7 +5,7 @@ namespace InfobipSDK\DTO;
 
 use \stdClass;
 use \InfobipSDK\Collections\DefaultTemplateStructureApiDataButtons;
-use \InfobipSDK\Enums\Type19;
+use \InfobipSDK\Enums\Type27;
 use \SDKRuntime\Attributes\{Discriminator, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -30,5 +30,5 @@ final class DefaultTemplateStructureApiData extends DTO
     public ShorteningOptionsApiData $shorteningOptions;
 
     #[ResponseOnly]
-    public Type19 $type;
+    public Type27 $type;
 }

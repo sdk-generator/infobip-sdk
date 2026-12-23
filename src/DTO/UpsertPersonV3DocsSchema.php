@@ -7,7 +7,7 @@ use \InfobipSDK\Collections\{
     Strings, UpsertPersonV3DocsSchemaComputedAttributes, UpsertPersonV3DocsSchemaContactInformation,
     UpsertPersonV3DocsSchemaCustomAttributes
 };
-use \InfobipSDK\Enums\{OriginV3, PersonTypeV3, PushApiGender};
+use \InfobipSDK\Enums\{OriginV3, PersonGenderV3, PersonTypeV3};
 use \SDKRuntime\Attributes\{Length, ResponseOnly, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -47,7 +47,7 @@ final class UpsertPersonV3DocsSchema extends DTO
     #[Length(min: 0, max: 255)]
     public string $firstName;
 
-    public PushApiGender $gender;
+    public PersonGenderV3 $gender;
 
     #[ResponseOnly]
     public int $id;

@@ -11,7 +11,7 @@ use \InfobipSDK\DTO\{
     Create2faApplicationResponse2012, Get2faApplicationResponse200, Get2faApplicationResponse2002,
     Update2faApplicationBody, Update2faApplicationResponse200, Update2faApplicationResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{Create2faApplicationContentType, Update2faApplicationContentType};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -117,7 +117,7 @@ final class N2fa2ApplicationsApi extends InfobipSDK
     public static function putByAppId(
         string $appId,
         Update2faApplicationBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?Update2faApplicationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Update2faApplicationResponse200|Update2faApplicationResponse2002 {

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Gender;
+use \InfobipSDK\Enums\Gender2;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +21,7 @@ final class CamaraKycMatchRequestDto extends DTO
 
     public string $familyNameAtBirth;
 
-    public Gender $gender;
+    public Gender2 $gender;
 
     public string $givenName;
 

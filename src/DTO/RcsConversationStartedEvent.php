@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{CallDirection, RcsConvStartedTrafficType};
+use \InfobipSDK\Enums\{RcsConvStartedTrafficType, RcsConversationDirection};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class RcsConversationStartedEvent extends DTO
     public RcsConversationStartedInfo $conversation;
 
     #[Required]
-    public CallDirection $direction;
+    public RcsConversationDirection $direction;
 
     #[Required]
     public RcsConversationStartedEventContent $event;

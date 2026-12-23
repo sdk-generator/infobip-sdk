@@ -10,7 +10,7 @@ use \InfobipSDK\DTO\{
     CreateACustomAttributeResponse2002, GetAListOfCustomAttributesResponse200, GetAListOfCustomAttributesResponse2002,
     GetASingleCustomAttributeResponse200, GetASingleCustomAttributeResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\CreateACustomAttributeContentType;
 use \InfobipSDK\Query\GetAListOfCustomAttributesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -52,7 +52,7 @@ final class People2CustomAttributesApi extends InfobipSDK
 
     public static function post(
         CreateACustomAttributeBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?CreateACustomAttributeContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): CreateACustomAttributeResponse200|CreateACustomAttributeResponse2002 {

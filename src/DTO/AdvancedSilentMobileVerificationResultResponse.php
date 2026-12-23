@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{Result, Status4};
+use \InfobipSDK\Enums\{Result, Status9};
 use \SDKRuntime\Models\DTO;
 
 final class AdvancedSilentMobileVerificationResultResponse extends DTO
@@ -12,7 +12,7 @@ final class AdvancedSilentMobileVerificationResultResponse extends DTO
 
     public Result $result;
 
-    public Status4 $status;
+    public Status9 $status;
 
     public string $token;
 }

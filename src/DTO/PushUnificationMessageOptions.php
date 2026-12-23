@@ -4,7 +4,10 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\PushUnificationMessageOptionsCustomPayload;
-use \InfobipSDK\Enums\{InAppExpirationTimeUnit, InAppStyle, PushOutboundContentOptionsInboxMessageExpirationTimeUnit};
+use \InfobipSDK\Enums\{
+    PushOutboundContentOptionsInAppExpirationTimeUnit, PushOutboundContentOptionsInAppStyle,
+    PushOutboundContentOptionsInboxMessageExpirationTimeUnit
+};
 use \SDKRuntime\Attributes\{Format, Length, Range};
 use \SDKRuntime\Models\DTO;
 
@@ -37,11 +40,11 @@ final class PushUnificationMessageOptions extends DTO
     #[Range(min: 0)]
     public int $mirroredPushExpirationPeriod;
 
-    public InAppExpirationTimeUnit $mirroredPushExpirationTimeUnit;
+    public PushOutboundContentOptionsInAppExpirationTimeUnit $mirroredPushExpirationTimeUnit;
 
     public string $mirroredPushOpenTitle;
 
-    public InAppStyle $mirroredPushStyle;
+    public PushOutboundContentOptionsInAppStyle $mirroredPushStyle;
 
     public PrimaryButtonAction $onTapButtonAction;
 

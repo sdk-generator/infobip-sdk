@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{Code3, Message8, Status12};
+use \InfobipSDK\Enums\{Code3, Message8, Status17};
 use \SDKRuntime\Models\DTO;
 
 final class NumberRecyclingCheckResponse422 extends DTO
@@ -12,5 +12,5 @@ final class NumberRecyclingCheckResponse422 extends DTO
 
     public Message8 $message;
 
-    public Status12 $status;
+    public Status17 $status;
 }

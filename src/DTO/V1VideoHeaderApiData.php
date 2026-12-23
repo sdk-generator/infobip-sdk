@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\MessagesApiTemplateHeaderType;
+use \InfobipSDK\Enums\Format2;
 use \SDKRuntime\Models\DTO;
 
 final class V1VideoHeaderApiData extends DTO
 {
-    public MessagesApiTemplateHeaderType $format;
+    public Format2 $format;
 }

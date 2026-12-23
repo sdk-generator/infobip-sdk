@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\RecordingType;
+use \InfobipSDK\Enums\MediaTypeApiModel;
 use \SDKRuntime\Attributes\{Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -19,7 +19,7 @@ final class AccountRecordingConfigApiModel extends DTO
     public bool $inbound;
 
     #[Required]
-    public RecordingType $mediaType;
+    public MediaTypeApiModel $mediaType;
 
     public bool $outbound;
 }

@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\Event12;
+use \InfobipSDK\Enums\Event13;
 use \TypedArray\TypedCollection;
 
 final class RCS2Events extends TypedCollection
 {
-    protected Event12 $type;
+    protected Event13 $type;
 }

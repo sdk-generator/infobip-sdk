@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\RecipientType;
+use \InfobipSDK\Enums\IysRecipientType;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class TurkeyIysOptions2 extends DTO
     public int $brandCode;
 
     #[Required]
-    public RecipientType $recipientType;
+    public IysRecipientType $recipientType;
 }

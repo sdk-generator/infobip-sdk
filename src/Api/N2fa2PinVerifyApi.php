@@ -9,7 +9,7 @@ use \InfobipSDK\DTO\{
     ApiException, ApiException4, Verify2faPhoneNumberBody, Verify2faPhoneNumberResponse200,
     Verify2faPhoneNumberResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\Verify2faPhoneNumberContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -19,7 +19,7 @@ final class N2fa2PinVerifyApi extends InfobipSDK
     public static function postByPinId(
         string $pinId,
         Verify2faPhoneNumberBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?Verify2faPhoneNumberContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Verify2faPhoneNumberResponse200|Verify2faPhoneNumberResponse2002 {

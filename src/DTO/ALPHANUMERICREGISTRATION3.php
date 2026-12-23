@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{ALPHANUMERICREGISTRATION3Requirements, Strings};
-use \InfobipSDK\Enums\{MessagesApiTrafficType, NumberOfferClientType};
+use \InfobipSDK\Enums\{TrafficOrigin, TrafficType};
 use \SDKRuntime\Attributes\{Items, Length, Required, Wire};
 use \SDKRuntime\Models\DTO;
 
@@ -26,9 +26,9 @@ final class ALPHANUMERICREGISTRATION3 extends DTO
     #[Required, Length(min: 3, max: 11)]
     public string $senderName;
 
-    public NumberOfferClientType $trafficOrigin;
+    public TrafficOrigin $trafficOrigin;
 
-    public MessagesApiTrafficType $trafficType;
+    public TrafficType $trafficType;
 
     #[Wire('type')]
     public const string TYPE = 'ALPHANUMERIC_REGISTRATION';

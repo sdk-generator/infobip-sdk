@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{MessagesApiMessageOrderCurrency, MessagesApiMessageOrderType};
+use \InfobipSDK\Enums\{OrderCurrency, OrderType};
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,10 +13,10 @@ final class TemplateOrderDetailsActionContent extends DTO
     public InteractiveOrderDetailsOrder $order;
 
     #[Required]
-    public MessagesApiMessageOrderCurrency $orderCurrency;
+    public OrderCurrency $orderCurrency;
 
     #[Required]
-    public MessagesApiMessageOrderType $orderType;
+    public OrderType $orderType;
 
     #[Discriminator('type', ['BRAZIL_BOLETO' => InteractiveOrderBrazilBoletoPaymentDetails::class, 'BRAZIL_LINK' => InteractiveOrderBrazilLinkPaymentDetails::class, 'BRAZIL_PAYMENTS' => InteractiveOrderBrazilPaymentsDetails::class, 'BRAZIL_PIX_DC' => InteractiveOrderBrazilPixDcPaymentDetails::class, 'PG_PAYU' => InteractiveOrderUPIPGPayUPaymentDetails::class, 'PG_RAZORPAY' => InteractiveOrderUPIPGRazorpayPaymentDetails::class, 'UPI_INTENT' => InteractiveOrderUPIIntentPaymentDetails::class, 'UPI_LINK' => InteractiveOrderUPILinkPaymentDetails::class]), Required]
     public InteractiveOrderBrazilBoletoPaymentDetails|InteractiveOrderBrazilLinkPaymentDetails|InteractiveOrderBrazilPaymentsDetails|InteractiveOrderBrazilPixDcPaymentDetails|InteractiveOrderUPIIntentPaymentDetails|InteractiveOrderUPILinkPaymentDetails|InteractiveOrderUPIPGPayUPaymentDetails|InteractiveOrderUPIPGRazorpayPaymentDetails $payment;

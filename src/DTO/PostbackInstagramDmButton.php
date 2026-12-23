@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\LiveChatButtonResponsePayloadType;
+use \InfobipSDK\Enums\InstagramDmButtonType;
 use \SDKRuntime\Models\DTO;
 
 final class PostbackInstagramDmButton extends DTO
 {
-    public LiveChatButtonResponsePayloadType $type;
+    public InstagramDmButtonType $type;
 
     public string $postback;
 

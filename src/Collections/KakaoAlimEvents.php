@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\Event6;
+use \InfobipSDK\Enums\Event7;
 use \TypedArray\TypedCollection;
 
 final class KakaoAlimEvents extends TypedCollection
 {
-    protected Event6 $type;
+    protected Event7 $type;
 }

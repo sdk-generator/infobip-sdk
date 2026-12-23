@@ -4,14 +4,14 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\NumberResourceFilterCapabilities;
-use \InfobipSDK\Enums\IbResourceType;
+use \InfobipSDK\Enums\ResourceType2;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class NumberResourceFilter extends DTO
 {
     #[Required]
-    public IbResourceType $resourceType;
+    public ResourceType2 $resourceType;
 
     public NumberResourceFilterCapabilities $capabilities;
 

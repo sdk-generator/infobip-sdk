@@ -6,4 +6,5 @@ namespace InfobipSDK\Enums;
 enum Event6: string
 {
     case DELIVERY = 'DELIVERY';
+    case INBOUNDMESSAGE = 'INBOUND_MESSAGE';
 }

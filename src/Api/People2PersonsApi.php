@@ -11,7 +11,7 @@ use \InfobipSDK\DTO\{
     PartialPersonUpdateResponse200, PartialPersonUpdateResponse2002, UpdateAPersonBody, UpdateAPersonResponse200,
     UpdateAPersonResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{CreateANewPersonContentType, UpdateAPersonContentType};
 use \InfobipSDK\Query\{GetASinglePersonOrAListOfPeopleQuery, IdentifierSenderTypeQuerye8ab03e5};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -115,7 +115,7 @@ final class People2PersonsApi extends InfobipSDK
 
     public static function post(
         CreateANewPersonBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?CreateANewPersonContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): CreateANewPersonResponse200|CreateANewPersonResponse2002 {
@@ -150,7 +150,7 @@ final class People2PersonsApi extends InfobipSDK
     public static function put(
         UpdateAPersonBody|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?UpdateAPersonContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): UpdateAPersonResponse200|UpdateAPersonResponse2002 {

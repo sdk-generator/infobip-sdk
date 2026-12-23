@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\RichContentFreeFormButtonType;
+use \InfobipSDK\Enums\TextAndImageButtonType;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class UrlTextAndImageButton extends DTO
 {
     #[Required]
-    public RichContentFreeFormButtonType $type;
+    public TextAndImageButtonType $type;
 
     #[Length(min: 1, max: 14)]
     public string $name;

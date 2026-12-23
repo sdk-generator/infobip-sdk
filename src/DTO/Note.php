@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \stdClass;
-use \InfobipSDK\Enums\Type7;
+use \InfobipSDK\Enums\Type11;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class Note extends DTO
     public string $id;
 
     #[Required]
-    public Type7 $type;
+    public Type11 $type;
 }

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{AdvancedTtsApiRequest, ApiException, StandardVoiceResponse2};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\SendAdvancedVoiceTtsContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Tts3AdvancedApi extends InfobipSDK
 {
     public static function post(
         AdvancedTtsApiRequest $body,
-        ?Create2faApplicationContentType $contentType = null,
+        ?SendAdvancedVoiceTtsContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): StandardVoiceResponse2 {

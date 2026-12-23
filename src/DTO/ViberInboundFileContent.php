@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Type2;
+use \InfobipSDK\Enums\ViberInboundMessageContentType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class ViberInboundFileContent extends DTO
     public string $trackingData;
 
     #[Required]
-    public Type2 $type;
+    public ViberInboundMessageContentType $type;
 
     public string $url;
 }

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiException, MmsAdvancedRequest, SendResult};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\SendMmsMessageContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Mms1AdvancedApi extends InfobipSDK
 {
     public static function post(
         MmsAdvancedRequest $body,
-        ?Create2faApplicationContentType $contentType = null,
+        ?SendMmsMessageContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): SendResult {

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\VoiceChannel;
+use \InfobipSDK\Enums\Channel3;
 use \SDKRuntime\Models\DTO;
 
 final class VoiceChannelSetup extends DTO
@@ -12,7 +12,7 @@ final class VoiceChannelSetup extends DTO
 
     public string $applicationId;
 
-    public VoiceChannel $channel;
+    public Channel3 $channel;
 
     public string $entityId;
 }

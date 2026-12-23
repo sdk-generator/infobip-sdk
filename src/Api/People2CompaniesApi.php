@@ -10,7 +10,7 @@ use \InfobipSDK\DTO\{
     GetASingleCompanyByNameOrAListOfCompaniesResponse200, GetASingleCompanyByNameOrAListOfCompaniesResponse2002,
     UpdateCompanyBody, UpdateCompanyResponse200, UpdateCompanyResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\CreateCompanyContentType;
 use \InfobipSDK\Query\{DeleteCompanyQuery, GetASingleCompanyByNameOrAListOfCompaniesQuery, UpdateCompanyQuery};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -114,7 +114,7 @@ final class People2CompaniesApi extends InfobipSDK
 
     public static function post(
         CreateCompanyBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?CreateCompanyContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): CreateCompanyResponse200|CreateCompanyResponse2002 {

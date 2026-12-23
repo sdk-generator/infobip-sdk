@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum Profile3EnabledSSLProtocolsItem: string
+enum EnabledSSLProtocols: string
 {
     case TLSv12 = 'TLSv1.2';
     case TLSv13 = 'TLSv1.3';

@@ -5,6 +5,9 @@ namespace InfobipSDK\Enums;
 
 enum Status8: string
 {
-    case UPDATEREQUESTED = 'UPDATE_REQUESTED';
-    case UPDATEREQUESTEDBYINTERNALREVIEWER = 'UPDATE_REQUESTED_BY_INTERNAL_REVIEWER';
+    case ACTIVE = 'ACTIVE';
+    case CANCELED = 'CANCELED';
+    case CREATED = 'CREATED';
+    case EXPIRED = 'EXPIRED';
+    case SUCCESS = 'SUCCESS';
 }

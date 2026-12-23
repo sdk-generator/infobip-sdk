@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{PrefilledMessageAuditStatusEnum, TikTokReferralSourceType};
+use \InfobipSDK\Enums\{TikTokReferralSourceStatus, TikTokReferralSourceType};
 use \SDKRuntime\Models\DTO;
 
 final class TikTokReferral extends DTO
@@ -16,7 +16,7 @@ final class TikTokReferral extends DTO
 
     public string $sourceName;
 
-    public PrefilledMessageAuditStatusEnum $sourceStatus;
+    public TikTokReferralSourceStatus $sourceStatus;
 
     public TikTokReferralSourceType $sourceType;
 

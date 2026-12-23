@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{Alignment, AspectMode, ComponentImageSize, ComponentType4, Gravity, Spacing};
+use \InfobipSDK\Enums\{Alignment, AspectMode, ComponentType4, Gravity, ImageSize2, Spacing};
 use \SDKRuntime\Attributes\{Discriminator, Format, Length, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -27,7 +27,7 @@ final class ImageComponent extends DTO
 
     public Spacing $margin;
 
-    public ComponentImageSize $size;
+    public ImageSize2 $size;
 
     public ComponentType4 $type;
 

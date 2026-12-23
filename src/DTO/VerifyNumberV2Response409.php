@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{Code7, Message9, Status14};
+use \InfobipSDK\Enums\{Code7, Message9, Status19};
 use \SDKRuntime\Models\DTO;
 
 final class VerifyNumberV2Response409 extends DTO
@@ -12,5 +12,5 @@ final class VerifyNumberV2Response409 extends DTO
 
     public Message9 $message;
 
-    public Status14 $status;
+    public Status19 $status;
 }

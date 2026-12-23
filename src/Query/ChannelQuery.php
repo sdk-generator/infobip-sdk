@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\VoiceChannel;
+use \InfobipSDK\Enums\Channel3;
 use \SDKRuntime\Request\QueryParams;
 
 final class ChannelQuery extends QueryParams
 {
-    public VoiceChannel $channel;
+    public Channel3 $channel;
 }

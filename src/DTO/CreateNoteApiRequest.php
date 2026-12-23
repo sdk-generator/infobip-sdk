@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \stdClass;
-use \InfobipSDK\Enums\Type17;
+use \InfobipSDK\Enums\Type25;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class CreateNoteApiRequest extends DTO
     #[Required]
     public stdClass $content;
 
-    public Type17 $type;
+    public Type25 $type;
 }

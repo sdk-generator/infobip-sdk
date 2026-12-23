@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{NumberMap, StringMap};
-use \InfobipSDK\Enums\MachineDetectionResult2;
+use \InfobipSDK\Enums\DetectionResult;
 use \SDKRuntime\Models\DTO;
 
 final class MachineDetectionProperties extends DTO
@@ -13,5 +13,5 @@ final class MachineDetectionProperties extends DTO
 
     public StringMap $customData;
 
-    public MachineDetectionResult2 $detectionResult;
+    public DetectionResult $detectionResult;
 }

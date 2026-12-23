@@ -5,5 +5,8 @@ namespace InfobipSDK\Enums;
 
 enum Event18: string
 {
-    case BRANDAUTHUPDATE = 'BRAND_AUTH_UPDATE';
+    case CLICK = 'CLICK';
+    case DELIVERY = 'DELIVERY';
+    case INBOUNDMESSAGE = 'INBOUND_MESSAGE';
+    case TEMPLATEUPDATE = 'TEMPLATE_UPDATE';
 }

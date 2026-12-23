@@ -7,5 +7,4 @@ enum Gender: string
 {
     case FEMALE = 'FEMALE';
     case MALE = 'MALE';
-    case OTHER = 'OTHER';
 }

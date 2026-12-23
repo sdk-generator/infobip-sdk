@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\DeliveryDay;
+use \InfobipSDK\Enums\AllowedDay;
 use \TypedArray\TypedCollection;
 
 final class AllowedTimeWindowDays extends TypedCollection
 {
-    protected DeliveryDay $type;
+    protected AllowedDay $type;
 }

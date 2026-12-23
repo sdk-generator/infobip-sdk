@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\MessagesApiMessageCardOptionsHeightEnum;
+use \InfobipSDK\Enums\Height3;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class CardMedia2 extends DTO
     public CardResourceSchema $file;
 
     #[Required]
-    public MessagesApiMessageCardOptionsHeightEnum $height;
+    public Height3 $height;
 
     public Resource $thumbnail;
 }

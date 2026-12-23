@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\{Language, Provider};
+use \InfobipSDK\Enums\{Language, Provider2};
 use \SDKRuntime\Attributes\{Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -18,7 +18,7 @@ final class Transcription extends DTO
     public Language $language;
 
     #[Pattern('GOOGLE|AZURE|DEEPGRAM|SONIOX')]
-    public Provider $provider;
+    public Provider2 $provider;
 
     public bool $sendInterimResults;
 }

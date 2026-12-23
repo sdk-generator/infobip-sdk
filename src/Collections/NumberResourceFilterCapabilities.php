@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\MessageType;
+use \InfobipSDK\Enums\NumberResourceCapabilityChannelDocs;
 use \TypedArray\TypedCollection;
 
 final class NumberResourceFilterCapabilities extends TypedCollection
 {
-    protected MessageType $type;
+    protected NumberResourceCapabilityChannelDocs $type;
 }

@@ -9,7 +9,7 @@ use \InfobipSDK\DTO\{
     ApiException, ApiException4, Resend2faPinCodeOverVoiceBody, Resend2faPinCodeOverVoiceResponse200,
     Resend2faPinCodeOverVoiceResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\Resend2faPinCodeOverVoiceContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -19,7 +19,7 @@ final class N2fa2PinResendVoiceApi extends InfobipSDK
     public static function postByPinId(
         string $pinId,
         Resend2faPinCodeOverVoiceBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?Resend2faPinCodeOverVoiceContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Resend2faPinCodeOverVoiceResponse200|Resend2faPinCodeOverVoiceResponse2002 {

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{Category2, Language2, Status};
+use \InfobipSDK\Enums\{Category2, Language2, Status4};
 use \SDKRuntime\Models\DTO;
 
 final class TemplateResponse extends DTO
@@ -18,7 +18,7 @@ final class TemplateResponse extends DTO
 
     public string $name;
 
-    public Status $status;
+    public Status4 $status;
 
     public V1TemplateStructureApiData $structure;
 }

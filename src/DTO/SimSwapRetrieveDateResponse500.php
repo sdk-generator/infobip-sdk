@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{Code4, Message4, Status13};
+use \InfobipSDK\Enums\{Code4, Message4, Status18};
 use \SDKRuntime\Models\DTO;
 
 final class SimSwapRetrieveDateResponse500 extends DTO
@@ -12,5 +12,5 @@ final class SimSwapRetrieveDateResponse500 extends DTO
 
     public Message4 $message;
 
-    public Status13 $status;
+    public Status18 $status;
 }

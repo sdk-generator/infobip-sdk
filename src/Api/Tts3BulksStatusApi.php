@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiException, BulkStatusRequest, BulkStatusResponse2};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\ManageSentBulksStatusContentType;
 use \InfobipSDK\Query\BulkIdQuery2cd96447;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -49,7 +49,7 @@ final class Tts3BulksStatusApi extends InfobipSDK
     public static function put(
         BulkIdQuery2cd96447 $query,
         BulkStatusRequest $body,
-        ?Create2faApplicationContentType $contentType = null,
+        ?ManageSentBulksStatusContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): BulkStatusResponse2 {

@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Status16;
+use \InfobipSDK\Enums\Result4;
 use \SDKRuntime\Models\DTO;
 
 final class SynchronousSilentMobileVerificationResponse500 extends DTO
 {
     public ?ErrorDto $error;
 
-    public Status16 $result;
+    public Result4 $result;
 
     public string $token;
 }

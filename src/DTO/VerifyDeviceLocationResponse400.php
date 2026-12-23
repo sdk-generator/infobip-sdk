@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{Code, Message, Status10};
+use \InfobipSDK\Enums\{Code, Message, Status15};
 use \SDKRuntime\Models\DTO;
 
 final class VerifyDeviceLocationResponse400 extends DTO
@@ -12,5 +12,5 @@ final class VerifyDeviceLocationResponse400 extends DTO
 
     public Message $message;
 
-    public Status10 $status;
+    public Status15 $status;
 }

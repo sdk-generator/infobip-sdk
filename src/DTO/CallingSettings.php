@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{CallIconVisibility, RouteStatus};
+use \InfobipSDK\Enums\{CallIconVisibility, CallbackPermissionStatus, CallingStatus};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,8 +13,8 @@ final class CallingSettings extends DTO
     public CallIconVisibility $callIconVisibility;
 
     #[Required]
-    public RouteStatus $callbackPermissionStatus;
+    public CallbackPermissionStatus $callbackPermissionStatus;
 
     #[Required]
-    public RouteStatus $status;
+    public CallingStatus $status;
 }

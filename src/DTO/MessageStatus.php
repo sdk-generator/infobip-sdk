@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\IpCoreGeneralStatus;
+use \InfobipSDK\Enums\MessageGeneralStatus;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class MessageStatus extends DTO
     #[Format('int32')]
     public int $groupId;
 
-    public IpCoreGeneralStatus $groupName;
+    public MessageGeneralStatus $groupName;
 
     #[Format('int32')]
     public int $id;

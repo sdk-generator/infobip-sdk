@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{LiveChatButtonResponsePayloadType, LiveChatInboundMessageContentType};
+use \InfobipSDK\Enums\{ButtonPayloadType, LiveChatInboundMessageContentType};
 use \SDKRuntime\Models\DTO;
 
 final class LiveChatButtonReplyInboundMessageContent extends DTO
 {
     public LiveChatInboundMessageContentType $type;
 
-    public LiveChatButtonResponsePayloadType $buttonPayloadType;
+    public ButtonPayloadType $buttonPayloadType;
 
     public string $payload;
 

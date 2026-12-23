@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\Profile3EnabledSSLProtocolsItem;
+use \InfobipSDK\Enums\EnabledSSLProtocols;
 use \TypedArray\TypedCollection;
 
 final class Profile3EnabledSSLProtocols extends TypedCollection
 {
-    protected Profile3EnabledSSLProtocolsItem $type;
+    protected EnabledSSLProtocols $type;
 }

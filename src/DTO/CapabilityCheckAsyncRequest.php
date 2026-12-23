@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\NotifyContentType;
 use \SDKRuntime\Attributes\{Items, Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class CapabilityCheckAsyncRequest extends DTO
 {
-    public Create2faApplicationContentType $notifyContentType;
+    public NotifyContentType $notifyContentType;
 
     public string $notifyUrl;
 

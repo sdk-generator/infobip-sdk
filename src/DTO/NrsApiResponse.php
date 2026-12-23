@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{ApiRisk, ResponseStatus};
+use \InfobipSDK\Enums\{ResponseStatus, RiskLevel};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -20,7 +20,7 @@ final class NrsApiResponse extends DTO
     #[Required]
     public string $requestId;
 
-    public ?ApiRisk $riskLevel;
+    public ?RiskLevel $riskLevel;
 
     #[Required]
     public ResponseStatus $status;

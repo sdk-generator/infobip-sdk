@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\{FactSortField, SortDirection};
+use \InfobipSDK\Enums\{Direction, FactSortField};
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 
 final class GetFactsQuery extends QueryParams
 {
-    public SortDirection $direction;
+    public Direction $direction;
 
     public FactSortField $orderBy;
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \stdClass;
-use \InfobipSDK\Enums\{AuthorType, CallDirection, ContentType2, MessageChannel};
+use \InfobipSDK\Enums\{AuthorType, ContentType2, MessageChannel, MessageDirection};
 use \SDKRuntime\Models\DTO;
 
 final class MessageApiResponse extends DTO
@@ -23,7 +23,7 @@ final class MessageApiResponse extends DTO
 
     public string $createdAt;
 
-    public CallDirection $direction;
+    public MessageDirection $direction;
 
     public string $from;
 

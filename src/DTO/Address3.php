@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Direction;
+use \InfobipSDK\Enums\Direction2;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class Address3 extends DTO
     #[Required, Length(min: 2, max: 2)]
     public string $countryCode;
 
-    public Direction $direction;
+    public Direction2 $direction;
 
     #[Required, Length(min: 0, max: 100)]
     public string $name;

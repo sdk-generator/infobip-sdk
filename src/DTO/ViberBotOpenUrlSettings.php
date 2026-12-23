@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Enums\{
-    ContentScope, ViberBotOpenUrlMediaType, ViberBotOpenUrlSettingsActionButton, ViberBotOpenUrlSettingsFooterType,
-    ViberBotOpenUrlSettingsMode, ViberBotOpenUrlSettingsTitleType
+    ViberBotOpenUrlMediaType, ViberBotOpenUrlSettingsActionButton, ViberBotOpenUrlSettingsFooterType,
+    ViberBotOpenUrlSettingsMode, ViberBotOpenUrlSettingsTitleType, ViberBotOpenUrlType
 };
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
@@ -30,7 +30,7 @@ final class ViberBotOpenUrlSettings extends DTO
 
     public ViberBotOpenUrlMediaType $openUrlMediaType;
 
-    public ContentScope $openUrlType;
+    public ViberBotOpenUrlType $openUrlType;
 
     public ViberBotOpenUrlSettingsTitleType $titleType;
 }

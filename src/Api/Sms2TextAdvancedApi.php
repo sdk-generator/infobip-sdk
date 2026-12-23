@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiException, SMSResponse, SMSTextualRequest};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\SendSmsMessageContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Sms2TextAdvancedApi extends InfobipSDK
 {
     public static function post(
         SMSTextualRequest $body,
-        ?Create2faApplicationContentType $contentType = null,
+        ?SendSmsMessageContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): SMSResponse {

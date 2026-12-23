@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\ConferenceFinalState;
+use \InfobipSDK\Enums\ParticipantState;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -24,5 +24,5 @@ final class Participant extends DTO
     #[Discriminator('type', ['ADVISOR' => AdvisorRole::class, 'AUDITOR' => AuditorRole::class, 'DEFAULT' => DefaultRole::class, 'LISTENER' => ListenerRole::class, 'MONITOR' => MonitorRole::class])]
     public AdvisorRole|AuditorRole|DefaultRole|ListenerRole|MonitorRole $role;
 
-    public ConferenceFinalState $state;
+    public ParticipantState $state;
 }

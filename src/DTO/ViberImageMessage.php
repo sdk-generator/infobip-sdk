@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\MessagesApiTrafficType;
+use \InfobipSDK\Enums\Label;
 use \SDKRuntime\Attributes\{Length, Pattern, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -26,7 +26,7 @@ final class ViberImageMessage extends DTO
     #[Required, Length(min: 2, max: 20)]
     public string $from;
 
-    public MessagesApiTrafficType $label;
+    public Label $label;
 
     #[Length(min: 1, max: 50)]
     public string $messageId;

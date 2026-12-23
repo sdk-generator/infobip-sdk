@@ -12,7 +12,7 @@ use \InfobipSDK\DTO\{
     BatchPeopleUpdateResponse200, BatchPeopleUpdateResponse2002, BatchPeopleUpdateResponse207,
     BatchPeopleUpdateResponse2072
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{BatchPeopleCreateContentType, BatchPeopleDeleteContentType};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -21,7 +21,7 @@ final class People2PersonsBatchApi extends InfobipSDK
 {
     public static function delete(
         BatchPeopleDeleteBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?BatchPeopleDeleteContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): BatchPeopleDeleteResponse200|BatchPeopleDeleteResponse2002|BatchPeopleDeleteResponse207|BatchPeopleDeleteResponse2072 {
@@ -88,7 +88,7 @@ final class People2PersonsBatchApi extends InfobipSDK
 
     public static function post(
         BatchPeopleCreateBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?BatchPeopleCreateContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): BatchPeopleCreateResponse200|BatchPeopleCreateResponse2002|BatchPeopleCreateResponse207|BatchPeopleCreateResponse2072 {

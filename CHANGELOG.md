@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Use `Group` for `AgentStatus::$group`. The wire values are unchanged.
 - Correct the local Infobip contract for working hours. POST, PATCH and PUT now send a `WorkWeek` with seven typed days. Responses use the same structure.
 - Use `InfobipSDK\Api` operations and Runtime 4. PATCH and PUT conversation metadata accept a non-empty `stdClass` and return `InfobipSDK\DTO\StatusCodeResponse`.
 - Share equivalent status responses across qualified schema names. Preserve distinct types for incompatible schemas and union branches.

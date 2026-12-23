@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{IamCompanyV2CustomAttributes, IamCompanyV2ServiceData, Strings};
-use \InfobipSDK\Enums\PublicIamOrigin;
+use \InfobipSDK\Enums\IamOrigin;
 use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -38,7 +38,7 @@ final class CreateCompanyResponse200 extends DTO
     public string $modifiedAt;
 
     #[ResponseOnly]
-    public PublicIamOrigin $modifiedFrom;
+    public IamOrigin $modifiedFrom;
 
     #[Required, Length(min: 0, max: 255)]
     public string $name;
@@ -47,7 +47,7 @@ final class CreateCompanyResponse200 extends DTO
     public string $notes;
 
     #[ResponseOnly]
-    public PublicIamOrigin $origin;
+    public IamOrigin $origin;
 
     #[Length(min: 0, max: 255)]
     public string $region;

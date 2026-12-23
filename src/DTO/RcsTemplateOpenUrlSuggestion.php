@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{OpenUrlApplicationType, SuggestionType, WebviewViewModeType};
+use \InfobipSDK\Enums\{OpenUrlApplicationType, RcsTemplateSuggestionType, WebviewViewModeType};
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class RcsTemplateOpenUrlSuggestion extends DTO
 {
     #[Required]
-    public SuggestionType $type;
+    public RcsTemplateSuggestionType $type;
 
     public OpenUrlApplicationType $application;
 

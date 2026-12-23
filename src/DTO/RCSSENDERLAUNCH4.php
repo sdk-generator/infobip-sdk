@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{RCSSENDERLAUNCH4Feedback, RCSSENDERLAUNCH4RequirementsFeedback};
-use \InfobipSDK\Enums\{Status5, Type15};
+use \InfobipSDK\Enums\{Status10, Type22};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -20,7 +20,7 @@ final class RCSSENDERLAUNCH4 extends DTO
     public RCSSENDERLAUNCH4RequirementsFeedback $requirementsFeedback;
 
     #[Required]
-    public Status5 $status;
+    public Status10 $status;
 
-    public Type15 $type;
+    public Type22 $type;
 }

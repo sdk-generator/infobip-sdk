@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type14: string
 {
-    case NUMBERPURCHASE = 'NUMBER_PURCHASE';
+    case CALLSMARKUPLANGUAGE = 'CALLS_MARKUP_LANGUAGE';
 }

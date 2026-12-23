@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{MessagesApiMessageFlowActionType, WorkflowStatus};
+use \InfobipSDK\Enums\{InteractiveFlowAction, InteractiveFlowActionMode};
 use \SDKRuntime\Attributes\{Format, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +12,7 @@ final class InteractiveFlowActionContent extends DTO
     #[Required, Length(min: 1, max: 20)]
     public string $callToActionButton;
 
-    public MessagesApiMessageFlowActionType $flowAction;
+    public InteractiveFlowAction $flowAction;
 
     public InteractiveFlowActionPayload $flowActionPayload;
 
@@ -25,5 +25,5 @@ final class InteractiveFlowActionContent extends DTO
     #[Required, Length(min: 1)]
     public string $flowToken;
 
-    public WorkflowStatus $mode;
+    public InteractiveFlowActionMode $mode;
 }

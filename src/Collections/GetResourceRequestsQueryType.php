@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\ResourceOrderType;
+use \InfobipSDK\Enums\Type23;
 use \TypedArray\TypedCollection;
 
 final class GetResourceRequestsQueryType extends TypedCollection
 {
-    protected ResourceOrderType $type;
+    protected Type23 $type;
 }

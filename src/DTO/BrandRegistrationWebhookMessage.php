@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Event19;
+use \InfobipSDK\Enums\Event20;
 use \SDKRuntime\Models\DTO;
 
 final class BrandRegistrationWebhookMessage extends DTO
 {
     public BrandRegistrationWebhookContent $content;
 
-    public Event19 $event;
+    public Event20 $event;
 
     public BrandWebhookPlatform $platform;
 

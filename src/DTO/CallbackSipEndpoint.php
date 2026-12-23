@@ -4,14 +4,14 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\Enums\CallEndpointType;
+use \InfobipSDK\Enums\CallbackEndpointType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class CallbackSipEndpoint extends DTO
 {
     #[Required]
-    public CallEndpointType $type;
+    public CallbackEndpointType $type;
 
     public StringMap $customHeaders;
 

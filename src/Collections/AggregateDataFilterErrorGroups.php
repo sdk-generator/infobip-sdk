@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\MessageErrorGroup;
+use \InfobipSDK\Enums\ErrorCodeGroup;
 use \TypedArray\TypedCollection;
 
 final class AggregateDataFilterErrorGroups extends TypedCollection
 {
-    protected MessageErrorGroup $type;
+    protected ErrorCodeGroup $type;
 }

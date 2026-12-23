@@ -5,5 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum Event11: string
 {
-    case NUMBERLOOKUP = 'NUMBER_LOOKUP';
+    case DELIVERY = 'DELIVERY';
+    case SEEN = 'SEEN';
+    case SENT = 'SENT';
 }

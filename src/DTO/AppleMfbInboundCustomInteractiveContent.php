@@ -6,12 +6,12 @@ namespace InfobipSDK\DTO;
 use \InfobipSDK\Collections\{
     AppleMfbInboundCustomInteractiveContentAttachments, AppleMfbInboundCustomInteractiveContentUrlData
 };
-use \InfobipSDK\Enums\AppleMfbInboundMessageContentType;
+use \InfobipSDK\Enums\Type16;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundCustomInteractiveContent extends DTO
 {
-    public AppleMfbInboundMessageContentType $type;
+    public Type16 $type;
 
     public AppleMfbInboundCustomInteractiveContentAttachments $attachments;
 

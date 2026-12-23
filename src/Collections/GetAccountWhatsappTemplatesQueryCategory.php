@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\NewTemplateCategory;
+use \InfobipSDK\Enums\Category4;
 use \TypedArray\TypedCollection;
 
 final class GetAccountWhatsappTemplatesQueryCategory extends TypedCollection
 {
-    protected NewTemplateCategory $type;
+    protected Category4 $type;
 }

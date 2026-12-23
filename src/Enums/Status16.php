@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum Status16: string
+enum Status16: int
 {
-    case ERROR = 'ERROR';
+    case N404 = 404;
 }

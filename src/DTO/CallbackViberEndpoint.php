@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\CallEndpointType;
+use \InfobipSDK\Enums\CallbackEndpointType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class CallbackViberEndpoint extends DTO
 {
     #[Required]
-    public CallEndpointType $type;
+    public CallbackEndpointType $type;
 
     #[Length(min: 1)]
     public string $phoneNumber;

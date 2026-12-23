@@ -5,6 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type12: string
 {
-    case FinalModel = 'final';
-    case Pending = 'pending';
+    case TOLLFREEUNIFIEDNUMBER = 'TOLL_FREE_UNIFIED_NUMBER';
 }

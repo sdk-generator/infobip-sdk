@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{Strings, WhatsappPaymentNotificationTransactions};
-use \InfobipSDK\Enums\{PaymentCurrency, PaymentStatus};
+use \InfobipSDK\Enums\{Currency, PaymentStatus};
 use \SDKRuntime\Attributes\{Items, Length, Range};
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class WhatsappPaymentNotificationResponseContent extends DTO
     #[Items(min: 0)]
     public Strings $callbackData;
 
-    public PaymentCurrency $currency;
+    public Currency $currency;
 
     #[Length(min: 1)]
     public string $from;

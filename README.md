@@ -13,6 +13,8 @@ More than a thousand operations generated from the platform OpenAPI document Inf
 
 ## Runtime 4 preview
 
+Use [`Group`](docs/OPERATIONS.md#enum-example) for `AgentStatus::$group`.
+
 With a configured `$connector`, pass conversation metadata as an object. An empty object fails validation before the request is sent.
 
 ```php

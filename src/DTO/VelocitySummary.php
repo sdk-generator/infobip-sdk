@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\ApiRisk;
+use \InfobipSDK\Enums\RiskLevel;
 use \SDKRuntime\Attributes\{Format, NullableField};
 use \SDKRuntime\Models\DTO;
 
@@ -12,5 +12,5 @@ final class VelocitySummary extends DTO
     #[Format('int32'), NullableField]
     public ?int $count;
 
-    public ?ApiRisk $riskLevel;
+    public ?RiskLevel $riskLevel;
 }

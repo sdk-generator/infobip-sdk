@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Type9;
+use \InfobipSDK\Enums\Type13;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -20,5 +20,5 @@ final class CallRoutingApplication extends DTO
 
     public string $startTime;
 
-    public Type9 $type;
+    public Type13 $type;
 }

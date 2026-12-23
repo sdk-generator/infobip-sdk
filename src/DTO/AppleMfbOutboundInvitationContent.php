@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\Enums\AppleMfbOutboundMessageContentType;
+use \InfobipSDK\Enums\Type18;
 use \SDKRuntime\Attributes\{Length, Pattern};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundInvitationContent extends DTO
 {
-    public AppleMfbOutboundMessageContentType $type;
+    public Type18 $type;
 
     public string $locale;
 

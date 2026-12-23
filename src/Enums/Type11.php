@@ -5,6 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum Type11: string
 {
-    case ONEND = 'ON_END';
-    case ONSTATUSCHANGE = 'ON_STATUS_CHANGE';
+    case ATTACHMENT = 'ATTACHMENT';
+    case INTERNAL = 'INTERNAL';
+    case JIRACOMMENT = 'JIRA_COMMENT';
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\TimeUnit;
+use \InfobipSDK\Enums\TimeUnitValueRange;
 use \SDKRuntime\Attributes\{Format, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -34,5 +34,5 @@ final class RcsSendTemplateRequest extends DTO
     #[Format('int32')]
     public int $validityPeriod;
 
-    public TimeUnit $validityPeriodTimeUnit;
+    public TimeUnitValueRange $validityPeriodTimeUnit;
 }

@@ -7,7 +7,7 @@ use \InfobipSDK\Collections\{
     ALPHANUMERICREGISTRATION4AdditionalRequirements, ALPHANUMERICREGISTRATION4Feedback,
     ALPHANUMERICREGISTRATION4RequirementsFeedback
 };
-use \InfobipSDK\Enums\{Status5, Type13};
+use \InfobipSDK\Enums\{Status10, Type20};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +25,7 @@ final class ALPHANUMERICREGISTRATION4 extends DTO
     public ALPHANUMERICREGISTRATION4RequirementsFeedback $requirementsFeedback;
 
     #[Required]
-    public Status5 $status;
+    public Status10 $status;
 
-    public Type13 $type;
+    public Type20 $type;
 }

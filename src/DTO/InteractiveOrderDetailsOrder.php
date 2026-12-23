@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\InteractiveOrderDetailsOrderItems;
-use \InfobipSDK\Enums\MessagesApiMessageOrderDetailsType;
+use \InfobipSDK\Enums\OrderDetailsType;
 use \SDKRuntime\Attributes\{Items, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -17,7 +17,7 @@ final class InteractiveOrderDetailsOrder extends DTO
     #[Required, Items(min: 1)]
     public InteractiveOrderDetailsOrderItems $items;
 
-    public MessagesApiMessageOrderDetailsType $orderDetailsType;
+    public OrderDetailsType $orderDetailsType;
 
     public InteractiveOrderDetailsOrderExpiration $orderExpiration;
 

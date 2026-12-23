@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\AppleMfbInboundFormContentSelections;
-use \InfobipSDK\Enums\AppleMfbInboundMessageContentType;
+use \InfobipSDK\Enums\Type16;
 use \SDKRuntime\Attributes\{Items, Length};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundFormContent extends DTO
 {
-    public AppleMfbInboundMessageContentType $type;
+    public Type16 $type;
 
     public Context2 $context;
 

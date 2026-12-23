@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\SortDirection;
+use \InfobipSDK\Enums\Direction;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 
@@ -49,7 +49,7 @@ final class GetConversationsRecordingMetadataQuery extends QueryParams
 
     public string $sortBy;
 
-    public SortDirection $sortDirection;
+    public Direction $sortDirection;
 
     public int $startedAtFrom;
 

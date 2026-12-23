@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\RichContentFreeFormButtonType;
+use \InfobipSDK\Enums\TextAndImageFreeFormButtonType;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
 final class TextAndImageFreeFormBusinessFormButton extends DTO
 {
-    public RichContentFreeFormButtonType $type;
+    public TextAndImageFreeFormButtonType $type;
 
     #[Length(min: 1)]
     public string $businessFormKey;

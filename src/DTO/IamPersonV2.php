@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{IamPersonV2ComputedAttributes, IamPersonV2CustomAttributes, Strings};
-use \InfobipSDK\Enums\{PersonTypeV3, PublicIamOrigin, PushApiGender};
+use \InfobipSDK\Enums\{IamGender, PublicIamOrigin, PublicIamTypeV2};
 use \SDKRuntime\Attributes\{ResponseOnly, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -33,7 +33,7 @@ final class IamPersonV2 extends DTO
 
     public string $firstName;
 
-    public PushApiGender $gender;
+    public IamGender $gender;
 
     #[ResponseOnly]
     public int $id;
@@ -60,5 +60,5 @@ final class IamPersonV2 extends DTO
 
     public Strings $tags;
 
-    public PersonTypeV3 $type;
+    public PublicIamTypeV2 $type;
 }

@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\SecurityConfigType;
+use \InfobipSDK\Enums\UrlSecurityConfigType;
 use \SDKRuntime\Attributes\{Length, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 
 final class BasicUrlSecurityConfig extends DTO
 {
     #[Required]
-    public SecurityConfigType $type;
+    public UrlSecurityConfigType $type;
 
     #[RequestOnly]
     public string $password;

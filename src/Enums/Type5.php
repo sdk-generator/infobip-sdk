@@ -5,7 +5,6 @@ namespace InfobipSDK\Enums;
 
 enum Type5: string
 {
-    case Client = 'client';
-    case System = 'system';
-    case User = 'user';
+    case HOME = 'HOME';
+    case WORK = 'WORK';
 }

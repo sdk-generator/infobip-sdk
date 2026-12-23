@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Type10;
+use \InfobipSDK\Enums\Type14;
 use \SDKRuntime\Models\DTO;
 
 final class CallsMarkupLanguageApplication extends DTO
@@ -20,5 +20,5 @@ final class CallsMarkupLanguageApplication extends DTO
 
     public string $startTime;
 
-    public Type10 $type;
+    public Type14 $type;
 }

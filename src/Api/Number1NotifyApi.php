@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiException, NcNotifyRequest, NcResponseAsync};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\NumberContextLookupAsyncContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Number1NotifyApi extends InfobipSDK
 {
     public static function post(
         NcNotifyRequest|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?NumberContextLookupAsyncContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): NcResponseAsync {

@@ -5,7 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Event10: string
 {
-    case DELIVERY = 'DELIVERY';
-    case SEEN = 'SEEN';
-    case SENT = 'SENT';
+    case SILENTVERIFICATION = 'SILENT_VERIFICATION';
 }

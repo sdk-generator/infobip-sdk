@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{FlowDataResponseCategories, Strings};
-use \InfobipSDK\Enums\Status2;
+use \InfobipSDK\Enums\Status5;
 use \SDKRuntime\Attributes\{Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -26,5 +26,5 @@ final class FlowDataResponse extends DTO
     public string $name;
 
     #[Required]
-    public Status2 $status;
+    public Status5 $status;
 }

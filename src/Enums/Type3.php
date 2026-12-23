@@ -5,6 +5,6 @@ namespace InfobipSDK\Enums;
 
 enum Type3: string
 {
-    case CATEGORY = 'CATEGORY';
-    case FOLDER = 'FOLDER';
+    case IMAGE = 'IMAGE';
+    case VIDEO = 'VIDEO';
 }

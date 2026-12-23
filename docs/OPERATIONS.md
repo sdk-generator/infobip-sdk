@@ -2,7 +2,17 @@
 
 For the Runtime 4 preview, see the [generated API classes](../src/Api) and [conversation metadata example](../README.md#runtime-4-preview).
 
-### Working hours
+## Enum example
+
+For [`AgentStatus`](../src/DTO/AgentStatus.php), check that `group` is set before comparing it with [`Group`](../src/Enums/Group.php). The following Runtime 4 example uses the wire value `ACTIVE`.
+
+```php
+use \InfobipSDK\Enums\Group;
+
+$matches = isset($record->group) && $record->group === Group::ACTIVE;
+```
+
+## Working hours
 
 Infobip's OpenAPI example for `POST /ccaas/1/working-hours` places `startTime`, `endTime` and `enabled` under each uppercase weekday. The upstream schema instead put these fields directly on `workWeek` and constrained the object to one of seven strings. The [local contract](../contract/infobip.json) uses the day names as required properties of `WorkWeek`. Each refers to `DailyWorkingHoursApiModel`. Both requests and responses use the same definition. Preserve this correction when refreshing the contract and run [WorkingHoursTest](../Tests/WorkingHoursTest.php) against the new examples.
 

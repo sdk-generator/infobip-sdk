@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\DialogState;
+use \InfobipSDK\Enums\PublicDialogState;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 
@@ -25,5 +25,5 @@ final class GetDialogsQuery extends QueryParams
 
     public string $startTimeAfter;
 
-    public DialogState $state;
+    public PublicDialogState $state;
 }

@@ -5,13 +5,6 @@ namespace InfobipSDK\Enums;
 
 enum Event3: string
 {
-    case ARTIFICIALCLICK = 'ARTIFICIAL_CLICK';
-    case CLICK = 'CLICK';
-    case COMPLAINT = 'COMPLAINT';
-    case DELIVERY = 'DELIVERY';
-    case HIGHBOUNCERATEBLOCKED = 'HIGH_BOUNCE_RATE_BLOCKED';
-    case HIGHBOUNCERATEWARNING = 'HIGH_BOUNCE_RATE_WARNING';
-    case LATEBOUNCE = 'LATE_BOUNCE';
-    case OPEN = 'OPEN';
-    case UNSUBSCRIBE = 'UNSUBSCRIBE';
+    case BLOCK = 'BLOCK';
+    case UNBLOCK = 'UNBLOCK';
 }

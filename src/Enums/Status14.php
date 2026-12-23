@@ -3,7 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum Status14: int
+enum Status14: string
 {
-    case N409 = 409;
+    case CLOSED = 'CLOSED';
+    case OPEN = 'OPEN';
+    case SOLVED = 'SOLVED';
+    case WAITING = 'WAITING';
 }

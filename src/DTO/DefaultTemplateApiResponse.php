@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{ApiRisk, EditSubCategory, Language2, NewTemplateCategory, Status};
+use \InfobipSDK\Enums\{Language2, Quality, Status4, SubCategory, WhatsAppCategory};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -11,7 +11,7 @@ final class DefaultTemplateApiResponse extends DTO
 {
     public int $businessAccountId;
 
-    public NewTemplateCategory $category;
+    public WhatsAppCategory $category;
 
     public string $createdAt;
 
@@ -27,14 +27,14 @@ final class DefaultTemplateApiResponse extends DTO
 
     public Platform $platform;
 
-    public ApiRisk $quality;
+    public Quality $quality;
 
-    public Status $status;
+    public Status4 $status;
 
     #[Required]
     public DefaultTemplateStructureApiData $structure;
 
     public ValidityPeriodApiData $validityPeriod;
 
-    public EditSubCategory $subCategory;
+    public SubCategory $subCategory;
 }

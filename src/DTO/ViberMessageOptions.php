@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\MessagesApiTrafficType;
+use \InfobipSDK\Enums\Label;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -18,7 +18,7 @@ final class ViberMessageOptions extends DTO
 
     public DeliveryTimeWindow18 $deliveryTimeWindow;
 
-    public MessagesApiTrafficType $label;
+    public Label $label;
 
     public Platform $platform;
 

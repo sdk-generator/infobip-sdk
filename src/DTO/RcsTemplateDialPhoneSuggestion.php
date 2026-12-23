@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\SuggestionType;
+use \InfobipSDK\Enums\RcsTemplateSuggestionType;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class RcsTemplateDialPhoneSuggestion extends DTO
 {
     #[Required]
-    public SuggestionType $type;
+    public RcsTemplateSuggestionType $type;
 
     #[Pattern('^\\+?[0-9]\\d{1,14}$')]
     public string $phoneNumber;

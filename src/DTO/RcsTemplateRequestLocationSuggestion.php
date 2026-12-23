@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\SuggestionType;
+use \InfobipSDK\Enums\RcsTemplateSuggestionType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class RcsTemplateRequestLocationSuggestion extends DTO
 {
     #[Required]
-    public SuggestionType $type;
+    public RcsTemplateSuggestionType $type;
 
     #[Length(min: 1, max: 2048)]
     public string $postbackData;

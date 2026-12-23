@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\BulkStatus as BulkStatus2;
+use \InfobipSDK\Enums\Status;
 use \SDKRuntime\Models\DTO;
 
 final class BulkStatus extends DTO
@@ -12,5 +12,5 @@ final class BulkStatus extends DTO
 
     public string $startTime;
 
-    public BulkStatus2 $status;
+    public Status $status;
 }

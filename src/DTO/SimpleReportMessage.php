@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\MessagesApiMessageHeaderType;
+use \InfobipSDK\Enums\Type31;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class SimpleReportMessage extends DTO
     public string $text;
 
     #[RequestOnly]
-    public MessagesApiMessageHeaderType $type;
+    public Type31 $type;
 }

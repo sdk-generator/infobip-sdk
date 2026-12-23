@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{KeyboardType, MessagesApiMessageInputFormInputType, TextContentType};
+use \InfobipSDK\Enums\{InputType, KeyboardType, TextContentType};
 use \SDKRuntime\Attributes\{Format, Length, Range};
 use \SDKRuntime\Models\DTO;
 
@@ -11,7 +11,7 @@ final class InputPageOptions extends DTO
 {
     public TextContentType $appleTextContentType;
 
-    public MessagesApiMessageInputFormInputType $inputType;
+    public InputType $inputType;
 
     public KeyboardType $keyboardType;
 

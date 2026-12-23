@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\MessagesApiMoEventFormSelectionType;
+use \InfobipSDK\Enums\FormPageType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class InputPage extends DTO
 {
     #[Required]
-    public MessagesApiMoEventFormSelectionType $type;
+    public FormPageType $type;
 
     #[Length(min: 0, max: 200)]
     public string $hintText;

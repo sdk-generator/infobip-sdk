@@ -5,7 +5,9 @@ namespace InfobipSDK\Enums;
 
 enum Type7: string
 {
-    case ATTACHMENT = 'ATTACHMENT';
-    case INTERNAL = 'INTERNAL';
-    case JIRACOMMENT = 'JIRA_COMMENT';
+    case CELL = 'CELL';
+    case HOME = 'HOME';
+    case IPHONE = 'IPHONE';
+    case MAIN = 'MAIN';
+    case WORK = 'WORK';
 }

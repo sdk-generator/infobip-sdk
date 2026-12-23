@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\IpCoreGeneralStatus;
+use \InfobipSDK\Enums\MessageGeneralStatus;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Request\QueryParams;
 
@@ -20,7 +20,7 @@ final class GetOutboundSmsMessageLogsQuery extends QueryParams
 
     public string $from;
 
-    public IpCoreGeneralStatus $generalStatus;
+    public MessageGeneralStatus $generalStatus;
 
     #[Format('int32')]
     public int $limit;

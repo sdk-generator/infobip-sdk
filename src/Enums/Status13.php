@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum Status13: int
+enum Status13: string
 {
-    case N500 = 500;
+    case UPDATEREQUESTED = 'UPDATE_REQUESTED';
+    case UPDATEREQUESTEDBYINTERNALREVIEWER = 'UPDATE_REQUESTED_BY_INTERNAL_REVIEWER';
 }

@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\BillingUsageDataFilterSubCategoriesItem;
+use \InfobipSDK\Enums\SubCategories;
 use \TypedArray\TypedCollection;
 
 final class BillingUsageDataFilterSubCategories extends TypedCollection
 {
-    protected BillingUsageDataFilterSubCategoriesItem $type;
+    protected SubCategories $type;
 }

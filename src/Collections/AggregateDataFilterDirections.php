@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\CallDirection;
+use \InfobipSDK\Enums\Direction3;
 use \TypedArray\TypedCollection;
 
 final class AggregateDataFilterDirections extends TypedCollection
 {
-    protected CallDirection $type;
+    protected Direction3 $type;
 }

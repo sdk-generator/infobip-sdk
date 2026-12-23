@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Event20: string
 {
-    case BRANDVETUPDATE = 'BRAND_VET_UPDATE';
+    case BRANDSTATUSUPDATE = 'BRAND_STATUS_UPDATE';
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\BrandAppealOutcome;
+use \InfobipSDK\Enums\QueryAggregateDataStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -17,5 +17,5 @@ final class QueryAggregateDataResult extends DTO
     public AggregateDataResponse $response;
 
     #[Required]
-    public BrandAppealOutcome $status;
+    public QueryAggregateDataStatus $status;
 }

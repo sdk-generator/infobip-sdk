@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\IpCoreGeneralStatus;
+use \InfobipSDK\Enums\MessageGeneralStatus;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 
@@ -12,7 +12,7 @@ final class GetNumberContextLogsQuery extends QueryParams
 {
     public Strings $bulkId;
 
-    public IpCoreGeneralStatus $generalStatus;
+    public MessageGeneralStatus $generalStatus;
 
     #[Format('int32'), Range(min: 0)]
     public int $limit;

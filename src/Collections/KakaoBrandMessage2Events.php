@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\Enums\Event7;
+use \InfobipSDK\Enums\Event8;
 use \TypedArray\TypedCollection;
 
 final class KakaoBrandMessage2Events extends TypedCollection
 {
-    protected Event7 $type;
+    protected Event8 $type;
 }

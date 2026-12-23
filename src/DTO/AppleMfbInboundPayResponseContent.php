@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\AppleMfbInboundPayResponseContentLineItems;
-use \InfobipSDK\Enums\AppleMfbInboundMessageContentType;
+use \InfobipSDK\Enums\Type16;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundPayResponseContent extends DTO
 {
-    public AppleMfbInboundMessageContentType $type;
+    public Type16 $type;
 
     public Context2 $context;
 

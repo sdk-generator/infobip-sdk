@@ -5,5 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Event21: string
 {
-    case AICAMPAIGNBUILDER = 'AI_CAMPAIGN_BUILDER';
+    case BRANDVETUPDATE = 'BRAND_VET_UPDATE';
 }

@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\AppleMfbOutboundQuickReplyContentItems;
-use \InfobipSDK\Enums\AppleMfbOutboundMessageContentType;
+use \InfobipSDK\Enums\Type18;
 use \SDKRuntime\Attributes\{Items, Length, Pattern};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundQuickReplyContent extends DTO
 {
-    public AppleMfbOutboundMessageContentType $type;
+    public Type18 $type;
 
     #[Items(min: 2, max: 5)]
     public AppleMfbOutboundQuickReplyContentItems $items;

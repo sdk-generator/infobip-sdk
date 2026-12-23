@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiException, NcQueryRequest, NcResponse};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\NumberContextLookupContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Number1QueryApi extends InfobipSDK
 {
     public static function post(
         NcQueryRequest|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?NumberContextLookupContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): NcResponse {

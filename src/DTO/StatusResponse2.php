@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\StatusCode;
+use \InfobipSDK\Enums\Status3;
 use \SDKRuntime\Models\DTO;
 
 final class StatusResponse2 extends DTO
 {
-    public StatusCode $Status;
+    public Status3 $Status;
 
     public string $message;
 }

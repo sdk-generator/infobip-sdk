@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiError, CapabilityCheckAsyncRequest, CapabilityCheckAsyncResponse};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\CapabilityCheckRcsDestinationsNotifyContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Rcs2CapabilityCheckNotifyApi extends InfobipSDK
 {
     public static function post(
         CapabilityCheckAsyncRequest $body,
-        ?Create2faApplicationContentType $contentType = null,
+        ?CapabilityCheckRcsDestinationsNotifyContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): CapabilityCheckAsyncResponse {

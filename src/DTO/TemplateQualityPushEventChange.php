@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{ApiRisk, Type20};
+use \InfobipSDK\Enums\{NewTemplateQuality, PreviousTemplateQuality, Type28};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class TemplateQualityPushEventChange extends DTO
 {
     #[Required]
-    public Type20 $type;
+    public Type28 $type;
 
-    public ApiRisk $newQualityScore;
+    public NewTemplateQuality $newQualityScore;
 
-    public ApiRisk $previousQualityScore;
+    public PreviousTemplateQuality $previousQualityScore;
 }

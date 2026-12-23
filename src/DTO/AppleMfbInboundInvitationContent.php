@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{AppleMfbInboundMessageContentType, Choice};
+use \InfobipSDK\Enums\{Choice, Type16};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundInvitationContent extends DTO
 {
-    public AppleMfbInboundMessageContentType $type;
+    public Type16 $type;
 
     public Choice $choice;
 

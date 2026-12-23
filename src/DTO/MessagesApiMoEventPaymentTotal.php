@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\PaymentCurrency;
+use \InfobipSDK\Enums\MessagesApiMoEventPaymentCurrency;
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMoEventPaymentTotal extends DTO
 {
-    public PaymentCurrency $currency;
+    public MessagesApiMoEventPaymentCurrency $currency;
 
     public string $description;
 

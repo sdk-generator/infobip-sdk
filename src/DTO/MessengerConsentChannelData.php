@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\UserTokenRefreshStatus;
+use \InfobipSDK\Enums\UserTokenStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -20,5 +20,5 @@ final class MessengerConsentChannelData extends DTO
 
     public string $tokenExpiry;
 
-    public UserTokenRefreshStatus $userTokenStatus;
+    public UserTokenStatus $userTokenStatus;
 }

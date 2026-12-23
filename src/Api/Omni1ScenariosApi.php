@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiException, Scenario, Scenario2, ScenariosResponse};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{CreateOmniFailoverScenarioContentType, UpdateOmniFailoverScenarioContentType};
 use \InfobipSDK\Query\GetOmniFailoverScenariosQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -48,7 +48,7 @@ final class Omni1ScenariosApi extends InfobipSDK
 
     public static function post(
         Scenario $body,
-        ?Create2faApplicationContentType $contentType = null,
+        ?CreateOmniFailoverScenarioContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Scenario2 {
@@ -115,7 +115,7 @@ final class Omni1ScenariosApi extends InfobipSDK
     public static function putByScenarioKey(
         string $scenarioKey,
         Scenario $body,
-        ?Create2faApplicationContentType $contentType = null,
+        ?UpdateOmniFailoverScenarioContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Scenario2 {

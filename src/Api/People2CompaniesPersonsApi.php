@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{ApiException, ApiException3, BatchAddPersonsToCompanyBody, BatchRemovePersonsFromCompanyBody};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{BatchAddPersonsToCompanyContentType, BatchRemovePersonsFromCompanyContentType};
 use \InfobipSDK\Query\{BatchAddPersonsToCompanyQuery, BatchRemovePersonsFromCompanyQuery};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,7 +15,7 @@ final class People2CompaniesPersonsApi extends InfobipSDK
     public static function delete(
         BatchRemovePersonsFromCompanyBody|null $body = null,
         ?BatchRemovePersonsFromCompanyQuery $query = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?BatchRemovePersonsFromCompanyContentType $contentType = null,
         ?Connector $connector = null,
     ): void {
         self::call(
@@ -46,7 +46,7 @@ final class People2CompaniesPersonsApi extends InfobipSDK
     public static function patch(
         BatchAddPersonsToCompanyBody|null $body = null,
         ?BatchAddPersonsToCompanyQuery $query = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?BatchAddPersonsToCompanyContentType $contentType = null,
         ?Connector $connector = null,
     ): void {
         self::call(

@@ -11,7 +11,7 @@ use \InfobipSDK\DTO\{
     Create2faMessageTemplateResponse2002, Get2faMessageTemplateResponse200, Get2faMessageTemplateResponse2002,
     Update2faMessageTemplateBody, Update2faMessageTemplateResponse200, Update2faMessageTemplateResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{Create2faMessageTemplateContentType, Update2faMessageTemplateContentType};
 use \InfobipSDK\Path\AppIdMsgIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -54,7 +54,7 @@ final class N2fa2ApplicationsMessagesApi extends InfobipSDK
     public static function postByAppId(
         string $appId,
         Create2faMessageTemplateBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?Create2faMessageTemplateContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Create2faMessageTemplateResponse200|Create2faMessageTemplateResponse2002 {
@@ -122,7 +122,7 @@ final class N2fa2ApplicationsMessagesApi extends InfobipSDK
     public static function putByAppIdAndMsgId(
         AppIdMsgIdPath $path,
         Update2faMessageTemplateBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?Update2faMessageTemplateContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Update2faMessageTemplateResponse200|Update2faMessageTemplateResponse2002 {

@@ -3,15 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{BlockActionType, BlocklistEventType};
+use \InfobipSDK\Enums\{BlockLevelRequest, BlockListConfigurationType};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class BlockListConfigurationRequest extends DTO
 {
     #[Required]
-    public BlockActionType $level;
+    public BlockLevelRequest $level;
 
     #[Required]
-    public BlocklistEventType $type;
+    public BlockListConfigurationType $type;
 }

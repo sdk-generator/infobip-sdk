@@ -10,7 +10,7 @@ use \InfobipSDK\DTO\{
     ApiException, ApiException3, CreateANewTagBody, CreateANewTagResponse200, CreateANewTagResponse2002,
     GetATagResponse200, GetATagResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\CreateANewTagContentType;
 use \InfobipSDK\Query\GetListOfTagsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -52,7 +52,7 @@ final class People2TagsApi extends InfobipSDK
 
     public static function post(
         CreateANewTagBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?CreateANewTagContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): CreateANewTagResponse200|CreateANewTagResponse2002 {

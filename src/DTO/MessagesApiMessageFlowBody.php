@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{MessagesApiMessageBodyType, WorkflowStatus};
+use \InfobipSDK\Enums\{MessagesApiMessageBodyType, MessagesApiMessageFlowMode};
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +21,7 @@ final class MessagesApiMessageFlowBody extends DTO
     #[Length(min: 1)]
     public string $id;
 
-    public WorkflowStatus $mode;
+    public MessagesApiMessageFlowMode $mode;
 
     #[Length(min: 1)]
     public string $text;

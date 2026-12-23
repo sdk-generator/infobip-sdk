@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\RichContentFreeFormButtonType;
+use \InfobipSDK\Enums\GeneralButtonType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class BotKeywordGeneralButton extends DTO
 {
     #[Required]
-    public RichContentFreeFormButtonType $type;
+    public GeneralButtonType $type;
 
     #[Length(min: 1, max: 8)]
     public string $name;

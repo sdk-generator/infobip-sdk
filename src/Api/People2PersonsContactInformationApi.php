@@ -11,7 +11,10 @@ use \InfobipSDK\DTO\{
     DeletePersonContactInformationResponse2002, SetPersonContactInformationBody, SetPersonContactInformationResponse200,
     SetPersonContactInformationResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{
+    AddPersonContactInformationContentType, DeletePersonContactInformationContentType,
+    SetPersonContactInformationContentType
+};
 use \InfobipSDK\Query\IdentifierSenderTypeQuerye8ab03e5;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -22,7 +25,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
     public static function delete(
         DeletePersonContactInformationBody|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?DeletePersonContactInformationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): DeletePersonContactInformationResponse200|DeletePersonContactInformationResponse2002 {
@@ -58,7 +61,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
     public static function patch(
         AddPersonContactInformationBody|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?AddPersonContactInformationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): AddPersonContactInformationResponse200|AddPersonContactInformationResponse2002 {
@@ -94,7 +97,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
     public static function put(
         SetPersonContactInformationBody|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?SetPersonContactInformationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): SetPersonContactInformationResponse200|SetPersonContactInformationResponse2002 {

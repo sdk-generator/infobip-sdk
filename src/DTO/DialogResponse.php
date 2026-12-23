@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\DialogState;
+use \InfobipSDK\Enums\PublicDialogState;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -26,5 +26,5 @@ final class DialogResponse extends DTO
 
     public string $startTime;
 
-    public DialogState $state;
+    public PublicDialogState $state;
 }

@@ -7,13 +7,13 @@ use \InfobipSDK\Collections\{
     AppleMfbOutboundPayRequestContentImages, AppleMfbOutboundPayRequestContentLineItems,
     AppleMfbOutboundPayRequestContentShippingMethods
 };
-use \InfobipSDK\Enums\AppleMfbOutboundMessageContentType;
+use \InfobipSDK\Enums\Type18;
 use \SDKRuntime\Attributes\{Items, Pattern};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundPayRequestContent extends DTO
 {
-    public AppleMfbOutboundMessageContentType $type;
+    public Type18 $type;
 
     public PaymentConfiguration $configuration;
 

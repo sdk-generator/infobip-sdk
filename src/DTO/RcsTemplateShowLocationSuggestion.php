@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\SuggestionType;
+use \InfobipSDK\Enums\RcsTemplateSuggestionType;
 use \SDKRuntime\Attributes\{Length, NullableField, Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -11,7 +11,7 @@ use \SDKRuntime\Models\DTO;
 final class RcsTemplateShowLocationSuggestion extends DTO
 {
     #[Required]
-    public SuggestionType $type;
+    public RcsTemplateSuggestionType $type;
 
     #[Length(min: 1, max: 100)]
     public string $label;

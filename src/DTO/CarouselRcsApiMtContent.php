@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \InfobipSDK\Collections\{CarouselRcsApiMtContentContents, CarouselRcsApiMtContentSuggestions};
-use \InfobipSDK\Enums\{FreeFormRcsApiMtContentType, Height};
+use \InfobipSDK\Enums\{FreeFormRcsApiMtContentType, Width};
 use \SDKRuntime\Attributes\Items;
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +12,7 @@ final class CarouselRcsApiMtContent extends DTO
 {
     public FreeFormRcsApiMtContentType $type;
 
-    public Height $cardWidth;
+    public Width $cardWidth;
 
     #[Items(min: 2, max: 10)]
     public CarouselRcsApiMtContentContents $contents;

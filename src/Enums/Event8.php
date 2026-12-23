@@ -7,5 +7,4 @@ enum Event8: string
 {
     case CLICK = 'CLICK';
     case DELIVERY = 'DELIVERY';
-    case INBOUNDMESSAGE = 'INBOUND_MESSAGE';
 }

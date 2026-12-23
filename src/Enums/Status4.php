@@ -5,6 +5,17 @@ namespace InfobipSDK\Enums;
 
 enum Status4: string
 {
-    case COMPLETED = 'COMPLETED';
-    case DEVICEREDIRECT = 'DEVICE_REDIRECT';
+    case APPROVED = 'APPROVED';
+    case ARCHIVED = 'ARCHIVED';
+    case DELETED = 'DELETED';
+    case DISABLED = 'DISABLED';
+    case FIRSTPAUSED = 'FIRST_PAUSED';
+    case FLAGGED = 'FLAGGED';
+    case INAPPEAL = 'IN_APPEAL';
+    case PENDING = 'PENDING';
+    case PENDINGDELETION = 'PENDING_DELETION';
+    case REINSTATED = 'REINSTATED';
+    case REJECTED = 'REJECTED';
+    case SECONDPAUSED = 'SECOND_PAUSED';
+    case UNKNOWN = 'UNKNOWN';
 }

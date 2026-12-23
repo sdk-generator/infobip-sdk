@@ -4,12 +4,12 @@ declare(strict_types=1);
 namespace InfobipSDK\DTO;
 
 use \stdClass;
-use \InfobipSDK\Enums\{EditSubCategory, NewTemplateCategory};
+use \InfobipSDK\Enums\{Category4, EditSubCategory};
 use \SDKRuntime\Models\DTO;
 
 final class TemplateEditRequest extends DTO
 {
-    public NewTemplateCategory $category;
+    public Category4 $category;
 
     public Platform $platform;
 

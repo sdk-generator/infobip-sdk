@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\Type5;
+use \InfobipSDK\Enums\Type9;
 use \SDKRuntime\Models\DTO;
 
 final class InvokerInfo extends DTO
@@ -14,5 +14,5 @@ final class InvokerInfo extends DTO
 
     public string $name;
 
-    public Type5 $type;
+    public Type9 $type;
 }

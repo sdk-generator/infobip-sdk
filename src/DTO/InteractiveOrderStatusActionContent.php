@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\MessagesApiMessageOrderStatusOrderStatus;
+use \InfobipSDK\Enums\OrderStatus;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class InteractiveOrderStatusActionContent extends DTO
     public InteractiveOrderBrazilBoletoPaymentStatus|InteractiveOrderBrazilLinkPaymentStatus|InteractiveOrderBrazilPaymentStatus|InteractiveOrderBrazilPixDcPaymentStatus|InteractiveOrderUPIIntentPaymentStatus|InteractiveOrderUPILinkPaymentStatus|InteractiveOrderUPIPGPayUPaymentStatus|InteractiveOrderUPIPGRazorpayPaymentStatus|InteractiveOrderUPIPayUPaymentStatus $payment;
 
     #[Required]
-    public MessagesApiMessageOrderStatusOrderStatus $status;
+    public OrderStatus $status;
 }

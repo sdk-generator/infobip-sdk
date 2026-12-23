@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTO\{AddTagToPeopleBatchBody, ApiException, ApiException3, RemoveTagFromPeopleBatchBody};
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\{AddTagToPeopleBatchContentType, RemoveTagFromPeopleBatchContentType};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -16,7 +16,7 @@ final class People2TagsPersonsApi extends InfobipSDK
     public static function deleteByName(
         string $name,
         RemoveTagFromPeopleBatchBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?RemoveTagFromPeopleBatchContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): string {
@@ -52,7 +52,7 @@ final class People2TagsPersonsApi extends InfobipSDK
     public static function patchByName(
         string $name,
         AddTagToPeopleBatchBody|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?AddTagToPeopleBatchContentType $contentType = null,
         ?Connector $connector = null,
     ): void {
         self::call(

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{MessagesApiMessageBrazilPixDcPaymentContentKeyType, PixFlowType};
+use \InfobipSDK\Enums\{PixFlowType, PixKeyType};
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -23,7 +23,7 @@ final class InteractiveOrderBrazilPixDcPaymentDetails extends DTO
     #[Length(min: 1)]
     public string $key;
 
-    public MessagesApiMessageBrazilPixDcPaymentContentKeyType $keyType;
+    public PixKeyType $keyType;
 
     #[Length(min: 1)]
     public string $merchantName;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{ReactionActionType, ReactionType, TikTokInboundContentType};
+use \InfobipSDK\Enums\{ReactionAction, ReactionType, TikTokInboundContentType};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -11,7 +11,7 @@ final class TikTokInboundReactionContent extends DTO
 {
     public TikTokInboundContentType $type;
 
-    public ReactionActionType $action;
+    public ReactionAction $action;
 
     public string $aiEmojiUrl;
 

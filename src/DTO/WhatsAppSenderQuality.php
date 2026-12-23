@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{ApiRisk, WhatsAppSenderLimit, WhatsAppSenderStatus};
+use \InfobipSDK\Enums\{WhatsAppSenderLimit, WhatsAppSenderQualityRating, WhatsAppSenderStatus};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class WhatsAppSenderQuality extends DTO
     public string $lastUpdated;
 
     #[Required]
-    public ApiRisk $qualityRating;
+    public WhatsAppSenderQualityRating $qualityRating;
 
     #[Required]
     public string $sender;

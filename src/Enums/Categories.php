@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Enums;
 
-enum BillingUsageDataFilterCategoriesItem: string
+enum Categories: string
 {
     case AGENTOS = 'AGENTOS';
     case AI = 'AI';

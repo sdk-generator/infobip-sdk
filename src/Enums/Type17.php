@@ -5,6 +5,5 @@ namespace InfobipSDK\Enums;
 
 enum Type17: string
 {
-    case ATTACHMENT = 'ATTACHMENT';
-    case INTERNAL = 'INTERNAL';
+    case TYPINGINDICATOR = 'TYPING_INDICATOR';
 }

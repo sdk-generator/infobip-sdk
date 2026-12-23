@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\{InteractionMemorySortField, SortDirection};
+use \InfobipSDK\Enums\{Direction, InteractionMemorySortField};
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 
 final class GetPersonMemoriesQuery extends QueryParams
 {
-    public SortDirection $direction;
+    public Direction $direction;
 
     public InteractionMemorySortField $orderBy;
 

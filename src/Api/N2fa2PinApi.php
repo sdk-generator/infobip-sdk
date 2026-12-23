@@ -9,7 +9,7 @@ use \InfobipSDK\DTO\{
     ApiException, ApiException4, Send2faPinCodeOverSmsBody, Send2faPinCodeOverSmsResponse200,
     Send2faPinCodeOverSmsResponse2002
 };
-use \InfobipSDK\Enums\Create2faApplicationContentType;
+use \InfobipSDK\Enums\Send2faPinCodeOverSmsContentType;
 use \InfobipSDK\Query\Send2faPinCodeOverSmsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,7 +20,7 @@ final class N2fa2PinApi extends InfobipSDK
     public static function post(
         Send2faPinCodeOverSmsBody|null $body = null,
         ?Send2faPinCodeOverSmsQuery $query = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?Send2faPinCodeOverSmsContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Send2faPinCodeOverSmsResponse200|Send2faPinCodeOverSmsResponse2002 {

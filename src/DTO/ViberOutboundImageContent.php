@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{MessagesApiMessageImageFormat, MessagesApiMessageImageRatio, ViberOutboundContentType};
+use \InfobipSDK\Enums\{ViberImageFormat, ViberImageRatio, ViberOutboundContentType};
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -17,12 +17,12 @@ final class ViberOutboundImageContent extends DTO
     #[Length(min: 0, max: 1000)]
     public string $imageAction;
 
-    public MessagesApiMessageImageFormat $imageFormat;
+    public ViberImageFormat $imageFormat;
 
     #[Pattern(''), Length(min: 0, max: 1000)]
     public string $mediaUrl;
 
-    public MessagesApiMessageImageRatio $ratio;
+    public ViberImageRatio $ratio;
 
     public bool $showImageInFullScreen;
 

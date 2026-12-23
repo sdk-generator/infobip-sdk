@@ -5,9 +5,9 @@ namespace InfobipSDK\Enums;
 
 enum Status5: string
 {
-    case COMPLETED = 'COMPLETED';
-    case EXPIRED = 'EXPIRED';
-    case REJECTED = 'REJECTED';
-    case UPDATEREQUESTED = 'UPDATE_REQUESTED';
-    case UPDATEREQUESTEDBYINTERNALREVIEWER = 'UPDATE_REQUESTED_BY_INTERNAL_REVIEWER';
+    case BLOCKED = 'BLOCKED';
+    case DEPRECATED = 'DEPRECATED';
+    case DRAFT = 'DRAFT';
+    case PUBLISHED = 'PUBLISHED';
+    case THROTTLED = 'THROTTLED';
 }

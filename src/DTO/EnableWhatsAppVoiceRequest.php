@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTO;
 
-use \InfobipSDK\Enums\{CallIconVisibility, RouteStatus};
+use \InfobipSDK\Enums\{CallIconVisibility, CallbackPermissionStatus};
 use \SDKRuntime\Models\DTO;
 
 final class EnableWhatsAppVoiceRequest extends DTO
 {
     public CallIconVisibility $callIconVisibility;
 
-    public RouteStatus $callbackPermissionStatus;
+    public CallbackPermissionStatus $callbackPermissionStatus;
 }
