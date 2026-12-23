@@ -30,6 +30,8 @@ $updated = $response->statusCode === StatusCode::SUCCESS;
 
 PATCH and PUT return [StatusCodeResponse](src/DTO/StatusCodeResponse.php). See the [generated operations](src/Api) for current signatures and the [file upload test](Tests/CallsFilesMigrationTest.php) for connector setup.
 
+The [working hours example](docs/OPERATIONS.md#working-hours) shows how to edit one day and send the complete week.
+
 The rest of this guide describes the published 0.6.0 package on Runtime 3.
 
 ## Why this SDK

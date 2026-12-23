@@ -225196,16 +225196,6 @@
    },
    "25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel":{
     "type":"object",
-    "description":"List of working hours work days.\nIt must contain all days of the week with 3 parameters each: `startTime`, `endTime` and `enabled`.",
-    "enum":[
-     "MONDAY",
-     "TUESDAY",
-     "WEDNESDAY",
-     "THURSDAY",
-     "FRIDAY",
-     "SATURDAY",
-     "SUNDAY"
-    ],
     "properties":{
      "startTime":{
       "type":"integer",
@@ -225226,7 +225216,49 @@
       "description":"Daily working hours enable/disable toggle."
      }
     },
+    "required":[
+     "startTime",
+     "endTime",
+     "enabled"
+    ],
     "title":"DailyWorkingHoursApiModel"
+   },
+   "25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.WorkWeek":{
+    "type":"object",
+    "description":"List of working hours work days.\nIt must contain all days of the week with 3 parameters each: `startTime`, `endTime` and `enabled`.",
+    "properties":{
+     "MONDAY":{
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel"
+     },
+     "TUESDAY":{
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel"
+     },
+     "WEDNESDAY":{
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel"
+     },
+     "THURSDAY":{
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel"
+     },
+     "FRIDAY":{
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel"
+     },
+     "SATURDAY":{
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel"
+     },
+     "SUNDAY":{
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel"
+     }
+    },
+    "required":[
+     "MONDAY",
+     "TUESDAY",
+     "WEDNESDAY",
+     "THURSDAY",
+     "FRIDAY",
+     "SATURDAY",
+     "SUNDAY"
+    ],
+    "title":"WorkWeek"
    },
    "25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.HolidaysApiModel":{
     "type":"object",
@@ -225394,7 +225426,7 @@
       "minLength":0
      },
      "workWeek":{
-      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.DailyWorkingHoursApiModel"
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.WorkWeek"
      },
      "name":{
       "type":"string",
@@ -225515,37 +225547,7 @@
       "description":"Message to be sent as an auto-reply message to the customer."
      },
      "workWeek":{
-      "type":"object",
-      "description":"List of working hours work days.\nIt must contain all days of the week with 3 parameters each: `startTime`, `endTime` and `enabled`.",
-      "enum":[
-       "MONDAY",
-       "TUESDAY",
-       "WEDNESDAY",
-       "THURSDAY",
-       "FRIDAY",
-       "SATURDAY",
-       "SUNDAY"
-      ],
-      "properties":{
-       "startTime":{
-        "type":"integer",
-        "format":"int32",
-        "description":"Start time of the day in minutes after midnight.",
-        "maximum":1440,
-        "minimum":0
-       },
-       "endTime":{
-        "type":"integer",
-        "format":"int32",
-        "description":"End time of the day in minutes before midnight.",
-        "maximum":1440,
-        "minimum":0
-       },
-       "enabled":{
-        "type":"boolean",
-        "description":"Daily working hours enable/disable toggle."
-       }
-      }
+      "$ref":"#/components/schemas/25bc6165974db08bf3072efbf58365d643c5a11027c569c8010b72d1e1d5233f.WorkWeek"
      },
      "name":{
       "type":"string",

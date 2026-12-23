@@ -32,5 +32,5 @@ final class WorkingHoursApiResponse extends DTO
     #[Required]
     public string $timezone;
 
-    public WorkingHoursApiResponseWorkWeek $workWeek;
+    public WorkWeek $workWeek;
 }

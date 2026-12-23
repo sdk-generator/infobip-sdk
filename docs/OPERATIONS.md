@@ -2,6 +2,26 @@
 
 For the Runtime 4 preview, see the [generated API classes](../src/Api) and [conversation metadata example](../README.md#runtime-4-preview).
 
+### Working hours
+
+Infobip's OpenAPI example for `POST /ccaas/1/working-hours` places `startTime`, `endTime` and `enabled` under each uppercase weekday. The upstream schema instead put these fields directly on `workWeek` and constrained the object to one of seven strings. The [local contract](../contract/infobip.json) uses the day names as required properties of `WorkWeek`. Each refers to `DailyWorkingHoursApiModel`. Both requests and responses use the same definition. Preserve this correction when refreshing the contract and run [WorkingHoursTest](../Tests/WorkingHoursTest.php) against the new examples.
+
+Given a decoded request object `$data` with a complete week and a configured `$connector`, edit the hours in minutes from midnight. The permitted range is 0 through 1440.
+
+```php
+use \InfobipSDK\Api\Ccaas1WorkingHoursApi;
+use \InfobipSDK\DTO\WorkingHoursApiRequest;
+
+$hours = WorkingHoursApiRequest::hydrate($data);
+$hours->workWeek->MONDAY->startTime = 480;
+$hours->workWeek->MONDAY->endTime = 1020;
+$hours->workWeek->SUNDAY->enabled = false;
+
+$created = Ccaas1WorkingHoursApi::post($hours, $connector);
+```
+
+`patchById()` and `putById()` also accept a complete `WorkingHoursApiRequest`. Disabling a day keeps its start and end times in the payload.
+
 ## Published 0.6.0 operations
 
 1,001 operations. Each is a static method of a facade class (`InfobipSDK\...`); configure the SDK once with `InfobipOpenAPISpecificationSDK::configure()`, then call them. The same operations are available on a connection object: `Client::connect($configuration)->resource(ResourceClass::class)`.
