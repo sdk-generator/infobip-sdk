@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, WhatsAppSenderQualityResponse};
+use \InfobipSDK\DTOs\{ApiException, WhatsAppSenderQualityResponse};
 use \InfobipSDK\Query\GetWhatsappSendersQualityQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

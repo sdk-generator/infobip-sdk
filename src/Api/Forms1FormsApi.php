@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ApiFormDto, ApiFormListDto};
+use \InfobipSDK\DTOs\{ApiException, ApiFormDto, ApiFormListDto};
 use \InfobipSDK\Query\GetFormsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

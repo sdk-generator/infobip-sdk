@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DeliveryReport7;
+use \InfobipSDK\DTOs\DeliveryReport7;
 use \TypedArray\TypedCollection;
 
 final class DeliveryReports6Results extends TypedCollection

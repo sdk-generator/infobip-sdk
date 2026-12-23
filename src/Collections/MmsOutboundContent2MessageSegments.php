@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     MmsOutboundLinkSegment2, MmsOutboundSmilSegment2, MmsOutboundTextSegment2, MmsOutboundUploadedReferenceSegment2
 };
 use \SDKRuntime\Attributes\Discriminator;

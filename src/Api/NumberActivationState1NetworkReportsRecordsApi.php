@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, PageReports};
+use \InfobipSDK\DTOs\{ApiException, PageReports};
 use \InfobipSDK\Query\GetSingleReportQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

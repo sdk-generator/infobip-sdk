@@ -5,7 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, AttachmentDetailResponse, UploadAttachmentBody};
+use \InfobipSDK\DTOs\{ApiError, AttachmentDetailResponse};
+use \InfobipSDK\DTOs\KnowledgeBase\Resource1\Attachments\Post;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -13,7 +14,7 @@ use \SDKRuntime\Request\UriParams;
 final class KnowledgeBase1AttachmentsApi extends InfobipSDK
 {
     public static function post(
-        UploadAttachmentBody|null $body = null,
+        Post|null $body = null,
         ?Connector $connector = null,
     ): AttachmentDetailResponse {
         /** @var AttachmentDetailResponse $result */

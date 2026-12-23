@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Url2;
+use \InfobipSDK\DTOs\Url2;
 use \TypedArray\TypedCollection;
 
 final class Contact6Urls extends TypedCollection

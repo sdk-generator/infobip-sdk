@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ContactInformationPhone;
+use \InfobipSDK\DTOs\ContactInformationPhone;
 use \TypedArray\TypedCollection;
 
 final class ContactInformationPhones extends TypedCollection

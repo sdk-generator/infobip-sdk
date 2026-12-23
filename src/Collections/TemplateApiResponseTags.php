@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\TemplateTagApiResponse;
+use \InfobipSDK\DTOs\TemplateTagApiResponse;
 use \TypedArray\TypedCollection;
 
 final class TemplateApiResponseTags extends TypedCollection

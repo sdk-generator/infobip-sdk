@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, MoConfiguration, MoConfigurations, StoredMoConfiguration};
+use \InfobipSDK\DTOs\{ApiException, MoConfiguration, MoConfigurations, StoredMoConfiguration};
 use \InfobipSDK\Path\ConfigurationKeyNumberKeyPath;
 use \InfobipSDK\Query\ListConfigurationsForNumberQuery;
 use \SDKClient\Methods;

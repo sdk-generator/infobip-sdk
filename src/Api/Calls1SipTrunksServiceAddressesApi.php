@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiException, PublicSipTrunkServiceAddress, PublicSipTrunkServiceAddressRequest, SipTrunkServiceAddressPage
 };
 use \InfobipSDK\Query\PageSizeQuery1c6360ed;

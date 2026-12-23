@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\SearchVoiceIvrScenariosResponse200;
-use \InfobipSDK\DTO\{ApiException, UpdateScenarioRequest, UpdateScenarioResponse};
+use \InfobipSDK\DTOs\{ApiException, UpdateScenarioRequest, UpdateScenarioResponse};
 use \InfobipSDK\Query\SearchVoiceIvrScenariosQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

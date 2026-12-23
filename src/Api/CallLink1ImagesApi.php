@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ImagePage, ImageResponse};
+use \InfobipSDK\DTOs\{ApiException, ImagePage, ImageResponse};
 use \InfobipSDK\Query\PageSizeQuery1c6360ed;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

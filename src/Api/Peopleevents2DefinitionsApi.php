@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{ListEventDefinitionsResponse200, ListEventDefinitionsResponse2002};
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiException, EventDefinitionCreateResource, EventDefinitionResource, EventDefinitionUpdateResource
 };
 use \InfobipSDK\Enums\{CreateEventDefinitionContentType, UpdateEventDefinitionContentType};

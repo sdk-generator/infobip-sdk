@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{AccountBalance, ApiException};
+use \InfobipSDK\DTOs\{AccountBalance, ApiException};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, HolidaysApiModel, StatusCodeResponse, WorkingHoursApiResponse};
+use \InfobipSDK\DTOs\{ApiException, HolidaysApiModel, StatusCodeResponse, WorkingHoursApiResponse};
 use \InfobipSDK\Path\{IdWorkingHoursIdPath, WorkingHoursIdPath};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

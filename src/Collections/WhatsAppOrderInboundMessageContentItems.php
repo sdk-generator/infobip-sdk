@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Product;
+use \InfobipSDK\DTOs\Product;
 use \TypedArray\TypedCollection;
 
 final class WhatsAppOrderInboundMessageContentItems extends TypedCollection

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Priority2;
+use \InfobipSDK\DTOs\Priority2;
 use \TypedArray\TypedCollection;
 
 final class SssRequestV2Priorities extends TypedCollection

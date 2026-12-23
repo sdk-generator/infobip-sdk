@@ -5,11 +5,13 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, ApiException4, Create2faEmailMessageTemplateBody, Create2faEmailMessageTemplateResponse200,
-    Create2faEmailMessageTemplateResponse2002, Update2faEmailMessageTemplateBody,
-    Update2faEmailMessageTemplateResponse200, Update2faEmailMessageTemplateResponse2002
+use \InfobipSDK\DTOs\{ApiException, ApiException4};
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Email\Messages\Post;
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId\Put;
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId\Put\{
+    Response200 as Response2003, Response2002 as Response20022
 };
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Email\Messages\Post\{Response200, Response2002};
 use \InfobipSDK\Enums\{Create2faEmailMessageTemplateContentType, Update2faEmailMessageTemplateContentType};
 use \InfobipSDK\Path\AppIdMsgIdPath;
 use \SDKClient\Methods;
@@ -20,13 +22,13 @@ final class N2fa2ApplicationsEmailMessagesApi extends InfobipSDK
 {
     public static function postByAppId(
         string $appId,
-        Create2faEmailMessageTemplateBody|null $body = null,
+        Post|null $body = null,
         ?Create2faEmailMessageTemplateContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): Create2faEmailMessageTemplateResponse200|Create2faEmailMessageTemplateResponse2002 {
+    ): Response200|Response2002 {
         $connector = self::connection($connector);
-        /** @var Create2faEmailMessageTemplateResponse200|Create2faEmailMessageTemplateResponse2002 $result */
+        /** @var Response200|Response2002 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/2fa/2/applications/{appId}/email/messages',
@@ -47,7 +49,7 @@ final class N2fa2ApplicationsEmailMessagesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => Create2faEmailMessageTemplateResponse200::class, 'application/xml' => Create2faEmailMessageTemplateResponse2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
+            responses: [200 => ['application/json' => Response200::class, 'application/xml' => Response2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -56,13 +58,13 @@ final class N2fa2ApplicationsEmailMessagesApi extends InfobipSDK
 
     public static function putByAppIdAndMsgId(
         AppIdMsgIdPath $path,
-        Update2faEmailMessageTemplateBody|null $body = null,
+        Put|null $body = null,
         ?Update2faEmailMessageTemplateContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): Update2faEmailMessageTemplateResponse200|Update2faEmailMessageTemplateResponse2002 {
+    ): Response2003|Response20022 {
         $connector = self::connection($connector);
-        /** @var Update2faEmailMessageTemplateResponse200|Update2faEmailMessageTemplateResponse2002 $result */
+        /** @var Response2003|Response20022 $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/2fa/2/applications/{appId}/email/messages/{msgId}',
@@ -83,7 +85,7 @@ final class N2fa2ApplicationsEmailMessagesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => Update2faEmailMessageTemplateResponse200::class, 'application/xml' => Update2faEmailMessageTemplateResponse2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
+            responses: [200 => ['application/json' => Response2003::class, 'application/xml' => Response20022::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

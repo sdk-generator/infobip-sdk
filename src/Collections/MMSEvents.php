@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\EventWithFormat5;
+use \InfobipSDK\DTOs\EventWithFormat5;
 use \TypedArray\TypedCollection;
 
 final class MMSEvents extends TypedCollection

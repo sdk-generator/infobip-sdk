@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ExceptionResponse, FlowPersonRequest};
+use \InfobipSDK\DTOs\{ApiException, ExceptionResponse, FlowPersonRequest};
 use \InfobipSDK\Query\{AddPeopleToFlowQuery, RemovePeopleFromFlowQuery};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

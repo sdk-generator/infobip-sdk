@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\BotApiModel;
+use \InfobipSDK\DTOs\BotApiModel;
 use \TypedArray\TypedCollection;
 
 final class BotResultPageBots extends TypedCollection

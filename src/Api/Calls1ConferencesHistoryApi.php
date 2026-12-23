@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ConferenceLogPage, ConferenceLogResponse};
+use \InfobipSDK\DTOs\{ApiException, ConferenceLogPage, ConferenceLogResponse};
 use \InfobipSDK\Query\GetConferencesHistoryQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

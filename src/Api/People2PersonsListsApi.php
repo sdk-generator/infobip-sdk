@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{DeprecatedReplaceListBody, DeprecatedUpdateListBody};
-use \InfobipSDK\DTO\ApiException;
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Path\{ListNamePersonIdPath80c1d6c5, ListNamePersonIdPathe44e1853, PersonIdPath7065c2d3};
 use \InfobipSDK\Query\ListNamesQuery;
 use \SDKClient\Methods;

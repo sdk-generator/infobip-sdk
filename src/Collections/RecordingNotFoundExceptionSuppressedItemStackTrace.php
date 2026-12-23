@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RecordingNotFoundExceptionSuppressedItemStackTraceItem;
+use \InfobipSDK\DTOs\RecordingNotFoundException\Suppressed\Item\StackTrace\Item;
 use \TypedArray\TypedCollection;
 
 final class RecordingNotFoundExceptionSuppressedItemStackTrace extends TypedCollection
 {
-    protected RecordingNotFoundExceptionSuppressedItemStackTraceItem $type;
+    protected Item $type;
 }

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, StatusResponse2};
+use \InfobipSDK\DTOs\{ApiException, StatusResponse2};
 use \InfobipSDK\Headers\RangeHeaderse1fc100f;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

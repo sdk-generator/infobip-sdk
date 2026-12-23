@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, SMSResponse, SMSTextualRequest};
+use \InfobipSDK\DTOs\{ApiException, SMSResponse, SMSTextualRequest};
 use \InfobipSDK\Enums\SendSmsMessageContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

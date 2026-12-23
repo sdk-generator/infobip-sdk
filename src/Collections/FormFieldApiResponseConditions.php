@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\FieldConditionApiResponse;
+use \InfobipSDK\DTOs\FieldConditionApiResponse;
 use \TypedArray\TypedCollection;
 
 final class FormFieldApiResponseConditions extends TypedCollection

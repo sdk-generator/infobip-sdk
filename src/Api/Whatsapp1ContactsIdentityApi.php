@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, IdentityConfirmation, IdentityInfo};
+use \InfobipSDK\DTOs\{ApiException, IdentityConfirmation, IdentityInfo};
 use \InfobipSDK\Path\SenderUserIdentifierPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Contact6;
+use \InfobipSDK\DTOs\Contact6;
 use \TypedArray\TypedCollection;
 
 final class WhatsAppDataContacts extends TypedCollection

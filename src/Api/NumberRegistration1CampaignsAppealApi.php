@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, AppealRequest};
+use \InfobipSDK\DTOs\{ApiException, AppealRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

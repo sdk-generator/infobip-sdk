@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\TemplateCardContent;
+use \InfobipSDK\DTOs\TemplateCardContent;
 use \TypedArray\TypedCollection;
 
 final class TemplateCarouselContentCards extends TypedCollection

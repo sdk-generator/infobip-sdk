@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     CameraAction, CameraRollAction, DatetimePickerAction, LocationAction, MessageAction2, PostbackAction2, UriAction2
 };
 use \SDKRuntime\Attributes\Discriminator;

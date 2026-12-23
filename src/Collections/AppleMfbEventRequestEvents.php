@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\AppleMfbEvent;
+use \InfobipSDK\DTOs\AppleMfbEvent;
 use \TypedArray\TypedCollection;
 
 final class AppleMfbEventRequestEvents extends TypedCollection

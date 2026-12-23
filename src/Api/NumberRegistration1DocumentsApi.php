@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, DocumentUploadMetadata, UploadDocumentApiDoc};
+use \InfobipSDK\DTOs\{ApiException, DocumentUploadMetadata, UploadDocumentApiDoc};
 use \InfobipSDK\Headers\DownloadDocumentContentResponse200Headers;
 use \InfobipSDK\Query\UploadDocumentMetadataQuery;
 use \Psr\Http\Message\ResponseInterface;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Conference;
+use \InfobipSDK\DTOs\Conference;
 use \TypedArray\TypedCollection;
 
 final class ConferencePageResults extends TypedCollection

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\QuickReplyItem;
+use \InfobipSDK\DTOs\QuickReplyItem;
 use \TypedArray\TypedCollection;
 
 final class AppleMfbOutboundQuickReplyContentItems extends TypedCollection

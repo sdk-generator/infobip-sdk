@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiError, ApiException, CallRoutingRecordingApiResponse, CallRoutingRecordingPage, RecordingNotFoundException
 };
 use \InfobipSDK\Query\{DeleteByCorrelationIdQuery, SearchCallRoutingRecordingQuery};

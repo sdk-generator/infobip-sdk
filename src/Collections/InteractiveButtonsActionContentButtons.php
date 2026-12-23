@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\InteractiveReplyButtonContent;
+use \InfobipSDK\DTOs\InteractiveReplyButtonContent;
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

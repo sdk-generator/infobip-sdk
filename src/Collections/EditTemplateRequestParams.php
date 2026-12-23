@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\TemplateParameter;
+use \InfobipSDK\DTOs\TemplateParameter;
 use \TypedArray\TypedCollection;
 
 final class EditTemplateRequestParams extends TypedCollection

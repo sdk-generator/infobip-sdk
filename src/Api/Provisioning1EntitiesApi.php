@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, Entity, ModifyEntity, PageEntity};
+use \InfobipSDK\DTOs\{ApiException, Entity, ModifyEntity, PageEntity};
 use \InfobipSDK\Path\EntityIdPath;
 use \InfobipSDK\Query\{FailOnLinkedResourcesQuery, PageSizeQuery1ef9c95f};
 use \SDKClient\Methods;

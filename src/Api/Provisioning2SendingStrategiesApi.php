@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PageResponse, SendingStrategyId, SssRequestV2};
+use \InfobipSDK\DTOs\{ApiError, PageResponse, SendingStrategyId, SssRequestV2};
 use \InfobipSDK\Path\SendingStrategyIdPath;
 use \InfobipSDK\Query\GetSendingStrategiesV2Query;
 use \SDKClient\Methods;

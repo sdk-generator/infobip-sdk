@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, LogResponseLogTikTokOutboundMessageContent};
+use \InfobipSDK\DTOs\{ApiError, LogResponseLogTikTokOutboundMessageContent};
 use \InfobipSDK\Query\GetOutboundTiktokMessageLogsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

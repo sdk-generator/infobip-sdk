@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, Payment};
+use \InfobipSDK\DTOs\{ApiException, Payment};
 use \InfobipSDK\Path\PaymentIdSenderPath36f4e072;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

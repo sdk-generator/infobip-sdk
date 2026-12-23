@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{Box2, Filler2, Icon2, LineButton, LineImage, Separator2, Spacer, Span2, Text2};
+use \InfobipSDK\DTOs\{Box2, Filler2, Icon2, LineButton, LineImage, Separator2, Spacer, Span2, Text2};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

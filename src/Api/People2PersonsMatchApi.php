@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, MatchRequest, MatchResponse};
+use \InfobipSDK\DTOs\{ApiException, MatchRequest, MatchResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

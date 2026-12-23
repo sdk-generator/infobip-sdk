@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, ApiKeyResponse, ApiKeys, CreateApiKeyRequestV1, UpdateApiKeyRequestV1};
+use \InfobipSDK\DTOs\{ApiError, ApiKeyResponse, ApiKeys, CreateApiKeyRequestV1, UpdateApiKeyRequestV1};
 use \InfobipSDK\Path\AccountKeyKeyPath;
 use \InfobipSDK\Query\GetApiKeysByFilterDeprecatedQuery;
 use \SDKClient\Methods;

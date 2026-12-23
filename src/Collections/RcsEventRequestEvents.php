@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RcsEvent;
+use \InfobipSDK\DTOs\RcsEvent;
 use \TypedArray\TypedCollection;
 
 final class RcsEventRequestEvents extends TypedCollection

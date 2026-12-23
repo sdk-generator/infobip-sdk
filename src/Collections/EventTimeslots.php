@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\EventTimeslot;
+use \InfobipSDK\DTOs\EventTimeslot;
 use \TypedArray\TypedCollection;
 
 final class EventTimeslots extends TypedCollection

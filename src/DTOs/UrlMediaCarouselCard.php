@@ -1,0 +1,19 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \SDKRuntime\Attributes\{Discriminator, Required};
+use \SDKRuntime\Models\DTO;
+
+final class UrlMediaCarouselCard extends DTO
+{
+    #[Required]
+    public MediaCarouselCardBody $body;
+
+    #[Required]
+    public UrlCardActionButton $button;
+
+    #[Discriminator('type', ['IMAGE' => ImageMediaCarouselCardHeader::class, 'VIDEO' => VideoMediaCarouselCardHeader::class]), Required]
+    public ImageMediaCarouselCardHeader|VideoMediaCarouselCardHeader $header;
+}

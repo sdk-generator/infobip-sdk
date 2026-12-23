@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, NrsApiRequest, NrsApiResponse};
+use \InfobipSDK\DTOs\{ApiError, NrsApiRequest, NrsApiResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\IbResourceCapability;
+use \InfobipSDK\DTOs\IbResourceCapability;
 use \TypedArray\TypedCollection;
 
 final class Facebook3Capabilities extends TypedCollection

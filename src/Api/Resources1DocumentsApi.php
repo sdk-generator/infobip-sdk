@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, DocumentIdentifier, UploadDocumentApiDoc2};
+use \InfobipSDK\DTOs\{ApiError, DocumentIdentifier, UploadDocumentApiDoc2};
 use \InfobipSDK\Headers\{DownloadDocumentResponse200Headers, UploadDocumentResponse201Headers};
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

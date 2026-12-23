@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\PersonsToCompanyEntry;
+use \InfobipSDK\DTOs\PersonsToCompanyEntry;
 use \TypedArray\TypedCollection;
 
 final class BatchPersonsToCompanyRequestPeople extends TypedCollection

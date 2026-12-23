@@ -5,10 +5,9 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, ApiException4, Verify2faPhoneNumberBody, Verify2faPhoneNumberResponse200,
-    Verify2faPhoneNumberResponse2002
-};
+use \InfobipSDK\DTOs\{ApiException, ApiException4};
+use \InfobipSDK\DTOs\N2fa\Resource2\Pin\ByPinId\Verify\Post;
+use \InfobipSDK\DTOs\N2fa\Resource2\Pin\ByPinId\Verify\Post\{Response200, Response2002};
 use \InfobipSDK\Enums\Verify2faPhoneNumberContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -18,13 +17,13 @@ final class N2fa2PinVerifyApi extends InfobipSDK
 {
     public static function postByPinId(
         string $pinId,
-        Verify2faPhoneNumberBody|null $body = null,
+        Post|null $body = null,
         ?Verify2faPhoneNumberContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): Verify2faPhoneNumberResponse200|Verify2faPhoneNumberResponse2002 {
+    ): Response200|Response2002 {
         $connector = self::connection($connector);
-        /** @var Verify2faPhoneNumberResponse200|Verify2faPhoneNumberResponse2002 $result */
+        /** @var Response200|Response2002 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/2fa/2/pin/{pinId}/verify',
@@ -45,7 +44,7 @@ final class N2fa2PinVerifyApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => Verify2faPhoneNumberResponse200::class, 'application/xml' => Verify2faPhoneNumberResponse2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
+            responses: [200 => ['application/json' => Response200::class, 'application/xml' => Response2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

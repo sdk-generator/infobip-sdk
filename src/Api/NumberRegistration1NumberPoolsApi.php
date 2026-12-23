@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, NumberPoolUsageApiPageResponse};
+use \InfobipSDK\DTOs\{ApiException, NumberPoolUsageApiPageResponse};
 use \InfobipSDK\Query\GetOwnedNumberPoolsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

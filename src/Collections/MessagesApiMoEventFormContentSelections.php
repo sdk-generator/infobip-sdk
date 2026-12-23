@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessagesApiMoEventFormSelection;
+use \InfobipSDK\DTOs\MessagesApiMoEventFormSelection;
 use \TypedArray\TypedCollection;
 
 final class MessagesApiMoEventFormContentSelections extends TypedCollection

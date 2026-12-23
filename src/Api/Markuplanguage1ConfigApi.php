@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiError, ApiException, MarkupLanguageConfigRequest, MarkupLanguageConfigResponse, MarkupLanguageConfigResponsePage
 };
 use \InfobipSDK\Query\PageSizeQuery1c6360ed;

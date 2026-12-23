@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\UpdateCatalogValueDto;
+use \InfobipSDK\DTOs\UpdateCatalogValueDto;
 use \TypedArray\TypedCollection;
 
 final class PatchItemBody extends TypedCollection

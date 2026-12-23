@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\File2;
+use \InfobipSDK\DTOs\File2;
 use \TypedArray\TypedCollection;
 
 final class FilePageResults extends TypedCollection

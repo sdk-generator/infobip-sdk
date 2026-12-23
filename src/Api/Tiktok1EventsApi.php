@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, ResponseEnvelopeMessageResponseMessageResponseDetails14, TikTokEventRequest};
+use \InfobipSDK\DTOs\{ApiError, ResponseEnvelopeMessageResponseMessageResponseDetails14, TikTokEventRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

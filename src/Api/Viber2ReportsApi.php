@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, DeliveryReports12};
+use \InfobipSDK\DTOs\{ApiError, DeliveryReports12};
 use \InfobipSDK\Query\ApplicationIdBulkIdCampaignReferenceIdEntityIdLimitMessageIdQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

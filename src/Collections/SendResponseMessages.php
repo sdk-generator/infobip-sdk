@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ResponseDetails2;
+use \InfobipSDK\DTOs\ResponseDetails2;
 use \TypedArray\TypedCollection;
 
 final class SendResponseMessages extends TypedCollection

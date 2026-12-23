@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Attachment2;
+use \InfobipSDK\DTOs\Attachment2;
 use \TypedArray\TypedCollection;
 
 final class Images2Items extends TypedCollection

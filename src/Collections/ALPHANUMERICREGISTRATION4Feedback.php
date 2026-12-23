@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\AlphaWebhookFeedbackApiDoc;
+use \InfobipSDK\DTOs\AlphaWebhookFeedbackApiDoc;
 use \TypedArray\TypedCollection;
 
 final class ALPHANUMERICREGISTRATION4Feedback extends TypedCollection

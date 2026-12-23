@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CatalogItemDto;
+use \InfobipSDK\DTOs\CatalogItemDto;
 use \TypedArray\TypedCollection;
 
 final class AddItemsResponse200 extends TypedCollection

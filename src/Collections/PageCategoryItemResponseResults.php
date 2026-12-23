@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CategoryItemResponse;
+use \InfobipSDK\DTOs\CategoryItemResponse;
 use \TypedArray\TypedCollection;
 
 final class PageCategoryItemResponseResults extends TypedCollection

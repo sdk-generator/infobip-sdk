@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\SeenReport3;
+use \InfobipSDK\DTOs\SeenReport3;
 use \TypedArray\TypedCollection;
 
 final class SeenReports2Results extends TypedCollection

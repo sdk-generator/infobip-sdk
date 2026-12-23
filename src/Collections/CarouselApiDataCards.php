@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CardApiData;
+use \InfobipSDK\DTOs\CardApiData;
 use \TypedArray\TypedCollection;
 
 final class CarouselApiDataCards extends TypedCollection

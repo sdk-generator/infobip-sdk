@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{ExternalTenDlcCampaign, TenDlcCampaign, TollFreeCampaign};
+use \InfobipSDK\DTOs\{ExternalTenDlcCampaign, TenDlcCampaign, TollFreeCampaign};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

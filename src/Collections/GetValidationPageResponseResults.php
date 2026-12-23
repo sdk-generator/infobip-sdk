@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\GetValidation;
+use \InfobipSDK\DTOs\GetValidation;
 use \TypedArray\TypedCollection;
 
 final class GetValidationPageResponseResults extends TypedCollection

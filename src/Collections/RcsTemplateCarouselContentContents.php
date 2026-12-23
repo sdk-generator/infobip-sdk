@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RcsTemplateInnerCardContent;
+use \InfobipSDK\DTOs\RcsTemplateInnerCardContent;
 use \TypedArray\TypedCollection;
 
 final class RcsTemplateCarouselContentContents extends TypedCollection

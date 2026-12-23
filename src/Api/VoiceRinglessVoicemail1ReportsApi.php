@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, DeliveryReports15};
+use \InfobipSDK\DTOs\{ApiError, DeliveryReports15};
 use \InfobipSDK\Query\GetRinglessVoicemailReportsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

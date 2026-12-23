@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\ApiException;
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Path\SessionIdWidgetIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

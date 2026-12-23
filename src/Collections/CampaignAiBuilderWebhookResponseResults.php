@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CampaignAiBuilderWebhookMessage;
+use \InfobipSDK\DTOs\CampaignAiBuilderWebhookMessage;
 use \TypedArray\TypedCollection;
 
 final class CampaignAiBuilderWebhookResponseResults extends TypedCollection

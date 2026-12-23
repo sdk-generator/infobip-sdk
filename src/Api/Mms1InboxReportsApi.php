@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, MMSMoReportResponse};
+use \InfobipSDK\DTOs\{ApiException, MMSMoReportResponse};
 use \InfobipSDK\Query\GetInboundMmsMessagesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

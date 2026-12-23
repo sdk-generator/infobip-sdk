@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, PageResponse2, StatusResponse2};
+use \InfobipSDK\DTOs\{ApiException, PageResponse2, StatusResponse2};
 use \InfobipSDK\Query\GetTransferQueuesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\PublicSipTrunkServiceAddress;
+use \InfobipSDK\DTOs\PublicSipTrunkServiceAddress;
 use \TypedArray\TypedCollection;
 
 final class SipTrunkServiceAddressPageResults extends TypedCollection

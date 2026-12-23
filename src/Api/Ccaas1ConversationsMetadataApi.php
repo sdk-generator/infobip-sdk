@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, StatusCodeResponse};
+use \InfobipSDK\DTOs\{ApiException, StatusCodeResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Models\ValidationException;

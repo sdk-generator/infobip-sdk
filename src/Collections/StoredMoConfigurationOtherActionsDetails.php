@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{AutoResponseAction, BlockAction};
+use \InfobipSDK\DTOs\{AutoResponseAction, BlockAction};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

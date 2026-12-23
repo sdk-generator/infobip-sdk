@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, FilePageResponse, FileResponse};
+use \InfobipSDK\DTOs\{ApiException, FilePageResponse, FileResponse};
 use \InfobipSDK\Query\GetFilesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

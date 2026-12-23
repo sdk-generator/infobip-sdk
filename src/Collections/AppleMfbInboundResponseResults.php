@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\InboundMessageAppleMfbInboundContent;
+use \InfobipSDK\DTOs\InboundMessageAppleMfbInboundContent;
 use \TypedArray\TypedCollection;
 
 final class AppleMfbInboundResponseResults extends TypedCollection

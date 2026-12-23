@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MatchAmgModel;
+use \InfobipSDK\DTOs\MatchAmgModel;
 use \TypedArray\TypedCollection;
 
 final class MatchResponseMatches extends TypedCollection

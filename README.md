@@ -13,6 +13,8 @@ More than a thousand operations generated from the platform OpenAPI document Inf
 
 ## Runtime 4 preview
 
+Import [`WorkingHoursApiRequest`](docs/OPERATIONS.md#dto-imports) from `InfobipSDK\DTOs`.
+
 Use [`Group`](docs/OPERATIONS.md#enum-example) for `AgentStatus::$group`.
 
 With a configured `$connector`, pass conversation metadata as an object. An empty object fails validation before the request is sent.
@@ -30,7 +32,7 @@ $response = Ccaas1ConversationsMetadataApi::patchByConversationId(
 $updated = $response->statusCode === StatusCode::SUCCESS;
 ```
 
-PATCH and PUT return [StatusCodeResponse](src/DTO/StatusCodeResponse.php). See the [generated operations](src/Api) for current signatures and the [file upload test](Tests/CallsFilesMigrationTest.php) for connector setup.
+PATCH and PUT return [StatusCodeResponse](src/DTOs/StatusCodeResponse.php). See the [generated operations](src/Api) for current signatures and the [file upload test](Tests/CallsFilesMigrationTest.php) for connector setup.
 
 The [working hours example](docs/OPERATIONS.md#working-hours) shows how to edit one day and send the complete week.
 

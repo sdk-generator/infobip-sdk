@@ -5,10 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    NiQueryRequestDto, PlatformErrorResponse, QueryNumberIntelligenceResponse200, QueryNumberIntelligenceResponse400,
-    QueryNumberIntelligenceResponse422, QueryNumberIntelligenceResponse500
-};
+use \InfobipSDK\DTOs\{NiQueryRequestDto, PlatformErrorResponse};
+use \InfobipSDK\DTOs\Mi\NumberIntelligence\Resource1\Query\Post\{Response200, Response400, Response422, Response500};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -17,8 +15,8 @@ final class MiNumberIntelligence1QueryApi extends InfobipSDK
     public static function post(
         NiQueryRequestDto $body,
         ?Connector $connector = null,
-    ): QueryNumberIntelligenceResponse200 {
-        /** @var QueryNumberIntelligenceResponse200 $result */
+    ): Response200 {
+        /** @var Response200 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/mi/number-intelligence/1/query',
@@ -38,7 +36,7 @@ final class MiNumberIntelligence1QueryApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => QueryNumberIntelligenceResponse200::class, 400 => QueryNumberIntelligenceResponse400::class, 401 => PlatformErrorResponse::class, 403 => PlatformErrorResponse::class, 422 => QueryNumberIntelligenceResponse422::class, 500 => QueryNumberIntelligenceResponse500::class],
+            responses: [200 => Response200::class, 400 => Response400::class, 401 => PlatformErrorResponse::class, 403 => PlatformErrorResponse::class, 422 => Response422::class, 500 => Response500::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

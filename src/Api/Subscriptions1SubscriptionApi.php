@@ -7,7 +7,7 @@ use \Closure;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, Subscription, Subscription2, SubscriptionPage};
+use \InfobipSDK\DTOs\{ApiException, Subscription, Subscription2, SubscriptionPage};
 use \InfobipSDK\Headers\CreateSubscriptionResponse201Headers;
 use \InfobipSDK\Path\{
     ChannelPath, ChannelSubscriptionIdPath0ca3ffd8, ChannelSubscriptionIdPathd5544173, ChannelSubscriptionIdPathda5ee96d

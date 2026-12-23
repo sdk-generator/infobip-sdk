@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\ApiException;
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Headers\GetBrandEnhancedVetReportResponse200Headers;
 use \InfobipSDK\Path\BrandIdVetIdPath80227f5d;
 use \Psr\Http\Message\ResponseInterface;

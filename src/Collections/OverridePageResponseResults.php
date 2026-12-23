@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Override;
+use \InfobipSDK\DTOs\Override;
 use \TypedArray\TypedCollection;
 
 final class OverridePageResponseResults extends TypedCollection

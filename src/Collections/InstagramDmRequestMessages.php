@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\InstagramDmMessage;
+use \InfobipSDK\DTOs\InstagramDmMessage;
 use \TypedArray\TypedCollection;
 
 final class InstagramDmRequestMessages extends TypedCollection

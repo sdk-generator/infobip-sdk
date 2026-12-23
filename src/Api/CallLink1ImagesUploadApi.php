@@ -5,7 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ImageResponse, UploadImageBody};
+use \InfobipSDK\DTOs\{ApiException, ImageResponse};
+use \InfobipSDK\DTOs\CallLink\Resource1\Images\Upload\ByType\Post;
 use \InfobipSDK\Path\TypePath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -14,7 +15,7 @@ final class CallLink1ImagesUploadApi extends InfobipSDK
 {
     public static function postByType(
         TypePath $path,
-        UploadImageBody|null $body = null,
+        Post|null $body = null,
         ?Connector $connector = null,
     ): ImageResponse {
         /** @var ImageResponse $result */

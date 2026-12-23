@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ValidationRequest, ValidationResponse};
+use \InfobipSDK\DTOs\{ApiException, ValidationRequest, ValidationResponse};
 use \InfobipSDK\Enums\ValidateEmailAddressesContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

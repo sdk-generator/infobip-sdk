@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ApiReportsResponse2};
+use \InfobipSDK\DTOs\{ApiException, ApiReportsResponse2};
 use \InfobipSDK\Query\GetPushReportsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

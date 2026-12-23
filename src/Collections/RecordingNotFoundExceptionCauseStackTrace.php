@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RecordingNotFoundExceptionCauseStackTraceItem;
+use \InfobipSDK\DTOs\RecordingNotFoundException\Cause\StackTrace\Item;
 use \TypedArray\TypedCollection;
 
 final class RecordingNotFoundExceptionCauseStackTrace extends TypedCollection
 {
-    protected RecordingNotFoundExceptionCauseStackTraceItem $type;
+    protected Item $type;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\InboundMessageFacebookInboundContent;
+use \InfobipSDK\DTOs\InboundMessageFacebookInboundContent;
 use \TypedArray\TypedCollection;
 
 final class FacebookInboundRequestResults extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\ApiError;
+use \InfobipSDK\DTOs\ApiError;
 use \InfobipSDK\Path\SenderPath3ff536b8;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

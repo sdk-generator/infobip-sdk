@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Verification;
+use \InfobipSDK\DTOs\Verification;
 use \TypedArray\TypedCollection;
 
 final class VerificationResponseVerifications extends TypedCollection

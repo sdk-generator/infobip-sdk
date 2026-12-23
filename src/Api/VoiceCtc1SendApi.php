@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ClickToCallApiRequest, StandardVoiceResponse2};
+use \InfobipSDK\DTOs\{ApiException, ClickToCallApiRequest, StandardVoiceResponse2};
 use \InfobipSDK\Enums\SendClickToCallMessageContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

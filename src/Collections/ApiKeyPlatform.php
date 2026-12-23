@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Platform5;
+use \InfobipSDK\DTOs\Platform5;
 use \TypedArray\TypedCollection;
 
 final class ApiKeyPlatform extends TypedCollection

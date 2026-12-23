@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{AgentConfigApiModel, AgentConfigWrapUpApiModel, ApiException, StatusResponse2};
+use \InfobipSDK\DTOs\{AgentConfigApiModel, AgentConfigWrapUpApiModel, ApiException, StatusResponse2};
 use \InfobipSDK\Query\UpdateConversationsAgentWrapUpConfigQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

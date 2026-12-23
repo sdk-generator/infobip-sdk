@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\FailoverMessage;
+use \InfobipSDK\DTOs\FailoverMessage;
 use \TypedArray\TypedCollection;
 
 final class BulkMessageMessages extends TypedCollection

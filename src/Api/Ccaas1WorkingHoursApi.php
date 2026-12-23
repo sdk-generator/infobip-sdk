@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiException, StatusCodeResponse, WorkingHoursApiRequest, WorkingHoursApiResponse, WorkingHoursResultPageApiResponse
 };
 use \InfobipSDK\Path\{IdPath0a6ac936, IdPathbd904b3b, IdPathe9fb55e6};

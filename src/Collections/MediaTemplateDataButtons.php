@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MediaTemplateButtonContent;
+use \InfobipSDK\DTOs\MediaTemplateButtonContent;
 use \TypedArray\TypedCollection;
 
 final class MediaTemplateDataButtons extends TypedCollection

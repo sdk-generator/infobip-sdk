@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, DeliveryReports9};
+use \InfobipSDK\DTOs\{ApiException, DeliveryReports9};
 use \InfobipSDK\Query\GetOmniFailoverDeliveryReportsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

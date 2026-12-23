@@ -6,11 +6,14 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{Get2faApplicationsResponse200, Get2faApplicationsResponse2002};
-use \InfobipSDK\DTO\{
-    ApiException, ApiException4, Create2faApplicationBody, Create2faApplicationResponse201,
-    Create2faApplicationResponse2012, Get2faApplicationResponse200, Get2faApplicationResponse2002,
-    Update2faApplicationBody, Update2faApplicationResponse200, Update2faApplicationResponse2002
+use \InfobipSDK\DTOs\{ApiException, ApiException4};
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\Post;
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Put;
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Get\{Response200, Response2002};
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Put\{
+    Response200 as Response2003, Response2002 as Response20022
 };
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\Post\{Response201, Response2012};
 use \InfobipSDK\Enums\{Create2faApplicationContentType, Update2faApplicationContentType};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -49,13 +52,13 @@ final class N2fa2ApplicationsApi extends InfobipSDK
     }
 
     public static function post(
-        Create2faApplicationBody|null $body = null,
+        Post|null $body = null,
         ?Create2faApplicationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): Create2faApplicationResponse201|Create2faApplicationResponse2012 {
+    ): Response201|Response2012 {
         $connector = self::connection($connector);
-        /** @var Create2faApplicationResponse201|Create2faApplicationResponse2012 $result */
+        /** @var Response201|Response2012 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/2fa/2/applications',
@@ -75,7 +78,7 @@ final class N2fa2ApplicationsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [201 => ['application/json' => Create2faApplicationResponse201::class, 'application/xml' => Create2faApplicationResponse2012::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
+            responses: [201 => ['application/json' => Response201::class, 'application/xml' => Response2012::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -86,9 +89,9 @@ final class N2fa2ApplicationsApi extends InfobipSDK
         string $appId,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): Get2faApplicationResponse200|Get2faApplicationResponse2002 {
+    ): Response200|Response2002 {
         $connector = self::connection($connector);
-        /** @var Get2faApplicationResponse200|Get2faApplicationResponse2002 $result */
+        /** @var Response200|Response2002 $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/2fa/2/applications/{appId}',
@@ -107,7 +110,7 @@ final class N2fa2ApplicationsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => Get2faApplicationResponse200::class, 'application/xml' => Get2faApplicationResponse2002::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
+            responses: [200 => ['application/json' => Response200::class, 'application/xml' => Response2002::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -116,13 +119,13 @@ final class N2fa2ApplicationsApi extends InfobipSDK
 
     public static function putByAppId(
         string $appId,
-        Update2faApplicationBody|null $body = null,
+        Put|null $body = null,
         ?Update2faApplicationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): Update2faApplicationResponse200|Update2faApplicationResponse2002 {
+    ): Response2003|Response20022 {
         $connector = self::connection($connector);
-        /** @var Update2faApplicationResponse200|Update2faApplicationResponse2002 $result */
+        /** @var Response2003|Response20022 $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/2fa/2/applications/{appId}',
@@ -143,7 +146,7 @@ final class N2fa2ApplicationsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => Update2faApplicationResponse200::class, 'application/xml' => Update2faApplicationResponse2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
+            responses: [200 => ['application/json' => Response2003::class, 'application/xml' => Response20022::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException4::class, 'application/xml' => ApiException4::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

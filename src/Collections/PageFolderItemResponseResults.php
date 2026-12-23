@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\FolderItemResponse;
+use \InfobipSDK\DTOs\FolderItemResponse;
 use \TypedArray\TypedCollection;
 
 final class PageFolderItemResponseResults extends TypedCollection

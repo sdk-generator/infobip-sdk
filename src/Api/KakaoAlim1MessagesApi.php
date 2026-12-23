@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, KakaoAlimRequest, ResponseEnvelopeMessageResponseMessageResponseDetails4};
+use \InfobipSDK\DTOs\{ApiError, KakaoAlimRequest, ResponseEnvelopeMessageResponseMessageResponseDetails4};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

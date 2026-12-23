@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, RcsTestNumberRequestAcceptedResponse};
+use \InfobipSDK\DTOs\{ApiError, RcsTestNumberRequestAcceptedResponse};
 use \InfobipSDK\Path\SenderNameTestNumberPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

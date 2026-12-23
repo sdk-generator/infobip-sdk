@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, SmsResponseEnvelope};
+use \InfobipSDK\DTOs\{ApiError, SmsResponseEnvelope};
 use \InfobipSDK\Query\SendSmsMessagesOverQueryParametersQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

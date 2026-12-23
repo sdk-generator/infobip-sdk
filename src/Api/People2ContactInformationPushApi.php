@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, PushApiErrorResponse, PushApiInstance};
+use \InfobipSDK\DTOs\{ApiException, PushApiErrorResponse, PushApiInstance};
 use \InfobipSDK\Headers\AppCodeHeaders;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, StatusCodeResponse, WebFormPostResponse, WebFormSubmissionApiRequest};
+use \InfobipSDK\DTOs\{ApiException, StatusCodeResponse, WebFormPostResponse, WebFormSubmissionApiRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

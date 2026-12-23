@@ -5,11 +5,14 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    AddPersonContactInformationBody, AddPersonContactInformationResponse200, AddPersonContactInformationResponse2002,
-    ApiException, ApiException3, DeletePersonContactInformationBody, DeletePersonContactInformationResponse200,
-    DeletePersonContactInformationResponse2002, SetPersonContactInformationBody, SetPersonContactInformationResponse200,
-    SetPersonContactInformationResponse2002
+use \InfobipSDK\DTOs\{ApiException, ApiException3};
+use \InfobipSDK\DTOs\People\Resource2\Persons\ContactInformation\{Delete, Patch, Put};
+use \InfobipSDK\DTOs\People\Resource2\Persons\ContactInformation\Delete\{Response200, Response2002};
+use \InfobipSDK\DTOs\People\Resource2\Persons\ContactInformation\Patch\{
+    Response200 as Response2003, Response2002 as Response20022
+};
+use \InfobipSDK\DTOs\People\Resource2\Persons\ContactInformation\Put\{
+    Response200 as Response2004, Response2002 as Response20023
 };
 use \InfobipSDK\Enums\{
     AddPersonContactInformationContentType, DeletePersonContactInformationContentType,
@@ -23,14 +26,14 @@ use \SDKRuntime\Request\Headers;
 final class People2PersonsContactInformationApi extends InfobipSDK
 {
     public static function delete(
-        DeletePersonContactInformationBody|null $body = null,
+        Delete|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
         ?DeletePersonContactInformationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): DeletePersonContactInformationResponse200|DeletePersonContactInformationResponse2002 {
+    ): Response200|Response2002 {
         $connector = self::connection($connector);
-        /** @var DeletePersonContactInformationResponse200|DeletePersonContactInformationResponse2002 $result */
+        /** @var Response200|Response2002 $result */
         $result = self::call(
             method: Methods::DELETE,
             uri: '/people/2/persons/contactInformation',
@@ -51,7 +54,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => DeletePersonContactInformationResponse200::class, 'application/xml' => DeletePersonContactInformationResponse2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
+            responses: [200 => ['application/json' => Response200::class, 'application/xml' => Response2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -59,14 +62,14 @@ final class People2PersonsContactInformationApi extends InfobipSDK
     }
 
     public static function patch(
-        AddPersonContactInformationBody|null $body = null,
+        Patch|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
         ?AddPersonContactInformationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): AddPersonContactInformationResponse200|AddPersonContactInformationResponse2002 {
+    ): Response2003|Response20022 {
         $connector = self::connection($connector);
-        /** @var AddPersonContactInformationResponse200|AddPersonContactInformationResponse2002 $result */
+        /** @var Response2003|Response20022 $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/people/2/persons/contactInformation',
@@ -87,7 +90,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => AddPersonContactInformationResponse200::class, 'application/xml' => AddPersonContactInformationResponse2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
+            responses: [200 => ['application/json' => Response2003::class, 'application/xml' => Response20022::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -95,14 +98,14 @@ final class People2PersonsContactInformationApi extends InfobipSDK
     }
 
     public static function put(
-        SetPersonContactInformationBody|null $body = null,
+        Put|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
         ?SetPersonContactInformationContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): SetPersonContactInformationResponse200|SetPersonContactInformationResponse2002 {
+    ): Response2004|Response20023 {
         $connector = self::connection($connector);
-        /** @var SetPersonContactInformationResponse200|SetPersonContactInformationResponse2002 $result */
+        /** @var Response2004|Response20023 $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/people/2/persons/contactInformation',
@@ -123,7 +126,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => SetPersonContactInformationResponse200::class, 'application/xml' => SetPersonContactInformationResponse2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
+            responses: [200 => ['application/json' => Response2004::class, 'application/xml' => Response20023::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

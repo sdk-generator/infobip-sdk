@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetInboundConfigurationsResponse200;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiException, AppleMbMoConfigurationRequest, EmailDomainMoConfigurationRequest, InstagramDmMoConfigurationRequest,
     KakaoSangdamMoConfigurationRequest, LineOaMoConfigurationRequest, MessengerMoConfigurationRequest,
     MmsMoConfigurationRequest, MoConfigurationResponse, OpenChannelMoConfigurationRequest, RcsMoConfigurationRequest,

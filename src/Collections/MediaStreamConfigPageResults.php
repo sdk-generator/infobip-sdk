@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{MediaStreamingConfigResponse, WebsocketEndpointConfigResponse};
+use \InfobipSDK\DTOs\{MediaStreamingConfigResponse, WebsocketEndpointConfigResponse};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

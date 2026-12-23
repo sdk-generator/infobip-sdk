@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetRegionsResponse200;
-use \InfobipSDK\DTO\ApiException;
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Query\GetRegionsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

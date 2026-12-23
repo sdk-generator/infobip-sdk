@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PagePersonV3};
+use \InfobipSDK\DTOs\{ApiError, PagePersonV3};
 use \InfobipSDK\Query\PageSizeSortQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

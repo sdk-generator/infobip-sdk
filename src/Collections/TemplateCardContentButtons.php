@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{TemplateQuickReplyButtonContent, TemplateUrlButtonContent};
+use \InfobipSDK\DTOs\{TemplateQuickReplyButtonContent, TemplateUrlButtonContent};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

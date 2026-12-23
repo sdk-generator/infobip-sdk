@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RcsTestNumber;
+use \InfobipSDK\DTOs\RcsTestNumber;
 use \TypedArray\TypedCollection;
 
 final class RcsTestNumberPageResponseResults extends TypedCollection

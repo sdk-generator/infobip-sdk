@@ -5,7 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, GetAllIpsPaginatedResponse200};
+use \InfobipSDK\DTOs\ApiError;
+use \InfobipSDK\DTOs\Email\Resource1\IpManagement\Paginated\Ips\Get\Response200;
 use \InfobipSDK\Query\PageSizeQueryfc0935a2;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -15,8 +16,8 @@ final class Email1IpManagementPaginatedIpsApi extends InfobipSDK
     public static function get(
         ?PageSizeQueryfc0935a2 $query = null,
         ?Connector $connector = null,
-    ): GetAllIpsPaginatedResponse200 {
-        /** @var GetAllIpsPaginatedResponse200 $result */
+    ): Response200 {
+        /** @var Response200 $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/email/1/ip-management/paginated/ips',
@@ -35,7 +36,7 @@ final class Email1IpManagementPaginatedIpsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => GetAllIpsPaginatedResponse200::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [200 => Response200::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

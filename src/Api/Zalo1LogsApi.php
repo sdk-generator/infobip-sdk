@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, LogsResponse2};
+use \InfobipSDK\DTOs\{ApiException, LogsResponse2};
 use \InfobipSDK\Query\GetZaloLogsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

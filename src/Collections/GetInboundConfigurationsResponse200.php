@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MoConfigurationResponse;
+use \InfobipSDK\DTOs\MoConfigurationResponse;
 use \TypedArray\TypedCollection;
 
 final class GetInboundConfigurationsResponse200 extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{APIError400, ApiError, CampaignListResponse};
+use \InfobipSDK\DTOs\{APIError400, ApiError, CampaignListResponse};
 use \InfobipSDK\Query\VocalizeGetMyCampaignsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

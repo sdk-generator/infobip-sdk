@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DomainInfo;
+use \InfobipSDK\DTOs\DomainInfo;
 use \TypedArray\TypedCollection;
 
 final class DomainInfoPageResponseResults extends TypedCollection

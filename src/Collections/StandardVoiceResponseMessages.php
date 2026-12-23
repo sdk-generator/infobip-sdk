@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\VoiceResponseDetails;
+use \InfobipSDK\DTOs\VoiceResponseDetails;
 use \TypedArray\TypedCollection;
 
 final class StandardVoiceResponseMessages extends TypedCollection

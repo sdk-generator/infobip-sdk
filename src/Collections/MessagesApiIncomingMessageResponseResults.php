@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{MessagesApiInboundTypingStartedEvent, MessagesApiInboundTypingStoppedEvent, MessagesApiMoEvent};
+use \InfobipSDK\DTOs\{MessagesApiInboundTypingStartedEvent, MessagesApiInboundTypingStoppedEvent, MessagesApiMoEvent};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

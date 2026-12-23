@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ViberMessage;
+use \InfobipSDK\DTOs\ViberMessage;
 use \TypedArray\TypedCollection;
 
 final class ViberRequestMessages extends TypedCollection

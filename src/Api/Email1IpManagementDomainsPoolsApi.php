@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, DomainIpPoolAssignApiRequest, DomainIpPoolUpdateApiRequest};
+use \InfobipSDK\DTOs\{ApiError, DomainIpPoolAssignApiRequest, DomainIpPoolUpdateApiRequest};
 use \InfobipSDK\Path\{DomainIdPath, DomainIdPoolIdPath};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

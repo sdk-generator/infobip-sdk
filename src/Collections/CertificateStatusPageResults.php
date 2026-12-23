@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CertificateStatusResponse;
+use \InfobipSDK\DTOs\CertificateStatusResponse;
 use \TypedArray\TypedCollection;
 
 final class CertificateStatusPageResults extends TypedCollection

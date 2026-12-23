@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\WebsiteWebAddress;
+use \InfobipSDK\DTOs\WebsiteWebAddress;
 use \TypedArray\TypedCollection;
 
 final class CreateRcsSenderApiRequestWebsites extends TypedCollection

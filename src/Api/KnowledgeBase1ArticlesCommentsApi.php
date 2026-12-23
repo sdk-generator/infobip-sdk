@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetArticleCommentsResponse200;
-use \InfobipSDK\DTO\{ApiError, CommentCreateUpdateRequest, CommentRefResponse};
+use \InfobipSDK\DTOs\{ApiError, CommentCreateUpdateRequest, CommentRefResponse};
 use \InfobipSDK\Path\ArticleIdCommentIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

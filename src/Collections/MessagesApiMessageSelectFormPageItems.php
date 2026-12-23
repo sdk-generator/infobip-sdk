@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessagesApiMessageFormSelectPageItem;
+use \InfobipSDK\DTOs\MessagesApiMessageFormSelectPageItem;
 use \TypedArray\TypedCollection;
 
 final class MessagesApiMessageSelectFormPageItems extends TypedCollection

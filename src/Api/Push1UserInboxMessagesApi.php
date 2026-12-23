@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, DeletionAcceptedResponse};
+use \InfobipSDK\DTOs\{ApiException, DeletionAcceptedResponse};
 use \InfobipSDK\Query\DeletePushInboxUserMessageQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

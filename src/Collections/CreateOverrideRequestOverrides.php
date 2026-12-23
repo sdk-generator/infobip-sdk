@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\OverrideItemRequest;
+use \InfobipSDK\DTOs\OverrideItemRequest;
 use \TypedArray\TypedCollection;
 
 final class CreateOverrideRequestOverrides extends TypedCollection

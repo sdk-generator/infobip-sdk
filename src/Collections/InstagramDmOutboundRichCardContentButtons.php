@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{PostbackInstagramDmButton, UrlInstagramDmButton};
+use \InfobipSDK\DTOs\{PostbackInstagramDmButton, UrlInstagramDmButton};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

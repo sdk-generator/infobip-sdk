@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{APIError400, APIError404, ApiError, ScoreBase, ScoreResponse};
+use \InfobipSDK\DTOs\{APIError400, APIError404, ApiError, ScoreBase, ScoreResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

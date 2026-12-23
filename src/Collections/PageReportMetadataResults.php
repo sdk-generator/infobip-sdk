@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ReportMetadata;
+use \InfobipSDK\DTOs\ReportMetadata;
 use \TypedArray\TypedCollection;
 
 final class PageReportMetadataResults extends TypedCollection

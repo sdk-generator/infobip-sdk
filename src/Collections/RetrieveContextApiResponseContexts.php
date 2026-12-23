@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ContextNode;
+use \InfobipSDK\DTOs\ContextNode;
 use \TypedArray\TypedCollection;
 
 final class RetrieveContextApiResponseContexts extends TypedCollection

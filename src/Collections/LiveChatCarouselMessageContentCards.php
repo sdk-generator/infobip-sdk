@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\LiveChatCarouselCard;
+use \InfobipSDK\DTOs\LiveChatCarouselCard;
 use \TypedArray\TypedCollection;
 
 final class LiveChatCarouselMessageContentCards extends TypedCollection

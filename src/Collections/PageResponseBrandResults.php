@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{GovernmentBrand, NonProfitBrand, PrivateCompanyBrand, PublicCompanyBrand, TollFreeBrand};
+use \InfobipSDK\DTOs\{GovernmentBrand, NonProfitBrand, PrivateCompanyBrand, PublicCompanyBrand, TollFreeBrand};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

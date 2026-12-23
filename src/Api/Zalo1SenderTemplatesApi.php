@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PageTemplate, TemplateInfo};
+use \InfobipSDK\DTOs\{ApiError, PageTemplate, TemplateInfo};
 use \InfobipSDK\Path\SenderTemplateNamePath9a2830a4;
 use \InfobipSDK\Query\GetZaloTemplatesQuery;
 use \SDKClient\Methods;

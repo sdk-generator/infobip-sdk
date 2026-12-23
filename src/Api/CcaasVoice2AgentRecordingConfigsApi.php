@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{AgentRecordingConfigApiModel, ApiException, StatusResponse2};
+use \InfobipSDK\DTOs\{AgentRecordingConfigApiModel, ApiException, StatusResponse2};
 use \InfobipSDK\Query\GetConversationsAgentRecordingConfigsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

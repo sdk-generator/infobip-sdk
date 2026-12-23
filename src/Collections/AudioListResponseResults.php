@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\AudioListItem;
+use \InfobipSDK\DTOs\AudioListItem;
 use \TypedArray\TypedCollection;
 
 final class AudioListResponseResults extends TypedCollection

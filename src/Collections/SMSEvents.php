@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\EventWithFormat8;
+use \InfobipSDK\DTOs\EventWithFormat8;
 use \TypedArray\TypedCollection;
 
 final class SMSEvents extends TypedCollection

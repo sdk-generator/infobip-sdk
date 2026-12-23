@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\EventWithFormat3;
+use \InfobipSDK\DTOs\EventWithFormat3;
 use \TypedArray\TypedCollection;
 
 final class Subscription2Events extends TypedCollection

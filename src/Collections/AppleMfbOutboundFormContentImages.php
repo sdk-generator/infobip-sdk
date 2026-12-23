@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Image4;
+use \InfobipSDK\DTOs\Image4;
 use \TypedArray\TypedCollection;
 
 final class AppleMfbOutboundFormContentImages extends TypedCollection

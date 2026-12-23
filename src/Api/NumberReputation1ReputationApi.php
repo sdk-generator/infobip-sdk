@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, HiyaReputationListResponse, PublicCheckReputationRequest};
+use \InfobipSDK\DTOs\{ApiException, HiyaReputationListResponse, PublicCheckReputationRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

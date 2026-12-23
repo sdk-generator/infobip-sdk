@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\FormApiResponse;
+use \InfobipSDK\DTOs\FormApiResponse;
 use \TypedArray\TypedCollection;
 
 final class FormApiResultPageItems extends TypedCollection

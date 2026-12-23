@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\TopicPayload;
+use \InfobipSDK\DTOs\TopicPayload;
 use \TypedArray\TypedCollection;
 
 final class MemoryTopicUpdatedPayloadTopics extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, Scenario, Scenario2, ScenariosResponse};
+use \InfobipSDK\DTOs\{ApiException, Scenario, Scenario2, ScenariosResponse};
 use \InfobipSDK\Enums\{CreateOmniFailoverScenarioContentType, UpdateOmniFailoverScenarioContentType};
 use \InfobipSDK\Query\GetOmniFailoverScenariosQuery;
 use \SDKClient\Methods;

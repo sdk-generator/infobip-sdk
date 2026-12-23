@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{CreateCatalogFieldsBody, CreateCatalogFieldsResponse200, GetCatalogFieldsResponse200};
-use \InfobipSDK\DTO\{ApiException, ApiException2, CatalogFieldDto, CountResponse, UpdateCatalogFieldDto};
+use \InfobipSDK\DTOs\{ApiException, ApiException2, CatalogFieldDto, CountResponse, UpdateCatalogFieldDto};
 use \InfobipSDK\Path\CatalogIdFieldIdPath;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

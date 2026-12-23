@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ToDestination;
+use \InfobipSDK\DTOs\ToDestination;
 use \TypedArray\TypedCollection;
 
 final class MessagesApiOutboundTypingStoppedEventDestinations extends TypedCollection

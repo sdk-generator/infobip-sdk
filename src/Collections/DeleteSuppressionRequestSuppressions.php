@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DeleteSuppression;
+use \InfobipSDK\DTOs\DeleteSuppression;
 use \TypedArray\TypedCollection;
 
 final class DeleteSuppressionRequestSuppressions extends TypedCollection

@@ -1,10 +1,18 @@
 # Infobip SDK for PHP: operations
 
+## DTO imports
+
+In the Runtime 4 preview, named DTOs follow the schema hierarchy. Inline DTOs follow the route and HTTP verb. See [`WorkingHoursApiRequest`](../src/DTOs/WorkingHoursApiRequest.php) in this SDK.
+
+```php
+use \InfobipSDK\DTOs\WorkingHoursApiRequest;
+```
+
 For the Runtime 4 preview, see the [generated API classes](../src/Api) and [conversation metadata example](../README.md#runtime-4-preview).
 
 ## Enum example
 
-For [`AgentStatus`](../src/DTO/AgentStatus.php), check that `group` is set before comparing it with [`Group`](../src/Enums/Group.php). The following Runtime 4 example uses the wire value `ACTIVE`.
+For [`AgentStatus`](../src/DTOs/AgentStatus.php), check that `group` is set before comparing it with [`Group`](../src/Enums/Group.php). The following Runtime 4 example uses the wire value `ACTIVE`.
 
 ```php
 use \InfobipSDK\Enums\Group;
@@ -20,7 +28,7 @@ Given a decoded request object `$data` with a complete week and a configured `$c
 
 ```php
 use \InfobipSDK\Api\Ccaas1WorkingHoursApi;
-use \InfobipSDK\DTO\WorkingHoursApiRequest;
+use \InfobipSDK\DTOs\WorkingHoursApiRequest;
 
 $hours = WorkingHoursApiRequest::hydrate($data);
 $hours->workWeek->MONDAY->startTime = 480;

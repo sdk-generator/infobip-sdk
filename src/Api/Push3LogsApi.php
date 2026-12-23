@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, LogResponseLogPushOutboundContent};
+use \InfobipSDK\DTOs\{ApiError, LogResponseLogPushOutboundContent};
 use \InfobipSDK\Query\GetOutboundPushMessageLogsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

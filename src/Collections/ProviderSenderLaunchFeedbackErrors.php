@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ProviderSenderLaunchRejectionError;
+use \InfobipSDK\DTOs\ProviderSenderLaunchRejectionError;
 use \TypedArray\TypedCollection;
 
 final class ProviderSenderLaunchFeedbackErrors extends TypedCollection

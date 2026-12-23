@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, BulkStatusRequest, BulkStatusResponse2};
+use \InfobipSDK\DTOs\{ApiException, BulkStatusRequest, BulkStatusResponse2};
 use \InfobipSDK\Enums\ManageSentBulksStatusContentType;
 use \InfobipSDK\Query\BulkIdQuery2cd96447;
 use \SDKClient\Methods;

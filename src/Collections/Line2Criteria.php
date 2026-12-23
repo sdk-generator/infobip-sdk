@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ApplicationEntityPair;
+use \InfobipSDK\DTOs\ApplicationEntityPair;
 use \TypedArray\TypedCollection;
 
 final class Line2Criteria extends TypedCollection

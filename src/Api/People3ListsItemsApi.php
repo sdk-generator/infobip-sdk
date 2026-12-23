@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\AppendListItemsBody;
-use \InfobipSDK\DTO\ApiException;
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Path\{ItemIdListNamePath93978523, ItemIdListNamePathb53ba4fb, ListNamePath};
 use \InfobipSDK\Query\{DeleteListItemsQuery, GetListItemsQuery, IdentifierSenderTypeQuery346ab8a5};
 use \SDKClient\Methods;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\InteractiveOrderDetailsOrderItem;
+use \InfobipSDK\DTOs\InteractiveOrderDetailsOrderItem;
 use \TypedArray\TypedCollection;
 
 final class InteractiveOrderDetailsOrderItems extends TypedCollection

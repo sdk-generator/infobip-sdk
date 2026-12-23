@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RecordingNotFoundExceptionCauseSuppressedItem;
+use \InfobipSDK\DTOs\RecordingNotFoundException\Cause\Suppressed\Item;
 use \TypedArray\TypedCollection;
 
 final class RecordingNotFoundExceptionCauseSuppressed extends TypedCollection
 {
-    protected RecordingNotFoundExceptionCauseSuppressedItem $type;
+    protected Item $type;
 }

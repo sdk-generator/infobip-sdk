@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, InteractiveUrlButtonMessage, SingleMessageInfo3};
+use \InfobipSDK\DTOs\{ApiException, InteractiveUrlButtonMessage, SingleMessageInfo3};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\IamPushContactV22;
+use \InfobipSDK\DTOs\IamPushContactV22;
 use \TypedArray\TypedCollection;
 
 final class IamPersonContactsV22Push extends TypedCollection

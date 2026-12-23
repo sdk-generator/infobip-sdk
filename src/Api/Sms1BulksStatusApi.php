@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, BulkStatusResponse3, UpdateStatusRequest};
+use \InfobipSDK\DTOs\{ApiException, BulkStatusResponse3, UpdateStatusRequest};
 use \InfobipSDK\Enums\UpdateScheduledSmsMessagesStatusContentType;
 use \InfobipSDK\Query\BulkIdQueryc92d9824;
 use \SDKClient\Methods;

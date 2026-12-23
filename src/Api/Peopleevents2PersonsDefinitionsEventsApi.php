@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, EventResourceRequest, EventResourceResponse};
+use \InfobipSDK\DTOs\{ApiException, EventResourceRequest, EventResourceResponse};
 use \InfobipSDK\Enums\SendCustomEventContentType;
 use \InfobipSDK\Path\DefinitionIdPersonIdPath;
 use \InfobipSDK\Query\SendCustomEventQuery;

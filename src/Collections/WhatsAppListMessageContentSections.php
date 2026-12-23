@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\PublicWhatsAppListSection;
+use \InfobipSDK\DTOs\PublicWhatsAppListSection;
 use \TypedArray\TypedCollection;
 
 final class WhatsAppListMessageContentSections extends TypedCollection

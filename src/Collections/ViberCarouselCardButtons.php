@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ViberCarouselButton;
+use \InfobipSDK\DTOs\ViberCarouselButton;
 use \TypedArray\TypedCollection;
 
 final class ViberCarouselCardButtons extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, ResponseEnvelopeMessageResponseMessageResponseDetails15, WhatsAppEventRequest};
+use \InfobipSDK\DTOs\{ApiError, ResponseEnvelopeMessageResponseMessageResponseDetails15, WhatsAppEventRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

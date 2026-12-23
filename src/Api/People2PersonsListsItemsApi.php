@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\DeprecatedAppendListItemsBody;
-use \InfobipSDK\DTO\ApiException;
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Path\{
     ItemIdListNamePersonIdPatha8f44707, ItemIdListNamePersonIdPathe51d0b01, ListNamePersonIdPath80c1d6c5,
     ListNamePersonIdPathe44e1853

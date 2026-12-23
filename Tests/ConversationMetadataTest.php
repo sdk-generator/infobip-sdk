@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace SdkTests;
 
 use \InfobipSDK\Api\Ccaas1ConversationsMetadataApi;
-use \InfobipSDK\DTO\StatusCodeResponse;
+use \InfobipSDK\DTOs\StatusCodeResponse;
 use \InfobipSDK\Enums\StatusCode;
 use \PHPUnit\Framework\TestCase;
 use \ReflectionMethod;

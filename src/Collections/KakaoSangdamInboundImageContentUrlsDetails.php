@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\UrlDetails;
+use \InfobipSDK\DTOs\UrlDetails;
 use \TypedArray\TypedCollection;
 
 final class KakaoSangdamInboundImageContentUrlsDetails extends TypedCollection

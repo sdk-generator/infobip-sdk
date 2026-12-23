@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\EventBatchResourceRequest;
-use \InfobipSDK\DTO\{ApiException, ProblemDetailsResponse};
+use \InfobipSDK\DTOs\{ApiException, ProblemDetailsResponse};
 use \InfobipSDK\Enums\SendCustomEventsContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, CreateEmailTemplateRequest, EmailTemplate, EmailTemplateListPage};
+use \InfobipSDK\DTOs\{ApiError, CreateEmailTemplateRequest, EmailTemplate, EmailTemplateListPage};
 use \InfobipSDK\Query\GetEmailTemplatesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

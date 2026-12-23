@@ -6,10 +6,10 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{GetListOfTagsResponse200, GetListOfTagsResponse2002};
-use \InfobipSDK\DTO\{
-    ApiException, ApiException3, CreateANewTagBody, CreateANewTagResponse200, CreateANewTagResponse2002,
-    GetATagResponse200, GetATagResponse2002
-};
+use \InfobipSDK\DTOs\{ApiException, ApiException3};
+use \InfobipSDK\DTOs\People\Resource2\Tags\Post;
+use \InfobipSDK\DTOs\People\Resource2\Tags\ByName\Get\{Response200 as Response2003, Response2002 as Response20022};
+use \InfobipSDK\DTOs\People\Resource2\Tags\Post\{Response200, Response2002};
 use \InfobipSDK\Enums\CreateANewTagContentType;
 use \InfobipSDK\Query\GetListOfTagsQuery;
 use \SDKClient\Methods;
@@ -51,13 +51,13 @@ final class People2TagsApi extends InfobipSDK
     }
 
     public static function post(
-        CreateANewTagBody|null $body = null,
+        Post|null $body = null,
         ?CreateANewTagContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): CreateANewTagResponse200|CreateANewTagResponse2002 {
+    ): Response200|Response2002 {
         $connector = self::connection($connector);
-        /** @var CreateANewTagResponse200|CreateANewTagResponse2002 $result */
+        /** @var Response200|Response2002 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/people/2/tags',
@@ -77,7 +77,7 @@ final class People2TagsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => CreateANewTagResponse200::class, 'application/xml' => CreateANewTagResponse2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
+            responses: [200 => ['application/json' => Response200::class, 'application/xml' => Response2002::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -120,9 +120,9 @@ final class People2TagsApi extends InfobipSDK
         string $name,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): GetATagResponse200|GetATagResponse2002 {
+    ): Response2003|Response20022 {
         $connector = self::connection($connector);
-        /** @var GetATagResponse200|GetATagResponse2002 $result */
+        /** @var Response2003|Response20022 $result */
         $result = self::call(
             method: Methods::GET,
             uri: '/people/2/tags/{name}',
@@ -141,7 +141,7 @@ final class People2TagsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => GetATagResponse200::class, 'application/xml' => GetATagResponse2002::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
+            responses: [200 => ['application/json' => Response2003::class, 'application/xml' => Response20022::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

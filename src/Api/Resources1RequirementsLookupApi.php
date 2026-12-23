@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ALPHANUMERICREGISTRATION, ApiError, NUMBERPURCHASE, RCSSENDERLAUNCH, RequirementSpecs};
+use \InfobipSDK\DTOs\{ALPHANUMERICREGISTRATION, ApiError, NUMBERPURCHASE, RCSSENDERLAUNCH, RequirementSpecs};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

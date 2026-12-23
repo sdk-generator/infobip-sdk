@@ -2,9 +2,10 @@
 
 ## Unreleased
 
+- Update [DTO imports](docs/OPERATIONS.md#dto-imports) for the Runtime 4 preview. Named types follow the schema and inline types follow the route.
 - Use `Group` for `AgentStatus::$group`. The wire values are unchanged.
 - Correct the local Infobip contract for working hours. POST, PATCH and PUT now send a `WorkWeek` with seven typed days. Responses use the same structure.
-- Use `InfobipSDK\Api` operations and Runtime 4. PATCH and PUT conversation metadata accept a non-empty `stdClass` and return `InfobipSDK\DTO\StatusCodeResponse`.
+- Use `InfobipSDK\Api` operations and Runtime 4. PATCH and PUT conversation metadata accept a non-empty `stdClass` and return `InfobipSDK\DTOs\StatusCodeResponse`.
 - Share equivalent status responses across qualified schema names. Preserve distinct types for incompatible schemas and union branches.
 
 ## [0.6.0] — 2026-12-11

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\IpDetailResponse;
+use \InfobipSDK\DTOs\IpDetailResponse;
 use \TypedArray\TypedCollection;
 
 final class GetAllIpsResponse200 extends TypedCollection

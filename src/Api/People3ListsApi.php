@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{ReplaceListBody, UpdateListBody};
-use \InfobipSDK\DTO\ApiException;
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Path\ListNamePath;
 use \InfobipSDK\Query\{DeleteListsQuery, GetListsQuery, IdentifierSenderTypeQuery346ab8a5};
 use \SDKClient\Methods;

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\RcsTemplateListResponse200;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiError, CreateRcsTemplateRequest, RcsTemplate, RcsTemplateCardContent, RcsTemplateCarouselContent,
     RcsTemplateTextContent, RcsTemplateTextWithPdfContent
 };

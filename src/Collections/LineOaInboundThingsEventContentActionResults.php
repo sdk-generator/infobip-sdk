@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ActionResult;
+use \InfobipSDK\DTOs\ActionResult;
 use \TypedArray\TypedCollection;
 
 final class LineOaInboundThingsEventContentActionResults extends TypedCollection

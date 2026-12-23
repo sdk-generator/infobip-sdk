@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, BulkRequest, BulkResponse};
+use \InfobipSDK\DTOs\{ApiException, BulkRequest, BulkResponse};
 use \InfobipSDK\Enums\RescheduleSmsMessagesContentType;
 use \InfobipSDK\Query\BulkIdQueryc92d9824;
 use \SDKClient\Methods;

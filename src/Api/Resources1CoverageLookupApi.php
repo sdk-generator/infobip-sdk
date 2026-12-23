@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     AlphaCoverageKey, ApiException, AppleCoverageKey, NumberCoverageKey, OpenChannelCoverageKey, RcsCoverageKey,
     ViberCoverageKey
 };

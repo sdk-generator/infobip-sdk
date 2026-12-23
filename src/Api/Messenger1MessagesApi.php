@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, FacebookRequest, ResponseEnvelopeMessageResponseMessageResponseDetails8};
+use \InfobipSDK\DTOs\{ApiError, FacebookRequest, ResponseEnvelopeMessageResponseMessageResponseDetails8};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

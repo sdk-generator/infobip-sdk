@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RecordingFile2;
+use \InfobipSDK\DTOs\RecordingFile2;
 use \TypedArray\TypedCollection;
 
 final class CallRecording2Files extends TypedCollection

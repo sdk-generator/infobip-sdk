@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CreateRuleApiRequest;
+use \InfobipSDK\DTOs\CreateRuleApiRequest;
 use \TypedArray\TypedCollection;
 
 final class UpdateRoutingBody extends TypedCollection

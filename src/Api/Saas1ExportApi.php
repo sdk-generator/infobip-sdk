@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\ApiError;
+use \InfobipSDK\DTOs\ApiError;
 use \InfobipSDK\Headers\ExportSaasResourceResponse200Headers;
 use \InfobipSDK\Path\ResourceIdResourceTypePath;
 use \Psr\Http\Message\ResponseInterface;

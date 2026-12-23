@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \SDKRuntime\Attributes\{Discriminator, Required};
+use \SDKRuntime\Models\DTO;
+
+final class CapturePlayInstruction extends DTO
+{
+    #[Discriminator('type'), Required]
+    public FilePlayContent|UrlPlayContent|RecordingPlayContent $content;
+}

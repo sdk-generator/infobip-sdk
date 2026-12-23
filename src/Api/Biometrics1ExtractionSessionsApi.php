@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, CreatedSessionResponse, ExtractionSessionRequest, GetSessionResponse};
+use \InfobipSDK\DTOs\{ApiException, CreatedSessionResponse, ExtractionSessionRequest, GetSessionResponse};
 use \InfobipSDK\Headers\XSessionIdHeaders;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

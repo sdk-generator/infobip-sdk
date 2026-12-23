@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     CatalogButtonApiData, CopyCodeDefaultButtonApiData, FlowButtonApiData, MultiProductButtonApiData,
     OrderDetailsButtonApiData, PhoneNumberButtonApiData, QuickReplyButtonApiData, RequestContactInfoButtonApiData,
     UrlButtonApiData, VoiceCallButtonApiData

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, TollFreeUnifiedNumberCampaignApiModel};
+use \InfobipSDK\DTOs\{ApiException, TollFreeUnifiedNumberCampaignApiModel};
 use \InfobipSDK\Headers\CreateTollFreeCampaignResponse201Headers;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, CreateTagApiRequest, StatusCodeResponse, TagsApiResponse};
+use \InfobipSDK\DTOs\{ApiException, CreateTagApiRequest, StatusCodeResponse, TagsApiResponse};
 use \InfobipSDK\Query\GetTagsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ExternalTenDlcCampaign, PageResponseCampaign, TenDlcCampaign, TollFreeCampaign};
+use \InfobipSDK\DTOs\{ApiException, ExternalTenDlcCampaign, PageResponseCampaign, TenDlcCampaign, TollFreeCampaign};
 use \InfobipSDK\Headers\{CreateCampaignResponse201Headers, UpdateCampaignResponse200Headers, XResourceRequestIdHeaders};
 use \InfobipSDK\Query\GetCampaignsQuery;
 use \Psr\Http\Message\ResponseInterface;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RcsSenderBaseData;
+use \InfobipSDK\DTOs\RcsSenderBaseData;
 use \TypedArray\TypedCollection;
 
 final class RcsSenderPageResponseResults extends TypedCollection

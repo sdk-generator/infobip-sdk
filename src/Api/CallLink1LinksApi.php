@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, CallLink, CallLinkPage, CallLinkRequest, CallLinkResponse};
+use \InfobipSDK\DTOs\{ApiException, CallLink, CallLinkPage, CallLinkRequest, CallLinkResponse};
 use \InfobipSDK\Query\PageSizeQuery1c6360ed;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -6,7 +6,7 @@ namespace SdkTests;
 
 use GuzzleHttp\Psr7\Response;
 use InfobipSDK\Api\{Calls1FilesApi, VoiceIvr1UploadsApi, VoiceMasking1UploadApi};
-use InfobipSDK\DTO\UploadCallsAudioFileBody;
+use InfobipSDK\DTOs\Calls\Resource1\Files\Post;
 use InfobipSDK\Voice\Ivr\Resource1\Uploads;
 use InfobipSDK\Voice\Masking\Resource1\Upload;
 use PHPUnit\Framework\TestCase;
@@ -41,7 +41,7 @@ final class CallsFilesMigrationTest extends TestCase
         );
 
         self::assertCount(0, Calls1FilesApi::get(connector: $connector)->results);
-        $body = new UploadCallsAudioFileBody();
+        $body = new Post();
         $body->file = 'audio fixture';
         self::assertSame('greeting.wav', Calls1FilesApi::post($body, connector: $connector)->name);
 

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, MmsConfiguration, MmsConfigurations};
+use \InfobipSDK\DTOs\{ApiException, MmsConfiguration, MmsConfigurations};
 use \InfobipSDK\Path\ConfigurationKeyNumberKeyPath;
 use \InfobipSDK\Query\GetMmsConfigurationsQuery;
 use \SDKClient\Methods;

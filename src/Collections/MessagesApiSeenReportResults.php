@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessagesApiSeenResult;
+use \InfobipSDK\DTOs\MessagesApiSeenResult;
 use \TypedArray\TypedCollection;
 
 final class MessagesApiSeenReportResults extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ScenarioResponse};
+use \InfobipSDK\DTOs\{ApiException, ScenarioResponse};
 use \InfobipSDK\Query\GetBiometricsScenariosQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

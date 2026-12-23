@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, CreateNoteApiRequest, NoteApiResponse, NoteResultPage, StatusCodeResponse};
+use \InfobipSDK\DTOs\{ApiException, CreateNoteApiRequest, NoteApiResponse, NoteResultPage, StatusCodeResponse};
 use \InfobipSDK\Path\ConversationIdNoteIdPath;
 use \InfobipSDK\Query\LimitOrderByPageQuery;
 use \SDKClient\Methods;

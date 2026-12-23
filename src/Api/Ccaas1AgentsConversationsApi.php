@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ConversationResultPage, StatusCodeResponse};
+use \InfobipSDK\DTOs\{ApiException, ConversationResultPage, StatusCodeResponse};
 use \InfobipSDK\Query\LimitOrderByPageQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

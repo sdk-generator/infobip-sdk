@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, CampaignRequest, CampaignResponse2, GetCampaignsResponse};
+use \InfobipSDK\DTOs\{ApiError, CampaignRequest, CampaignResponse2, GetCampaignsResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

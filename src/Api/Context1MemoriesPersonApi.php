@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, InteractionMemoryPageApiResponse};
+use \InfobipSDK\DTOs\{ApiError, InteractionMemoryPageApiResponse};
 use \InfobipSDK\Path\PersonIdPathd5fc2069;
 use \InfobipSDK\Query\GetPersonMemoriesQuery;
 use \SDKClient\Methods;

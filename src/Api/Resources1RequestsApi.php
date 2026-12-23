@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ALPHANUMERICREGISTRATION2, ALPHANUMERICREGISTRATION3, ApiError, NUMBERPURCHASE2, NUMBERPURCHASE3,
     PageResourceOrderApiDoc, RCSSENDERLAUNCH2, RCSSENDERLAUNCH3, ResourceOrderIdentifier, UpdateResourceOrderRequest
 };

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\AddFlowJson;
-use \InfobipSDK\DTO\{AddFlowJsonResponse, ApiError, GetFlowJsonResponse};
+use \InfobipSDK\DTOs\{AddFlowJsonResponse, ApiError, GetFlowJsonResponse};
 use \InfobipSDK\Path\{FlowIdSenderPath082c5620, FlowIdSenderPathc133b65a};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

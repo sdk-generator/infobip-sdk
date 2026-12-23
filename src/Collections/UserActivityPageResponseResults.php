@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\UserActivityResponse;
+use \InfobipSDK\DTOs\UserActivityResponse;
 use \TypedArray\TypedCollection;
 
 final class UserActivityPageResponseResults extends TypedCollection

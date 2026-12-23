@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \SDKRuntime\Models\DTO;
+
+final class Email6 extends DTO
+{
+    public string $email;
+
+    public string $type;
+}

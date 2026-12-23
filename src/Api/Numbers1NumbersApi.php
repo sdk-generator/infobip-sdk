@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, NumberResponse, NumbersResponse, PurchaseNumberRequest, UpdateOwnedNumberRequest};
+use \InfobipSDK\DTOs\{ApiException, NumberResponse, NumbersResponse, PurchaseNumberRequest, UpdateOwnedNumberRequest};
 use \InfobipSDK\Query\ListOwnedNumbersQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

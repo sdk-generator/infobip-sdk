@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\FormElementDto;
+use \InfobipSDK\DTOs\FormElementDto;
 use \TypedArray\TypedCollection;
 
 final class ApiFormDtoElements extends TypedCollection

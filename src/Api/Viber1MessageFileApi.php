@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, SingleMessageInfo, ViberFileMessage};
+use \InfobipSDK\DTOs\{ApiException, SingleMessageInfo, ViberFileMessage};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

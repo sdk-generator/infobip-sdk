@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, TemplatesApiResponsePaginated};
+use \InfobipSDK\DTOs\{ApiError, TemplatesApiResponsePaginated};
 use \InfobipSDK\Query\GetAccountWhatsappTemplatesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

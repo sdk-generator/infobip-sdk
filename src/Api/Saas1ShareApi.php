@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, ShareRequest, ShareResponse};
+use \InfobipSDK\DTOs\{ApiError, ShareRequest, ShareResponse};
 use \InfobipSDK\Path\ResourceIdResourceTypePath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

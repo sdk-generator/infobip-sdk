@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\FacebookMessage;
+use \InfobipSDK\DTOs\FacebookMessage;
 use \TypedArray\TypedCollection;
 
 final class FacebookRequestMessages extends TypedCollection

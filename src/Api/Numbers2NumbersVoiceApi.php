@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, VoiceChannelSetup, VoiceSetup, WhatsappChannelSetup};
+use \InfobipSDK\DTOs\{ApiException, VoiceChannelSetup, VoiceSetup, WhatsappChannelSetup};
 use \InfobipSDK\Query\ChannelQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

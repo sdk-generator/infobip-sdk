@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PageCatalogRecordListItemResponse, SearchCriteria};
+use \InfobipSDK\DTOs\{ApiError, PageCatalogRecordListItemResponse, SearchCriteria};
 use \InfobipSDK\Query\SearchKnowledgeBaseQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

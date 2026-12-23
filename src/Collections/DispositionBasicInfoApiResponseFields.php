@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DispositionBasicInfoFieldApiResponse;
+use \InfobipSDK\DTOs\DispositionBasicInfoFieldApiResponse;
 use \TypedArray\TypedCollection;
 
 final class DispositionBasicInfoApiResponseFields extends TypedCollection

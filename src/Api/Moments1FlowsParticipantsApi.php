@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{AddFlowParticipantsRequest, AddFlowParticipantsResponse, ApiException, ExceptionResponse};
+use \InfobipSDK\DTOs\{AddFlowParticipantsRequest, AddFlowParticipantsResponse, ApiException, ExceptionResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

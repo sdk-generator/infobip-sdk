@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\LineItem;
+use \InfobipSDK\DTOs\LineItem;
 use \TypedArray\TypedCollection;
 
 final class AppleMfbInboundPayResponseContentLineItems extends TypedCollection

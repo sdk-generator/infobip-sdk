@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{MessageImagemapAction, UriImagemapAction};
+use \InfobipSDK\DTOs\{MessageImagemapAction, UriImagemapAction};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

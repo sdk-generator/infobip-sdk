@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{CopyCodeButtonApiData, OneTapButtonApiData};
+use \InfobipSDK\DTOs\{CopyCodeButtonApiData, OneTapButtonApiData};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

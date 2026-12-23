@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, PushApiErrorResponse};
+use \InfobipSDK\DTOs\{ApiException, PushApiErrorResponse};
 use \InfobipSDK\Headers\AppCodeHeaders;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

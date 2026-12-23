@@ -6,7 +6,7 @@ namespace SdkTests;
 
 use \GuzzleHttp\Psr7\Response;
 use \InfobipSDK\Api\Ccaas1WorkingHoursApi;
-use \InfobipSDK\DTO\{WorkingHoursApiRequest, WorkWeek};
+use \InfobipSDK\DTOs\{WorkingHoursApiRequest, WorkWeek};
 use \InfobipSDK\Path\IdPath0a6ac936;
 use \PHPUnit\Framework\TestCase;
 use \Psr\Http\Message\{RequestInterface, ResponseInterface};

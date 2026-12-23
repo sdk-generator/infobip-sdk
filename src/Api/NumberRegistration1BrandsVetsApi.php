@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, BrandVet, PageResponseBrandVet};
+use \InfobipSDK\DTOs\{ApiException, BrandVet, PageResponseBrandVet};
 use \InfobipSDK\Path\{BrandIdVetIdPath80227f5d, BrandIdVetIdPathcc6fc6b1};
 use \InfobipSDK\Query\GetBrandVetsQuery;
 use \SDKClient\Methods;

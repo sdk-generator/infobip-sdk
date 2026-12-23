@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, QueryAggregateDataResponse, QueryBillingUsageRequest};
+use \InfobipSDK\DTOs\{ApiError, QueryAggregateDataResponse, QueryBillingUsageRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

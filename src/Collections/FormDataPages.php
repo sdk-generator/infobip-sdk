@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{DatePickerPage, InputPage, PickerPage, SelectPage};
+use \InfobipSDK\DTOs\{DatePickerPage, InputPage, PickerPage, SelectPage};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MetaConversionModel;
+use \InfobipSDK\DTOs\MetaConversionModel;
 use \TypedArray\TypedCollection;
 
 final class WABAConversionEventRequestConversions extends TypedCollection

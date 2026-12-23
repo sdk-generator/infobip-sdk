@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\NumberMaskingSetupResponseList;
-use \InfobipSDK\DTO\{ApiException, NumberMaskingSetupRequest, NumberMaskingSetupResponse};
+use \InfobipSDK\DTOs\{ApiException, NumberMaskingSetupRequest, NumberMaskingSetupResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\UtilityTextParameter;
+use \InfobipSDK\DTOs\UtilityTextParameter;
 use \TypedArray\TypedCollection;
 
 final class UtilityHeaderComponentParameters extends TypedCollection

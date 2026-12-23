@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, CapabilityCheckAsyncRequest, CapabilityCheckAsyncResponse};
+use \InfobipSDK\DTOs\{ApiError, CapabilityCheckAsyncRequest, CapabilityCheckAsyncResponse};
 use \InfobipSDK\Enums\CapabilityCheckRcsDestinationsNotifyContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

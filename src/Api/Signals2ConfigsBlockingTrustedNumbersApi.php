@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     AddTrustedNumbersRequest, ApiError, DeleteTrustedNumbersRequest, TrustedNumberCheckResponse, TrustedNumbersResponse
 };
 use \InfobipSDK\Path\{ConfigIdPath7ae2e5d7, ConfigIdPhoneNumberPath};

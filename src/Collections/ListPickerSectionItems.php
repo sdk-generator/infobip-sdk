@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ListPickerItem;
+use \InfobipSDK\DTOs\ListPickerItem;
 use \TypedArray\TypedCollection;
 
 final class ListPickerSectionItems extends TypedCollection

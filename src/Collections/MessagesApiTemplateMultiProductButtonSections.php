@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessagesApiTemplateMultiProductButtonSection;
+use \InfobipSDK\DTOs\MessagesApiTemplateMultiProductButtonSection;
 use \TypedArray\TypedCollection;
 
 final class MessagesApiTemplateMultiProductButtonSections extends TypedCollection

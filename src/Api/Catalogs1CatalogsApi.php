@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiException, ApiException2, CatalogDto, CountResponse, CreateCatalogDto, PageResponseDto, UpdateCatalogDto
 };
 use \InfobipSDK\Query\GetCatalogsQuery;

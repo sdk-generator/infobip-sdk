@@ -5,7 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, AudioListResponse, AudioUploadResponse, UploadRinglessAudioBody};
+use \InfobipSDK\DTOs\{ApiError, AudioListResponse, AudioUploadResponse};
+use \InfobipSDK\DTOs\Voice\RinglessVoicemail\Resource1\Audio\Post;
 use \InfobipSDK\Query\GetRinglessAudioFilesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -43,7 +44,7 @@ final class VoiceRinglessVoicemail1AudioApi extends InfobipSDK
     }
 
     public static function post(
-        UploadRinglessAudioBody $body,
+        Post $body,
         ?Connector $connector = null,
     ): AudioUploadResponse {
         /** @var AudioUploadResponse $result */

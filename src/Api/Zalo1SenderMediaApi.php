@@ -6,7 +6,8 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, MediaUploadResponse, UploadZaloMediaBody};
+use \InfobipSDK\DTOs\{ApiError, MediaUploadResponse};
+use \InfobipSDK\DTOs\Zalo\Resource1\Sender\BySender\Media\Post;
 use \InfobipSDK\Headers\GetZaloMediaResponse302Headers;
 use \InfobipSDK\Path\MediaIdSenderPath759ea917;
 use \Psr\Http\Message\ResponseInterface;
@@ -18,7 +19,7 @@ final class Zalo1SenderMediaApi extends InfobipSDK
 {
     public static function postBySender(
         string $sender,
-        UploadZaloMediaBody|null $body = null,
+        Post|null $body = null,
         ?Connector $connector = null,
     ): MediaUploadResponse {
         /** @var MediaUploadResponse $result */

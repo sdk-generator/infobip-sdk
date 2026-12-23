@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MmsConfiguration;
+use \InfobipSDK\DTOs\MmsConfiguration;
 use \TypedArray\TypedCollection;
 
 final class MmsConfigurationsConfigurations extends TypedCollection

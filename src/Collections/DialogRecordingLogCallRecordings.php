@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\PublicCallRecording;
+use \InfobipSDK\DTOs\PublicCallRecording;
 use \TypedArray\TypedCollection;
 
 final class DialogRecordingLogCallRecordings extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, DispositionBasicInfoApiResponse, StatusCodeResponse, UpsertDispositionApiRequest};
+use \InfobipSDK\DTOs\{ApiException, DispositionBasicInfoApiResponse, StatusCodeResponse, UpsertDispositionApiRequest};
 use \InfobipSDK\Path\ConversationIdIdPath;
 use \InfobipSDK\Query\GetConversationFormDispositionsQuery;
 use \SDKClient\Methods;

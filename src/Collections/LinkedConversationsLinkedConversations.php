@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\LinkedConversation;
+use \InfobipSDK\DTOs\LinkedConversation;
 use \TypedArray\TypedCollection;
 
 final class LinkedConversationsLinkedConversations extends TypedCollection

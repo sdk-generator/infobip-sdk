@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\FilledRequirementFeedback;
+use \InfobipSDK\DTOs\FilledRequirementFeedback;
 use \TypedArray\TypedCollection;
 
 final class NUMBERPURCHASE2RequirementsFeedback extends TypedCollection

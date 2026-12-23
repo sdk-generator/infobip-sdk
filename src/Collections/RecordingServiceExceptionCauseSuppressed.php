@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RecordingServiceExceptionCauseSuppressedItem;
+use \InfobipSDK\DTOs\RecordingServiceException\Cause\Suppressed\Item;
 use \TypedArray\TypedCollection;
 
 final class RecordingServiceExceptionCauseSuppressed extends TypedCollection
 {
-    protected RecordingServiceExceptionCauseSuppressedItem $type;
+    protected Item $type;
 }

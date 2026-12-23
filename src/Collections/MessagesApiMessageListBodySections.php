@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessagesApiMessageListSection;
+use \InfobipSDK\DTOs\MessagesApiMessageListSection;
 use \TypedArray\TypedCollection;
 
 final class MessagesApiMessageListBodySections extends TypedCollection

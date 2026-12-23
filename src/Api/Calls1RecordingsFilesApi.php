@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, PublicRecordingFile};
+use \InfobipSDK\DTOs\{ApiException, PublicRecordingFile};
 use \InfobipSDK\Headers\RangeHeaders2bd063e0;
 use \InfobipSDK\Query\LocationQuery2a282591;
 use \Psr\Http\Message\ResponseInterface;

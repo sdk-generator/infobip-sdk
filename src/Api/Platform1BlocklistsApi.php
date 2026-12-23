@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, BlocklistCreateRequest, BlocklistDeleteRequest, BlocklistGetResponse};
+use \InfobipSDK\DTOs\{ApiException, BlocklistCreateRequest, BlocklistDeleteRequest, BlocklistGetResponse};
 use \InfobipSDK\Query\GetAllBlocklistsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

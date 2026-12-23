@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, NcQueryRequest, NcResponse};
+use \InfobipSDK\DTOs\{ApiException, NcQueryRequest, NcResponse};
 use \InfobipSDK\Enums\NumberContextLookupContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

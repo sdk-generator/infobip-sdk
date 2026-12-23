@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\WhatsAppButtonAction;
+use \InfobipSDK\DTOs\WhatsAppButtonAction;
 use \TypedArray\TypedCollection;
 
 final class PublicWhatsAppCarouselCardButtons extends TypedCollection

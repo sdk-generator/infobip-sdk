@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, DialogPage, DialogRequest, DialogResponse};
+use \InfobipSDK\DTOs\{ApiException, DialogPage, DialogRequest, DialogResponse};
 use \InfobipSDK\Query\GetDialogsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

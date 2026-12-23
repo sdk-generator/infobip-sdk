@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{AddItemsBody, AddItemsResponse200, PatchItemBody, PatchItemResponse200, PatchItemsBody};
-use \InfobipSDK\DTO\{ApiException, ApiException2, CatalogItemDto, CountResponse, PageResponseDto};
+use \InfobipSDK\DTOs\{ApiException, ApiException2, CatalogItemDto, CountResponse, PageResponseDto};
 use \InfobipSDK\Path\CatalogIdItemIdPath;
 use \InfobipSDK\Query\{GetItemsQuery, QueryFilterQuery};
 use \Psr\Http\Message\ResponseInterface;

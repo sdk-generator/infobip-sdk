@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\SmsReport;
+use \InfobipSDK\DTOs\SmsReport;
 use \TypedArray\TypedCollection;
 
 final class SMSReportResponseResults extends TypedCollection

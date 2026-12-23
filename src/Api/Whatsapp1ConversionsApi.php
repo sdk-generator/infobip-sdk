@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, ConversionEventRequest};
+use \InfobipSDK\DTOs\{ApiError, ConversionEventRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

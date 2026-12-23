@@ -6,9 +6,9 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    NumberVerifyRequestDto, NumberVerifyResponseDto, VerifyNumberResponse400, VerifyNumberResponse404,
-    VerifyNumberResponse409, VerifyNumberResponse422, VerifyNumberResponse500
+use \InfobipSDK\DTOs\{NumberVerifyRequestDto, NumberVerifyResponseDto};
+use \InfobipSDK\DTOs\Camara\NumberVerification\V0\Verify\Post\{
+    Response400, Response404, Response409, Response422, Response500
 };
 use \InfobipSDK\Headers\XCorrelatorHeaders5490614e;
 use \SDKClient\Methods;
@@ -42,7 +42,7 @@ final class CamaraNumberVerificationV0VerifyApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => NumberVerifyResponseDto::class, 400 => VerifyNumberResponse400::class, 401 => stdClass::class, 403 => stdClass::class, 404 => VerifyNumberResponse404::class, 409 => VerifyNumberResponse409::class, 422 => VerifyNumberResponse422::class, 500 => VerifyNumberResponse500::class],
+            responses: [200 => NumberVerifyResponseDto::class, 400 => Response400::class, 401 => stdClass::class, 403 => stdClass::class, 404 => Response404::class, 409 => Response409::class, 422 => Response422::class, 500 => Response500::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

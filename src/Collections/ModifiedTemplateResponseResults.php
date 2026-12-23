@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\TemplateResult;
+use \InfobipSDK\DTOs\TemplateResult;
 use \TypedArray\TypedCollection;
 
 final class ModifiedTemplateResponseResults extends TypedCollection

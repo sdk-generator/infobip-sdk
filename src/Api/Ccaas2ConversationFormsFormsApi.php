@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiException, CreateFormApiRequest, FormApiResponse, FormApiResultPage, StatusCodeResponse, UpdateFormApiRequest
 };
 use \InfobipSDK\Query\GetConversationFormsQuery;

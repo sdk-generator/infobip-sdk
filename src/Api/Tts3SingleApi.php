@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, SingleTtsApiRequest, StandardVoiceResponse2};
+use \InfobipSDK\DTOs\{ApiException, SingleTtsApiRequest, StandardVoiceResponse2};
 use \InfobipSDK\Enums\SendSingleVoiceTtsContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

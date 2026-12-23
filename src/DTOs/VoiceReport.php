@@ -1,0 +1,49 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \SDKRuntime\Attributes\Format;
+use \SDKRuntime\Models\DTO;
+
+final class VoiceReport extends DTO
+{
+    public string $answerTime;
+
+    public string $bulkId;
+
+    public string $callbackData;
+
+    public string $doneAt;
+
+    public string $dtmfCodes;
+
+    #[Format('int32')]
+    public int $duration;
+
+    public string $endTime;
+
+    public VoiceError $error;
+
+    public float $fileDuration;
+
+    public string $mccMnc;
+
+    public string $messageId;
+
+    public Price $price;
+
+    public string $recordedAudioFileUrl;
+
+    public string $scenarioId;
+
+    public string $scenarioName;
+
+    public string $sentAt;
+
+    public string $startTime;
+
+    public SingleMessageStatus $status;
+
+    public string $to;
+}

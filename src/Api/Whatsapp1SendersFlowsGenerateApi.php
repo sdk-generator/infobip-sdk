@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, GenerateFlowRequestApiData, GenerateFlowResponseApiData};
+use \InfobipSDK\DTOs\{ApiError, GenerateFlowRequestApiData, GenerateFlowResponseApiData};
 use \InfobipSDK\Path\SenderPath6780785b;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

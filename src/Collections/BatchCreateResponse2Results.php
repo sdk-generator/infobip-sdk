@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\BatchCreateResult2;
+use \InfobipSDK\DTOs\BatchCreateResult2;
 use \TypedArray\TypedCollection;
 
 final class BatchCreateResponse2Results extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, GetVoicesResponse};
+use \InfobipSDK\DTOs\{ApiException, GetVoicesResponse};
 use \InfobipSDK\Query\GetVoicesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

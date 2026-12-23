@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     KakaoChinguAppLinkButton, KakaoChinguBotKeywordButton, KakaoChinguMessageDeliveryButton, KakaoChinguUrlButton
 };
 use \SDKRuntime\Attributes\Discriminator;

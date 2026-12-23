@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessagesApiChannelDestination;
+use \InfobipSDK\DTOs\MessagesApiChannelDestination;
 use \TypedArray\TypedCollection;
 
 final class ChannelsDestinationByChannel extends TypedCollection

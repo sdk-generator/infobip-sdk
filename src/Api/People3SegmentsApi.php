@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PageSegmentResponseDto, SegmentCreateDto, SegmentResponseDto, SegmentUpdateDto};
+use \InfobipSDK\DTOs\{ApiError, PageSegmentResponseDto, SegmentCreateDto, SegmentResponseDto, SegmentUpdateDto};
 use \InfobipSDK\Query\PageSizeSortQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

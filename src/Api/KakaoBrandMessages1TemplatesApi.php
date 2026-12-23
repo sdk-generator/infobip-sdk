@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, CreateTemplateRequest, CreateTemplateResponse, ModifiedTemplateResponse};
+use \InfobipSDK\DTOs\{ApiError, CreateTemplateRequest, CreateTemplateResponse, ModifiedTemplateResponse};
 use \InfobipSDK\Query\GetBrandMessageTemplatesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, BulkRequest2, BulkResponse2, BulkStatus};
+use \InfobipSDK\DTOs\{ApiException, BulkRequest2, BulkResponse2, BulkStatus};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

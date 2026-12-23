@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, MarkAsReadErrorResponse};
+use \InfobipSDK\DTOs\{ApiException, MarkAsReadErrorResponse};
 use \InfobipSDK\Path\MessageIdSenderPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

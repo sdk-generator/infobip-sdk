@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{AddTagToConversationApiRequest, ApiException, StatusCodeResponse};
+use \InfobipSDK\DTOs\{AddTagToConversationApiRequest, ApiException, StatusCodeResponse};
 use \InfobipSDK\Path\ConversationIdTagNamePath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

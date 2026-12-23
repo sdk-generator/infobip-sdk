@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, BulkRescheduleRequest, BulkRescheduleResponse, BulkScheduleResponse};
+use \InfobipSDK\DTOs\{ApiException, BulkRescheduleRequest, BulkRescheduleResponse, BulkScheduleResponse};
 use \InfobipSDK\Query\{BulkIdQuery743daced, GetScheduledEmailsQuery};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

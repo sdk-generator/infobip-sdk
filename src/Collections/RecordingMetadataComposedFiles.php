@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RecordedFile;
+use \InfobipSDK\DTOs\RecordedFile;
 use \TypedArray\TypedCollection;
 
 final class RecordingMetadataComposedFiles extends TypedCollection

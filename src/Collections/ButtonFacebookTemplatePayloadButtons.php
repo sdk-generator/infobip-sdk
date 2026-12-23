@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{CallButton, PostbackButton, UrlButton2};
+use \InfobipSDK\DTOs\{CallButton, PostbackButton, UrlButton2};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

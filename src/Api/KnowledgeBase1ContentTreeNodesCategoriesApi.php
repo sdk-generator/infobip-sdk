@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PageTreeNodeResponse};
+use \InfobipSDK\DTOs\{ApiError, PageTreeNodeResponse};
 use \InfobipSDK\Query\GetContentTreeCategoriesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\BulkStatusInfo;
+use \InfobipSDK\DTOs\BulkStatusInfo;
 use \TypedArray\TypedCollection;
 
 final class BulkStatusResponseBulks extends TypedCollection

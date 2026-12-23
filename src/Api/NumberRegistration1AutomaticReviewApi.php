@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, ExternalAutomaticReviewResults, ReviewSubmissionResponse, TenDlcAiReviewRequest};
+use \InfobipSDK\DTOs\{ApiError, ExternalAutomaticReviewResults, ReviewSubmissionResponse, TenDlcAiReviewRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

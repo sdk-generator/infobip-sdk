@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, TxtRecordRequest, TxtRecordResponse};
+use \InfobipSDK\DTOs\{ApiException, TxtRecordRequest, TxtRecordResponse};
 use \InfobipSDK\Query\DeleteTxtRecordQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

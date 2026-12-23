@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\AddFlowJsonValidationError;
+use \InfobipSDK\DTOs\AddFlowJsonValidationError;
 use \TypedArray\TypedCollection;
 
 final class AddFlowJsonResponseValidationErrors extends TypedCollection

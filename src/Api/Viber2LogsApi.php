@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, LogResponseLogViberOutboundContent};
+use \InfobipSDK\DTOs\{ApiError, LogResponseLogViberOutboundContent};
 use \InfobipSDK\Query\GetOutboundViberMessageLogsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

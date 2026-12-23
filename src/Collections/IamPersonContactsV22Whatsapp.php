@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\IamOttContactV22;
+use \InfobipSDK\DTOs\IamOttContactV22;
 use \TypedArray\TypedCollection;
 
 final class IamPersonContactsV22Whatsapp extends TypedCollection

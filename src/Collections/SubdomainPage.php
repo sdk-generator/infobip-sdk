@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\SubdomainResponse;
+use \InfobipSDK\DTOs\SubdomainResponse;
 use \TypedArray\TypedCollection;
 
 final class SubdomainPage extends TypedCollection

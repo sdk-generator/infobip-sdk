@@ -6,11 +6,8 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    CamaraKycMatchRequestDto, CamaraKycMatchResponseDto, KnowYourCustomerMatchResponse400,
-    KnowYourCustomerMatchResponse404, KnowYourCustomerMatchResponse422, KnowYourCustomerMatchResponse500,
-    PlatformErrorResponse
-};
+use \InfobipSDK\DTOs\{CamaraKycMatchRequestDto, CamaraKycMatchResponseDto, PlatformErrorResponse};
+use \InfobipSDK\DTOs\Camara\KycMatch\V03\MatchModel\Post\{Response400, Response404, Response422, Response500};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -40,7 +37,7 @@ final class CamaraKycMatchV03MatchApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => CamaraKycMatchResponseDto::class, 400 => KnowYourCustomerMatchResponse400::class, 401 => PlatformErrorResponse::class, 403 => stdClass::class, 404 => KnowYourCustomerMatchResponse404::class, 422 => KnowYourCustomerMatchResponse422::class, 500 => KnowYourCustomerMatchResponse500::class],
+            responses: [200 => CamaraKycMatchResponseDto::class, 400 => Response400::class, 401 => PlatformErrorResponse::class, 403 => stdClass::class, 404 => Response404::class, 422 => Response422::class, 500 => Response500::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -5,11 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    InitZeroRatedRequestDto, InitiateZeroRatedSilentMobileVerificationResponse200,
-    InitiateZeroRatedSilentMobileVerificationResponse400, InitiateZeroRatedSilentMobileVerificationResponse500,
-    PlatformErrorResponse
-};
+use \InfobipSDK\DTOs\{InitZeroRatedRequestDto, PlatformErrorResponse};
+use \InfobipSDK\DTOs\Mi\Verification\Resource1\ZeroRated\Init\Post\{Response200, Response400, Response500};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -18,8 +15,8 @@ final class MiVerification1ZeroRatedInitApi extends InfobipSDK
     public static function post(
         InitZeroRatedRequestDto $body,
         ?Connector $connector = null,
-    ): InitiateZeroRatedSilentMobileVerificationResponse200 {
-        /** @var InitiateZeroRatedSilentMobileVerificationResponse200 $result */
+    ): Response200 {
+        /** @var Response200 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/mi/verification/1/zero-rated/init',
@@ -39,7 +36,7 @@ final class MiVerification1ZeroRatedInitApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => InitiateZeroRatedSilentMobileVerificationResponse200::class, 400 => InitiateZeroRatedSilentMobileVerificationResponse400::class, 401 => PlatformErrorResponse::class, 403 => PlatformErrorResponse::class, 500 => InitiateZeroRatedSilentMobileVerificationResponse500::class],
+            responses: [200 => Response200::class, 400 => Response400::class, 401 => PlatformErrorResponse::class, 403 => PlatformErrorResponse::class, 500 => Response500::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

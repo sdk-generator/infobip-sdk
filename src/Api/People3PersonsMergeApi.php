@@ -5,7 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, MergePersonsResponse207, MergeRequestDocsSchema};
+use \InfobipSDK\DTOs\{ApiException, MergeRequestDocsSchema};
+use \InfobipSDK\DTOs\People\Resource3\Persons\Merge\Post\Response207;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -14,8 +15,8 @@ final class People3PersonsMergeApi extends InfobipSDK
     public static function post(
         MergeRequestDocsSchema $body,
         ?Connector $connector = null,
-    ): MergePersonsResponse207 {
-        /** @var MergePersonsResponse207 $result */
+    ): Response207 {
+        /** @var Response207 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/people/3/persons/merge',
@@ -35,7 +36,7 @@ final class People3PersonsMergeApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [207 => MergePersonsResponse207::class, 400 => 'mixed', 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [207 => Response207::class, 400 => 'mixed', 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

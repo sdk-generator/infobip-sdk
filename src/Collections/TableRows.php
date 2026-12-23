@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\TableRowItem;
+use \InfobipSDK\DTOs\TableRowItem;
 use \TypedArray\TypedCollection;
 
 final class TableRows extends TypedCollection

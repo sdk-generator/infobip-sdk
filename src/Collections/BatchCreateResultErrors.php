@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\BatchOperationError;
+use \InfobipSDK\DTOs\BatchOperationError;
 use \TypedArray\TypedCollection;
 
 final class BatchCreateResultErrors extends TypedCollection

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CallingPermissionAction;
+use \InfobipSDK\DTOs\CallingPermissionAction;
 use \TypedArray\TypedCollection;
 
 final class WhatsAppCallingPermissionResponseActions extends TypedCollection

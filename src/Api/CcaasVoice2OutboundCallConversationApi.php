@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiException, OutboundCallConversationRequestApiModel, OutboundCallConversationResponseApiModel, StatusResponse2
 };
 use \SDKClient\Methods;

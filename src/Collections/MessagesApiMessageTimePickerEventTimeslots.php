@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessagesApiMessageTimePickerTimeslot;
+use \InfobipSDK\DTOs\MessagesApiMessageTimePickerTimeslot;
 use \TypedArray\TypedCollection;
 
 final class MessagesApiMessageTimePickerEventTimeslots extends TypedCollection

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{V1PhoneNumberButtonApiData, V1QuickReplyButtonApiData, V1UrlButtonApiData};
+use \InfobipSDK\DTOs\{V1PhoneNumberButtonApiData, V1QuickReplyButtonApiData, V1UrlButtonApiData};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

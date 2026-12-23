@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, CreateAudienceRequest, CreateAudienceResponse, GetAudiencesResponse};
+use \InfobipSDK\DTOs\{ApiError, CreateAudienceRequest, CreateAudienceResponse, GetAudiencesResponse};
 use \InfobipSDK\Query\GetMessengerAudiencesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

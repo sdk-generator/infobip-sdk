@@ -5,7 +5,9 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, SipTrunkAuthenticatedResetPasswordResponse, SipTrunkRegisteredResetPasswordResponse};
+use \InfobipSDK\DTOs\{
+    ApiException, SipTrunkAuthenticatedResetPasswordResponse, SipTrunkRegisteredResetPasswordResponse
+};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Attributes\Discriminator;

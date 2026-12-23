@@ -5,10 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    PlatformErrorResponse, SilentMobileVerificationResponse200, SilentMobileVerificationResponse400,
-    SilentMobileVerificationResponse422, SilentMobileVerificationResponse500, SmvVerifyRequestDto
-};
+use \InfobipSDK\DTOs\{PlatformErrorResponse, SmvVerifyRequestDto};
+use \InfobipSDK\DTOs\Mi\Verification\Resource1\Verify\Post\{Response200, Response400, Response422, Response500};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -17,8 +15,8 @@ final class MiVerification1VerifyApi extends InfobipSDK
     public static function post(
         SmvVerifyRequestDto $body,
         ?Connector $connector = null,
-    ): SilentMobileVerificationResponse200 {
-        /** @var SilentMobileVerificationResponse200 $result */
+    ): Response200 {
+        /** @var Response200 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/mi/verification/1/verify',
@@ -38,7 +36,7 @@ final class MiVerification1VerifyApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => SilentMobileVerificationResponse200::class, 400 => SilentMobileVerificationResponse400::class, 401 => PlatformErrorResponse::class, 403 => PlatformErrorResponse::class, 422 => SilentMobileVerificationResponse422::class, 500 => SilentMobileVerificationResponse500::class],
+            responses: [200 => Response200::class, 400 => Response400::class, 401 => PlatformErrorResponse::class, 403 => PlatformErrorResponse::class, 422 => Response422::class, 500 => Response500::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

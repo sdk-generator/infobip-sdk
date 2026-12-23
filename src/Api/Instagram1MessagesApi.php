@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, InstagramDmRequest, ResponseEnvelopeMessageResponseMessageResponseDetails10};
+use \InfobipSDK\DTOs\{ApiError, InstagramDmRequest, ResponseEnvelopeMessageResponseMessageResponseDetails10};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

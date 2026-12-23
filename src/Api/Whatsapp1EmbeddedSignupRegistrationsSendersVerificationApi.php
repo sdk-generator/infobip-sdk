@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, OtpRequest, VerifyCodeRequest};
+use \InfobipSDK\DTOs\{ApiException, OtpRequest, VerifyCodeRequest};
 use \InfobipSDK\Path\SenderPath77ad72de;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

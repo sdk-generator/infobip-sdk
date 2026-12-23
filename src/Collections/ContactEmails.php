@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Email;
+use \InfobipSDK\DTOs\Email;
 use \TypedArray\TypedCollection;
 
 final class ContactEmails extends TypedCollection

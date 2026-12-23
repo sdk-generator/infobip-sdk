@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\InboundMessageViberBotInboundContent;
+use \InfobipSDK\DTOs\InboundMessageViberBotInboundContent;
 use \TypedArray\TypedCollection;
 
 final class ViberBotInboundResponseResults extends TypedCollection

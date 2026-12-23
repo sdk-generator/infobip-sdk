@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\LineQuickReplyItem;
+use \InfobipSDK\DTOs\LineQuickReplyItem;
 use \TypedArray\TypedCollection;
 
 final class LineQuickReplyItems extends TypedCollection

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\WebhookReminderNotifApiDocResult;
+use \InfobipSDK\DTOs\WebhookReminderNotifApiDocResult;
 use \TypedArray\TypedCollection;
 
 final class WebhookReminderNotifApiDocRequestBodyResults extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, CertificateStatusPage, CertificateStatusResponse};
+use \InfobipSDK\DTOs\{ApiException, CertificateStatusPage, CertificateStatusResponse};
 use \InfobipSDK\Path\CertificateIdPath;
 use \InfobipSDK\Query\DirectionPageSearchSizeSortByQuery;
 use \SDKClient\Methods;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DomainIpApiPool;
+use \InfobipSDK\DTOs\DomainIpApiPool;
 use \TypedArray\TypedCollection;
 
 final class IpDomainResponsePools extends TypedCollection

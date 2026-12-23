@@ -1,0 +1,25 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \InfobipSDK\Enums\Type;
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class ButtonReplyContent extends DTO
+{
+    public Context $context;
+
+    public Identity $identity;
+
+    public Referral $referral;
+
+    public Type $type;
+
+    #[Required, Length(min: 0, max: 256)]
+    public string $id;
+
+    #[Required, Length(min: 0, max: 20)]
+    public string $title;
+}

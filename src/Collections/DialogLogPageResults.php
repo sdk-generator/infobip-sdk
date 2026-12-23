@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DialogLogResponse;
+use \InfobipSDK\DTOs\DialogLogResponse;
 use \TypedArray\TypedCollection;
 
 final class DialogLogPageResults extends TypedCollection

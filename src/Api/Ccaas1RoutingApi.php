@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\UpdateRoutingBody;
-use \InfobipSDK\DTO\{ApiException, RoutingRulesResultPage, StatusCodeResponse};
+use \InfobipSDK\DTOs\{ApiException, RoutingRulesResultPage, StatusCodeResponse};
 use \InfobipSDK\Query\GetRoutingQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

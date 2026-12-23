@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CustomDataEntry;
+use \InfobipSDK\DTOs\CustomDataEntry;
 use \TypedArray\TypedCollection;
 
 final class WebRTCCriteriaCustomData extends TypedCollection

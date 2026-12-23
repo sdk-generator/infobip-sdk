@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\LineMessage;
+use \InfobipSDK\DTOs\LineMessage;
 use \TypedArray\TypedCollection;
 
 final class LineRequestMessages extends TypedCollection

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetMessengerMarketingSubscriptionsResponse200List;
-use \InfobipSDK\DTO\{ApiError, PagedMarketingSubscriptionsResponse};
+use \InfobipSDK\DTOs\{ApiError, PagedMarketingSubscriptionsResponse};
 use \InfobipSDK\Path\NotificationMessagesTokenPageIdPath;
 use \InfobipSDK\Query\GetMessengerMarketingSubscriptionsQuery;
 use \SDKClient\Methods;

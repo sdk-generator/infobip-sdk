@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\InteractiveMultiProductSectionContent;
+use \InfobipSDK\DTOs\InteractiveMultiProductSectionContent;
 use \TypedArray\TypedCollection;
 
 final class InteractiveMultiProductActionContentSections extends TypedCollection

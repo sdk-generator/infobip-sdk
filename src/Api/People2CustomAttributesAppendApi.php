@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{NullableMixeds, ValueMap};
-use \InfobipSDK\DTO\{ApiException, ApiException3};
+use \InfobipSDK\DTOs\{ApiException, ApiException3};
 use \InfobipSDK\Query\IdentifierSenderTypeQuerye8ab03e5;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

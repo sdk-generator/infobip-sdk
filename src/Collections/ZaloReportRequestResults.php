@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ZaloReportSingle;
+use \InfobipSDK\DTOs\ZaloReportSingle;
 use \TypedArray\TypedCollection;
 
 final class ZaloReportRequestResults extends TypedCollection

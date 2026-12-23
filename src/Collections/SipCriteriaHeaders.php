@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\SipHeader;
+use \InfobipSDK\DTOs\SipHeader;
 use \TypedArray\TypedCollection;
 
 final class SipCriteriaHeaders extends TypedCollection

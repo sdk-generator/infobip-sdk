@@ -6,9 +6,8 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetContentTreeNodeResponse200;
-use \InfobipSDK\DTO\{
-    ApiError, CreateContentTreeNodeResponse201, CreateTreeNodeRequest, TreeNodeResponse, UpdateTreeNodeRequest
-};
+use \InfobipSDK\DTOs\{ApiError, CreateTreeNodeRequest, TreeNodeResponse, UpdateTreeNodeRequest};
+use \InfobipSDK\DTOs\KnowledgeBase\Resource1\ContentTree\Nodes\Post\Response201;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -18,8 +17,8 @@ final class KnowledgeBase1ContentTreeNodesApi extends InfobipSDK
     public static function post(
         CreateTreeNodeRequest $body,
         ?Connector $connector = null,
-    ): CreateContentTreeNodeResponse201 {
-        /** @var CreateContentTreeNodeResponse201 $result */
+    ): Response201 {
+        /** @var Response201 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/knowledge-base/1/content-tree/nodes',
@@ -39,7 +38,7 @@ final class KnowledgeBase1ContentTreeNodesApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => CreateContentTreeNodeResponse201::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
+            responses: [201 => Response201::class, 400 => ApiError::class, 401 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 403 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 404 => ApiError::class, 429 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class], 500 => ['application/json' => ApiError::class, 'application/xml' => ApiError::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

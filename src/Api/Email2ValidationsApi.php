@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiBulkRequest, ApiError, BulkResponse3, GetValidationPageResponse};
+use \InfobipSDK\DTOs\{ApiBulkRequest, ApiError, BulkResponse3, GetValidationPageResponse};
 use \InfobipSDK\Query\GetValidationsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

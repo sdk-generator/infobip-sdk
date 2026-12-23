@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PageFolderItemResponse};
+use \InfobipSDK\DTOs\{ApiError, PageFolderItemResponse};
 use \InfobipSDK\Query\GetFoldersQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

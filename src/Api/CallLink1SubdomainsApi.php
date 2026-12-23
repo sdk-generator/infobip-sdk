@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\SubdomainPage;
-use \InfobipSDK\DTO\{ApiException, Subdomain, SubdomainRequest};
+use \InfobipSDK\DTOs\{ApiException, Subdomain, SubdomainRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

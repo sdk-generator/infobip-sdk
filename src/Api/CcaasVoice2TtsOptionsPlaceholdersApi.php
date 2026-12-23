@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, GetPlaceholdersApiResponse, StatusResponse2};
+use \InfobipSDK\DTOs\{ApiException, GetPlaceholdersApiResponse, StatusResponse2};
 use \InfobipSDK\Path\TtsPurposePath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

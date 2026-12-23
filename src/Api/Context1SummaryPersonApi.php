@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PersonSummaryApiResponse};
+use \InfobipSDK\DTOs\{ApiError, PersonSummaryApiResponse};
 use \InfobipSDK\Path\PersonIdPathd5fc2069;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

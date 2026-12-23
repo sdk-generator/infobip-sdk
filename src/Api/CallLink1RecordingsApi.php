@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, RecordingPage, RecordingResponse2};
+use \InfobipSDK\DTOs\{ApiException, RecordingPage, RecordingResponse2};
 use \InfobipSDK\Query\{GetCallLinkRecordingsQuery, LocationQuery1fbb72af};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

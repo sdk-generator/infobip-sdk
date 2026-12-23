@@ -5,9 +5,9 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, UpsertPersonsFullResponse207, UpsertPersonsPartialResponse207, UpsertRequestDocsSchema
-};
+use \InfobipSDK\DTOs\{ApiException, UpsertRequestDocsSchema};
+use \InfobipSDK\DTOs\People\Resource3\Persons\Upsert\Patch\Response207;
+use \InfobipSDK\DTOs\People\Resource3\Persons\Upsert\Put\Response207 as Response2072;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -16,8 +16,8 @@ final class People3PersonsUpsertApi extends InfobipSDK
     public static function patch(
         UpsertRequestDocsSchema $body,
         ?Connector $connector = null,
-    ): UpsertPersonsPartialResponse207 {
-        /** @var UpsertPersonsPartialResponse207 $result */
+    ): Response207 {
+        /** @var Response207 $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/people/3/persons/upsert',
@@ -37,7 +37,7 @@ final class People3PersonsUpsertApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [207 => UpsertPersonsPartialResponse207::class, 400 => 'mixed', 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [207 => Response207::class, 400 => 'mixed', 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -46,8 +46,8 @@ final class People3PersonsUpsertApi extends InfobipSDK
     public static function put(
         UpsertRequestDocsSchema $body,
         ?Connector $connector = null,
-    ): UpsertPersonsFullResponse207 {
-        /** @var UpsertPersonsFullResponse207 $result */
+    ): Response2072 {
+        /** @var Response2072 $result */
         $result = self::call(
             method: Methods::PUT,
             uri: '/people/3/persons/upsert',
@@ -67,7 +67,7 @@ final class People3PersonsUpsertApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [207 => UpsertPersonsFullResponse207::class, 400 => 'mixed', 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [207 => Response2072::class, 400 => 'mixed', 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

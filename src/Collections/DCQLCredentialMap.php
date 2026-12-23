@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DCQLCredentialMapItem;
+use \InfobipSDK\DTOs\DCQLCredentialMap\Item;
 use \TypedArray\TypedMap;
 
 final class DCQLCredentialMap extends TypedMap
 {
-    protected DCQLCredentialMapItem $type;
+    protected Item $type;
 }

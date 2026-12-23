@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, EditPlatformParametersApiRequest, RcsSenderRequestAcceptedResponse};
+use \InfobipSDK\DTOs\{ApiError, EditPlatformParametersApiRequest, RcsSenderRequestAcceptedResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

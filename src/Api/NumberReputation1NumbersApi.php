@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, HiyaPhoneNumberCrossBusinessPage};
+use \InfobipSDK\DTOs\{ApiException, HiyaPhoneNumberCrossBusinessPage};
 use \InfobipSDK\Query\JobNameLastUpdatedFromLastUpdatedToPagePhoneNumbersRegisteredFromRegisteredToReputationAvailableSizeStatusQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

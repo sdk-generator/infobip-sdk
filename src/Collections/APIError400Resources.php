@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\APIErrorResources;
+use \InfobipSDK\DTOs\APIErrorResources;
 use \TypedArray\TypedCollection;
 
 final class APIError400Resources extends TypedCollection

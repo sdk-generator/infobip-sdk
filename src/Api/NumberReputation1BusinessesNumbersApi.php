@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, HiyaPhoneNumberPage, PublicRegisterPhoneNumbersRequest};
+use \InfobipSDK\DTOs\{ApiException, HiyaPhoneNumberPage, PublicRegisterPhoneNumbersRequest};
 use \InfobipSDK\Query\{
     DeletePhoneNumbersQuery,
     JobNameLastUpdatedFromLastUpdatedToPagePhoneNumbersRegisteredFromRegisteredToReputationAvailableSizeStatusQuery

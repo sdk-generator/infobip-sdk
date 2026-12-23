@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{Account, AccountsResponse, ApiException, UpdateAccountRequest};
+use \InfobipSDK\DTOs\{Account, AccountsResponse, ApiException, UpdateAccountRequest};
 use \InfobipSDK\Query\GetAllAccountsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

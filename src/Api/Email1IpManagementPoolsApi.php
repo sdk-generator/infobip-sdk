@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetIpPoolsResponse200;
-use \InfobipSDK\DTO\{ApiError, IpPoolCreateApiRequest, IpPoolDetailResponse, IpPoolResponse};
+use \InfobipSDK\DTOs\{ApiError, IpPoolCreateApiRequest, IpPoolDetailResponse, IpPoolResponse};
 use \InfobipSDK\Query\GetIpPoolsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiException, GovernmentBrand, NonProfitBrand, PageResponseBrand, PrivateCompanyBrand, PublicCompanyBrand,
     TollFreeBrand
 };

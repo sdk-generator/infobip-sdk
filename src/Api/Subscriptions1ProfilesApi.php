@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, Profile2, Profile3, Profile4, Profile5, ProfilePage};
+use \InfobipSDK\DTOs\{ApiException, Profile2, Profile3, Profile4, Profile5, ProfilePage};
 use \InfobipSDK\Headers\CreateProfileResponse201Headers;
 use \InfobipSDK\Query\PageSizeQuery290ab6a8;
 use \Psr\Http\Message\ResponseInterface;

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, DomainInfoPageResponse};
+use \InfobipSDK\DTOs\{ApiError, DomainInfoPageResponse};
 use \InfobipSDK\Query\GetDomainsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

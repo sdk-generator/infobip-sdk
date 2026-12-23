@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\PushRequest;
+use \InfobipSDK\DTOs\PushRequest;
 use \TypedArray\TypedCollection;
 
 final class PushRequestMultiMessages extends TypedCollection

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DestinationAsTo;
+use \InfobipSDK\DTOs\DestinationAsTo;
 use \TypedArray\TypedCollection;
 
 final class GroupDestinationGroup extends TypedCollection

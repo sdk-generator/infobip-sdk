@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\CountryCoverage;
+use \InfobipSDK\DTOs\CountryCoverage;
 use \TypedArray\TypedCollection;
 
 final class RcsSenderLaunchStatusEventCoverage extends TypedCollection

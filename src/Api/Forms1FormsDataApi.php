@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\FormDataPayloadMap;
-use \InfobipSDK\DTO\{ApiException, ApiStatusResponse};
+use \InfobipSDK\DTOs\{ApiException, ApiStatusResponse};
 use \InfobipSDK\Enums\SubmitFormDataContentType;
 use \InfobipSDK\Headers\IbSubmissionFormCampaignIbSubmissionSourceHeaders;
 use \SDKClient\Methods;

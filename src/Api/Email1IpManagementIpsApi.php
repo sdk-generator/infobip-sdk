@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\GetAllIpsResponse200;
-use \InfobipSDK\DTO\{ApiError, IpDetailResponse};
+use \InfobipSDK\DTOs\{ApiError, IpDetailResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, UploadBinaryResult2};
+use \InfobipSDK\DTOs\{ApiException, UploadBinaryResult2};
 use \InfobipSDK\Headers\XContentIdXMediaTypeXValidityPeriodMinutesHeaders8fab959f;
 use \Psr\Http\Message\StreamInterface;
 use \SDKClient\Methods;

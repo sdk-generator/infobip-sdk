@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, StatusCodeResponse, TemplateApiResponse, TemplateResultPage};
+use \InfobipSDK\DTOs\{ApiException, StatusCodeResponse, TemplateApiResponse, TemplateResultPage};
 use \InfobipSDK\Path\TemplateIdPath5113ca7d;
 use \InfobipSDK\Query\GetTemplatesQuery;
 use \SDKClient\Methods;

@@ -5,7 +5,8 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, File2, FilePage, UploadCallsAudioFileBody};
+use \InfobipSDK\DTOs\{ApiException, File2, FilePage};
+use \InfobipSDK\DTOs\Calls\Resource1\Files\Post;
 use \InfobipSDK\Query\PageSizeQuery1c6360ed;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -43,7 +44,7 @@ final class Calls1FilesApi extends InfobipSDK
     }
 
     public static function post(
-        UploadCallsAudioFileBody|null $body = null,
+        Post|null $body = null,
         ?Connector $connector = null,
     ): File2 {
         /** @var File2 $result */

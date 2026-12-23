@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     AgentRequest, AgentResponse, AgentResponseResultPage, AgentResponseWithEmail, ApiException, StatusCodeResponse
 };
 use \InfobipSDK\Query\GetAgentsQuery;

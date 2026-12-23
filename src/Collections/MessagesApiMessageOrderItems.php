@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessagesApiMessageOrderItem;
+use \InfobipSDK\DTOs\MessagesApiMessageOrderItem;
 use \TypedArray\TypedCollection;
 
 final class MessagesApiMessageOrderItems extends TypedCollection

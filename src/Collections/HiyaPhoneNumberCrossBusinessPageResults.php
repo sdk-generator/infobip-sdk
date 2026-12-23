@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\PublicPhoneNumberCrossBusiness;
+use \InfobipSDK\DTOs\PublicPhoneNumberCrossBusiness;
 use \TypedArray\TypedCollection;
 
 final class HiyaPhoneNumberCrossBusinessPageResults extends TypedCollection

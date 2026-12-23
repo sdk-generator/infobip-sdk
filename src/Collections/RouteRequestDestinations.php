@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{ApplicationDestination2, EndpointDestination, UrlDestination};
+use \InfobipSDK\DTOs\{ApplicationDestination2, EndpointDestination, UrlDestination};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

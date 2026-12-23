@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, RcsTemplateApiDetailedStatusResponse};
+use \InfobipSDK\DTOs\{ApiError, RcsTemplateApiDetailedStatusResponse};
 use \InfobipSDK\Path\SenderTemplateNamePathc478f412;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

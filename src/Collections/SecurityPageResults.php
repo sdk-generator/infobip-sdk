@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\Security5;
+use \InfobipSDK\DTOs\Security5;
 use \TypedArray\TypedCollection;
 
 final class SecurityPageResults extends TypedCollection

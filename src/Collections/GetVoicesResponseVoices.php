@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\SynthesisVoiceResponse;
+use \InfobipSDK\DTOs\SynthesisVoiceResponse;
 use \TypedArray\TypedCollection;
 
 final class GetVoicesResponseVoices extends TypedCollection

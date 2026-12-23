@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, PageArticleVersionDetailResponse};
+use \InfobipSDK\DTOs\{ApiError, PageArticleVersionDetailResponse};
 use \InfobipSDK\Query\GetArticleVersionsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

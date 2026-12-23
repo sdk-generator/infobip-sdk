@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ButtonItem;
+use \InfobipSDK\DTOs\ButtonItem;
 use \TypedArray\TypedCollection;
 
 final class CompactButtonsItems extends TypedCollection

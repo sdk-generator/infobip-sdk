@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{AddSuppressionRequest, ApiError, DeleteSuppressionRequest, SuppressionInfoPageResponse};
+use \InfobipSDK\DTOs\{AddSuppressionRequest, ApiError, DeleteSuppressionRequest, SuppressionInfoPageResponse};
 use \InfobipSDK\Query\GetSuppressionsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

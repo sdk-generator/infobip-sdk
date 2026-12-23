@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\LogKakaoChinguOutboundContent;
+use \InfobipSDK\DTOs\LogKakaoChinguOutboundContent;
 use \TypedArray\TypedCollection;
 
 final class LogResponseLogKakaoChinguOutboundContentResults extends TypedCollection

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{InboundMessageData, MoReport, SimpleReport};
+use \InfobipSDK\DTOs\{InboundMessageData, MoReport, SimpleReport};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

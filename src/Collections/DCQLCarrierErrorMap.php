@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\DCQLCarrierErrorMapItem;
+use \InfobipSDK\DTOs\DCQLCarrierErrorMap\Item;
 use \TypedArray\TypedMap;
 
 final class DCQLCarrierErrorMap extends TypedMap
 {
-    protected DCQLCarrierErrorMapItem $type;
+    protected Item $type;
 }

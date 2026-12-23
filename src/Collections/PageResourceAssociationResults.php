@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ResourceAssociationResponse;
+use \InfobipSDK\DTOs\ResourceAssociationResponse;
 use \TypedArray\TypedCollection;
 
 final class PageResourceAssociationResults extends TypedCollection

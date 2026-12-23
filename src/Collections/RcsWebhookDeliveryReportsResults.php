@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RcsWebhookDeliveryReport;
+use \InfobipSDK\DTOs\RcsWebhookDeliveryReport;
 use \TypedArray\TypedCollection;
 
 final class RcsWebhookDeliveryReportsResults extends TypedCollection

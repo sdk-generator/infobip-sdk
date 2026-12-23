@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\TagSimpleResponse;
+use \InfobipSDK\DTOs\TagSimpleResponse;
 use \TypedArray\TypedCollection;
 
 final class ArticleDetailResponseTags extends TypedCollection

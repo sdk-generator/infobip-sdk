@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\ExternalAutomaticReviewError;
+use \InfobipSDK\DTOs\ExternalAutomaticReviewError;
 use \TypedArray\TypedCollection;
 
 final class ExternalAutomaticReviewResultsCampaignErrors extends TypedCollection

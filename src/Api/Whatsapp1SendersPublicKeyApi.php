@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, SenderPublicKeyResponse, UploadKeyApiDoc};
+use \InfobipSDK\DTOs\{ApiError, SenderPublicKeyResponse, UploadKeyApiDoc};
 use \InfobipSDK\Path\SenderPath3ff536b8;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

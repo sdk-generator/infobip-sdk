@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \Closure;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, UrlDeletionRequest};
+use \InfobipSDK\DTOs\{ApiException, UrlDeletionRequest};
 use \InfobipSDK\Headers\GetWhatsappMediaMetadataResponse200Headers;
 use \InfobipSDK\Path\MediaIdSenderPath81ad1408;
 use \Psr\Http\Message\ResponseInterface;

@@ -4,7 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\Api;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, ApiException3, BatchAddPersonsToCompanyBody, BatchRemovePersonsFromCompanyBody};
+use \InfobipSDK\DTOs\{ApiException, ApiException3};
+use \InfobipSDK\DTOs\People\Resource2\Companies\Persons\{Delete, Patch};
 use \InfobipSDK\Enums\{BatchAddPersonsToCompanyContentType, BatchRemovePersonsFromCompanyContentType};
 use \InfobipSDK\Query\{BatchAddPersonsToCompanyQuery, BatchRemovePersonsFromCompanyQuery};
 use \SDKClient\Methods;
@@ -13,7 +14,7 @@ use \SDKRuntime\Connector;
 final class People2CompaniesPersonsApi extends InfobipSDK
 {
     public static function delete(
-        BatchRemovePersonsFromCompanyBody|null $body = null,
+        Delete|null $body = null,
         ?BatchRemovePersonsFromCompanyQuery $query = null,
         ?BatchRemovePersonsFromCompanyContentType $contentType = null,
         ?Connector $connector = null,
@@ -44,7 +45,7 @@ final class People2CompaniesPersonsApi extends InfobipSDK
     }
 
     public static function patch(
-        BatchAddPersonsToCompanyBody|null $body = null,
+        Patch|null $body = null,
         ?BatchAddPersonsToCompanyQuery $query = null,
         ?BatchAddPersonsToCompanyContentType $contentType = null,
         ?Connector $connector = null,

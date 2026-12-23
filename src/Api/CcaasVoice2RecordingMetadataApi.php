@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, RecordingMetadataApiModel, StatusResponse2};
+use \InfobipSDK\DTOs\{ApiException, RecordingMetadataApiModel, StatusResponse2};
 use \InfobipSDK\Query\GetConversationsRecordingMetadataQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

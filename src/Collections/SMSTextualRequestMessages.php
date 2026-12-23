@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\SMSTextualMessage;
+use \InfobipSDK\DTOs\SMSTextualMessage;
 use \TypedArray\TypedCollection;
 
 final class SMSTextualRequestMessages extends TypedCollection

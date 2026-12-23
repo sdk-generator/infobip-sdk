@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\BubbleFlexContainer;
+use \InfobipSDK\DTOs\BubbleFlexContainer;
 use \TypedArray\TypedCollection;
 
 final class CarouselFlexContainerContents extends TypedCollection

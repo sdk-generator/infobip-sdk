@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\AttachmentList;
-use \InfobipSDK\DTO\{ApiError, Attachment, Base64EncodedFile};
+use \InfobipSDK\DTOs\{ApiError, Attachment, Base64EncodedFile};
 use \InfobipSDK\Path\AttachmentIdTemplateIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

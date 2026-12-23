@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, Security2, Security3, Security4, Security5, SecurityPage};
+use \InfobipSDK\DTOs\{ApiException, Security2, Security3, Security4, Security5, SecurityPage};
 use \InfobipSDK\Headers\CreateSecuritySettingsResponse201Headers;
 use \InfobipSDK\Query\PageSizeQuery290ab6a8;
 use \Psr\Http\Message\ResponseInterface;

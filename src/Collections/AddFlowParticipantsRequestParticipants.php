@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\FlowParticipant;
+use \InfobipSDK\DTOs\FlowParticipant;
 use \TypedArray\TypedCollection;
 
 final class AddFlowParticipantsRequestParticipants extends TypedCollection

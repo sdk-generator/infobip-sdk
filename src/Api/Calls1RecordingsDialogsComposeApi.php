@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ActionResponse, ApiException, OnDemandComposition};
+use \InfobipSDK\DTOs\{ActionResponse, ApiException, OnDemandComposition};
 use \InfobipSDK\Query\LocationQuery2a282591;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

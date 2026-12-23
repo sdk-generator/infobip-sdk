@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
+use \InfobipSDK\DTOs\{
     ApiError, CreateTemplateRequest2, CreateTemplateResponse2, EditTemplateRequest, EditTemplateResponse
 };
 use \InfobipSDK\Path\SenderTemplateNamePath9a2830a4;

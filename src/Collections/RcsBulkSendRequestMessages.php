@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\RcsSendRequest;
+use \InfobipSDK\DTOs\RcsSendRequest;
 use \TypedArray\TypedCollection;
 
 final class RcsBulkSendRequestMessages extends TypedCollection

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, StatusResponse2, WaitingStrategyApiRequest, WaitingStrategyApiResponse};
+use \InfobipSDK\DTOs\{ApiException, StatusResponse2, WaitingStrategyApiRequest, WaitingStrategyApiResponse};
 use \InfobipSDK\Query\GetConversationsWaitingStrategiesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

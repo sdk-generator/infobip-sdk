@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\WorkingHoursApiResponse;
+use \InfobipSDK\DTOs\WorkingHoursApiResponse;
 use \TypedArray\TypedCollection;
 
 final class WorkingHoursResultPageApiResponseWorkingHours extends TypedCollection

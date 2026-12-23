@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, LogResponseLogAppleMfbOutboundContent};
+use \InfobipSDK\DTOs\{ApiError, LogResponseLogAppleMfbOutboundContent};
 use \InfobipSDK\Query\GetOutboundAppleMfbMessageLogsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

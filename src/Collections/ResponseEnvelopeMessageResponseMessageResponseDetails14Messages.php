@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessageResponseMessageResponseDetails16;
+use \InfobipSDK\DTOs\MessageResponseMessageResponseDetails16;
 use \TypedArray\TypedCollection;
 
 final class ResponseEnvelopeMessageResponseMessageResponseDetails14Messages extends TypedCollection

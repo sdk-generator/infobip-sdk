@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\MessengerConsentUpdateResult;
+use \InfobipSDK\DTOs\MessengerConsentUpdateResult;
 use \TypedArray\TypedCollection;
 
 final class MessengerConsentUpdateResults extends TypedCollection

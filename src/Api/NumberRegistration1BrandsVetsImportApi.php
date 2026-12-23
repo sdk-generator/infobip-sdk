@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{AegisVetImportRequest, ApiException, BrandVet, CvVetImportRequest, WmcVetImportRequest};
+use \InfobipSDK\DTOs\{AegisVetImportRequest, ApiException, BrandVet, CvVetImportRequest, WmcVetImportRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, RecordedAudioFilesResponse};
+use \InfobipSDK\DTOs\{ApiException, RecordedAudioFilesResponse};
 use \InfobipSDK\Query\SearchVoiceIvrRecordedFilesQuery;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

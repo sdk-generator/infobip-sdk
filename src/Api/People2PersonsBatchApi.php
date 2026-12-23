@@ -5,12 +5,16 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{
-    ApiException, ApiException3, BatchPeopleCreateBody, BatchPeopleCreateResponse200, BatchPeopleCreateResponse2002,
-    BatchPeopleCreateResponse207, BatchPeopleCreateResponse2072, BatchPeopleDeleteBody, BatchPeopleDeleteResponse200,
-    BatchPeopleDeleteResponse2002, BatchPeopleDeleteResponse207, BatchPeopleDeleteResponse2072, BatchPeopleUpdateBody,
-    BatchPeopleUpdateResponse200, BatchPeopleUpdateResponse2002, BatchPeopleUpdateResponse207,
-    BatchPeopleUpdateResponse2072
+use \InfobipSDK\DTOs\{ApiException, ApiException3};
+use \InfobipSDK\DTOs\People\Resource2\Persons\Batch\{Delete, Patch, Post};
+use \InfobipSDK\DTOs\People\Resource2\Persons\Batch\Delete\{Response200, Response2002, Response207, Response2072};
+use \InfobipSDK\DTOs\People\Resource2\Persons\Batch\Patch\{
+    Response200 as Response2003, Response2002 as Response20022, Response207 as Response2073, Response2072 as
+    Response20722
+};
+use \InfobipSDK\DTOs\People\Resource2\Persons\Batch\Post\{
+    Response200 as Response2004, Response2002 as Response20023, Response207 as Response2074, Response2072 as
+    Response20723
 };
 use \InfobipSDK\Enums\{BatchPeopleCreateContentType, BatchPeopleDeleteContentType};
 use \SDKClient\Methods;
@@ -20,13 +24,13 @@ use \SDKRuntime\Request\Headers;
 final class People2PersonsBatchApi extends InfobipSDK
 {
     public static function delete(
-        BatchPeopleDeleteBody|null $body = null,
+        Delete|null $body = null,
         ?BatchPeopleDeleteContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): BatchPeopleDeleteResponse200|BatchPeopleDeleteResponse2002|BatchPeopleDeleteResponse207|BatchPeopleDeleteResponse2072 {
+    ): Response200|Response2002|Response207|Response2072 {
         $connector = self::connection($connector);
-        /** @var BatchPeopleDeleteResponse200|BatchPeopleDeleteResponse2002|BatchPeopleDeleteResponse207|BatchPeopleDeleteResponse2072 $result */
+        /** @var Response200|Response2002|Response207|Response2072 $result */
         $result = self::call(
             method: Methods::DELETE,
             uri: '/people/2/persons/batch',
@@ -46,7 +50,7 @@ final class People2PersonsBatchApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => BatchPeopleDeleteResponse200::class, 'application/xml' => BatchPeopleDeleteResponse2002::class], 207 => ['application/json' => BatchPeopleDeleteResponse207::class, 'application/xml' => BatchPeopleDeleteResponse2072::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
+            responses: [200 => ['application/json' => Response200::class, 'application/xml' => Response2002::class], 207 => ['application/json' => Response207::class, 'application/xml' => Response2072::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -54,12 +58,12 @@ final class People2PersonsBatchApi extends InfobipSDK
     }
 
     public static function patch(
-        BatchPeopleUpdateBody|null $body = null,
+        Patch|null $body = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): BatchPeopleUpdateResponse200|BatchPeopleUpdateResponse2002|BatchPeopleUpdateResponse207|BatchPeopleUpdateResponse2072 {
+    ): Response2003|Response20022|Response2073|Response20722 {
         $connector = self::connection($connector);
-        /** @var BatchPeopleUpdateResponse200|BatchPeopleUpdateResponse2002|BatchPeopleUpdateResponse207|BatchPeopleUpdateResponse2072 $result */
+        /** @var Response2003|Response20022|Response2073|Response20722 $result */
         $result = self::call(
             method: Methods::PATCH,
             uri: '/people/2/persons/batch',
@@ -79,7 +83,7 @@ final class People2PersonsBatchApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => BatchPeopleUpdateResponse200::class, 'application/xml' => BatchPeopleUpdateResponse2002::class], 207 => ['application/json' => BatchPeopleUpdateResponse207::class, 'application/xml' => BatchPeopleUpdateResponse2072::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
+            responses: [200 => ['application/json' => Response2003::class, 'application/xml' => Response20022::class], 207 => ['application/json' => Response2073::class, 'application/xml' => Response20722::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -87,13 +91,13 @@ final class People2PersonsBatchApi extends InfobipSDK
     }
 
     public static function post(
-        BatchPeopleCreateBody|null $body = null,
+        Post|null $body = null,
         ?BatchPeopleCreateContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
-    ): BatchPeopleCreateResponse200|BatchPeopleCreateResponse2002|BatchPeopleCreateResponse207|BatchPeopleCreateResponse2072 {
+    ): Response2004|Response20023|Response2074|Response20723 {
         $connector = self::connection($connector);
-        /** @var BatchPeopleCreateResponse200|BatchPeopleCreateResponse2002|BatchPeopleCreateResponse207|BatchPeopleCreateResponse2072 $result */
+        /** @var Response2004|Response20023|Response2074|Response20723 $result */
         $result = self::call(
             method: Methods::POST,
             uri: '/people/2/persons/batch',
@@ -113,7 +117,7 @@ final class People2PersonsBatchApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => BatchPeopleCreateResponse200::class, 'application/xml' => BatchPeopleCreateResponse2002::class], 207 => ['application/json' => BatchPeopleCreateResponse207::class, 'application/xml' => BatchPeopleCreateResponse2072::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
+            responses: [200 => ['application/json' => Response2004::class, 'application/xml' => Response20023::class], 207 => ['application/json' => Response2074::class, 'application/xml' => Response20723::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException3::class, 'application/xml' => ApiException3::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

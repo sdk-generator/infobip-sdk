@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiError, RecordingResponse, WebrtcRecordingPageResponse};
+use \InfobipSDK\DTOs\{ApiError, RecordingResponse, WebrtcRecordingPageResponse};
 use \InfobipSDK\Query\{GetWebrtcRecordingsQuery, LocationQuery410471f8};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

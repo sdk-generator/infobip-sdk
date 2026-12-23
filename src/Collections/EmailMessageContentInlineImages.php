@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\{EmailMediaBinaryImage, EmailMediaUploadedReference};
+use \InfobipSDK\DTOs\{EmailMediaBinaryImage, EmailMediaUploadedReference};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

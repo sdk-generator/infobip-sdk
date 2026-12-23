@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections;
 
-use \InfobipSDK\DTO\LogViberOutboundContent;
+use \InfobipSDK\DTOs\LogViberOutboundContent;
 use \TypedArray\TypedCollection;
 
 final class LogResponseLogViberOutboundContentResults extends TypedCollection

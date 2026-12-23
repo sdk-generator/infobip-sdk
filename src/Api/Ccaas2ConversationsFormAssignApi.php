@@ -5,7 +5,7 @@ namespace InfobipSDK\Api;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTO\{ApiException, StatusCodeResponse};
+use \InfobipSDK\DTOs\{ApiException, StatusCodeResponse};
 use \InfobipSDK\Query\AssignConversationFormQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
