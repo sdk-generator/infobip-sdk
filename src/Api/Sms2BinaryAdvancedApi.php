@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, SMSAdvancedBinaryRequest, SMSResponse};
-use \InfobipSDK\Enums\SendBinarySmsMessageContentType;
+use \InfobipSDK\Enums\Sms\Resource2\Binary\Advanced\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Sms2BinaryAdvancedApi extends InfobipSDK
 {
     public static function post(
         SMSAdvancedBinaryRequest $body,
-        ?SendBinarySmsMessageContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): SMSResponse {

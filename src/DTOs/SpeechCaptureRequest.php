@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\{Language, Provider};
+use \InfobipSDK\Enums\{Language, SpeechCaptureRequestProvider};
 use \SDKRuntime\Attributes\{Format, Pattern, Range, Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -24,7 +24,7 @@ final class SpeechCaptureRequest extends DTO
     public int $maxSilence;
 
     #[Pattern('GOOGLE|AZURE')]
-    public Provider $provider;
+    public SpeechCaptureRequestProvider $provider;
 
     public bool $terminateOnKeyPhrase;
 

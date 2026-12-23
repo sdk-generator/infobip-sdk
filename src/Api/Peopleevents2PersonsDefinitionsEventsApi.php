@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, EventResourceRequest, EventResourceResponse};
-use \InfobipSDK\Enums\SendCustomEventContentType;
+use \InfobipSDK\Enums\Peopleevents\Resource2\Persons\ByPersonId\Definitions\ByDefinitionId\Events\PostContentType;
 use \InfobipSDK\Path\DefinitionIdPersonIdPath;
 use \InfobipSDK\Query\SendCustomEventQuery;
 use \SDKClient\Methods;
@@ -19,7 +19,7 @@ final class Peopleevents2PersonsDefinitionsEventsApi extends InfobipSDK
         DefinitionIdPersonIdPath $path,
         SendCustomEventQuery $query,
         EventResourceRequest|null $body = null,
-        ?SendCustomEventContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): EventResourceResponse {

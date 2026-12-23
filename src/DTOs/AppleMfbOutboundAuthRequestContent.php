@@ -5,13 +5,13 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{AppleMfbOutboundAuthRequestContentImages, Strings};
 use \InfobipSDK\DTOs\AppleMfbOutboundAuthRequestContent\{ReceivedMessage, ReplyMessage};
-use \InfobipSDK\Enums\Type18;
+use \InfobipSDK\Enums\AppleMfbOutboundAuthRequestContentType;
 use \SDKRuntime\Attributes\Pattern;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundAuthRequestContent extends DTO
 {
-    public Type18 $type;
+    public AppleMfbOutboundAuthRequestContentType $type;
 
     public AppleMfbOutboundAuthRequestContentImages $images;
 

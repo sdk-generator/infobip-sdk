@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, VoiceChannelSetup, VoiceSetup, WhatsappChannelSetup};
-use \InfobipSDK\Query\ChannelQuery;
+use \InfobipSDK\Query\{DeleteVoiceSetupOnNumberQuery, GetVoiceSetupOnNumberQuery};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -15,7 +15,7 @@ final class Numbers2NumbersVoiceApi extends InfobipSDK
 {
     public static function deleteByNumberKey(
         string $numberKey,
-        ?ChannelQuery $query = null,
+        ?DeleteVoiceSetupOnNumberQuery $query = null,
         ?Connector $connector = null,
     ): void {
         self::call(
@@ -44,7 +44,7 @@ final class Numbers2NumbersVoiceApi extends InfobipSDK
 
     public static function getByNumberKey(
         string $numberKey,
-        ?ChannelQuery $query = null,
+        ?GetVoiceSetupOnNumberQuery $query = null,
         ?Connector $connector = null,
     ): VoiceSetup {
         /** @var VoiceSetup $result */

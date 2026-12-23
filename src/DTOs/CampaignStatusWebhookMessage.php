@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Event25;
+use \InfobipSDK\Enums\CampaignStatusWebhookMessageEvent;
 use \SDKRuntime\Models\DTO;
 
 final class CampaignStatusWebhookMessage extends DTO
 {
     public CampaignStatusWebhookContent $content;
 
-    public Event25 $event;
+    public CampaignStatusWebhookMessageEvent $event;
 
     public CampaignWebhookPlatform $platform;
 

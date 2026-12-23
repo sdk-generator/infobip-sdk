@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ResourceType2;
+use \InfobipSDK\Enums\AlphaResourceFilterResourceType;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AlphaResourceFilter extends DTO
 {
     #[Required]
-    public ResourceType2 $resourceType;
+    public AlphaResourceFilterResourceType $resourceType;
 
     #[Pattern('^[A-Z]{2}$')]
     public string $countryCode;

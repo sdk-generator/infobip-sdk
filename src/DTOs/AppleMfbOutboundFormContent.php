@@ -5,13 +5,13 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\AppleMfbOutboundFormContentImages;
 use \InfobipSDK\DTOs\AppleMfbOutboundFormContent\{ReceivedMessage, ReplyMessage};
-use \InfobipSDK\Enums\Type18;
+use \InfobipSDK\Enums\AppleMfbOutboundFormContentType;
 use \SDKRuntime\Attributes\Pattern;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundFormContent extends DTO
 {
-    public Type18 $type;
+    public AppleMfbOutboundFormContentType $type;
 
     public FormData $data;
 

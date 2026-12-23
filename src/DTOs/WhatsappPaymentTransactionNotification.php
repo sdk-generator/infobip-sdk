@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Status6, Type6};
+use \InfobipSDK\Enums\{WhatsappPaymentTransactionNotificationStatus, WhatsappPaymentTransactionNotificationType};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -14,9 +14,9 @@ final class WhatsappPaymentTransactionNotification extends DTO
     #[Length(min: 1)]
     public string $id;
 
-    public Status6 $status;
+    public WhatsappPaymentTransactionNotificationStatus $status;
 
-    public Type6 $type;
+    public WhatsappPaymentTransactionNotificationType $type;
 
     public string $updatedTimestamp;
 }

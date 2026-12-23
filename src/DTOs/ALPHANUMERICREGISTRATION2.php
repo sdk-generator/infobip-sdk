@@ -7,7 +7,7 @@ use \InfobipSDK\Collections\{
     ALPHANUMERICREGISTRATION2AdditionalRequirements, ALPHANUMERICREGISTRATION2Feedback,
     ALPHANUMERICREGISTRATION2Requirements, ALPHANUMERICREGISTRATION2RequirementsFeedback, Strings
 };
-use \InfobipSDK\Enums\{ResourceOrderStatus, TrafficOrigin, TrafficType, Type20};
+use \InfobipSDK\Enums\{ALPHANUMERICREGISTRATION2Type, ResourceOrderStatus, TrafficOrigin, TrafficType};
 use \SDKRuntime\Models\DTO;
 
 final class ALPHANUMERICREGISTRATION2 extends DTO
@@ -42,5 +42,5 @@ final class ALPHANUMERICREGISTRATION2 extends DTO
 
     public TrafficType $trafficType;
 
-    public Type20 $type;
+    public ALPHANUMERICREGISTRATION2Type $type;
 }

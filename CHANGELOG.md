@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Name inline enums after their parent and field in the Runtime 4 preview. Check [enum imports](docs/OPERATIONS.md#enum-example) when upgrading.
 - Update [DTO imports](docs/OPERATIONS.md#dto-imports) for the Runtime 4 preview. Named types follow the schema and inline types follow the route.
 - Use `Group` for `AgentStatus::$group`. The wire values are unchanged.
 - Correct the local Infobip contract for working hours. POST, PATCH and PUT now send a `WorkWeek` with seven typed days. Responses use the same structure.

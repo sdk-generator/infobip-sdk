@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type26;
+use \InfobipSDK\Enums\PhoneNumberButtonApiDataType;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
 final class PhoneNumberButtonApiData extends DTO
 {
-    public Type26 $type;
+    public PhoneNumberButtonApiDataType $type;
 
     #[Length(min: 1)]
     public string $phoneNumber;

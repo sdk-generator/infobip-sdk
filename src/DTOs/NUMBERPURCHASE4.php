@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{NUMBERPURCHASE4Numbers, NUMBERPURCHASE4RequirementsFeedback};
-use \InfobipSDK\Enums\{Status12, Type21};
+use \InfobipSDK\Enums\{NUMBERPURCHASE4Status, NUMBERPURCHASE4Type};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -20,7 +20,7 @@ final class NUMBERPURCHASE4 extends DTO
     public NUMBERPURCHASE4RequirementsFeedback $requirementsFeedback;
 
     #[Required]
-    public Status12 $status;
+    public NUMBERPURCHASE4Status $status;
 
-    public Type21 $type;
+    public NUMBERPURCHASE4Type $type;
 }

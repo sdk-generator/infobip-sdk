@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\NumberVerification\V2\Verify\Post;
 
-use \InfobipSDK\Enums\{Code7, Message9, Status19};
+use \InfobipSDK\Enums\Camara\NumberVerification\V2\Verify\Post\{Response409Code, Response409Message, Response409Status};
 use \SDKRuntime\Models\DTO;
 
 final class Response409 extends DTO
 {
-    public Code7 $code;
+    public Response409Code $code;
 
-    public Message9 $message;
+    public Response409Message $message;
 
-    public Status19 $status;
+    public Response409Status $status;
 }

@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type18;
+use \InfobipSDK\Enums\AppleMfbOutboundRichLinkContentType;
 use \SDKRuntime\Attributes\{Length, Pattern};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundRichLinkContent extends DTO
 {
-    public Type18 $type;
+    public AppleMfbOutboundRichLinkContentType $type;
 
     #[Pattern('')]
     public string $imageUrl;

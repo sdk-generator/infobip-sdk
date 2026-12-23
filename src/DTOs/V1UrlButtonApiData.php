@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type29;
+use \InfobipSDK\Enums\V1UrlButtonApiDataType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +12,7 @@ final class V1UrlButtonApiData extends DTO
     #[Required, Length(min: 0, max: 25)]
     public string $text;
 
-    public Type29 $type;
+    public V1UrlButtonApiDataType $type;
 
     #[Length(min: 1)]
     public string $url;

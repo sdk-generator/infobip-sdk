@@ -3,14 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\NumberVerification\V2\DevicePhoneNumber\Get;
 
-use \InfobipSDK\Enums\{Code5, Message5, Status16};
+use \InfobipSDK\Enums\Camara\NumberVerification\V2\DevicePhoneNumber\Get\{
+    Response404Code, Response404Message, Response404Status
+};
 use \SDKRuntime\Models\DTO;
 
 final class Response404 extends DTO
 {
-    public Code5 $code;
+    public Response404Code $code;
 
-    public Message5 $message;
+    public Response404Message $message;
 
-    public Status16 $status;
+    public Response404Status $status;
 }

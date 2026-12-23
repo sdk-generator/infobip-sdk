@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Sensitivity;
+use \InfobipSDK\Enums\UpdatePlatformRequestSensitivity;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,5 +14,5 @@ final class UpdatePlatformRequest extends DTO
 
     public bool $enabled;
 
-    public Sensitivity $sensitivity;
+    public UpdatePlatformRequestSensitivity $sensitivity;
 }

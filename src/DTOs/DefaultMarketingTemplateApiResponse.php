@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Language2, Quality, Status4, WhatsAppCategory};
+use \InfobipSDK\Enums\{DefaultMarketingTemplateApiResponseQuality, Language2, Status4, WhatsAppCategory};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -27,7 +27,7 @@ final class DefaultMarketingTemplateApiResponse extends DTO
 
     public Platform $platform;
 
-    public Quality $quality;
+    public DefaultMarketingTemplateApiResponseQuality $quality;
 
     public Status4 $status;
 

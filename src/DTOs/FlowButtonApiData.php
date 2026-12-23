@@ -3,15 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{FlowAction, Type26};
+use \InfobipSDK\Enums\{FlowButtonApiDataFlowAction, FlowButtonApiDataType};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
 final class FlowButtonApiData extends DTO
 {
-    public Type26 $type;
+    public FlowButtonApiDataType $type;
 
-    public FlowAction $flowAction;
+    public FlowButtonApiDataFlowAction $flowAction;
 
     public int $flowId;
 

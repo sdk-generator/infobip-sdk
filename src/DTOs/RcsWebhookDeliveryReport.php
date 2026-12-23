@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Channel4, RcsMessageInteractionType};
+use \InfobipSDK\Enums\{RcsMessageInteractionType, RcsWebhookDeliveryReportChannel};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class RcsWebhookDeliveryReport extends DTO
 
     public string $campaignReferenceId;
 
-    public Channel4 $channel;
+    public RcsWebhookDeliveryReportChannel $channel;
 
     public RcsConversationInfo $conversation;
 

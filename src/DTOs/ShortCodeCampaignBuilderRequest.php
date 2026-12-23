@@ -7,7 +7,7 @@ use \InfobipSDK\Collections\{
     ShortCodeCampaignBuilderRequestCampaignAttributes, ShortCodeCampaignBuilderRequestCtaMethods,
     ShortCodeCampaignBuilderRequestOptInMethods
 };
-use \InfobipSDK\Enums\CampaignType2;
+use \InfobipSDK\Enums\ShortCodeCampaignBuilderRequestCampaignType;
 use \SDKRuntime\Attributes\{Items, Length, Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +21,7 @@ final class ShortCodeCampaignBuilderRequest extends DTO
     public string $campaignIntent;
 
     #[Required]
-    public CampaignType2 $campaignType;
+    public ShortCodeCampaignBuilderRequestCampaignType $campaignType;
 
     #[Required, Length(min: 1)]
     public string $contactEmail;

@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Language3, PublicPlayContentType};
+use \InfobipSDK\Enums\{PublicPlayContentType, TextPlayContentLanguage};
 use \SDKRuntime\Models\DTO;
 
 final class TextPlayContent extends DTO
 {
     public PublicPlayContentType $type;
 
-    public Language3 $language;
+    public TextPlayContentLanguage $language;
 
     public PublicVoicePreferences $preferences;
 

@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, ApiException3};
 use \InfobipSDK\DTOs\People\Resource2\Tags\ByName\Persons\{Delete, Patch};
-use \InfobipSDK\Enums\{AddTagToPeopleBatchContentType, RemoveTagFromPeopleBatchContentType};
+use \InfobipSDK\Enums\People\Resource2\Tags\ByName\Persons\{DeleteContentType, PatchContentType};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -17,7 +17,7 @@ final class People2TagsPersonsApi extends InfobipSDK
     public static function deleteByName(
         string $name,
         Delete|null $body = null,
-        ?RemoveTagFromPeopleBatchContentType $contentType = null,
+        ?DeleteContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): string {
@@ -53,7 +53,7 @@ final class People2TagsPersonsApi extends InfobipSDK
     public static function patchByName(
         string $name,
         Patch|null $body = null,
-        ?AddTagToPeopleBatchContentType $contentType = null,
+        ?PatchContentType $contentType = null,
         ?Connector $connector = null,
     ): void {
         self::call(

@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\OtpType;
+use \InfobipSDK\Enums\OneTapButtonApiDataOtpType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class OneTapButtonApiData extends DTO
 {
     #[Required]
-    public OtpType $otpType;
+    public OneTapButtonApiDataOtpType $otpType;
 
     #[Length(min: 0, max: 25)]
     public string $autofillText;

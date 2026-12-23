@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type5;
+use \InfobipSDK\Enums\AddressType;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +25,7 @@ final class Address extends DTO
     public string $street;
 
     #[RequestOnly]
-    public Type5 $type;
+    public AddressType $type;
 
     #[RequestOnly]
     public string $zip;

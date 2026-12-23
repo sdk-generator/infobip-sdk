@@ -7,7 +7,7 @@ use \InfobipSDK\Collections\{
     NUMBERPURCHASE2Capabilities, NUMBERPURCHASE2Numbers, NUMBERPURCHASE2Requirements,
     NUMBERPURCHASE2RequirementsFeedback, Strings
 };
-use \InfobipSDK\Enums\{ResourceNumberType, Status11, Type21};
+use \InfobipSDK\Enums\{NUMBERPURCHASE2Status, NUMBERPURCHASE2Type, ResourceNumberType};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -40,7 +40,7 @@ final class NUMBERPURCHASE2 extends DTO
 
     public NUMBERPURCHASE2RequirementsFeedback $requirementsFeedback;
 
-    public Status11 $status;
+    public NUMBERPURCHASE2Status $status;
 
-    public Type21 $type;
+    public NUMBERPURCHASE2Type $type;
 }

@@ -10,7 +10,7 @@ use \InfobipSDK\DTOs\{ApiException, ApiException3};
 use \InfobipSDK\DTOs\People\Resource2\Tags\Post;
 use \InfobipSDK\DTOs\People\Resource2\Tags\ByName\Get\{Response200 as Response2003, Response2002 as Response20022};
 use \InfobipSDK\DTOs\People\Resource2\Tags\Post\{Response200, Response2002};
-use \InfobipSDK\Enums\CreateANewTagContentType;
+use \InfobipSDK\Enums\People\Resource2\Tags\PostContentType;
 use \InfobipSDK\Query\GetListOfTagsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -52,7 +52,7 @@ final class People2TagsApi extends InfobipSDK
 
     public static function post(
         Post|null $body = null,
-        ?CreateANewTagContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response200|Response2002 {

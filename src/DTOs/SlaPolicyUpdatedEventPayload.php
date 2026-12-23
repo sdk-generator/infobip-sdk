@@ -4,7 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\SlaPolicyUpdatedEventPayloadTags;
-use \InfobipSDK\Enums\{Direction3, Priority, Status7};
+use \InfobipSDK\Enums\{
+    SlaPolicyUpdatedEventPayloadDirection, SlaPolicyUpdatedEventPayloadPriority, SlaPolicyUpdatedEventPayloadStatus
+};
 use \SDKRuntime\Attributes\{Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +23,7 @@ final class SlaPolicyUpdatedEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public Direction3 $direction;
+    public SlaPolicyUpdatedEventPayloadDirection $direction;
 
     #[Required]
     public ConversationForm $form;
@@ -40,7 +42,7 @@ final class SlaPolicyUpdatedEventPayload extends DTO
     public Policy $policy;
 
     #[Required]
-    public Priority $priority;
+    public SlaPolicyUpdatedEventPayloadPriority $priority;
 
     #[Required]
     public ConversationQueue $queue;
@@ -48,7 +50,7 @@ final class SlaPolicyUpdatedEventPayload extends DTO
     public string $shortId;
 
     #[Required]
-    public Status7 $status;
+    public SlaPolicyUpdatedEventPayloadStatus $status;
 
     public string $summary;
 

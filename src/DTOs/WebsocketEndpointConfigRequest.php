@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{RequestMediaStreamConfigType, SampleRate};
+use \InfobipSDK\Enums\{RequestMediaStreamConfigType, WebsocketEndpointConfigRequestSampleRate};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class WebsocketEndpointConfigRequest extends DTO
     #[Required]
     public string $url;
 
-    public SampleRate $sampleRate;
+    public WebsocketEndpointConfigRequestSampleRate $sampleRate;
 }

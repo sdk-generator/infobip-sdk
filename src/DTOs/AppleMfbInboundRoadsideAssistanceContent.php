@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type16;
+use \InfobipSDK\Enums\AppleMfbInboundRoadsideAssistanceContentType;
 use \SDKRuntime\Attributes\Discriminator;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundRoadsideAssistanceContent extends DTO
 {
-    public Type16 $type;
+    public AppleMfbInboundRoadsideAssistanceContentType $type;
 
     public Context2 $context;
 

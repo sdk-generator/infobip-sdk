@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\BrandAuthUpdate;
+use \InfobipSDK\Enums\BrandAuthUpdateWebhookContentBrandAuthUpdate;
 use \SDKRuntime\Models\DTO;
 
 final class BrandAuthUpdateWebhookContent extends DTO
 {
-    public BrandAuthUpdate $brandAuthUpdate;
+    public BrandAuthUpdateWebhookContentBrandAuthUpdate $brandAuthUpdate;
 
     public string $brandId;
 }

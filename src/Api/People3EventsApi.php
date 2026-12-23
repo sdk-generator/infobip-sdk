@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\EventBatchResourceRequest;
 use \InfobipSDK\DTOs\{ApiException, ProblemDetailsResponse};
-use \InfobipSDK\Enums\SendCustomEventsContentType;
+use \InfobipSDK\Enums\People\Resource3\Events\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -14,7 +14,7 @@ final class People3EventsApi extends InfobipSDK
 {
     public static function post(
         EventBatchResourceRequest|null $body = null,
-        ?SendCustomEventsContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Connector $connector = null,
     ): void {
         self::call(

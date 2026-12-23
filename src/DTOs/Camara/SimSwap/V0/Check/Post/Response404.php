@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\SimSwap\V0\Check\Post;
 
-use \InfobipSDK\Enums\{Code8, Message10, Status16};
+use \InfobipSDK\Enums\Camara\SimSwap\V0\Check\Post\{Response404Code, Response404Message, Response404Status};
 use \SDKRuntime\Models\DTO;
 
 final class Response404 extends DTO
 {
-    public Code8 $code;
+    public Response404Code $code;
 
-    public Message10 $message;
+    public Response404Message $message;
 
-    public Status16 $status;
+    public Response404Status $status;
 }

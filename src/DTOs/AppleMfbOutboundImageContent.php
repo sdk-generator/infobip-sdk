@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type18;
+use \InfobipSDK\Enums\AppleMfbOutboundImageContentType;
 use \SDKRuntime\Attributes\{Length, Pattern};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundImageContent extends DTO
 {
-    public Type18 $type;
+    public AppleMfbOutboundImageContentType $type;
 
     #[Length(min: 0, max: 3500)]
     public string $caption;

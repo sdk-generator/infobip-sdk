@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Sensitivity;
+use \InfobipSDK\Enums\BlockingConfigSensitivity;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -20,5 +20,5 @@ final class BlockingConfig extends DTO
     public string $entity;
 
     #[Required]
-    public Sensitivity $sensitivity;
+    public BlockingConfigSensitivity $sensitivity;
 }

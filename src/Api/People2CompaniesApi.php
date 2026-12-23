@@ -10,7 +10,7 @@ use \InfobipSDK\DTOs\People\Resource2\Companies\{Patch, Post};
 use \InfobipSDK\DTOs\People\Resource2\Companies\Get\{Response200, Response2002};
 use \InfobipSDK\DTOs\People\Resource2\Companies\Patch\{Response200 as Response2003, Response2002 as Response20022};
 use \InfobipSDK\DTOs\People\Resource2\Companies\Post\{Response200 as Response2004, Response2002 as Response20023};
-use \InfobipSDK\Enums\CreateCompanyContentType;
+use \InfobipSDK\Enums\People\Resource2\Companies\PostContentType;
 use \InfobipSDK\Query\{DeleteCompanyQuery, GetASingleCompanyByNameOrAListOfCompaniesQuery, UpdateCompanyQuery};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -114,7 +114,7 @@ final class People2CompaniesApi extends InfobipSDK
 
     public static function post(
         Post|null $body = null,
-        ?CreateCompanyContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2004|Response20023 {

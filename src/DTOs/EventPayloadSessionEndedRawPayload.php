@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\EndedByType;
+use \InfobipSDK\Enums\EventPayloadSessionEndedRawPayloadEndedByType;
 use \SDKRuntime\Models\DTO;
 
 final class EventPayloadSessionEndedRawPayload extends DTO
 {
-    public EndedByType $endedByType;
+    public EventPayloadSessionEndedRawPayloadEndedByType $endedByType;
 
     public InvokerInfo $invoker;
 

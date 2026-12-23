@@ -6,14 +6,14 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, ShareRequest, ShareResponse};
-use \InfobipSDK\Path\ResourceIdResourceTypePath;
+use \InfobipSDK\Path\ShareSaasResourcePath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class Saas1ShareApi extends InfobipSDK
 {
     public static function postByResourceTypeAndResourceId(
-        ResourceIdResourceTypePath $path,
+        ShareSaasResourcePath $path,
         ShareRequest $body,
         ?Connector $connector = null,
     ): ShareResponse {

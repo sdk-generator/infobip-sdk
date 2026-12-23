@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type7;
+use \InfobipSDK\Enums\PhoneType;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class Phone extends DTO
     public string $phone;
 
     #[RequestOnly]
-    public Type7 $type;
+    public PhoneType $type;
 
     #[RequestOnly]
     public string $waId;

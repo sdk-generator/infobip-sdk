@@ -11,7 +11,7 @@ use \InfobipSDK\DTOs\People\Resource2\Persons\Get\{Response200, Response2002};
 use \InfobipSDK\DTOs\People\Resource2\Persons\Patch\{Response200 as Response2003, Response2002 as Response20022};
 use \InfobipSDK\DTOs\People\Resource2\Persons\Post\{Response200 as Response2004, Response2002 as Response20023};
 use \InfobipSDK\DTOs\People\Resource2\Persons\Put\{Response200 as Response2005, Response2002 as Response20024};
-use \InfobipSDK\Enums\{CreateANewPersonContentType, UpdateAPersonContentType};
+use \InfobipSDK\Enums\People\Resource2\Persons\{PostContentType, PutContentType};
 use \InfobipSDK\Query\{GetASinglePersonOrAListOfPeopleQuery, IdentifierSenderTypeQuerye8ab03e5};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -115,7 +115,7 @@ final class People2PersonsApi extends InfobipSDK
 
     public static function post(
         Post|null $body = null,
-        ?CreateANewPersonContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2004|Response20023 {
@@ -150,7 +150,7 @@ final class People2PersonsApi extends InfobipSDK
     public static function put(
         Put|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
-        ?UpdateAPersonContentType $contentType = null,
+        ?PutContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2005|Response20024 {

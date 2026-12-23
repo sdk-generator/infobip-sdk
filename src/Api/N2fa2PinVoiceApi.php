@@ -8,7 +8,7 @@ use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, ApiException4};
 use \InfobipSDK\DTOs\N2fa\Resource2\Pin\Voice\Post;
 use \InfobipSDK\DTOs\N2fa\Resource2\Pin\Voice\Post\{Response200, Response2002};
-use \InfobipSDK\Enums\Send2faPinCodeOverVoiceContentType;
+use \InfobipSDK\Enums\N2fa\Resource2\Pin\Voice\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -17,7 +17,7 @@ final class N2fa2PinVoiceApi extends InfobipSDK
 {
     public static function post(
         Post|null $body = null,
-        ?Send2faPinCodeOverVoiceContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response200|Response2002 {

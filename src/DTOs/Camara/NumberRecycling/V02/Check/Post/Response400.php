@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\NumberRecycling\V02\Check\Post;
 
-use \InfobipSDK\Enums\{Code6, Message6, Status15};
+use \InfobipSDK\Enums\Camara\NumberRecycling\V02\Check\Post\{Response400Code, Response400Message, Response400Status};
 use \SDKRuntime\Models\DTO;
 
 final class Response400 extends DTO
 {
-    public Code6 $code;
+    public Response400Code $code;
 
-    public Message6 $message;
+    public Response400Message $message;
 
-    public Status15 $status;
+    public Response400Status $status;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Sensitivity;
+use \InfobipSDK\Enums\OverrideSensitivity;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class Override extends DTO
     public bool $enabled;
 
     #[Required]
-    public Sensitivity $sensitivity;
+    public OverrideSensitivity $sensitivity;
 }

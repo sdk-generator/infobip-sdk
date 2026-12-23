@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\FormDataPayloadMap;
 use \InfobipSDK\DTOs\{ApiException, ApiStatusResponse};
-use \InfobipSDK\Enums\SubmitFormDataContentType;
+use \InfobipSDK\Enums\Forms\Resource1\Forms\ById\Data\PostContentType;
 use \InfobipSDK\Headers\IbSubmissionFormCampaignIbSubmissionSourceHeaders;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -19,7 +19,7 @@ final class Forms1FormsDataApi extends InfobipSDK
         string $id,
         FormDataPayloadMap $body,
         IbSubmissionFormCampaignIbSubmissionSourceHeaders $headers = new IbSubmissionFormCampaignIbSubmissionSourceHeaders(),
-        ?SubmitFormDataContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Connector $connector = null,
     ): ApiStatusResponse {
         /** @var ApiStatusResponse $result */

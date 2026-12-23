@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type26;
+use \InfobipSDK\Enums\MultiProductButtonApiDataType;
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;
 
 final class MultiProductButtonApiData extends DTO
 {
-    public Type26 $type;
+    public MultiProductButtonApiDataType $type;
 
     #[ResponseOnly]
     public string $text;

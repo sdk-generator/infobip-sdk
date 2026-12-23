@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type26;
+use \InfobipSDK\Enums\UrlButtonApiDataType;
 use \SDKRuntime\Attributes\{Length, Pattern, RequestOnly, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
 final class UrlButtonApiData extends DTO
 {
-    public Type26 $type;
+    public UrlButtonApiDataType $type;
 
     #[ResponseOnly]
     public string $destinationUrl;

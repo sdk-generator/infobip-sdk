@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Status13, Type23};
+use \InfobipSDK\Enums\{WebhookReminderNotifApiDocStatus, WebhookReminderNotifApiDocType};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,8 +16,8 @@ final class WebhookReminderNotifApiDoc extends DTO
     public string $id;
 
     #[Required]
-    public Status13 $status;
+    public WebhookReminderNotifApiDocStatus $status;
 
     #[Required]
-    public Type23 $type;
+    public WebhookReminderNotifApiDocType $type;
 }

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, ValidationRequest, ValidationResponse};
-use \InfobipSDK\Enums\ValidateEmailAddressesContentType;
+use \InfobipSDK\Enums\Email\Resource2\Validation\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Email2ValidationApi extends InfobipSDK
 {
     public static function post(
         ValidationRequest|null $body = null,
-        ?ValidateEmailAddressesContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): ValidationResponse {

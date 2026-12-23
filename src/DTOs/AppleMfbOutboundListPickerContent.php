@@ -5,13 +5,13 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\AppleMfbOutboundListPickerContentImages;
 use \InfobipSDK\DTOs\AppleMfbOutboundListPickerContent\{ReceivedMessage, ReplyMessage};
-use \InfobipSDK\Enums\Type18;
+use \InfobipSDK\Enums\AppleMfbOutboundListPickerContentType;
 use \SDKRuntime\Attributes\Pattern;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundListPickerContent extends DTO
 {
-    public Type18 $type;
+    public AppleMfbOutboundListPickerContentType $type;
 
     public AppleMfbOutboundListPickerContentImages $images;
 

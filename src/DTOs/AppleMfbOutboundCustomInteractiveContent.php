@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\DTOs\AppleMfbOutboundCustomInteractiveContent\{ReceivedMessage, ReplyMessage};
-use \InfobipSDK\Enums\Type18;
+use \InfobipSDK\Enums\AppleMfbOutboundCustomInteractiveContentType;
 use \SDKRuntime\Attributes\Pattern;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundCustomInteractiveContent extends DTO
 {
-    public Type18 $type;
+    public AppleMfbOutboundCustomInteractiveContentType $type;
 
     #[Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?')]
     public string $appIcon;

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, LaunchScenarioRequest, StandardVoiceResponse};
-use \InfobipSDK\Enums\SendVoiceMessagesWithAnIvrScenarioContentType;
+use \InfobipSDK\Enums\Voice\Ivr\Resource1\Messages\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class VoiceIvr1MessagesApi extends InfobipSDK
 {
     public static function post(
         LaunchScenarioRequest $body,
-        ?SendVoiceMessagesWithAnIvrScenarioContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): StandardVoiceResponse {

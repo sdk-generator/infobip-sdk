@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, CapabilityCheckSyncRequest, CapabilityCheckSyncResponse};
-use \InfobipSDK\Enums\CapabilityCheckRcsDestinationsQueryContentType;
+use \InfobipSDK\Enums\Rcs\Resource2\CapabilityCheck\Query\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Rcs2CapabilityCheckQueryApi extends InfobipSDK
 {
     public static function post(
         CapabilityCheckSyncRequest $body,
-        ?CapabilityCheckRcsDestinationsQueryContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): CapabilityCheckSyncResponse {

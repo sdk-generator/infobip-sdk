@@ -4,7 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\ConversationEventPayloadTags;
-use \InfobipSDK\Enums\{Direction3, Priority, Status7};
+use \InfobipSDK\Enums\{
+    ConversationEventPayloadDirection, ConversationEventPayloadPriority, ConversationEventPayloadStatus
+};
 use \SDKRuntime\Attributes\{Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +23,7 @@ final class ConversationEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public Direction3 $direction;
+    public ConversationEventPayloadDirection $direction;
 
     #[Required]
     public ConversationForm $form;
@@ -37,7 +39,7 @@ final class ConversationEventPayload extends DTO
     public LastMessageData $lastMessage;
 
     #[Required]
-    public Priority $priority;
+    public ConversationEventPayloadPriority $priority;
 
     #[Required]
     public ConversationQueue $queue;
@@ -45,7 +47,7 @@ final class ConversationEventPayload extends DTO
     public string $shortId;
 
     #[Required]
-    public Status7 $status;
+    public ConversationEventPayloadStatus $status;
 
     public string $summary;
 

@@ -5,7 +5,8 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{Strings, TollFreeUnifiedNumberCampaignApiModelNumberPreviews};
 use \InfobipSDK\Enums\{
-    BusinessRegistrationType, CampaignStage, LegalEntityType, TollFreeMessageVolume, TollFreeUseCase, Type12
+    BusinessRegistrationType, CampaignStage, TollFreeMessageVolume,
+    TollFreeUnifiedNumberCampaignApiModelLegalEntityType, TollFreeUnifiedNumberCampaignApiModelType, TollFreeUseCase
 };
 use \SDKRuntime\Attributes\{Items, Length, Pattern, RequestOnly, Required, ResponseOnly, Schema};
 use \SDKRuntime\Models\DTO;
@@ -63,7 +64,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends DTO
     public string $lastModifiedDate;
 
     #[Required]
-    public LegalEntityType $legalEntityType;
+    public TollFreeUnifiedNumberCampaignApiModelLegalEntityType $legalEntityType;
 
     #[Required, Length(min: 1, max: 255)]
     public string $legalName;
@@ -121,7 +122,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends DTO
     #[Pattern('')]
     public string $termsAndConditionsUrl;
 
-    public Type12 $type;
+    public TollFreeUnifiedNumberCampaignApiModelType $type;
 
     #[Required]
     public TollFreeUseCase $useCase;

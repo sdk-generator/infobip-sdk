@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type16;
+use \InfobipSDK\Enums\AppleMfbInboundQuickReplyContentType;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundQuickReplyContent extends DTO
 {
-    public Type16 $type;
+    public AppleMfbInboundQuickReplyContentType $type;
 
     public Context2 $context;
 

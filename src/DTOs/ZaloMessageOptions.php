@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\SendingMode;
+use \InfobipSDK\Enums\ZaloMessageOptionsSendingMode;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -18,7 +18,7 @@ final class ZaloMessageOptions extends DTO
 
     public Platform $platform;
 
-    public SendingMode $sendingMode;
+    public ZaloMessageOptionsSendingMode $sendingMode;
 
     public NonMsisdnSmsFailover4 $smsFailover;
 

@@ -7,14 +7,14 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, ImportResponse};
 use \InfobipSDK\DTOs\Saas\Resource1\ByResourceType\Import\Post;
-use \InfobipSDK\Path\ResourceTypePath;
+use \InfobipSDK\Path\ImportSaasResourcePath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
 final class Saas1ImportApi extends InfobipSDK
 {
     public static function postByResourceType(
-        ResourceTypePath $path,
+        ImportSaasResourcePath $path,
         Post|null $body = null,
         ?Connector $connector = null,
     ): ImportResponse {

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\Enums\Language3;
+use \InfobipSDK\Enums\PublicSayRequestLanguage;
 use \SDKRuntime\Attributes\{Discriminator, Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class PublicSayRequest extends DTO
     public StringMap $customData;
 
     #[Required]
-    public Language3 $language;
+    public PublicSayRequestLanguage $language;
 
     #[Format('int32')]
     public int $loopCount;

@@ -3,22 +3,25 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{DesirabilityMetric, EngagementMetric, MaturityMetric, PublicHiyaFlagStatus, ReactionMetric};
+use \InfobipSDK\Enums\{
+    PublicHiyaFlagStatus, PublicReputationDetailDesirabilityMetric, PublicReputationDetailEngagementMetric,
+    PublicReputationDetailMaturityMetric, PublicReputationDetailReactionMetric
+};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class PublicReputationDetail extends DTO
 {
-    public DesirabilityMetric $desirabilityMetric;
+    public PublicReputationDetailDesirabilityMetric $desirabilityMetric;
 
-    public EngagementMetric $engagementMetric;
+    public PublicReputationDetailEngagementMetric $engagementMetric;
 
     public string $flagCategory;
 
     #[Required]
     public PublicHiyaFlagStatus $flagStatus;
 
-    public MaturityMetric $maturityMetric;
+    public PublicReputationDetailMaturityMetric $maturityMetric;
 
-    public ReactionMetric $reactionMetric;
+    public PublicReputationDetailReactionMetric $reactionMetric;
 }

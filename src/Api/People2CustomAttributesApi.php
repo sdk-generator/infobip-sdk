@@ -14,7 +14,7 @@ use \InfobipSDK\DTOs\People\Resource2\CustomAttributes\Get\{Response200, Respons
 use \InfobipSDK\DTOs\People\Resource2\CustomAttributes\Post\{
     Response200 as Response2003, Response2002 as Response20022
 };
-use \InfobipSDK\Enums\CreateACustomAttributeContentType;
+use \InfobipSDK\Enums\People\Resource2\CustomAttributes\PostContentType;
 use \InfobipSDK\Query\GetAListOfCustomAttributesQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -56,7 +56,7 @@ final class People2CustomAttributesApi extends InfobipSDK
 
     public static function post(
         Post|null $body = null,
-        ?CreateACustomAttributeContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2003|Response20022 {

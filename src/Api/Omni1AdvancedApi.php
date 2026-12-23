@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, OmniAdvancedRequest, OmniResponse};
-use \InfobipSDK\Enums\SendOmniFailoverMessageContentType;
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Omni1AdvancedApi extends InfobipSDK
 {
     public static function post(
         OmniAdvancedRequest $body,
-        ?SendOmniFailoverMessageContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): OmniResponse {

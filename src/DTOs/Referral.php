@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\SourceType2;
+use \InfobipSDK\Enums\ReferralSourceType;
 use \SDKRuntime\Attributes\{Discriminator, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +25,7 @@ final class Referral extends DTO
     public string $sourceId;
 
     #[RequestOnly]
-    public SourceType2 $sourceType;
+    public ReferralSourceType $sourceType;
 
     #[RequestOnly]
     public string $sourceUrl;

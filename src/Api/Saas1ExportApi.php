@@ -8,7 +8,7 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiError;
 use \InfobipSDK\Headers\ExportSaasResourceResponse200Headers;
-use \InfobipSDK\Path\ResourceIdResourceTypePath;
+use \InfobipSDK\Path\ExportSaasResourcePath;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -20,7 +20,7 @@ final class Saas1ExportApi extends InfobipSDK
      * @see ExportSaasResourceResponse200Headers::fromResponse() HTTP 200
      */
     public static function getByResourceTypeAndResourceId(
-        ResourceIdResourceTypePath $path,
+        ExportSaasResourcePath $path,
         ?Closure $onResponse = null,
         ?Connector $connector = null,
     ): ResponseInterface {

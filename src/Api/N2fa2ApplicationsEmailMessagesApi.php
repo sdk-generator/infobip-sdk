@@ -12,7 +12,8 @@ use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId\
     Response200 as Response2003, Response2002 as Response20022
 };
 use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Email\Messages\Post\{Response200, Response2002};
-use \InfobipSDK\Enums\{Create2faEmailMessageTemplateContentType, Update2faEmailMessageTemplateContentType};
+use \InfobipSDK\Enums\N2fa\Resource2\Applications\ByAppId\Email\Messages\PostContentType;
+use \InfobipSDK\Enums\N2fa\Resource2\Applications\ByAppId\Email\Messages\ByMsgId\PutContentType;
 use \InfobipSDK\Path\AppIdMsgIdPath;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -23,7 +24,7 @@ final class N2fa2ApplicationsEmailMessagesApi extends InfobipSDK
     public static function postByAppId(
         string $appId,
         Post|null $body = null,
-        ?Create2faEmailMessageTemplateContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response200|Response2002 {
@@ -59,7 +60,7 @@ final class N2fa2ApplicationsEmailMessagesApi extends InfobipSDK
     public static function putByAppIdAndMsgId(
         AppIdMsgIdPath $path,
         Put|null $body = null,
-        ?Update2faEmailMessageTemplateContentType $contentType = null,
+        ?PutContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2003|Response20022 {

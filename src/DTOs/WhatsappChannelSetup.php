@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\DTOs\WhatsappChannelSetup\Action;
-use \InfobipSDK\Enums\Channel3;
+use \InfobipSDK\Enums\WhatsappChannelSetupChannel;
 use \SDKRuntime\Models\DTO;
 
 final class WhatsappChannelSetup extends DTO
@@ -13,7 +13,7 @@ final class WhatsappChannelSetup extends DTO
 
     public string $applicationId;
 
-    public Channel3 $channel;
+    public WhatsappChannelSetupChannel $channel;
 
     public string $entityId;
 }

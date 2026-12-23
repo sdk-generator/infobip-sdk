@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\ShortCodeCampaignBuilderRequestOptInMethods;
-use \InfobipSDK\Enums\CampaignType2;
+use \InfobipSDK\Enums\TollFreeCampaignBuilderRequestCampaignType;
 use \SDKRuntime\Attributes\{Items, Length, Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -18,7 +18,7 @@ final class TollFreeCampaignBuilderRequest extends DTO
     public string $campaignIntent;
 
     #[Required]
-    public CampaignType2 $campaignType;
+    public TollFreeCampaignBuilderRequestCampaignType $campaignType;
 
     #[Required, Length(min: 1)]
     public string $contactEmail;

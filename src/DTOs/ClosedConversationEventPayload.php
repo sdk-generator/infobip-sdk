@@ -4,7 +4,10 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{ClosedConversationEventPayloadFormFields, ClosedConversationEventPayloadTags};
-use \InfobipSDK\Enums\{Direction3, Priority, Status7};
+use \InfobipSDK\Enums\{
+    ClosedConversationEventPayloadDirection, ClosedConversationEventPayloadPriority,
+    ClosedConversationEventPayloadStatus
+};
 use \SDKRuntime\Attributes\{Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +24,7 @@ final class ClosedConversationEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public Direction3 $direction;
+    public ClosedConversationEventPayloadDirection $direction;
 
     #[Required]
     public ConversationForm $form;
@@ -40,7 +43,7 @@ final class ClosedConversationEventPayload extends DTO
     public LastMessageData $lastMessage;
 
     #[Required]
-    public Priority $priority;
+    public ClosedConversationEventPayloadPriority $priority;
 
     #[Required]
     public ConversationQueue $queue;
@@ -50,7 +53,7 @@ final class ClosedConversationEventPayload extends DTO
     public string $shortId;
 
     #[Required]
-    public Status7 $status;
+    public ClosedConversationEventPayloadStatus $status;
 
     public string $summary;
 

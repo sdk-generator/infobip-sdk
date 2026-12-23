@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type16;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
 use \SDKRuntime\Attributes\{Format, Length};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundAuthContent extends DTO
 {
-    public Type16 $type;
+    public AppleMfbInboundAuthContentType $type;
 
     public bool $authenticated;
 

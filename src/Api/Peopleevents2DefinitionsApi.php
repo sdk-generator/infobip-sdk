@@ -9,7 +9,8 @@ use \InfobipSDK\Collections\{ListEventDefinitionsResponse200, ListEventDefinitio
 use \InfobipSDK\DTOs\{
     ApiException, EventDefinitionCreateResource, EventDefinitionResource, EventDefinitionUpdateResource
 };
-use \InfobipSDK\Enums\{CreateEventDefinitionContentType, UpdateEventDefinitionContentType};
+use \InfobipSDK\Enums\Peopleevents\Resource2\Definitions\PostContentType;
+use \InfobipSDK\Enums\Peopleevents\Resource2\Definitions\ByDefinitionId\PostContentType as PostContentType2;
 use \InfobipSDK\Query\ListEventDefinitionsQuery;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -51,7 +52,7 @@ final class Peopleevents2DefinitionsApi extends InfobipSDK
 
     public static function post(
         EventDefinitionCreateResource $body,
-        ?CreateEventDefinitionContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): EventDefinitionResource {
@@ -118,7 +119,7 @@ final class Peopleevents2DefinitionsApi extends InfobipSDK
     public static function postByDefinitionId(
         string $definitionId,
         EventDefinitionUpdateResource $body,
-        ?UpdateEventDefinitionContentType $contentType = null,
+        ?PostContentType2 $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): EventDefinitionResource {

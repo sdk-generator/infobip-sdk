@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\V1TemplateStructureApiDataButtons;
-use \InfobipSDK\Enums\Type27;
+use \InfobipSDK\Enums\V1TemplateStructureApiDataType;
 use \SDKRuntime\Attributes\{Discriminator, Items, Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -23,5 +23,5 @@ final class V1TemplateStructureApiData extends DTO
     public V1DocumentHeaderApiData|V1ImageHeaderApiData|V1LocationHeaderApiData|V1TextHeaderApiData|V1VideoHeaderApiData $header;
 
     #[ResponseOnly]
-    public Type27 $type;
+    public V1TemplateStructureApiDataType $type;
 }

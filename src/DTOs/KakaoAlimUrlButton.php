@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{KakaoAlimButtonType, Target};
+use \InfobipSDK\Enums\{KakaoAlimButtonType, KakaoAlimUrlButtonTarget};
 use \SDKRuntime\Attributes\{Length, Pattern, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -24,5 +24,5 @@ final class KakaoAlimUrlButton extends DTO
     public string $buttonUrlPc;
 
     #[RequestOnly, Pattern('^out$')]
-    public Target $target;
+    public KakaoAlimUrlButtonTarget $target;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type8;
+use \InfobipSDK\Enums\ChannelDataCreatedType;
 use \SDKRuntime\Models\DTO;
 
 final class ChannelDataCreated extends DTO
@@ -40,7 +40,7 @@ final class ChannelDataCreated extends DTO
 
     public string $timezone;
 
-    public Type8 $type;
+    public ChannelDataCreatedType $type;
 
     public string $value;
 }

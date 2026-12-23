@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type19;
+use \InfobipSDK\Enums\ApplePayLineItemType;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class ApplePayLineItem extends DTO
     public string $label;
 
     #[Pattern('^(final|pending)$')]
-    public Type19 $type;
+    public ApplePayLineItemType $type;
 }

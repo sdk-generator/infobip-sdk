@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, BulkRequest, BulkResponse};
-use \InfobipSDK\Enums\RescheduleSmsMessagesContentType;
+use \InfobipSDK\Enums\Sms\Resource1\Bulks\PutContentType;
 use \InfobipSDK\Query\BulkIdQueryc92d9824;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -49,7 +49,7 @@ final class Sms1BulksApi extends InfobipSDK
     public static function put(
         BulkIdQueryc92d9824 $query,
         BulkRequest $body,
-        ?RescheduleSmsMessagesContentType $contentType = null,
+        ?PutContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): BulkResponse {

@@ -4,14 +4,14 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \stdClass;
-use \InfobipSDK\Enums\{Channel5, ContentType2};
+use \InfobipSDK\Enums\{ContentType2, CreateMessageApiRequestChannel};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class CreateMessageApiRequest extends DTO
 {
     #[Required]
-    public Channel5 $channel;
+    public CreateMessageApiRequestChannel $channel;
 
     #[Required]
     public stdClass $content;

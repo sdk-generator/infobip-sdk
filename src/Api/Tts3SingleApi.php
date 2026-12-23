@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, SingleTtsApiRequest, StandardVoiceResponse2};
-use \InfobipSDK\Enums\SendSingleVoiceTtsContentType;
+use \InfobipSDK\Enums\Tts\Resource3\Single\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Tts3SingleApi extends InfobipSDK
 {
     public static function post(
         SingleTtsApiRequest $body,
-        ?SendSingleVoiceTtsContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): StandardVoiceResponse2 {

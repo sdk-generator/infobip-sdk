@@ -4,14 +4,14 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\DTOs\SimpleReport\Message;
-use \InfobipSDK\Enums\IntegrationType;
+use \InfobipSDK\Enums\SimpleReportIntegrationType;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
 final class SimpleReport extends DTO
 {
     #[RequestOnly]
-    public IntegrationType $integrationType;
+    public SimpleReportIntegrationType $integrationType;
 
     public Message $message;
 

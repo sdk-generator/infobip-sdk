@@ -14,10 +14,7 @@ use \InfobipSDK\DTOs\People\Resource2\Persons\ContactInformation\Patch\{
 use \InfobipSDK\DTOs\People\Resource2\Persons\ContactInformation\Put\{
     Response200 as Response2004, Response2002 as Response20023
 };
-use \InfobipSDK\Enums\{
-    AddPersonContactInformationContentType, DeletePersonContactInformationContentType,
-    SetPersonContactInformationContentType
-};
+use \InfobipSDK\Enums\People\Resource2\Persons\ContactInformation\{DeleteContentType, PatchContentType, PutContentType};
 use \InfobipSDK\Query\IdentifierSenderTypeQuerye8ab03e5;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -28,7 +25,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
     public static function delete(
         Delete|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
-        ?DeletePersonContactInformationContentType $contentType = null,
+        ?DeleteContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response200|Response2002 {
@@ -64,7 +61,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
     public static function patch(
         Patch|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
-        ?AddPersonContactInformationContentType $contentType = null,
+        ?PatchContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2003|Response20022 {
@@ -100,7 +97,7 @@ final class People2PersonsContactInformationApi extends InfobipSDK
     public static function put(
         Put|null $body = null,
         ?IdentifierSenderTypeQuerye8ab03e5 $query = null,
-        ?SetPersonContactInformationContentType $contentType = null,
+        ?PutContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2004|Response20023 {

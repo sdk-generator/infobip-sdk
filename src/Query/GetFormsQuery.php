@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\{FormStatus, FormType2};
+use \InfobipSDK\Enums\FormStatus;
+use \InfobipSDK\Enums\Forms\Resource1\Forms\Get\QueryFormType;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Request\QueryParams;
 
@@ -11,7 +12,7 @@ final class GetFormsQuery extends QueryParams
 {
     public FormStatus $formStatus;
 
-    public FormType2 $formType;
+    public QueryFormType $formType;
 
     #[Format('int32')]
     public int $limit;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\{Priority, Status14};
+use \InfobipSDK\Enums\Ccaas\Resource1\Conversations\Get\{QueryPriority, QueryStatus};
 use \SDKRuntime\Attributes\Range;
 use \SDKRuntime\Request\QueryParams;
 
@@ -29,11 +29,11 @@ final class GetConversationsQuery extends QueryParams
 
     public int $page;
 
-    public Priority $priority;
+    public QueryPriority $priority;
 
     public Strings $queueIds;
 
-    public Status14 $status;
+    public QueryStatus $status;
 
     public Strings $tagNames;
 

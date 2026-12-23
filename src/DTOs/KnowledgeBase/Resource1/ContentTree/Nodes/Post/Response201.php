@@ -4,7 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs\KnowledgeBase\Resource1\ContentTree\Nodes\Post;
 
 use \InfobipSDK\Collections\TreeNodeResponseChildList;
-use \InfobipSDK\Enums\{ContentScope, ContentSource, ContentVisibility, Type30};
+use \InfobipSDK\Enums\{ContentScope, ContentSource, ContentVisibility};
+use \InfobipSDK\Enums\KnowledgeBase\Resource1\ContentTree\Nodes\Post\Response201Type;
 use \SDKRuntime\Attributes\{Format, NullableField, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -38,7 +39,7 @@ final class Response201 extends DTO
     public ContentSource $source;
 
     #[Required]
-    public Type30 $type;
+    public Response201Type $type;
 
     public ContentVisibility $visibility;
 }

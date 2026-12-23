@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, ClickToCallApiRequest, StandardVoiceResponse2};
-use \InfobipSDK\Enums\SendClickToCallMessageContentType;
+use \InfobipSDK\Enums\Voice\Ctc\Resource1\Send\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class VoiceCtc1SendApi extends InfobipSDK
 {
     public static function post(
         ClickToCallApiRequest $body,
-        ?SendClickToCallMessageContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): StandardVoiceResponse2 {

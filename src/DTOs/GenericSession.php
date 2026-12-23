@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Status8;
+use \InfobipSDK\Enums\GenericSessionStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -27,7 +27,7 @@ final class GenericSession extends DTO
     #[Required]
     public string $scenarioName;
 
-    public Status8 $status;
+    public GenericSessionStatus $status;
 
     public string $successUrl;
 

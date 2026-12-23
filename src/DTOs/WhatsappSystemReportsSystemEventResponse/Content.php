@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\WhatsappSystemReportsSystemEventResponse;
 
-use \InfobipSDK\Enums\Type24;
+use \InfobipSDK\Enums\WhatsappSystemReportsSystemEventResponse\ContentType;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class Content extends DTO
     public string $hash;
 
     #[RequestOnly]
-    public Type24 $type;
+    public ContentType $type;
 
     #[RequestOnly]
     public string $userId;

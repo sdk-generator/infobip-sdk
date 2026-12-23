@@ -3,12 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query;
 
-use \InfobipSDK\Enums\{Channel6, ContentType2, Language4};
+use \InfobipSDK\Enums\ContentType2;
+use \InfobipSDK\Enums\Ccaas\Resource1\Templates\Get\{QueryChannel, QueryLanguage};
 use \SDKRuntime\Request\QueryParams;
 
 final class GetTemplatesQuery extends QueryParams
 {
-    public Channel6 $channel;
+    public QueryChannel $channel;
 
     public ContentType2 $contentType;
 
@@ -16,7 +17,7 @@ final class GetTemplatesQuery extends QueryParams
 
     public string $createdBefore;
 
-    public Language4 $language;
+    public QueryLanguage $language;
 
     public string $updatedAfter;
 

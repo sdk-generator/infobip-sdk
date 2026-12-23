@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Event9;
+use \InfobipSDK\Enums\EventWithFormat5Event;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class EventWithFormat5 extends DTO
 {
     #[Required]
-    public Event9 $event;
+    public EventWithFormat5Event $event;
 
     #[Required]
     public string $format;

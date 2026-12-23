@@ -16,7 +16,7 @@ use \InfobipSDK\DTOs\People\Resource2\Persons\Batch\Post\{
     Response200 as Response2004, Response2002 as Response20023, Response207 as Response2074, Response2072 as
     Response20723
 };
-use \InfobipSDK\Enums\{BatchPeopleCreateContentType, BatchPeopleDeleteContentType};
+use \InfobipSDK\Enums\People\Resource2\Persons\Batch\{DeleteContentType, PostContentType};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -25,7 +25,7 @@ final class People2PersonsBatchApi extends InfobipSDK
 {
     public static function delete(
         Delete|null $body = null,
-        ?BatchPeopleDeleteContentType $contentType = null,
+        ?DeleteContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response200|Response2002|Response207|Response2072 {
@@ -92,7 +92,7 @@ final class People2PersonsBatchApi extends InfobipSDK
 
     public static function post(
         Post|null $body = null,
-        ?BatchPeopleCreateContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2004|Response20023|Response2074|Response20723 {

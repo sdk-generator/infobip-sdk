@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{BrandStage, BrandType, BusinessRegistrationType, LegalEntityType};
+use \InfobipSDK\Enums\{BrandStage, BrandType, BusinessRegistrationType, TollFreeBrandLegalEntityType};
 use \SDKRuntime\Attributes\{Length, Pattern, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -49,7 +49,7 @@ final class TollFreeBrand extends DTO
     #[Length(min: 1, max: 2)]
     public string $countryCode;
 
-    public LegalEntityType $legalEntityType;
+    public TollFreeBrandLegalEntityType $legalEntityType;
 
     #[Length(min: 1, max: 255)]
     public string $legalName;

@@ -12,12 +12,12 @@ For the Runtime 4 preview, see the [generated API classes](../src/Api) and [conv
 
 ## Enum example
 
-For [`AgentStatus`](../src/DTOs/AgentStatus.php), check that `group` is set before comparing it with [`Group`](../src/Enums/Group.php). The following Runtime 4 example uses the wire value `ACTIVE`.
+For [`AgentStatus`](../src/DTOs/AgentStatus.php), check that `group` is set before comparing it with [`AgentStatusGroup`](../src/Enums/AgentStatusGroup.php). The following Runtime 4 example uses the wire value `ACTIVE`.
 
 ```php
-use \InfobipSDK\Enums\Group;
+use \InfobipSDK\Enums\AgentStatusGroup;
 
-$matches = isset($record->group) && $record->group === Group::ACTIVE;
+$matches = isset($record->group) && $record->group === AgentStatusGroup::ACTIVE;
 ```
 
 ## Working hours

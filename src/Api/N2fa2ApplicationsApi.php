@@ -14,7 +14,8 @@ use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Put\{
     Response200 as Response2003, Response2002 as Response20022
 };
 use \InfobipSDK\DTOs\N2fa\Resource2\Applications\Post\{Response201, Response2012};
-use \InfobipSDK\Enums\{Create2faApplicationContentType, Update2faApplicationContentType};
+use \InfobipSDK\Enums\N2fa\Resource2\Applications\PostContentType;
+use \InfobipSDK\Enums\N2fa\Resource2\Applications\ByAppId\PutContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -53,7 +54,7 @@ final class N2fa2ApplicationsApi extends InfobipSDK
 
     public static function post(
         Post|null $body = null,
-        ?Create2faApplicationContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response201|Response2012 {
@@ -120,7 +121,7 @@ final class N2fa2ApplicationsApi extends InfobipSDK
     public static function putByAppId(
         string $appId,
         Put|null $body = null,
-        ?Update2faApplicationContentType $contentType = null,
+        ?PutContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response2003|Response20022 {

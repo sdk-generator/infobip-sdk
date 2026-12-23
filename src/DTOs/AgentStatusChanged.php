@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Role;
+use \InfobipSDK\Enums\AgentStatusChangedRole;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -18,7 +18,7 @@ final class AgentStatusChanged extends DTO
     public Invoker $invoker;
 
     #[Required]
-    public Role $role;
+    public AgentStatusChangedRole $role;
 
     #[Required]
     public AgentStatus $status;

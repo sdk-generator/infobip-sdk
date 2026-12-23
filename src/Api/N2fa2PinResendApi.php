@@ -8,7 +8,7 @@ use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, ApiException4};
 use \InfobipSDK\DTOs\N2fa\Resource2\Pin\ByPinId\Resend\Post;
 use \InfobipSDK\DTOs\N2fa\Resource2\Pin\ByPinId\Resend\Post\{Response200, Response2002};
-use \InfobipSDK\Enums\Resend2faPinCodeOverSmsContentType;
+use \InfobipSDK\Enums\N2fa\Resource2\Pin\ByPinId\Resend\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -18,7 +18,7 @@ final class N2fa2PinResendApi extends InfobipSDK
     public static function postByPinId(
         string $pinId,
         Post|null $body = null,
-        ?Resend2faPinCodeOverSmsContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): Response200|Response2002 {

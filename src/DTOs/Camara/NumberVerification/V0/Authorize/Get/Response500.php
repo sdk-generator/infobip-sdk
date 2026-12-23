@@ -3,14 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\NumberVerification\V0\Authorize\Get;
 
-use \InfobipSDK\Enums\{Code4, Message4, Status18};
+use \InfobipSDK\Enums\Camara\NumberVerification\V0\Authorize\Get\{
+    Response500Code, Response500Message, Response500Status
+};
 use \SDKRuntime\Models\DTO;
 
 final class Response500 extends DTO
 {
-    public Code4 $code;
+    public Response500Code $code;
 
-    public Message4 $message;
+    public Response500Message $message;
 
-    public Status18 $status;
+    public Response500Status $status;
 }

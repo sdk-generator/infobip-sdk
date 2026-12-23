@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Category3, Language2};
+use \InfobipSDK\Enums\{Language2, TemplateRequestCategory};
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class TemplateRequest extends DTO
 {
     #[Required, Length(min: 1)]
-    public Category3 $category;
+    public TemplateRequestCategory $category;
 
     #[Required]
     public Language2 $language;

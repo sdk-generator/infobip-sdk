@@ -4,19 +4,19 @@ declare(strict_types=1);
 namespace InfobipSDK\Query;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\{Channel5, Direction3};
+use \InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\{QueryChannel, QueryDirection};
 use \SDKRuntime\Attributes\Range;
 use \SDKRuntime\Request\QueryParams;
 
 final class GetMessagesQuery extends QueryParams
 {
-    public Channel5 $channel;
+    public QueryChannel $channel;
 
     public string $createdAfter;
 
     public string $createdBefore;
 
-    public Direction3 $direction;
+    public QueryDirection $direction;
 
     #[Range(max: 999)]
     public int $limit;

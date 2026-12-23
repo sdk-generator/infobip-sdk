@@ -3,7 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Currency, Status6, TransactionType, Type};
+use \InfobipSDK\Enums\{
+    PaymentConfirmationContentCurrency, PaymentConfirmationContentStatus, PaymentConfirmationContentTransactionType,
+    Type
+};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -18,7 +21,7 @@ final class PaymentConfirmationContent extends DTO
     public Type $type;
 
     #[Required]
-    public Currency $currency;
+    public PaymentConfirmationContentCurrency $currency;
 
     #[Required, Length(min: 1)]
     public string $paymentId;
@@ -27,7 +30,7 @@ final class PaymentConfirmationContent extends DTO
     public string $referenceId;
 
     #[Required]
-    public Status6 $status;
+    public PaymentConfirmationContentStatus $status;
 
     #[Required]
     public PaymentAmount $totalAmount;
@@ -36,5 +39,5 @@ final class PaymentConfirmationContent extends DTO
     public string $transactionId;
 
     #[Required]
-    public TransactionType $transactionType;
+    public PaymentConfirmationContentTransactionType $transactionType;
 }

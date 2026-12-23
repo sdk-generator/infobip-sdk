@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Category4, Language2};
+use \InfobipSDK\Enums\{AuthenticationTemplatePublicApiRequestCategory, Language2};
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AuthenticationTemplatePublicApiRequest extends DTO
 {
     #[Required, Length(min: 1)]
-    public Category4 $category;
+    public AuthenticationTemplatePublicApiRequestCategory $category;
 
     #[Required]
     public Language2 $language;

@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Reason, Status4, Type28};
+use \InfobipSDK\Enums\{Reason, Status4, TemplateStatusPushEventChangeType};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class TemplateStatusPushEventChange extends DTO
 {
     #[Required]
-    public Type28 $type;
+    public TemplateStatusPushEventChangeType $type;
 
     public Status4 $newStatus;
 

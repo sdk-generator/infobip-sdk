@@ -4,7 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\FormFieldUpdatedEventPayloadTags;
-use \InfobipSDK\Enums\{Direction3, Priority, Status7};
+use \InfobipSDK\Enums\{
+    FormFieldUpdatedEventPayloadDirection, FormFieldUpdatedEventPayloadPriority, FormFieldUpdatedEventPayloadStatus
+};
 use \SDKRuntime\Attributes\{Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +23,7 @@ final class FormFieldUpdatedEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public Direction3 $direction;
+    public FormFieldUpdatedEventPayloadDirection $direction;
 
     #[Required]
     public FormField $field;
@@ -40,7 +42,7 @@ final class FormFieldUpdatedEventPayload extends DTO
     public LastMessageData $lastMessage;
 
     #[Required]
-    public Priority $priority;
+    public FormFieldUpdatedEventPayloadPriority $priority;
 
     #[Required]
     public ConversationQueue $queue;
@@ -48,7 +50,7 @@ final class FormFieldUpdatedEventPayload extends DTO
     public string $shortId;
 
     #[Required]
-    public Status7 $status;
+    public FormFieldUpdatedEventPayloadStatus $status;
 
     public string $summary;
 

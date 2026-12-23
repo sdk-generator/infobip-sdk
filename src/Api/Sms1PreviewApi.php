@@ -6,7 +6,7 @@ namespace InfobipSDK\Api;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, PreviewRequest, PreviewResponse};
-use \InfobipSDK\Enums\PreviewSmsMessageContentType;
+use \InfobipSDK\Enums\Sms\Resource1\Preview\PostContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\Headers;
@@ -15,7 +15,7 @@ final class Sms1PreviewApi extends InfobipSDK
 {
     public static function post(
         PreviewRequest $body,
-        ?PreviewSmsMessageContentType $contentType = null,
+        ?PostContentType $contentType = null,
         ?Headers $headers = null,
         ?Connector $connector = null,
     ): PreviewResponse {

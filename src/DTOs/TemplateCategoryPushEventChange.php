@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{NewTemplateCategory, PreviousTemplateCategory, Type28};
+use \InfobipSDK\Enums\{NewTemplateCategory, PreviousTemplateCategory, TemplateCategoryPushEventChangeType};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class TemplateCategoryPushEventChange extends DTO
 {
     #[Required]
-    public Type28 $type;
+    public TemplateCategoryPushEventChangeType $type;
 
     public NewTemplateCategory $newCategory;
 

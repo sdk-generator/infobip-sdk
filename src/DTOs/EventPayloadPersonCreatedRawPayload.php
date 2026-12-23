@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\PersonType;
+use \InfobipSDK\Enums\EventPayloadPersonCreatedRawPayloadPersonType;
 use \SDKRuntime\Models\DTO;
 
 final class EventPayloadPersonCreatedRawPayload extends DTO
@@ -12,7 +12,7 @@ final class EventPayloadPersonCreatedRawPayload extends DTO
 
     public PersonBasicInfo $person;
 
-    public PersonType $personType;
+    public EventPayloadPersonCreatedRawPayloadPersonType $personType;
 
     public string $source;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\PersonType;
+use \InfobipSDK\Enums\PersonDeletedPayloadPersonType;
 use \SDKRuntime\Models\DTO;
 
 final class PersonDeletedPayload extends DTO
@@ -12,7 +12,7 @@ final class PersonDeletedPayload extends DTO
 
     public PersonBasicInfo $person;
 
-    public PersonType $personType;
+    public PersonDeletedPayloadPersonType $personType;
 
     public string $source;
 }

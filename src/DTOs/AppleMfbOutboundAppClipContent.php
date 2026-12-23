@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type18;
+use \InfobipSDK\Enums\AppleMfbOutboundAppClipContentType;
 use \SDKRuntime\Attributes\{Length, Pattern};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundAppClipContent extends DTO
 {
-    public Type18 $type;
+    public AppleMfbOutboundAppClipContentType $type;
 
     #[Pattern('^[A-Z]{2}$')]
     public string $storeRegion;

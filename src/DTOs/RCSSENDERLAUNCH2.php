@@ -6,7 +6,7 @@ namespace InfobipSDK\DTOs;
 use \InfobipSDK\Collections\{
     RCSSENDERLAUNCH2Feedback, RCSSENDERLAUNCH2Requirements, RCSSENDERLAUNCH2RequirementsFeedback, Strings
 };
-use \InfobipSDK\Enums\{ResourceOrderStatus, TrafficOrigin, Type22};
+use \InfobipSDK\Enums\{RCSSENDERLAUNCH2Type, ResourceOrderStatus, TrafficOrigin};
 use \SDKRuntime\Models\DTO;
 
 final class RCSSENDERLAUNCH2 extends DTO
@@ -39,5 +39,5 @@ final class RCSSENDERLAUNCH2 extends DTO
 
     public TrafficOrigin $trafficOrigin;
 
-    public Type22 $type;
+    public RCSSENDERLAUNCH2Type $type;
 }

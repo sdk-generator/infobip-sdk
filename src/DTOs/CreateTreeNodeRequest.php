@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{ContentVisibility, Position, Type4};
+use \InfobipSDK\Enums\{ContentVisibility, CreateTreeNodeRequestType, Position};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -18,7 +18,7 @@ final class CreateTreeNodeRequest extends DTO
     public ?string $targetId;
 
     #[Required]
-    public Type4 $type;
+    public CreateTreeNodeRequestType $type;
 
     public ContentVisibility $visibility;
 }

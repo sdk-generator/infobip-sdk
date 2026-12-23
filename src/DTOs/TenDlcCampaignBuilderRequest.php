@@ -6,7 +6,7 @@ namespace InfobipSDK\DTOs;
 use \InfobipSDK\Collections\{
     ShortCodeCampaignBuilderRequestOptInMethods, TenDlcCampaignBuilderRequestCampaignAttributes
 };
-use \InfobipSDK\Enums\CampaignType2;
+use \InfobipSDK\Enums\TenDlcCampaignBuilderRequestCampaignType;
 use \SDKRuntime\Attributes\{Items, Length, Required, Schema};
 use \SDKRuntime\Models\DTO;
 
@@ -20,7 +20,7 @@ final class TenDlcCampaignBuilderRequest extends DTO
     public string $campaignIntent;
 
     #[Required]
-    public CampaignType2 $campaignType;
+    public TenDlcCampaignBuilderRequestCampaignType $campaignType;
 
     #[Required, Length(min: 1)]
     public string $contactEmail;

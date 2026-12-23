@@ -3,14 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{BrandAuthenticationStatus, BrandIdentityStatus, BrandRegistrar, BrandRegistrationStatusPublic};
+use \InfobipSDK\Enums\{
+    BrandRegistrar, BrandRegistrationStatusPublic, BrandStatusBrandAuthenticationStatus, BrandStatusBrandIdentityStatus
+};
 use \SDKRuntime\Models\DTO;
 
 final class BrandStatus extends DTO
 {
-    public BrandAuthenticationStatus $brandAuthenticationStatus;
+    public BrandStatusBrandAuthenticationStatus $brandAuthenticationStatus;
 
-    public BrandIdentityStatus $brandIdentityStatus;
+    public BrandStatusBrandIdentityStatus $brandIdentityStatus;
 
     public BrandRegistrar $registrar;
 
