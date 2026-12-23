@@ -1,0 +1,23 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsMessageDestinations;
+use \SDKRuntime\Attributes\{Discriminator, Items, Required};
+use \SDKRuntime\Models\DTO;
+
+final class B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsMessage extends DTO
+{
+    #[Discriminator('type', ['CARD' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundCardContent::class, 'CAROUSEL' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundCarouselContent::class, 'FILE' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundFileContent::class, 'PROVIDER_TEMPLATE' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundProviderTemplateContent::class, 'TEXT' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundTextContent::class]), Required]
+    public B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundCardContent|B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundCarouselContent|B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundFileContent|B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundProviderTemplateContent|B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsOutboundTextContent $content;
+
+    #[Required, Items(min: 1)]
+    public B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsMessageDestinations $destinations;
+
+    public B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62RcsFailoverOptions $options;
+
+    public string $sender;
+
+    public B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62AdvancedWebhooksWithSeen $webhooks;
+}

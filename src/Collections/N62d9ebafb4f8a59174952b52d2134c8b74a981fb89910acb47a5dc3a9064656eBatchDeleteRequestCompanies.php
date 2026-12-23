@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\N62d9ebafb4f8a59174952b52d2134c8b74a981fb89910acb47a5dc3a9064656eBatchDeleteEntry;
+use \TypedArray\TypedCollection;
+
+final class N62d9ebafb4f8a59174952b52d2134c8b74a981fb89910acb47a5dc3a9064656eBatchDeleteRequestCompanies extends TypedCollection
+{
+    protected N62d9ebafb4f8a59174952b52d2134c8b74a981fb89910acb47a5dc3a9064656eBatchDeleteEntry $type;
+}

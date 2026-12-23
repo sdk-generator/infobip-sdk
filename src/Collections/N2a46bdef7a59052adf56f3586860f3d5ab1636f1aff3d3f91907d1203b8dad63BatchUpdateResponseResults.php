@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\N2a46bdef7a59052adf56f3586860f3d5ab1636f1aff3d3f91907d1203b8dad63BatchUpdateResult;
+use \TypedArray\TypedCollection;
+
+final class N2a46bdef7a59052adf56f3586860f3d5ab1636f1aff3d3f91907d1203b8dad63BatchUpdateResponseResults extends TypedCollection
+{
+    protected N2a46bdef7a59052adf56f3586860f3d5ab1636f1aff3d3f91907d1203b8dad63BatchUpdateResult $type;
+}

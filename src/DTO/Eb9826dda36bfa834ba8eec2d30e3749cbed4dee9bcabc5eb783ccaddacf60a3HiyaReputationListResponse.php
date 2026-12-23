@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3HiyaReputationListResponseResults;
+use \SDKRuntime\Models\DTO;
+
+final class Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3HiyaReputationListResponse extends DTO
+{
+    public Eb9826dda36bfa834ba8eec2d30e3749cbed4dee9bcabc5eb783ccaddacf60a3HiyaReputationListResponseResults $results;
+}

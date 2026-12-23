@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadfValidateAddressResponseValidAddresses;
+use \SDKRuntime\Models\DTO;
+
+final class N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadfValidateAddressResponse extends DTO
+{
+    public N7635fa9e013ed171bbe9743a6ca322c3b2b29e7574931e38f0de0bda9687aadfValidateAddressResponseValidAddresses $validAddresses;
+}

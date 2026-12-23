@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\N3206ab1528b990358dc5d8da723b52b5db6e1d582712d39b5ed66ac5c4b1e84fBatchOperationError;
+use \TypedArray\TypedCollection;
+
+final class N62d9ebafb4f8a59174952b52d2134c8b74a981fb89910acb47a5dc3a9064656eBatchDeleteResultErrors extends TypedCollection
+{
+    protected N3206ab1528b990358dc5d8da723b52b5db6e1d582712d39b5ed66ac5c4b1e84fBatchOperationError $type;
+}

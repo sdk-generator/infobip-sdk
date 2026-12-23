@@ -1,0 +1,19 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\{
+    B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundLinkSegment,
+    B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundSmilSegment,
+    B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundTextSegment,
+    B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundUploadedReferenceSegment
+};
+use \SDKRuntime\Attributes\Discriminator;
+use \TypedArray\TypedCollection;
+
+final class B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundContentMessageSegments extends TypedCollection
+{
+    #[Discriminator('type', ['LINK' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundLinkSegment::class, 'SMIL' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundSmilSegment::class, 'TEXT' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundTextSegment::class, 'UPLOADED_REFERENCE' => B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundUploadedReferenceSegment::class])]
+    protected B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundLinkSegment|B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundSmilSegment|B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundTextSegment|B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62MmsOutboundUploadedReferenceSegment $type;
+}

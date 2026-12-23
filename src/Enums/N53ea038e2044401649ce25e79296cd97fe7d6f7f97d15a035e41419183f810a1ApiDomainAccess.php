@@ -1,0 +1,10 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums;
+
+enum N53ea038e2044401649ce25e79296cd97fe7d6f7f97d15a035e41419183f810a1ApiDomainAccess: string
+{
+    case GRANTED = 'GRANTED';
+    case OWNER = 'OWNER';
+}

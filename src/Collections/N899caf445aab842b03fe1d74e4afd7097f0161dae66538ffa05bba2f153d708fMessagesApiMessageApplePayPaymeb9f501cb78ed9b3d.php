@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\Enums\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageApplePayPaymed7602104ba2f7914;
+use \TypedArray\TypedCollection;
+
+final class N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageApplePayPaymeb9f501cb78ed9b3d extends TypedCollection
+{
+    protected N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageApplePayPaymed7602104ba2f7914 $type;
+}

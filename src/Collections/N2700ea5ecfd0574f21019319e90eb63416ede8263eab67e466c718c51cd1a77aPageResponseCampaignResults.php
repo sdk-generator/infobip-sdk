@@ -1,0 +1,18 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\{
+    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign,
+    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign,
+    N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign
+};
+use \SDKRuntime\Attributes\Discriminator;
+use \TypedArray\TypedCollection;
+
+final class N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aPageResponseCampaignResults extends TypedCollection
+{
+    #[Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign::class, 'TOLL_FREE_NUMBER' => N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign::class])]
+    protected N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aExternalTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTenDlcCampaign|N2700ea5ecfd0574f21019319e90eb63416ede8263eab67e466c718c51cd1a77aTollFreeCampaign $type;
+}

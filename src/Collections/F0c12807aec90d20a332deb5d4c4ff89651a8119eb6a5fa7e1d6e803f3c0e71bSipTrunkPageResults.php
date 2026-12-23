@@ -1,0 +1,19 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\{
+    N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fAuthenticatedSipTrunkResponse,
+    N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fProviderSipTrunkResponse,
+    N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fRegisteredSipTrunkResponse,
+    N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fStaticSipTrunkResponse
+};
+use \SDKRuntime\Attributes\Discriminator;
+use \TypedArray\TypedCollection;
+
+final class F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bSipTrunkPageResults extends TypedCollection
+{
+    #[Discriminator('type', ['AUTHENTICATED' => N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fAuthenticatedSipTrunkResponse::class, 'PROVIDER' => N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fProviderSipTrunkResponse::class, 'REGISTERED' => N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fRegisteredSipTrunkResponse::class, 'STATIC' => N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fStaticSipTrunkResponse::class])]
+    protected N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fAuthenticatedSipTrunkResponse|N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fProviderSipTrunkResponse|N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fRegisteredSipTrunkResponse|N74ef2de883b1c563e3452617e157979c03da4c002bc4346d51554a1679b9616fStaticSipTrunkResponse $type;
+}

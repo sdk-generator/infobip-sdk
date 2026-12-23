@@ -1,0 +1,26 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotInboundContentType;
+use \SDKRuntime\Attributes\Discriminator;
+use \SDKRuntime\Models\DTO;
+
+final class N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotInboundMessageContent extends DTO
+{
+    public N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotInboundContentType $type;
+
+    public string $chatHostname;
+
+    #[Discriminator('type', ['CONTACT' => N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotContactNestedInboundMessage::class, 'FILE' => N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotFileNestedInboundMessage::class, 'IMAGE' => N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotImageNestedInboundMessage::class, 'LOCATION' => N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotLocationNestedInboundMessage::class, 'STICKER' => N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotStickerNestedInboundMessage::class, 'TEXT' => N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotTextNestedInboundMessage::class, 'VIDEO' => N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotVideoNestedInboundMessage::class])]
+    public N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotContactNestedInboundMessage|N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotFileNestedInboundMessage|N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotImageNestedInboundMessage|N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotLocationNestedInboundMessage|N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotStickerNestedInboundMessage|N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotTextNestedInboundMessage|N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotVideoNestedInboundMessage $message;
+
+    public string $messageToken;
+
+    public N14dcd0f25fe0ff2584924b9f91668496573ab31a7e8cac75f9f81e79874514cbViberBotUser $sender;
+
+    public bool $silent;
+
+    public int $timestamp;
+}

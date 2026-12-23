@@ -1,0 +1,27 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62CardRcsApiMtContentSuggestions;
+use \InfobipSDK\Enums\{
+    B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62FreeFormRcsApiMtContentType,
+    N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageCardOptionsAlignmentEnum,
+    N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageCardOptionsOrientationEnum
+};
+use \SDKRuntime\Attributes\Items;
+use \SDKRuntime\Models\DTO;
+
+final class B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62CardRcsApiMtContent extends DTO
+{
+    public B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62FreeFormRcsApiMtContentType $type;
+
+    public N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageCardOptionsAlignmentEnum $alignment;
+
+    public B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62CardContent $content;
+
+    public N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageCardOptionsOrientationEnum $orientation;
+
+    #[Items(min: 0, max: 10)]
+    public B839d8c276f6f1ef62ce2dce758ba402953b31f455d6d08549a7147d79f50d62CardRcsApiMtContentSuggestions $suggestions;
+}

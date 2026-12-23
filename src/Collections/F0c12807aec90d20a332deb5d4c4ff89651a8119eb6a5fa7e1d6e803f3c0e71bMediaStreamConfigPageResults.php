@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\{
+    N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611MediaStreamingConfigResponse,
+    N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611WebsocketEndpointConfigResponse
+};
+use \SDKRuntime\Attributes\Discriminator;
+use \TypedArray\TypedCollection;
+
+final class F0c12807aec90d20a332deb5d4c4ff89651a8119eb6a5fa7e1d6e803f3c0e71bMediaStreamConfigPageResults extends TypedCollection
+{
+    #[Discriminator('type', ['MEDIA_STREAMING' => N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611WebsocketEndpointConfigResponse::class])]
+    protected N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611MediaStreamingConfigResponse|N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611WebsocketEndpointConfigResponse $type;
+}

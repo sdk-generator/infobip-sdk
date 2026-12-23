@@ -1,0 +1,14 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Collections\N526c8fd5dbec2ed6659284b76850ff4085b7915f78d3266fedb5e0b5300d882aMarkupLanguageConfigResponsePageResults;
+use \SDKRuntime\Models\DTO;
+
+final class N526c8fd5dbec2ed6659284b76850ff4085b7915f78d3266fedb5e0b5300d882aMarkupLanguageConfigResponsePage extends DTO
+{
+    public N287f18f04e9f129a7bc94ed3ae48e2480e2673b8fdf041ab5125fde9674634b8PageInfo $paging;
+
+    public N526c8fd5dbec2ed6659284b76850ff4085b7915f78d3266fedb5e0b5300d882aMarkupLanguageConfigResponsePageResults $results;
+}

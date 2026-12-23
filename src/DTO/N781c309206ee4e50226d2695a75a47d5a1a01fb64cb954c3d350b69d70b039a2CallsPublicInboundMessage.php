@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \stdClass;
+use \SDKRuntime\Attributes\Discriminator;
+use \SDKRuntime\Models\DTO;
+
+final class N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsPublicInboundMessage extends DTO
+{
+    public stdClass $channel;
+
+    #[Discriminator('type', ['DTMF_CODE_RESPONSE' => N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsDtmfInboundMessageContent::class, 'HANG_UP' => N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsHangUpInboundMessageContent::class, 'START_CALL' => N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsStartCallInboundMessageContent::class, 'TEXT' => N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsTextInboundMessageContent::class])]
+    public N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsDtmfInboundMessageContent|N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsHangUpInboundMessageContent|N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsStartCallInboundMessageContent|N781c309206ee4e50226d2695a75a47d5a1a01fb64cb954c3d350b69d70b039a2CallsTextInboundMessageContent $content;
+}

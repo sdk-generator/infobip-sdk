@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \SDKRuntime\Models\DTO;
+
+final class ApiErrorViolation extends DTO
+{
+    public string $property;
+
+    public string $violation;
+}

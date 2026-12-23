@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\{Code, Message, Status9};
+use \SDKRuntime\Models\DTO;
+
+final class SimSwapRetrieveDateResponse400 extends DTO
+{
+    public Code $code;
+
+    public Message $message;
+
+    public Status9 $status;
+}

@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTO\N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessageResponseMessageResponseDetails;
+use \TypedArray\TypedCollection;
+
+final class N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fResponseEnvelopeMessageResponseafea7cc7e4edc7b2 extends TypedCollection
+{
+    protected N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessageResponseMessageResponseDetails $type;
+}

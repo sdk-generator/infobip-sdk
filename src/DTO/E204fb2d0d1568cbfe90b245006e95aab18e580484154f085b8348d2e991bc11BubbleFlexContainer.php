@@ -1,0 +1,31 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\{
+    N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5BubbleDirection,
+    N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5LineNotificationContainerType
+};
+use \SDKRuntime\Attributes\Discriminator;
+use \SDKRuntime\Models\DTO;
+
+final class E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11BubbleFlexContainer extends DTO
+{
+    public N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5LineNotificationContainerType $type;
+
+    #[Discriminator('layout', ['BASELINE' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11BaselineBoxComponent::class, 'HORIZONTAL' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent::class, 'VERTICAL' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent::class])]
+    public E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11BaselineBoxComponent|E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent $body;
+
+    public N267b6ecf9b18ace076c5287f2f55ab493690ff43a19cc6531a331c0c908f8fd5BubbleDirection $direction;
+
+    #[Discriminator('layout', ['BASELINE' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11BaselineBoxComponent::class, 'HORIZONTAL' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent::class, 'VERTICAL' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent::class])]
+    public E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11BaselineBoxComponent|E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent $footer;
+
+    #[Discriminator('layout', ['BASELINE' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11BaselineBoxComponent::class, 'HORIZONTAL' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent::class, 'VERTICAL' => E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent::class])]
+    public E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11BaselineBoxComponent|E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11HorizontalVerticalBoxComponent $header;
+
+    public E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11ImageComponent $hero;
+
+    public E204fb2d0d1568cbfe90b245006e95aab18e580484154f085b8348d2e991bc11ComponentStyle $styles;
+}

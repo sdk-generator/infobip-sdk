@@ -1,0 +1,32 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTO;
+
+use \InfobipSDK\Enums\{
+    N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageOrderCurrency,
+    N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageOrderType
+};
+use \SDKRuntime\Attributes\{Discriminator, Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2TemplateOrderDetailsActionContent extends DTO
+{
+    #[Required]
+    public F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderDetailsOrder $order;
+
+    #[Required]
+    public N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageOrderCurrency $orderCurrency;
+
+    #[Required]
+    public N899caf445aab842b03fe1d74e4afd7097f0161dae66538ffa05bba2f153d708fMessagesApiMessageOrderType $orderType;
+
+    #[Discriminator('type', ['BRAZIL_BOLETO' => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderBrazilBoletoPaymentDetails::class, 'BRAZIL_LINK' => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderBrazilLinkPaymentDetails::class, 'BRAZIL_PAYMENTS' => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderBrazilPaymentsDetails::class, 'BRAZIL_PIX_DC' => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderBrazilPixDcPaymentDetails::class, 'PG_PAYU' => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderUPIPGPayUPaymentDetails::class, 'PG_RAZORPAY' => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderUPIPGRazorpayPaymentDetails::class, 'UPI_INTENT' => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderUPIIntentPaymentDetails::class, 'UPI_LINK' => F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderUPILinkPaymentDetails::class]), Required]
+    public F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderBrazilBoletoPaymentDetails|F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderBrazilLinkPaymentDetails|F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderBrazilPaymentsDetails|F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderBrazilPixDcPaymentDetails|F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderUPIIntentPaymentDetails|F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderUPILinkPaymentDetails|F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderUPIPGPayUPaymentDetails|F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderUPIPGRazorpayPaymentDetails $payment;
+
+    #[Length(min: 1, max: 60)]
+    public string $paymentConfiguration;
+
+    #[Required]
+    public F30d78c250ad1209aef755ddde02bb131e1749b705985f0e9f1b007c900b98e2InteractiveOrderDetailsAmount $totalAmount;
+}

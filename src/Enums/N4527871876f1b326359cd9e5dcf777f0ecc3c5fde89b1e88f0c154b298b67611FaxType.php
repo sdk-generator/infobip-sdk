@@ -1,0 +1,11 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums;
+
+enum N4527871876f1b326359cd9e5dcf777f0ecc3c5fde89b1e88f0c154b298b67611FaxType: string
+{
+    case INBAND = 'INBAND';
+    case NONE = 'NONE';
+    case T38 = 'T38';
+}
