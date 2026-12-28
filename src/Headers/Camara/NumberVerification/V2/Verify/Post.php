@@ -1,19 +1,13 @@
 <?php
-
 declare(strict_types=1);
 
 namespace InfobipSDK\Headers\Camara\NumberVerification\V2\Verify;
 
-final class Post extends \SDKGenerator\Runtime\Headers
-{
-    #[\SDKGenerator\Runtime\Wire('X-Correlator')]
-    public ?string $XCorrelator;
+use \SDKRuntime\Attributes\Wire;
+use \SDKRuntime\Request\Headers;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $XCorrelator = \SDKGenerator\Runtime\Omitted::Value)
-    {
-        if ($XCorrelator !== \SDKGenerator\Runtime\Omitted::Value) {
-            $this->XCorrelator = $XCorrelator;
-        }
-        $this->validateLevel('request');
-    }
+final class Post extends Headers
+{
+    #[Wire('X-Correlator')]
+    public string $XCorrelator;
 }

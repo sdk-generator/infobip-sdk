@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Path\Provisioning\Resource1\Entities;
+
+use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Request\UriParams;
+
+final class ByEntityId extends UriParams
+{
+    #[Length(max: 255)]
+    public string $entityId;
+}

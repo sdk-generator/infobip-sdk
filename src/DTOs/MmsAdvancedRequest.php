@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \InfobipSDK\Collections\MmsAdvancedMessageArray;
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class MmsAdvancedRequest extends DTO
+{
+    public string $bulkId;
+
+    #[Required, Length(min: 1)]
+    public MmsAdvancedMessageArray $messages;
+}

@@ -1,0 +1,24 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \InfobipSDK\DTOs\TikTokInboundImageContent\Context;
+use \InfobipSDK\Enums\TikTokInboundContentType;
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class TikTokInboundTextContent extends DTO
+{
+    public TikTokInboundContentType $type;
+
+    public Context $context;
+
+    #[Required, Length(min: 1)]
+    public string $conversationId;
+
+    public TikTokReferral $referral;
+
+    #[Required, Length(min: 1)]
+    public string $text;
+}

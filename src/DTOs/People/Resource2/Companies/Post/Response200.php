@@ -1,0 +1,65 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs\People\Resource2\Companies\Post;
+
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\IamCompanyV2\{CustomAttributes, ServiceData};
+use \InfobipSDK\Enums\IamOrigin;
+use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
+use \SDKRuntime\Models\DTO;
+
+final class Response200 extends DTO
+{
+    #[Length(min: 0, max: 255)]
+    public string $accountManager;
+
+    #[Length(min: 0, max: 50)]
+    public string $country;
+
+    #[ResponseOnly]
+    public string $createdAt;
+
+    public CustomAttributes $customAttributes;
+
+    #[Length(min: 0, max: 255)]
+    public string $customerStage;
+
+    public Strings $domains;
+
+    public string $externalId;
+
+    #[ResponseOnly]
+    public int $id;
+
+    #[Length(min: 0, max: 255)]
+    public string $industry;
+
+    #[ResponseOnly]
+    public string $modifiedAt;
+
+    #[ResponseOnly]
+    public IamOrigin $modifiedFrom;
+
+    #[Required, Length(min: 0, max: 255)]
+    public string $name;
+
+    #[Length(min: 0, max: 1023)]
+    public string $notes;
+
+    #[ResponseOnly]
+    public IamOrigin $origin;
+
+    #[Length(min: 0, max: 255)]
+    public string $region;
+
+    #[Length(min: 0, max: 255)]
+    public string $segment;
+
+    public ServiceData $serviceData;
+
+    public Strings $tags;
+
+    #[Length(min: 0, max: 50)]
+    public string $vatNumber;
+}

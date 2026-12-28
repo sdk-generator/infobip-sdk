@@ -1,21 +1,13 @@
 <?php
-
 declare(strict_types=1);
 
 namespace InfobipSDK\Headers\Biometrics\Resource1\Kyc\Sessions;
 
-final class Get extends \SDKGenerator\Runtime\Headers
+use \SDKRuntime\Attributes\{Required, Wire};
+use \SDKRuntime\Request\Headers;
+
+final class Get extends Headers
 {
-    public const array REQUIRED_FIELDS = [
-        'XSessionId',
-    ];
-
-    #[\SDKGenerator\Runtime\Wire('X-Session-Id')]
+    #[Wire('X-Session-Id'), Required]
     public string $XSessionId;
-
-    public function __construct(string $XSessionId)
-    {
-        $this->XSessionId = $XSessionId;
-        $this->validateLevel('request');
-    }
 }

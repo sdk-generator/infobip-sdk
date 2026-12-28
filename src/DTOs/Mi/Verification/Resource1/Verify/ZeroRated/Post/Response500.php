@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs\Mi\Verification\Resource1\Verify\ZeroRated\Post;
+
+use \InfobipSDK\DTOs\ErrorDto;
+use \InfobipSDK\Enums\Mi\Verification\Resource1\Verify\ZeroRated\Post\Response500Result;
+use \SDKRuntime\Models\DTO;
+
+final class Response500 extends DTO
+{
+    public ?ErrorDto $error;
+
+    public Response500Result $result;
+
+    public string $token;
+}

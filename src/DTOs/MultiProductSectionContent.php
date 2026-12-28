@@ -1,0 +1,17 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \InfobipSDK\Collections\Strings;
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class MultiProductSectionContent extends DTO
+{
+    #[Required, Length(min: 1)]
+    public Strings $productRetailerIds;
+
+    #[Required, Length(min: 0, max: 24)]
+    public string $title;
+}

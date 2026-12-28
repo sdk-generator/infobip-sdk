@@ -1,22 +1,13 @@
 <?php
-
 declare(strict_types=1);
 
 namespace InfobipSDK\Headers\People\Resource2\ContactInformation\Push\ByPushRegId\Personalize;
 
-final class Post extends \SDKGenerator\Runtime\Headers
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Request\Headers;
+
+final class Post extends Headers
 {
-    public const array REQUIRED_FIELDS = [
-        'AppCode',
-    ];
-
-    protected const bool USES_WIRE_ATTRIBUTES = false;
-
+    #[Required]
     public string $AppCode;
-
-    public function __construct(string $AppCode)
-    {
-        $this->AppCode = $AppCode;
-        $this->validateLevel('request');
-    }
 }

@@ -1,0 +1,24 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \InfobipSDK\Enums\LiveChatInboundContentType;
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class LiveChatInboundAudioContent extends DTO
+{
+    public LiveChatInboundContentType $type;
+
+    #[Length(min: 0, max: 3000)]
+    public string $caption;
+
+    #[Length(min: 0, max: 255)]
+    public string $fileName;
+
+    public string $id;
+
+    #[Required, Length(min: 0, max: 2000)]
+    public string $url;
+}

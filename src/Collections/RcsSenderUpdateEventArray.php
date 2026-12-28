@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTOs\RcsSenderUpdateEvent;
+use \TypedArray\TypedCollection;
+
+final class RcsSenderUpdateEventArray extends TypedCollection
+{
+    protected RcsSenderUpdateEvent $type;
+}

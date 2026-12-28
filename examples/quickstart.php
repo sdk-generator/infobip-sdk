@@ -4,16 +4,17 @@ declare(strict_types=1);
 
 require __DIR__ . '/../vendor/autoload.php';
 
-use InfobipSDK\Configuration;
-use InfobipSDK\InfobipOpenAPISpecificationSDK;
-use InfobipSDK\Resource2fa\Resource2\Applications;
-use SDKGenerator\Runtime\Security\SecurityCredentials;
+use \InfobipSDK\Api\N2fa\Resource2\ApplicationsApi;
+use \SDKClient\Authentication\{ApiKey, Security};
+use \SDKRuntime\Connector;
 
-$configuration = new Configuration();
-$configuration->baseUrl = 'https://YOUR-BASE-URL.api.infobip.com'; // your personal base URL
-$configuration->securityCredentials = new SecurityCredentials(['APIKeyHeader' => 'App ' . (getenv('INFOBIP_API_KEY') ?: '')]);
-InfobipOpenAPISpecificationSDK::configure($configuration);
+$url = getenv('INFOBIP_BASE_URL') ?: throw new RuntimeException('Set INFOBIP_BASE_URL.');
+$key = getenv('INFOBIP_API_KEY') ?: throw new RuntimeException('Set INFOBIP_API_KEY.');
+$connector = new Connector(
+    $url,
+    http_errors: true,
+    security: new Security(['APIKeyHeader' => ApiKey::header('Authorization', 'App ' . $key)]),
+);
 
-$applications = Applications::get();
-
-echo json_encode($applications), "\n";
+$applications = ApplicationsApi::get(connector: $connector);
+echo count($applications), " applications\n";

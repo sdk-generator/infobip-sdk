@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.7.0] — 2026-12-28
+
+- **Breaking change.** Regenerate [all 1,001 operations](docs/OPERATIONS.md#operation-index) with SDK Generator 6.0.0. This release requires SDK Runtime 5, SDK Client 0.2 and Typed Array 2.
+- Replace the previous configuration with `SDKRuntime\Connector` and import resources from `InfobipSDK\Api`. See the [quick start](README.md#quick-start) and [upgrade notes](README.md#upgrading-from-060).
+- Reuse matching inline enums and parameter groups. Check [enum imports](docs/OPERATIONS.md#enum-example) when upgrading.
+- Update [DTO imports](docs/OPERATIONS.md#dto-imports). Named types follow the schema and inline types follow the route.
+- Correct the local Infobip contract for working hours. POST, PATCH and PUT now send a `WorkWeek` with seven typed days. Responses use the same structure.
+- Use `InfobipSDK\Api` operations and Runtime 5. PATCH and PUT conversation metadata accept a non-empty `stdClass` and return `InfobipSDK\DTOs\StatusCodeResponse`.
+- Share equivalent status responses across qualified schema names. Preserve distinct types for incompatible schemas and union branches.
+- Keep [call recordings](docs/OPERATIONS.md#dto-imports) under `RecordingMetadata` and reuse the root `ApiException` record for equivalent error payloads.
+
 ## [0.6.0] — 2026-12-11
 
 Regenerated with `sdk-generator` 4.0.0. The package requires `sdk-runtime` 3.x and `typed-array` 1.5 or later. Review the generated enum and collection names, and use named arguments for grouped path parameters. [Runtime migration](https://github.com/sdk-generator/sdk-runtime/blob/v3.0.0/docs/MIGRATING.md) · [Generated collections](https://github.com/sdk-generator/sdk-generator/blob/v4.0.0/docs/COLLECTIONS.md)

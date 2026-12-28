@@ -1,0 +1,15 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Models\DTO;
+
+final class EmailRequestSchedulingSettings extends DTO
+{
+    #[Length(min: 0, max: 100)]
+    public string $bulkId;
+
+    public string $sendAt;
+}

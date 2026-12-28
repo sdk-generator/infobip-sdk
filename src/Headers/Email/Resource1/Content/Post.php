@@ -1,30 +1,19 @@
 <?php
-
 declare(strict_types=1);
 
 namespace InfobipSDK\Headers\Email\Resource1\Content;
 
-final class Post extends \SDKGenerator\Runtime\Headers
+use \SDKRuntime\Attributes\{Required, Wire};
+use \SDKRuntime\Request\Headers;
+
+final class Post extends Headers
 {
-    public const array REQUIRED_FIELDS = [
-        'XContentId',
-        'XMediaType',
-    ];
-
-    #[\SDKGenerator\Runtime\Wire('X-Content-Id')]
+    #[Wire('X-Content-Id'), Required]
     public string $XContentId;
-    #[\SDKGenerator\Runtime\Wire('X-Media-Type')]
-    public string $XMediaType;
-    #[\SDKGenerator\Runtime\Wire('X-Validity-Period-Minutes')]
-    public ?string $XValidityPeriodMinutes;
 
-    public function __construct(string $XContentId, string $XMediaType, string|null|\SDKGenerator\Runtime\Omitted $XValidityPeriodMinutes = \SDKGenerator\Runtime\Omitted::Value)
-    {
-        $this->XContentId = $XContentId;
-        $this->XMediaType = $XMediaType;
-        if ($XValidityPeriodMinutes !== \SDKGenerator\Runtime\Omitted::Value) {
-            $this->XValidityPeriodMinutes = $XValidityPeriodMinutes;
-        }
-        $this->validateLevel('request');
-    }
+    #[Wire('X-Media-Type'), Required]
+    public string $XMediaType;
+
+    #[Wire('X-Validity-Period-Minutes')]
+    public string $XValidityPeriodMinutes;
 }

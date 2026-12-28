@@ -1,0 +1,44 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Api\Whatsapp\Resource1\Message;
+
+use \UnexpectedValueException;
+use \InfobipSDK\InfobipSDK;
+use \InfobipSDK\DTOs\{ApiException, StickerMessage};
+use \InfobipSDK\DTOs\Whatsapp\Message\SingleMessageInfo;
+use \SDKClient\Methods;
+use \SDKRuntime\Connector;
+
+final class StickerApi extends InfobipSDK
+{
+    public static function post(
+        StickerMessage $body,
+        ?Connector $connector = null,
+    ): SingleMessageInfo {
+        /** @var SingleMessageInfo $result */
+        $result = self::call(
+            method: Methods::POST,
+            uri: '/whatsapp/1/message/sticker',
+            body: $body,
+            contentType: 'application/json',
+            requirements: [
+                [
+                    'OAuth2' => [],
+                ],
+                [
+                    'IBSSOTokenHeader' => [],
+                ],
+                [
+                    'APIKeyHeader' => [],
+                ],
+                [
+                    'Basic' => [],
+                ],
+            ],
+            responses: [200 => SingleMessageInfo::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            connector: self::connection($connector),
+        ) ?? throw new UnexpectedValueException('Missing response body.');
+        return $result;
+    }
+}

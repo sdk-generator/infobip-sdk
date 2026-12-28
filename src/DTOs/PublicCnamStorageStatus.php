@@ -1,0 +1,14 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs;
+
+use \InfobipSDK\Enums\Calls\StatusResponse\Status;
+use \SDKRuntime\Models\DTO;
+
+final class PublicCnamStorageStatus extends DTO
+{
+    public string $reason;
+
+    public Status $status;
+}

@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTOs\PublicReputation;
+use \TypedArray\TypedCollection;
+
+final class PublicReputationArray extends TypedCollection
+{
+    protected PublicReputation $type;
+}

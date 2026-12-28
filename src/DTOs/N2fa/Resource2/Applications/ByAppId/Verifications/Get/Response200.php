@@ -1,0 +1,14 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Verifications\Get;
+
+use \InfobipSDK\Collections\VerificationArray;
+use \SDKRuntime\Attributes\ResponseOnly;
+use \SDKRuntime\Models\DTO;
+
+final class Response200 extends DTO
+{
+    #[ResponseOnly]
+    public VerificationArray $verifications;
+}

@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Enums;
+
+enum RcsSenderStatus: string
+{
+    case DRAFT = 'DRAFT';
+    case LAUNCHED = 'LAUNCHED';
+    case LAUNCHEDINPROGRESS = 'LAUNCHED_IN_PROGRESS';
+    case LAUNCHEDPARTIALSUCCESS = 'LAUNCHED_PARTIAL_SUCCESS';
+    case PENDING = 'PENDING';
+    case PENDINGLAUNCH = 'PENDING_LAUNCH';
+    case READYFORTESTING = 'READY_FOR_TESTING';
+    case SENDERUPDATEREQUIRED = 'SENDER_UPDATE_REQUIRED';
+}

@@ -1,17 +1,14 @@
 <?php
-
 declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Voice\RinglessVoicemail\Resource1\Audio;
 
-final class Post extends \SDKGenerator\Runtime\DTO
-{
-    public const array REQUIRED_FIELDS = [
-        'file',
-    ];
+use \Psr\Http\Message\UploadedFileInterface;
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
 
-    /**
-     * Format: binary
-     */
-    public string|\Psr\Http\Message\UploadedFileInterface $file;
+final class Post extends DTO
+{
+    #[Required]
+    public string|UploadedFileInterface $file;
 }
