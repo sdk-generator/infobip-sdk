@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ComponentType4;
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\ComponentType;
 use \SDKRuntime\Models\DTO;
 
 final class Component extends DTO
 {
-    public ComponentType4 $type;
+    public ComponentType $type;
 }

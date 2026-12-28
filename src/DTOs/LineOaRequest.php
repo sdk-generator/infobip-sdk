@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LineOaRequestMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\LineOaMessageArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LineOaRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public LineOaRequestMessages $messages;
+    #[Required, Length(min: 1)]
+    public LineOaMessageArray $messages;
 
     public LineOaMessageRequestOptions $options;
 }

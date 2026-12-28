@@ -3,12 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ShortCodeCampaignBuilderRequestOptInMethods;
-use \InfobipSDK\Enums\TollFreeCampaignBuilderRequestCampaignType;
-use \SDKRuntime\Attributes\{Items, Length, Required, Schema};
+use \InfobipSDK\Collections\ShortCodeCampaignBuilderRequest\OptInMethods;
+use \InfobipSDK\Enums\ShortCodeCampaignBuilderRequestCampaignType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"optInMethods":{"uniqueItems":true}}}')]
 final class TollFreeCampaignBuilderRequest extends DTO
 {
     #[Required]
@@ -18,11 +17,11 @@ final class TollFreeCampaignBuilderRequest extends DTO
     public string $campaignIntent;
 
     #[Required]
-    public TollFreeCampaignBuilderRequestCampaignType $campaignType;
+    public ShortCodeCampaignBuilderRequestCampaignType $campaignType;
 
     #[Required, Length(min: 1)]
     public string $contactEmail;
 
-    #[Required, Items(min: 1)]
-    public ShortCodeCampaignBuilderRequestOptInMethods $optInMethods;
+    #[Required, Length(min: 1)]
+    public OptInMethods $optInMethods;
 }

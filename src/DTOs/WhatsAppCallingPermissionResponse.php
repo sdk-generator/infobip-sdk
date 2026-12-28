@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\WhatsAppCallingPermissionResponseActions;
+use \InfobipSDK\Collections\CallingPermissionActionArray;
 use \InfobipSDK\Enums\CallingPermissionStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -11,7 +11,7 @@ use \SDKRuntime\Models\DTO;
 final class WhatsAppCallingPermissionResponse extends DTO
 {
     #[Required]
-    public WhatsAppCallingPermissionResponseActions $actions;
+    public CallingPermissionActionArray $actions;
 
     public string $expirationTime;
 

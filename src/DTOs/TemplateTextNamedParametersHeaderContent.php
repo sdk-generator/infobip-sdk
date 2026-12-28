@@ -11,9 +11,9 @@ final class TemplateTextNamedParametersHeaderContent extends DTO
     #[Required]
     public string $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $parameterName;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

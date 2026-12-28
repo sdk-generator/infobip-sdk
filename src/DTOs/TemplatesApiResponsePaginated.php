@@ -3,15 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TemplatesApiResponsePaginatedResults;
+use \InfobipSDK\Collections\TemplatesApiResponsePaginated\Results;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class TemplatesApiResponsePaginated extends DTO
 {
     #[Required]
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
     #[Required]
-    public TemplatesApiResponsePaginatedResults $results;
+    public Results $results;
 }

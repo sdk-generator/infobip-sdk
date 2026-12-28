@@ -12,5 +12,6 @@ final class MessagesApiMessageFlowNavigateAction extends DTO
     #[Required]
     public MessagesApiMessageFlowActionType $type;
 
+    #[Required]
     public MessagesApiMessageFlowActionPayload $payload;
 }

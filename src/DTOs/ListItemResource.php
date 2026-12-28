@@ -3,15 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ListItemResourceFields;
-use \SDKRuntime\Attributes\{Items, Required, Schema, Wire};
+use \InfobipSDK\Collections\ListItemFieldResourceArray;
+use \SDKRuntime\Attributes\{Length, Required, Wire};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"fields":{"uniqueItems":true}}}')]
 final class ListItemResource extends DTO
 {
-    #[Required, Items(min: 1, max: 128)]
-    public ListItemResourceFields $fields;
+    #[Required, Length(min: 1, max: 128)]
+    public ListItemFieldResourceArray $fields;
 
     #[Wire('type')]
     public const string TYPE = 'Object';

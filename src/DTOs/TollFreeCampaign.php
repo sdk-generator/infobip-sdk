@@ -3,12 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{Strings, TollFreeCampaignNumberPreviews};
+use \InfobipSDK\Collections\{NumberPreviewArray, Strings};
 use \InfobipSDK\Enums\{CampaignStage, CampaignType, TollFreeMessageVolume, TollFreeUseCase};
-use \SDKRuntime\Attributes\{Items, Length, Pattern, RequestOnly, Required, ResponseOnly, Schema};
+use \SDKRuntime\Attributes\{Length, Pattern, RequestOnly, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"numberKeys":{"uniqueItems":true},"numbers":{"uniqueItems":true},"optInImageURLs":{"uniqueItems":true}}}')]
 final class TollFreeCampaign extends DTO
 {
     public string $applicationId;
@@ -60,11 +59,11 @@ final class TollFreeCampaign extends DTO
 
     public TollFreeMessageVolume $messageVolume;
 
-    #[Items(min: 1, max: 25)]
+    #[Length(min: 1, max: 25)]
     public Strings $numberKeys;
 
     #[ResponseOnly]
-    public TollFreeCampaignNumberPreviews $numberPreviews;
+    public NumberPreviewArray $numberPreviews;
 
     #[RequestOnly]
     public Strings $numbers;
@@ -82,5 +81,6 @@ final class TollFreeCampaign extends DTO
     #[Pattern('')]
     public string $termsAndConditionsUrl;
 
+    #[Required]
     public TollFreeUseCase $useCase;
 }

@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Calls\Resource1\MediaStreamConfigs\Post\{BasicUrlSecurityConfig, HmacUrlSecurityConfig};
 use \InfobipSDK\Enums\RequestMediaStreamConfigType;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
@@ -18,6 +19,6 @@ final class MediaStreamingConfigRequest extends DTO
     #[Required]
     public string $url;
 
-    #[Discriminator('type', ['BASIC' => BasicUrlSecurityConfig2::class, 'HMAC' => HmacUrlSecurityConfig2::class])]
-    public BasicUrlSecurityConfig2|HmacUrlSecurityConfig2 $securityConfig;
+    #[Discriminator('type', ['BASIC' => BasicUrlSecurityConfig::class, 'HMAC' => HmacUrlSecurityConfig::class])]
+    public BasicUrlSecurityConfig|HmacUrlSecurityConfig $securityConfig;
 }

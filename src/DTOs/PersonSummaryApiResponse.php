@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PersonSummaryApiResponseFacts;
+use \InfobipSDK\Collections\PersonSummaryFactApiResponseArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class PersonSummaryApiResponse extends DTO
     public string $createdAt;
 
     #[Required]
-    public PersonSummaryApiResponseFacts $facts;
+    public PersonSummaryFactApiResponseArray $facts;
 
     #[Required]
     public string $summary;

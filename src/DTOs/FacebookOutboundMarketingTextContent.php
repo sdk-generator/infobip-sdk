@@ -12,5 +12,6 @@ final class FacebookOutboundMarketingTextContent extends DTO
     #[Required]
     public FacebookOutboundMarketingMessageAllowedContentType $type;
 
+    #[Required]
     public FacebookOutboundMarketingTextPayload $payload;
 }

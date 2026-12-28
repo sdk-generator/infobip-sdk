@@ -3,9 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    PaymentConfigurationMerchantCapabilities, PaymentConfigurationRequiredBillingFields,
-    PaymentConfigurationRequiredShippingFields, PaymentConfigurationSupportedNetworks
+use \InfobipSDK\Collections\PaymentConfiguration\{
+    MerchantCapabilities, RequiredBillingFields, RequiredShippingFields, SupportedNetworks
 };
 use \SDKRuntime\Attributes\Pattern;
 use \SDKRuntime\Models\DTO;
@@ -18,7 +17,7 @@ final class PaymentConfiguration extends DTO
     #[Pattern('')]
     public string $fallbackUrl;
 
-    public PaymentConfigurationMerchantCapabilities $merchantCapabilities;
+    public MerchantCapabilities $merchantCapabilities;
 
     #[Pattern('^[A-Z]{2}$')]
     public string $merchantCountryCode;
@@ -36,9 +35,9 @@ final class PaymentConfiguration extends DTO
     #[Pattern('')]
     public string $paymentMethodUpdateUrl;
 
-    public PaymentConfigurationRequiredBillingFields $requiredBillingFields;
+    public RequiredBillingFields $requiredBillingFields;
 
-    public PaymentConfigurationRequiredShippingFields $requiredShippingFields;
+    public RequiredShippingFields $requiredShippingFields;
 
     #[Pattern('')]
     public string $shippingContactUpdateUrl;
@@ -46,5 +45,5 @@ final class PaymentConfiguration extends DTO
     #[Pattern('')]
     public string $shippingMethodUpdateUrl;
 
-    public PaymentConfigurationSupportedNetworks $supportedNetworks;
+    public SupportedNetworks $supportedNetworks;
 }

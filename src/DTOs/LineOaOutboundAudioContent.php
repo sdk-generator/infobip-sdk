@@ -12,8 +12,9 @@ final class LineOaOutboundAudioContent extends DTO
     #[Required]
     public LineOaOutboundContentType $type;
 
+    #[Required]
     public string $duration;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $url;
 }

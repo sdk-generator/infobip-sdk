@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TemplateFlowButtonContentData;
+use \InfobipSDK\Collections\TemplateFlowButtonContent\Data;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +12,7 @@ final class TemplateFlowButtonContent extends DTO
     #[Required]
     public string $type;
 
-    public TemplateFlowButtonContentData $data;
+    public Data $data;
 
     #[Length(min: 0, max: 3000)]
     public string $flowToken;

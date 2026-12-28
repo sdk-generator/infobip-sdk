@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\TemplateStatus3;
+use \InfobipSDK\Enums\Webhooks\ReceiveRcsMessageTemplateUpdateEvents\Post\TemplateStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class TemplateUpdateEvent extends DTO
     public string $name;
 
     #[Required]
-    public TemplateStatus3 $templateStatus;
+    public TemplateStatus $templateStatus;
 
     #[Required]
     public string $updatedAt;

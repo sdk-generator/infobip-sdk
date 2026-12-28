@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SdkTests;
 
-use \InfobipSDK\Api\Ccaas1ConversationsMetadataApi;
+use \InfobipSDK\Api\Ccaas\Resource1\Conversations\ByConversationId\MetadataApi;
 use \InfobipSDK\DTOs\StatusCodeResponse;
 use \InfobipSDK\Enums\StatusCode;
 use \PHPUnit\Framework\TestCase;
@@ -17,7 +17,7 @@ final class ConversationMetadataTest extends TestCase
     public function testMetadataWritesShareOneStatusResponse(): void
     {
         foreach (['patchByConversationId', 'putByConversationId'] as $method) {
-            $operation = new ReflectionMethod(Ccaas1ConversationsMetadataApi::class, $method);
+            $operation = new ReflectionMethod(MetadataApi::class, $method);
             self::assertSame(StatusCodeResponse::class, (string) $operation->getReturnType());
         }
 
@@ -31,6 +31,6 @@ final class ConversationMetadataTest extends TestCase
     {
         $this->expectException(ValidationException::class);
         $this->expectExceptionMessage('minProperties');
-        Ccaas1ConversationsMetadataApi::patchByConversationId('123', new stdClass());
+        MetadataApi::patchByConversationId('123', new stdClass());
     }
 }

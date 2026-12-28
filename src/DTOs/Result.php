@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Email\Resource1\Logs\Get\Content;
+use \InfobipSDK\DTOs\Webhooks\ReceiveEmailDeliveryReports\Post\{EmailStatus, ErrorInfo};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -21,7 +23,7 @@ final class Result extends DTO
 
     public string $campaignReferenceId;
 
-    public Content2 $content;
+    public Content $content;
 
     public string $doneAt;
 

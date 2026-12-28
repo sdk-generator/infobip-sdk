@@ -3,16 +3,19 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\AppleMfbInboundRoadsideAssistanceContentType;
-use \SDKRuntime\Attributes\Discriminator;
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
+use \SDKRuntime\Attributes\{Discriminator, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundRoadsideAssistanceContent extends DTO
 {
-    public AppleMfbInboundRoadsideAssistanceContentType $type;
+    #[Required]
+    public AppleMfbInboundAuthContentType $type;
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 
-    #[Discriminator('type', ['LOCATION' => RoadsideAssistanceLocationInboundContent::class, 'REQUEST' => RoadsideAssistanceRequestInboundContent::class, 'STATUS' => RoadsideAssistanceStatusInboundContent::class, 'TEXT' => RoadsideAssistanceTextInboundContent::class])]
+    #[Discriminator('type', ['LOCATION' => RoadsideAssistanceLocationInboundContent::class, 'REQUEST' => RoadsideAssistanceRequestInboundContent::class, 'STATUS' => RoadsideAssistanceStatusInboundContent::class, 'TEXT' => RoadsideAssistanceTextInboundContent::class]), Required]
     public RoadsideAssistanceLocationInboundContent|RoadsideAssistanceRequestInboundContent|RoadsideAssistanceStatusInboundContent|RoadsideAssistanceTextInboundContent $rsaContent;
 }

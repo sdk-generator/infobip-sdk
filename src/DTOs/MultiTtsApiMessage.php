@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MultiTtsApiMessage extends DTO
@@ -17,7 +17,7 @@ final class MultiTtsApiMessage extends DTO
 
     public string $text;
 
-    #[Required, Items(min: 1)]
+    #[Required, Length(min: 1)]
     public Strings $to;
 
     public Voice $voice;

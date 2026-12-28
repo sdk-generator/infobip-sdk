@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\UrlMediaCarouselActionCards;
+use \InfobipSDK\Collections\UrlMediaCarouselCardArray;
 use \InfobipSDK\Enums\MediaCarouselActionType;
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class UrlMediaCarouselAction extends DTO
@@ -13,6 +13,6 @@ final class UrlMediaCarouselAction extends DTO
     #[Required]
     public MediaCarouselActionType $type;
 
-    #[Items(min: 2, max: 10)]
-    public UrlMediaCarouselActionCards $cards;
+    #[Required, Length(min: 2, max: 10)]
+    public UrlMediaCarouselCardArray $cards;
 }

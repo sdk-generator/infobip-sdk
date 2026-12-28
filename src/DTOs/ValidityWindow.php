@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ValidityWindowAcceptableDays;
+use \InfobipSDK\Collections\ValidityWindow\AcceptableDays;
 use \SDKRuntime\Models\DTO;
 
 final class ValidityWindow extends DTO
 {
-    public ValidityWindowAcceptableDays $acceptableDays;
+    public AcceptableDays $acceptableDays;
 
     public AcceptableHours $acceptableHours;
 

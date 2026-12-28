@@ -12,9 +12,12 @@ final class AuthenticationTemplate extends DTO
     #[Required]
     public ZbsTemplateType $type;
 
+    #[Required]
     public Logo $logo;
 
+    #[Required]
     public Otp $otp;
 
+    #[Required]
     public Paragraph $securityWarning;
 }

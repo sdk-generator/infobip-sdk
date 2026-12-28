@@ -3,23 +3,23 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ViberTemplateResponseNoDatesBody, ViberTemplateResponseNoDatesParams};
-use \InfobipSDK\Enums\{TemplateCategory, TemplateStatus2};
+use \InfobipSDK\Collections\{TemplateBodyArray, TemplateParamArray};
+use \InfobipSDK\Enums\{TemplateCategory, TemplateStatus};
 use \SDKRuntime\Models\DTO;
 
 final class ViberTemplateResponseNoDates extends DTO
 {
-    public ViberTemplateResponseNoDatesBody $body;
+    public TemplateBodyArray $body;
 
     public TemplateCategory $category;
 
     public string $name;
 
-    public ViberTemplateResponseNoDatesParams $params;
+    public TemplateParamArray $params;
 
     public string $sender;
 
-    public TemplateStatus2 $status;
+    public TemplateStatus $status;
 
     public string $templateId;
 

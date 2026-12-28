@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Headers\People\Resource2\ContactInformation\Push\ByPushRegId;
+
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Request\Headers;
+
+final class Get extends Headers
+{
+    #[Required]
+    public string $AppCode;
+}

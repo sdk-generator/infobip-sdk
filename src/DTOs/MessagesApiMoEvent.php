@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMoEventContent;
+use \InfobipSDK\Collections\MessagesApiMoEvent\Content;
 use \InfobipSDK\Enums\{InboundMoEventChannel, MessagesApiInboundEventType};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
@@ -17,17 +17,21 @@ final class MessagesApiMoEvent extends DTO
 
     public string $campaignReferenceId;
 
+    #[Required]
     public InboundMoEventChannel $channel;
 
     public MessagesApiContact $contact;
 
-    public MessagesApiMoEventContent $content;
+    #[Required]
+    public Content $content;
 
+    #[Required]
     public string $destination;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $messageCount;
 
+    #[Required]
     public string $messageId;
 
     public MessagesApiMoEventMetadata $metadata;
@@ -36,7 +40,9 @@ final class MessagesApiMoEvent extends DTO
 
     public Platform $platform;
 
+    #[Required]
     public string $receivedAt;
 
+    #[Required]
     public string $sender;
 }

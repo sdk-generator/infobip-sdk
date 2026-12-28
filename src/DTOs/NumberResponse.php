@@ -3,8 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{NumberResponseCapabilities, Strings};
-use \InfobipSDK\Enums\{NumberType2, ReservationStatus};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\NumberResponse\Capabilities;
+use \InfobipSDK\Enums\ReservationStatus;
+use \InfobipSDK\Enums\Numbers\Resource1\Numbers\Get\NumberType;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +17,7 @@ final class NumberResponse extends DTO
     #[Length(min: 0, max: 255)]
     public string $applicationId;
 
-    public NumberResponseCapabilities $capabilities;
+    public Capabilities $capabilities;
 
     public string $country;
 
@@ -42,7 +44,7 @@ final class NumberResponse extends DTO
 
     public bool $shared;
 
-    public NumberType2 $type;
+    public NumberType $type;
 
     public VoiceSetup $voiceSetup;
 }

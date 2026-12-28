@@ -12,8 +12,9 @@ final class MessageImagemapAction extends DTO
     #[Required]
     public ImagemapActionType $type;
 
+    #[Required]
     public Area $area;
 
-    #[Length(min: 0, max: 400)]
+    #[Required, Length(min: 0, max: 400)]
     public string $text;
 }

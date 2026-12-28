@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RcsWebhookFeedbackApiDocErrors;
+use \InfobipSDK\Collections\ResourceOrderFeedbackErrorArray;
 use \SDKRuntime\Models\DTO;
 
 final class RcsWebhookFeedbackApiDoc extends DTO
 {
-    public RcsWebhookFeedbackApiDocErrors $errors;
+    public ResourceOrderFeedbackErrorArray $errors;
 
     public string $externalRequirementKey;
 

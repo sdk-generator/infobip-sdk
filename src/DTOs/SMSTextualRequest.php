@@ -3,8 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SMSTextualRequestMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\SMSTextualMessageArray;
+use \InfobipSDK\DTOs\Sms\Resource2\Binary\Advanced\Post\SendingSpeedLimit;
+use \InfobipSDK\DTOs\Sms\Resource2\Text\Advanced\Post\Tracking;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class SMSTextualRequest extends DTO
@@ -13,12 +15,12 @@ final class SMSTextualRequest extends DTO
 
     public bool $includeSmsCountInResponse;
 
-    #[Required, Items(min: 1)]
-    public SMSTextualRequestMessages $messages;
+    #[Required, Length(min: 1)]
+    public SMSTextualMessageArray $messages;
 
-    public SendingSpeedLimit3 $sendingSpeedLimit;
+    public SendingSpeedLimit $sendingSpeedLimit;
 
-    public Tracking2 $tracking;
+    public Tracking $tracking;
 
     public UrlOptions $urlOptions;
 }

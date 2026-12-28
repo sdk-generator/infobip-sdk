@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PageApplicationResults;
+use \InfobipSDK\Collections\ApplicationArray;
 use \SDKRuntime\Models\DTO;
 
 final class PageApplication extends DTO
 {
-    public PageInfo4 $paging;
+    public ProvisioningPageInfo $paging;
 
-    public PageApplicationResults $results;
+    public ApplicationArray $results;
 }

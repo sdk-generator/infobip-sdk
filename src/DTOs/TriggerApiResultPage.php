@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TriggerApiResultPageItems;
+use \InfobipSDK\Collections\TriggerApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class TriggerApiResultPage extends DTO
 {
-    public TriggerApiResultPageItems $items;
+    public TriggerApiResponseArray $items;
 
     public Pagination $pagination;
 }

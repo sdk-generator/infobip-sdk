@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \stdClass;
-use \InfobipSDK\Collections\DefaultTemplateStructureApiDataButtons;
+use \InfobipSDK\Collections\DefaultTemplateStructureApiData\Buttons;
 use \InfobipSDK\Enums\DefaultTemplateStructureApiDataType;
 use \SDKRuntime\Attributes\{Discriminator, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
@@ -14,7 +14,7 @@ final class DefaultTemplateStructureApiData extends DTO
     #[Required]
     public BodyApiData $body;
 
-    public DefaultTemplateStructureApiDataButtons $buttons;
+    public Buttons $buttons;
 
     public stdClass $callPermissionRequest;
 

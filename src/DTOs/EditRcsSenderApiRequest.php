@@ -3,9 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    EditRcsSenderApiRequestEmails, EditRcsSenderApiRequestPhones, EditRcsSenderApiRequestWebsites
-};
+use \InfobipSDK\Collections\WebsiteWebAddressArray;
+use \InfobipSDK\Collections\Rcs\Resource1\Senders\Post\{EmailArray, PhoneArray};
 use \InfobipSDK\Enums\{RcsSenderBillingCategory, RcsUseCase};
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
@@ -27,12 +26,12 @@ final class EditRcsSenderApiRequest extends DTO
     #[Required, Length(min: 1, max: 40)]
     public string $displayName;
 
-    public EditRcsSenderApiRequestEmails $emails;
+    public EmailArray $emails;
 
     #[Required, Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1, max: 2048)]
     public string $logoUrl;
 
-    public EditRcsSenderApiRequestPhones $phones;
+    public PhoneArray $phones;
 
     public PlatformParameters $platform;
 
@@ -45,5 +44,5 @@ final class EditRcsSenderApiRequest extends DTO
     #[Required]
     public RcsUseCase $useCase;
 
-    public EditRcsSenderApiRequestWebsites $websites;
+    public WebsiteWebAddressArray $websites;
 }

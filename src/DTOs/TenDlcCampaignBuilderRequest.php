@@ -3,14 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    ShortCodeCampaignBuilderRequestOptInMethods, TenDlcCampaignBuilderRequestCampaignAttributes
-};
-use \InfobipSDK\Enums\TenDlcCampaignBuilderRequestCampaignType;
-use \SDKRuntime\Attributes\{Items, Length, Required, Schema};
+use \InfobipSDK\Collections\ShortCodeCampaignBuilderRequest\OptInMethods;
+use \InfobipSDK\Collections\TenDlcCampaignBuilderRequest\CampaignAttributes;
+use \InfobipSDK\Enums\ShortCodeCampaignBuilderRequestCampaignType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"optInMethods":{"uniqueItems":true},"campaignAttributes":{"uniqueItems":true}}}')]
 final class TenDlcCampaignBuilderRequest extends DTO
 {
     #[Required]
@@ -20,13 +18,13 @@ final class TenDlcCampaignBuilderRequest extends DTO
     public string $campaignIntent;
 
     #[Required]
-    public TenDlcCampaignBuilderRequestCampaignType $campaignType;
+    public ShortCodeCampaignBuilderRequestCampaignType $campaignType;
 
     #[Required, Length(min: 1)]
     public string $contactEmail;
 
-    #[Required, Items(min: 1)]
-    public ShortCodeCampaignBuilderRequestOptInMethods $optInMethods;
+    #[Required, Length(min: 1)]
+    public OptInMethods $optInMethods;
 
-    public TenDlcCampaignBuilderRequestCampaignAttributes $campaignAttributes;
+    public CampaignAttributes $campaignAttributes;
 }

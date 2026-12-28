@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoChinguOutboundImageFreeFormContentButtons;
+use \InfobipSDK\Collections\KakaoChinguOutboundImageFreeFormContent\Buttons;
+use \InfobipSDK\DTOs\KakaoChingu\Resource1\Logs\Get\Image;
 use \InfobipSDK\Enums\KakaoChinguOutboundContentType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
@@ -13,12 +14,13 @@ final class KakaoChinguOutboundImageFreeFormContent extends DTO
     #[Required]
     public KakaoChinguOutboundContentType $type;
 
-    public KakaoChinguOutboundImageFreeFormContentButtons $buttons;
+    public Buttons $buttons;
 
     public Coupon $coupon;
 
-    public Image2 $image;
+    #[Required]
+    public Image $image;
 
-    #[Length(min: 0, max: 1300)]
+    #[Required, Length(min: 0, max: 1300)]
     public string $text;
 }

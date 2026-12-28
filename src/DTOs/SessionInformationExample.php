@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SessionInformationExampleExternalMetadata;
+use \InfobipSDK\Collections\SessionInformationExample\ExternalMetadata;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +25,7 @@ final class SessionInformationExample extends DTO
     public string $externalId;
 
     #[Required]
-    public SessionInformationExampleExternalMetadata $externalMetadata;
+    public ExternalMetadata $externalMetadata;
 
     #[Required]
     public string $sessionId;

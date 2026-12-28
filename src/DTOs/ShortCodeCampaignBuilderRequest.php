@@ -3,15 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    ShortCodeCampaignBuilderRequestCampaignAttributes, ShortCodeCampaignBuilderRequestCtaMethods,
-    ShortCodeCampaignBuilderRequestOptInMethods
-};
+use \InfobipSDK\Collections\ShortCodeCampaignBuilderRequest\{CampaignAttributes, CtaMethods, OptInMethods};
 use \InfobipSDK\Enums\ShortCodeCampaignBuilderRequestCampaignType;
-use \SDKRuntime\Attributes\{Items, Length, Required, Schema};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"optInMethods":{"uniqueItems":true},"campaignAttributes":{"uniqueItems":true},"ctaMethods":{"uniqueItems":true}}}')]
 final class ShortCodeCampaignBuilderRequest extends DTO
 {
     #[Required]
@@ -26,13 +22,13 @@ final class ShortCodeCampaignBuilderRequest extends DTO
     #[Required, Length(min: 1)]
     public string $contactEmail;
 
-    #[Required, Items(min: 1)]
-    public ShortCodeCampaignBuilderRequestOptInMethods $optInMethods;
+    #[Required, Length(min: 1)]
+    public OptInMethods $optInMethods;
 
-    public ShortCodeCampaignBuilderRequestCampaignAttributes $campaignAttributes;
+    public CampaignAttributes $campaignAttributes;
 
     public string $contactPhone;
 
-    #[Items(min: 1)]
-    public ShortCodeCampaignBuilderRequestCtaMethods $ctaMethods;
+    #[Required, Length(min: 1)]
+    public CtaMethods $ctaMethods;
 }

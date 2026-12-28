@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\Identity;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -22,7 +23,7 @@ final class InboundMessagePushko extends DTO
     #[Required]
     public string $from;
 
-    public Identity2 $identity;
+    public Identity $identity;
 
     #[Required]
     public string $integrationType;

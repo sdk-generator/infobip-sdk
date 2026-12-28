@@ -15,9 +15,9 @@ final class CallbackSipEndpoint extends DTO
 
     public StringMap $customHeaders;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $sipTrunkId;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $username;
 }

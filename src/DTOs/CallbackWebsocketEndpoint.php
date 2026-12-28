@@ -14,6 +14,6 @@ final class CallbackWebsocketEndpoint extends DTO
 
     public string $identifier;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $websocketEndpointConfigId;
 }

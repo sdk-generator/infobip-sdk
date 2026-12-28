@@ -3,8 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SMSTextualMessageDestinations;
-use \SDKRuntime\Attributes\{Items, Length, RequestOnly, Required};
+use \InfobipSDK\Collections\Sms\Resource2\Binary\Advanced\Post\DestinationArray;
+use \InfobipSDK\DTOs\Sms\Resource1\Preview\Post\Language;
+use \InfobipSDK\DTOs\Sms\Resource2\Binary\Advanced\Post\{DeliveryTimeWindow, RegionalOptions};
+use \SDKRuntime\Attributes\{Length, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 
 final class SMSTextualMessage extends DTO
@@ -19,10 +21,10 @@ final class SMSTextualMessage extends DTO
     public string $campaignReferenceId;
 
     #[RequestOnly]
-    public DeliveryTimeWindow14 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
-    #[RequestOnly, Required, Items(min: 1)]
-    public SMSTextualMessageDestinations $destinations;
+    #[RequestOnly, Required, Length(min: 1)]
+    public DestinationArray $destinations;
 
     #[RequestOnly, Length(min: 0, max: 50)]
     public string $entityId;
@@ -44,7 +46,7 @@ final class SMSTextualMessage extends DTO
     #[RequestOnly]
     public string $notifyUrl;
 
-    public RegionalOptions10 $regional;
+    public RegionalOptions $regional;
 
     #[RequestOnly]
     public string $sendAt;

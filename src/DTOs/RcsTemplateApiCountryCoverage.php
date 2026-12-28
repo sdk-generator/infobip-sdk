@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RcsTemplateApiCountryCoverageProviders;
+use \InfobipSDK\Collections\RcsTemplateProviderStatusDetailsArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class RcsTemplateApiCountryCoverage extends DTO
     public string $countryCode;
 
     #[Required]
-    public RcsTemplateApiCountryCoverageProviders $providers;
+    public RcsTemplateProviderStatusDetailsArray $providers;
 }

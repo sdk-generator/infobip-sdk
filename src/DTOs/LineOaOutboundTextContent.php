@@ -12,6 +12,6 @@ final class LineOaOutboundTextContent extends DTO
     #[Required]
     public LineOaOutboundContentType $type;
 
-    #[Length(min: 0, max: 5000)]
+    #[Required, Length(min: 0, max: 5000)]
     public string $text;
 }

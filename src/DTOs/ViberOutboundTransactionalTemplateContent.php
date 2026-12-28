@@ -13,10 +13,11 @@ final class ViberOutboundTransactionalTemplateContent extends DTO
     #[Required]
     public ViberOutboundContentType $type;
 
+    #[Required]
     public string $language;
 
     public StringMap $parameters;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $templateId;
 }

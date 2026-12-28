@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ChannelsDestinationByChannel;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \InfobipSDK\Collections\MessagesApiChannelDestinationArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ChannelsDestination extends DTO
 {
-    #[Required, Items(min: 1)]
-    public ChannelsDestinationByChannel $byChannel;
+    #[Required, Length(min: 1)]
+    public MessagesApiChannelDestinationArray $byChannel;
 
     #[Length(min: 0, max: 200)]
     public string $messageId;

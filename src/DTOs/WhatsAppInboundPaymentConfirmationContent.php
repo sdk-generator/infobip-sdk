@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\{Context, PaymentAmount};
 use \InfobipSDK\Enums\{PaymentCurrency, PaymentTransactionStatus, PaymentTransactionType, WhatsAppInboundContentType};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
@@ -12,21 +13,25 @@ final class WhatsAppInboundPaymentConfirmationContent extends DTO
     #[Required]
     public WhatsAppInboundContentType $type;
 
-    public Context4 $context;
+    public Context $context;
 
+    #[Required]
     public PaymentCurrency $currency;
 
     public string $paymentId;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $referenceId;
 
+    #[Required]
     public PaymentTransactionStatus $status;
 
-    public PaymentAmount2 $totalAmount;
+    #[Required]
+    public PaymentAmount $totalAmount;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $transactionId;
 
+    #[Required]
     public PaymentTransactionType $transactionType;
 }

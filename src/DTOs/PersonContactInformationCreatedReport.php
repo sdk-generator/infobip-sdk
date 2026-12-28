@@ -14,5 +14,6 @@ final class PersonContactInformationCreatedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public EventChannelDataChannelDataCreated $payload;
 }

@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageListSectionItems;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \InfobipSDK\Collections\MessagesApiMessageListItemArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMessageListSection extends DTO
 {
-    #[Required, Items(min: 1)]
-    public MessagesApiMessageListSectionItems $items;
+    #[Required, Length(min: 1)]
+    public MessagesApiMessageListItemArray $items;
 
     public bool $multipleSelection;
 

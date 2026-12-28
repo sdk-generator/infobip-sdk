@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ConversationAssigneeRole;
+use \InfobipSDK\Enums\AgentStatusChangedRole;
 use \SDKRuntime\Models\DTO;
 
 final class ConversationAssignee extends DTO
@@ -14,5 +14,5 @@ final class ConversationAssignee extends DTO
 
     public string $name;
 
-    public ConversationAssigneeRole $role;
+    public AgentStatusChangedRole $role;
 }

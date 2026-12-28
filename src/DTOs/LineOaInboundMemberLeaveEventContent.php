@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Enums\LineOaInboundContentType;
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LineOaInboundMemberLeaveEventContent extends DTO
@@ -13,8 +13,9 @@ final class LineOaInboundMemberLeaveEventContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
-    #[Items(min: 1)]
+    #[Required, Length(min: 1)]
     public Strings $members;
 
+    #[Required]
     public int $timestamp;
 }

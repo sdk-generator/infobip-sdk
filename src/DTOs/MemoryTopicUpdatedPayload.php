@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MemoryTopicUpdatedPayloadTopics;
+use \InfobipSDK\Collections\TopicPayloadArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -22,7 +22,7 @@ final class MemoryTopicUpdatedPayload extends DTO
     public Person $person;
 
     #[Required]
-    public MemoryTopicUpdatedPayloadTopics $topics;
+    public TopicPayloadArray $topics;
 
     public string $updatedAt;
 }

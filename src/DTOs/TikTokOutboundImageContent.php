@@ -12,6 +12,6 @@ final class TikTokOutboundImageContent extends DTO
     #[Required]
     public TikTokOutboundContentType $type;
 
-    #[Length(min: 0, max: 2048)]
+    #[Required, Length(min: 0, max: 2048)]
     public string $mediaUrl;
 }

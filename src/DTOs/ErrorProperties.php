@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ActionType2;
+use \InfobipSDK\Enums\Webhooks\CallsEventWebhook\Post\ActionType;
 use \SDKRuntime\Models\DTO;
 
 final class ErrorProperties extends DTO
 {
-    public ActionType2 $actionType;
+    public ActionType $actionType;
 
     public string $errorCode;
 

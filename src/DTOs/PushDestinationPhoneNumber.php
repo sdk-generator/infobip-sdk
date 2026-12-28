@@ -14,7 +14,7 @@ final class PushDestinationPhoneNumber extends DTO
 
     public string $messageId;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $phoneNumber;
 
     public bool $targetOnlyPrimaryDevices;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\DomainResponseDnsRecords;
+use \InfobipSDK\Collections\DnsRecordResponseArray;
 use \InfobipSDK\Enums\BlocklistConfigurationLevel;
 use \SDKRuntime\Models\DTO;
 
@@ -19,7 +19,7 @@ final class DomainResponse extends DTO
 
     public string $createdAt;
 
-    public DomainResponseDnsRecords $dnsRecords;
+    public DnsRecordResponseArray $dnsRecords;
 
     public int $domainId;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\WhatsAppCarouselMessageContentCards;
+use \InfobipSDK\Collections\PublicWhatsAppCarouselCardArray;
 use \InfobipSDK\Enums\{WhatsAppCarouselActionType, WhatsAppMessageContentType};
 use \SDKRuntime\Models\DTO;
 
@@ -15,5 +15,5 @@ final class WhatsAppCarouselMessageContent extends DTO
 
     public string $body;
 
-    public WhatsAppCarouselMessageContentCards $cards;
+    public PublicWhatsAppCarouselCardArray $cards;
 }

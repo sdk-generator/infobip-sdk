@@ -18,7 +18,7 @@ final class MessagesApiTemplateAppLinkButton extends DTO
     #[Length(min: 0, max: 500)]
     public string $iosScheme;
 
-    #[Length(min: 0, max: 28)]
+    #[Required, Length(min: 0, max: 28)]
     public string $text;
 
     #[Length(min: 0, max: 500)]

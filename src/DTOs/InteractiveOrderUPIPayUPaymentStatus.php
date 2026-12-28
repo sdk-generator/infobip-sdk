@@ -11,6 +11,6 @@ final class InteractiveOrderUPIPayUPaymentStatus extends DTO
     #[Required]
     public string $type;
 
-    #[Length(min: 1, max: 25)]
+    #[Required, Length(min: 1, max: 25)]
     public string $id;
 }

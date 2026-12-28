@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\FeedbackErrorsErrors;
+use \InfobipSDK\Collections\FeedbackErrorArray;
 use \SDKRuntime\Models\DTO;
 
 final class FeedbackErrors extends DTO
 {
-    public FeedbackErrorsErrors $errors;
+    public FeedbackErrorArray $errors;
 }

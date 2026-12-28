@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Markuplanguage\Resource1\Create\Post\MachineDetection;
 use \SDKRuntime\Attributes\{Format, Range, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -22,7 +23,7 @@ final class MarkupRequest extends DTO
     #[Required]
     public string $from;
 
-    public MachineDetection2 $machineDetection;
+    public MachineDetection $machineDetection;
 
     #[Format('int32')]
     public int $maxDuration;

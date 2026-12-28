@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\EventTimeslots;
-use \SDKRuntime\Attributes\{Format, Items, Length, Range, Required};
+use \InfobipSDK\Collections\EventTimeslotArray;
+use \SDKRuntime\Attributes\{Format, Length, Range, Required};
 use \SDKRuntime\Models\DTO;
 
 final class Event extends DTO
@@ -16,8 +16,8 @@ final class Event extends DTO
 
     public LocationItem $locationItem;
 
-    #[Required, Items(min: 1)]
-    public EventTimeslots $timeslots;
+    #[Required, Length(min: 1)]
+    public EventTimeslotArray $timeslots;
 
     #[Format('int32'), Range(min: -720, max: 840)]
     public int $timezoneOffset;

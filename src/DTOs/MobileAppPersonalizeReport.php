@@ -14,5 +14,6 @@ final class MobileAppPersonalizeReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public EventPayloadMobileAppRawPayload $payload;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PushBulkResponseTo;
+use \InfobipSDK\Collections\PushBulkResponse\To;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -19,5 +19,5 @@ final class PushBulkResponse extends DTO
     public PushStatusResponse $status;
 
     #[Required]
-    public PushBulkResponseTo $to;
+    public To $to;
 }

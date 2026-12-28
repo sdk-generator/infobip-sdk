@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PageResponseBrandVetResults;
+use \InfobipSDK\Collections\BrandVetArray;
 use \SDKRuntime\Models\DTO;
 
 final class PageResponseBrandVet extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public PageResponseBrandVetResults $results;
+    public BrandVetArray $results;
 }

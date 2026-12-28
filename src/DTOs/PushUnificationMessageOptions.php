@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PushUnificationMessageOptionsCustomPayload;
+use \InfobipSDK\Collections\PushUnificationMessageOptions\CustomPayload;
+use \InfobipSDK\DTOs\Push\Resource3\Messages\Post\{DeliveryTimeWindow, ValidityPeriod};
 use \InfobipSDK\Enums\{
     PushOutboundContentOptionsInAppExpirationTimeUnit, PushOutboundContentOptionsInAppStyle,
     PushOutboundContentOptionsInboxMessageExpirationTimeUnit
@@ -23,9 +24,9 @@ final class PushUnificationMessageOptions extends DTO
 
     public bool $contentAvailable;
 
-    public PushUnificationMessageOptionsCustomPayload $customPayload;
+    public CustomPayload $customPayload;
 
-    public DeliveryTimeWindow20 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
     public int $inboxMessageExpirationPeriod;
 
@@ -58,7 +59,7 @@ final class PushUnificationMessageOptions extends DTO
 
     public string $soundName;
 
-    public ValidityPeriod4 $validityPeriod;
+    public ValidityPeriod $validityPeriod;
 
     public bool $vibrationEnabled;
 }

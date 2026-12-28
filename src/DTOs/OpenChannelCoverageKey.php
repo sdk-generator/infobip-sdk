@@ -14,6 +14,6 @@ final class OpenChannelCoverageKey extends DTO
 
     public string $displayName;
 
-    #[Length(min: 0, max: 255)]
+    #[Required, Length(min: 0, max: 255)]
     public string $resource;
 }

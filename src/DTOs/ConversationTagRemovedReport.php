@@ -14,5 +14,6 @@ final class ConversationTagRemovedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public TagRemovedEventPayload $payload;
 }

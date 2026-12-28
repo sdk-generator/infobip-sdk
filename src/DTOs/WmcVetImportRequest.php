@@ -12,6 +12,6 @@ final class WmcVetImportRequest extends DTO
     #[Required]
     public VettingProvider $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $transactionId;
 }

@@ -20,10 +20,10 @@ Use [`AgentStatusGroup`](docs/OPERATIONS.md#enum-example) for `AgentStatus::$gro
 With a configured `$connector`, pass conversation metadata as an object. An empty object fails validation before the request is sent.
 
 ```php
-use \InfobipSDK\Api\Ccaas1ConversationsMetadataApi;
+use \InfobipSDK\Api\Ccaas\Resource1\Conversations\ByConversationId\MetadataApi;
 use \InfobipSDK\Enums\StatusCode;
 
-$response = Ccaas1ConversationsMetadataApi::patchByConversationId(
+$response = MetadataApi::patchByConversationId(
     '123',
     (object) ['department' => 'support'],
     connector: $connector,

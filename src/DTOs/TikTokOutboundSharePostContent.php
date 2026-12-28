@@ -12,6 +12,6 @@ final class TikTokOutboundSharePostContent extends DTO
     #[Required]
     public TikTokOutboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $postId;
 }

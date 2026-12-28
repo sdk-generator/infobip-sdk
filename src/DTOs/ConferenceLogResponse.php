@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ConferenceLogResponseSessions;
+use \InfobipSDK\Collections\ParticipantSessionArray;
+use \InfobipSDK\DTOs\Calls\Resource1\Bulks\Post\Platform;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -20,11 +21,11 @@ final class ConferenceLogResponse extends DTO
 
     public string $name;
 
-    public Platform2 $platform;
+    public Platform $platform;
 
     public ConferenceRecordingLog $recording;
 
-    public ConferenceLogResponseSessions $sessions;
+    public ParticipantSessionArray $sessions;
 
     public string $startTime;
 }

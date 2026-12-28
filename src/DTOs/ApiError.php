@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ApiErrorResources, ApiErrorViolations};
+use \InfobipSDK\Collections\{ApiErrorResourceArray, ApiErrorViolationArray};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -19,8 +19,8 @@ final class ApiError extends DTO
     public string $errorCode;
 
     #[Required]
-    public ApiErrorResources $resources;
+    public ApiErrorResourceArray $resources;
 
     #[Required]
-    public ApiErrorViolations $violations;
+    public ApiErrorViolationArray $violations;
 }

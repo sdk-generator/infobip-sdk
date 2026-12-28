@@ -12,13 +12,17 @@ final class ServiceReviewTemplate extends DTO
     #[Required]
     public ZbsTemplateType $type;
 
+    #[Required]
     public CompactButtons $buttons;
 
+    #[Required]
     public Logo $logo;
 
     public Paragraph $paragraph;
 
+    #[Required]
     public Rating $rating;
 
+    #[Required]
     public Title $title;
 }

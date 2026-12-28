@@ -14,17 +14,22 @@ final class MessagesApiInboundTypingStartedEvent extends DTO
 
     public string $callbackData;
 
+    #[Required]
     public InboundTypingStartedChannel $channel;
 
+    #[Required]
     public string $destination;
 
+    #[Required]
     public string $messageId;
 
     public string $pairedMessageId;
 
     public Platform $platform;
 
+    #[Required]
     public string $receivedAt;
 
+    #[Required]
     public string $sender;
 }

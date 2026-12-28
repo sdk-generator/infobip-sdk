@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TemplateDataContentButtons;
+use \InfobipSDK\Collections\TemplateButtonContentArray;
 use \SDKRuntime\Attributes\{Discriminator, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +12,7 @@ final class TemplateDataContent extends DTO
     #[Discriminator('type', ['NAMED_PARAMETERS' => TemplateNamedBodyContent::class, 'POSITIONAL_PARAMETERS' => TemplatePositionalBodyContent::class]), Required]
     public TemplateNamedBodyContent|TemplatePositionalBodyContent $body;
 
-    public TemplateDataContentButtons $buttons;
+    public TemplateButtonContentArray $buttons;
 
     public TemplateCarouselContent $carousel;
 

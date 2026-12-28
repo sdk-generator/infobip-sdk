@@ -12,9 +12,9 @@ final class MessagesApiMessageContactBody extends DTO
     #[Required]
     public MessagesApiMessageBodyType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $name;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $phoneNumber;
 }

@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\FormFieldApiResponseConditions;
+use \InfobipSDK\Collections\FieldConditionApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class FormFieldApiResponse extends DTO
 {
-    public FormFieldApiResponseConditions $conditions;
+    public FieldConditionApiResponseArray $conditions;
 
     public FieldApiResponse $field;
 

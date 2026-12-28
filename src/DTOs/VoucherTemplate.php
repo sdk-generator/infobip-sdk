@@ -3,9 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\VoucherTemplateParagraphs;
+use \InfobipSDK\Collections\ParagraphArray;
+use \InfobipSDK\DTOs\Zalo\Resource1\Sender\BySender\Templates\Get\Images;
 use \InfobipSDK\Enums\{TemplateTag, ZbsTemplateType};
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class VoucherTemplate extends DTO
@@ -13,20 +14,24 @@ final class VoucherTemplate extends DTO
     #[Required]
     public ZbsTemplateType $type;
 
+    #[Required]
     public CompactButtons $buttons;
 
-    public Images2 $image;
+    public Images $image;
 
     public Logo $logo;
 
-    #[Items(min: 1, max: 4)]
-    public VoucherTemplateParagraphs $paragraphs;
+    #[Length(min: 1, max: 4)]
+    public ParagraphArray $paragraphs;
 
     public Table $table;
 
+    #[Required]
     public TemplateTag $tag;
 
+    #[Required]
     public Title $title;
 
+    #[Required]
     public Voucher $voucher;
 }

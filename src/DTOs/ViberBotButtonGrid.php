@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ViberBotButtonGridButtons;
-use \SDKRuntime\Attributes\{Format, Items, Range, Required};
+use \InfobipSDK\Collections\ViberBotButtonArray;
+use \SDKRuntime\Attributes\{Format, Length, Range, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ViberBotButtonGrid extends DTO
 {
-    #[Required, Items(min: 1, max: 2147483647)]
-    public ViberBotButtonGridButtons $buttons;
+    #[Required, Length(min: 1, max: 2147483647)]
+    public ViberBotButtonArray $buttons;
 
     #[Format('int32'), Range(min: 1, max: 6)]
     public int $buttonsGroupColumns;

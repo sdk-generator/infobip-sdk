@@ -12,9 +12,9 @@ final class AegisVetImportRequest extends DTO
     #[Required]
     public VettingProvider $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $externalVetId;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $vettingToken;
 }

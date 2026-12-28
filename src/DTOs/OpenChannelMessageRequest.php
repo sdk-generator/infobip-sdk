@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\OpenChannelMessageRequestMetadata;
+use \InfobipSDK\Collections\OpenChannelMessageRequest\Metadata;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class OpenChannelMessageRequest extends DTO
     #[Required, Length(min: 1)]
     public string $destination;
 
-    public OpenChannelMessageRequestMetadata $metadata;
+    public Metadata $metadata;
 
     public OpenChannelWebhookData $responseWebhook;
 

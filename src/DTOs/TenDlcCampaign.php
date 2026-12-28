@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{Strings, TenDlcCampaignMessageTypes, TenDlcCampaignNumberPreviews, TenDlcCampaignUseCases};
+use \InfobipSDK\Collections\{NumberPreviewArray, Strings};
+use \InfobipSDK\Collections\TenDlcCampaign\{MessageTypes, UseCases};
 use \InfobipSDK\Enums\{CampaignStage, CampaignType, PolicyType};
-use \SDKRuntime\Attributes\{Items, Length, Pattern, RequestOnly, Required, ResponseOnly, Schema};
+use \SDKRuntime\Attributes\{Length, Pattern, RequestOnly, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"messageTypes":{"uniqueItems":true},"numberKeys":{"uniqueItems":true},"numbers":{"uniqueItems":true},"useCases":{"uniqueItems":true}}}')]
 final class TenDlcCampaign extends DTO
 {
     public string $applicationId;
@@ -64,7 +64,7 @@ final class TenDlcCampaign extends DTO
 
     public bool $embeddedPhone;
 
-    #[Items(min: 0, max: 5)]
+    #[Length(min: 0, max: 5)]
     public Strings $exampleMessages;
 
     #[ResponseOnly]
@@ -73,23 +73,24 @@ final class TenDlcCampaign extends DTO
     #[Length(min: 20, max: 320)]
     public string $helpMessage;
 
+    #[Required]
     public bool $lowVolume;
 
-    #[Items(min: 1)]
-    public TenDlcCampaignMessageTypes $messageTypes;
+    #[Required, Length(min: 1)]
+    public MessageTypes $messageTypes;
 
-    #[Items(min: 0, max: 5)]
+    #[Length(min: 0, max: 5)]
     public Strings $mmsSampleFiles;
 
-    #[Items(min: 0, max: 49)]
+    #[Length(min: 0, max: 49)]
     public Strings $numberKeys;
 
     public NumberPool $numberPool;
 
     #[ResponseOnly]
-    public TenDlcCampaignNumberPreviews $numberPreviews;
+    public NumberPreviewArray $numberPreviews;
 
-    #[RequestOnly, Items(min: 0, max: 49)]
+    #[RequestOnly, Length(min: 0, max: 49)]
     public Strings $numbers;
 
     public OptIns $optIns;
@@ -102,11 +103,12 @@ final class TenDlcCampaign extends DTO
     #[Length(min: 20, max: 320)]
     public string $stopMessage;
 
-    #[Items(min: 0, max: 5)]
+    #[Length(min: 0, max: 5)]
     public Strings $supportingDocuments;
 
     #[Pattern(''), Length(min: 11, max: 255)]
     public string $termsAndConditionsUrl;
 
-    public TenDlcCampaignUseCases $useCases;
+    #[Required]
+    public UseCases $useCases;
 }

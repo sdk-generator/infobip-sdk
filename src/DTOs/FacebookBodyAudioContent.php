@@ -12,6 +12,6 @@ final class FacebookBodyAudioContent extends DTO
     #[Required]
     public FacebookBodyContentType $type;
 
-    #[Length(min: 0, max: 800)]
+    #[Required, Length(min: 0, max: 800)]
     public string $url;
 }

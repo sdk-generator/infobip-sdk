@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LogResponseEmailUnificationLogResults;
+use \InfobipSDK\Collections\EmailUnificationLogArray;
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -12,5 +12,5 @@ final class LogResponseEmailUnificationLog extends DTO
     #[ResponseOnly]
     public CursorPageInfo $cursor;
 
-    public LogResponseEmailUnificationLogResults $results;
+    public EmailUnificationLogArray $results;
 }

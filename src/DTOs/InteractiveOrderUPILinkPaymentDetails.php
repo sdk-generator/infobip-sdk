@@ -13,9 +13,9 @@ final class InteractiveOrderUPILinkPaymentDetails extends DTO
 
     public Beneficiary $beneficiary;
 
-    #[Pattern('[A-Za-z0-9\\-_.]{1,35}'), Length(min: 1)]
+    #[Required, Pattern('[A-Za-z0-9\\-_.]{1,35}'), Length(min: 1)]
     public string $id;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $paymentLink;
 }

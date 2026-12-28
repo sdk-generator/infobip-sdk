@@ -17,14 +17,15 @@ final class ViberOutboundVideoContent extends DTO
     #[Length(min: 1, max: 30)]
     public string $buttonTitle;
 
+    #[Required]
     public string $mediaDuration;
 
-    #[Pattern(''), Length(min: 0, max: 1000)]
+    #[Required, Pattern(''), Length(min: 0, max: 1000)]
     public string $mediaUrl;
 
     #[Length(min: 1, max: 1000)]
     public string $text;
 
-    #[Pattern(''), Length(min: 0, max: 1000)]
+    #[Required, Pattern(''), Length(min: 0, max: 1000)]
     public string $thumbnailUrl;
 }

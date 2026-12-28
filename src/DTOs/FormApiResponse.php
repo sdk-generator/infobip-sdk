@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\FormApiResponseFields;
+use \InfobipSDK\Collections\FormFieldApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class FormApiResponse extends DTO
 {
     public string $createdAt;
 
-    public FormApiResponseFields $fields;
+    public FormFieldApiResponseArray $fields;
 
     public string $id;
 

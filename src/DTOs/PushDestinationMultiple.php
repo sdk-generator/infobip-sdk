@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{PushDestinationMultipleAnd, PushDestinationMultipleOr};
+use \InfobipSDK\Collections\PushDestinationMultiple\{AndModel, OrModel};
 use \InfobipSDK\Enums\PushDestinationType;
 use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Models\DTO;
@@ -14,10 +14,10 @@ final class PushDestinationMultiple extends DTO
     public PushDestinationType $type;
 
     #[Wire('$and')]
-    public PushDestinationMultipleAnd $And;
+    public AndModel $And;
 
     #[Wire('$or')]
-    public PushDestinationMultipleOr $Or;
+    public OrModel $Or;
 
     public bool $targetOnlyPrimaryDevices;
 }

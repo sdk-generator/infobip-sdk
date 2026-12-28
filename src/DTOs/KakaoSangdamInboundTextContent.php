@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\KakaoSangdamInboundContentType;
-use \SDKRuntime\Attributes\{Length, Pattern};
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class KakaoSangdamInboundTextContent extends DTO
@@ -16,8 +16,9 @@ final class KakaoSangdamInboundTextContent extends DTO
 
     public string $extra;
 
+    #[Required]
     public string $sentAt;
 
-    #[Length(min: 0, max: 4000)]
+    #[Required, Length(min: 0, max: 4000)]
     public string $text;
 }

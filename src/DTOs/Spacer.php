@@ -3,14 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{ComponentType3, Spacing};
+use \InfobipSDK\Enums\Spacing;
+use \InfobipSDK\Enums\LineOa\Resource1\Logs\Get\ComponentType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class Spacer extends DTO
 {
     #[Required]
-    public ComponentType3 $type;
+    public ComponentType $type;
 
     public Spacing $size;
 }

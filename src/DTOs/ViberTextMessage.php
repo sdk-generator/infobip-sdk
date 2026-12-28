@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Viber\Resource1\Message\Text\Post\TextContent;
 use \InfobipSDK\Enums\Label;
 use \SDKRuntime\Attributes\{Length, Pattern, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
@@ -18,7 +19,7 @@ final class ViberTextMessage extends DTO
     public string $callbackData;
 
     #[Required]
-    public TextContent2 $content;
+    public TextContent $content;
 
     #[RequestOnly, Length(min: 0, max: 255)]
     public string $entityId;

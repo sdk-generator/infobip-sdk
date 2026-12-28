@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\InstagramDmMessageDestinations;
+use \InfobipSDK\Collections\ViberBotToDestinationArray;
+use \InfobipSDK\DTOs\Instagram\Resource1\Messages\Post\Webhooks;
 use \SDKRuntime\Attributes\{Discriminator, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,12 +14,12 @@ final class InstagramDmMessage extends DTO
     public InstagramDmOutboundCarouselContent|InstagramDmOutboundImageContent|InstagramDmOutboundRichCardContent|InstagramDmOutboundTextContent $content;
 
     #[Required]
-    public InstagramDmMessageDestinations $destinations;
+    public ViberBotToDestinationArray $destinations;
 
     public DefaultMessageOptions $options;
 
     #[Required]
     public string $sender;
 
-    public Webhooks8 $webhooks;
+    public Webhooks $webhooks;
 }

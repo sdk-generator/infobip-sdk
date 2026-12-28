@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MultiSelectSelectionInboundContentItems;
+use \InfobipSDK\Collections\FormSelectionItemInboundContentArray;
 use \InfobipSDK\Enums\FormSelectionInboundContentType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MultiSelectSelectionInboundContent extends DTO
@@ -13,12 +13,12 @@ final class MultiSelectSelectionInboundContent extends DTO
     #[Required]
     public FormSelectionInboundContentType $type;
 
-    #[Items(min: 1, max: 2147483647)]
-    public MultiSelectSelectionInboundContentItems $items;
+    #[Required, Length(min: 1, max: 2147483647)]
+    public FormSelectionItemInboundContentArray $items;
 
-    #[Length(min: 0, max: 20)]
+    #[Required, Length(min: 0, max: 20)]
     public string $pageIdentifier;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $subtitle;
 }

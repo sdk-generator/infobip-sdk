@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{FormElementDtoOptions, StringMap};
-use \InfobipSDK\Enums\ComponentType;
+use \InfobipSDK\Collections\{FormElementOptionDtoArray, StringMap};
+use \InfobipSDK\Enums\Forms\Resource1\Forms\Get\ComponentType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +25,7 @@ final class FormElementDto extends DTO
 
     public string $label;
 
-    public FormElementDtoOptions $options;
+    public FormElementOptionDtoArray $options;
 
     public string $personField;
 

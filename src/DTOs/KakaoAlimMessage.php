@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoAlimMessageDestinations;
-use \SDKRuntime\Attributes\{Discriminator, Items, Length, Required};
+use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
+use \InfobipSDK\DTOs\KakaoAlim\Resource1\Messages\Post\{MsisdnMessageFailoverOptions, Webhooks};
+use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class KakaoAlimMessage extends DTO
@@ -12,13 +13,13 @@ final class KakaoAlimMessage extends DTO
     #[Discriminator('type', ['TEMPLATE' => KakaoAlimOutboundTemplateContent::class]), Required]
     public KakaoAlimOutboundTemplateContent $content;
 
-    #[Required, Items(min: 1)]
-    public KakaoAlimMessageDestinations $destinations;
+    #[Required, Length(min: 1)]
+    public KakaoSangdamToDestinationArray $destinations;
 
-    public MsisdnMessageFailoverOptions2 $options;
+    public MsisdnMessageFailoverOptions $options;
 
     #[Required, Length(min: 1)]
     public string $sender;
 
-    public Webhooks5 $webhooks;
+    public Webhooks $webhooks;
 }

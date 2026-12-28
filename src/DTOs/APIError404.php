@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{APIError404Resources, APIError404Violations};
+use \InfobipSDK\Collections\{APIErrorResourcesArray, APIErrorViolationsArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -19,8 +19,8 @@ final class APIError404 extends DTO
     public string $errorCode;
 
     #[Required]
-    public APIError404Resources $resources;
+    public APIErrorResourcesArray $resources;
 
     #[Required]
-    public APIError404Violations $violations;
+    public APIErrorViolationsArray $violations;
 }

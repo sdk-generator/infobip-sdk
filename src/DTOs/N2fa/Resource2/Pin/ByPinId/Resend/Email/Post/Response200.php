@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\N2fa\Resource2\Pin\ByPinId\Resend\Email\Post;
 
-use \InfobipSDK\DTOs\EmailStatus2;
+use \InfobipSDK\DTOs\N2fa\Resource2\Pin\Email\Post\EmailStatus;
 use \SDKRuntime\Models\DTO;
 
 final class Response200 extends DTO
 {
-    public EmailStatus2 $emailStatus;
+    public EmailStatus $emailStatus;
 
     public string $pinId;
 

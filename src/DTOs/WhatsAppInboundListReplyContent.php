@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\Context;
 use \InfobipSDK\Enums\WhatsAppInboundContentType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
@@ -12,14 +13,14 @@ final class WhatsAppInboundListReplyContent extends DTO
     #[Required]
     public WhatsAppInboundContentType $type;
 
-    public Context4 $context;
+    public Context $context;
 
     #[Length(min: 0, max: 72)]
     public string $description;
 
-    #[Length(min: 0, max: 200)]
+    #[Required, Length(min: 0, max: 200)]
     public string $id;
 
-    #[Length(min: 0, max: 24)]
+    #[Required, Length(min: 0, max: 24)]
     public string $title;
 }

@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\V1TemplateStructureApiDataButtons;
-use \InfobipSDK\Enums\V1TemplateStructureApiDataType;
-use \SDKRuntime\Attributes\{Discriminator, Items, Length, Required, ResponseOnly};
+use \InfobipSDK\Collections\V1TemplateStructureApiData\Buttons;
+use \InfobipSDK\Enums\DefaultTemplateStructureApiDataType;
+use \SDKRuntime\Attributes\{Discriminator, Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
 final class V1TemplateStructureApiData extends DTO
@@ -13,8 +13,8 @@ final class V1TemplateStructureApiData extends DTO
     #[Required, Length(min: 1)]
     public string $body;
 
-    #[Items(min: 1, max: 3)]
-    public V1TemplateStructureApiDataButtons $buttons;
+    #[Length(min: 1, max: 3)]
+    public Buttons $buttons;
 
     #[Length(min: 0, max: 60)]
     public string $footer;
@@ -23,5 +23,5 @@ final class V1TemplateStructureApiData extends DTO
     public V1DocumentHeaderApiData|V1ImageHeaderApiData|V1LocationHeaderApiData|V1TextHeaderApiData|V1VideoHeaderApiData $header;
 
     #[ResponseOnly]
-    public V1TemplateStructureApiDataType $type;
+    public DefaultTemplateStructureApiDataType $type;
 }

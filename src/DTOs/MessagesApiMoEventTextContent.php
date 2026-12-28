@@ -12,9 +12,11 @@ final class MessagesApiMoEventTextContent extends DTO
     #[Required]
     public MessagesApiMoEventContentType $type;
 
+    #[Required]
     public string $cleanText;
 
     public string $keyword;
 
+    #[Required]
     public string $text;
 }

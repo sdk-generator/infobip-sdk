@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LineOaOutboundImagemapContentActions;
+use \InfobipSDK\Collections\LineOaOutboundImagemapContent\Actions;
 use \InfobipSDK\Enums\LineOaOutboundContentType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LineOaOutboundImagemapContent extends DTO
@@ -13,15 +13,16 @@ final class LineOaOutboundImagemapContent extends DTO
     #[Required]
     public LineOaOutboundContentType $type;
 
-    #[Items(min: 1, max: 50)]
-    public LineOaOutboundImagemapContentActions $actions;
+    #[Required, Length(min: 1, max: 50)]
+    public Actions $actions;
 
-    #[Length(min: 0, max: 400)]
+    #[Required, Length(min: 0, max: 400)]
     public string $altText;
 
+    #[Required]
     public BaseSize $baseSize;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $baseUrl;
 
     public Video $video;

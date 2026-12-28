@@ -12,5 +12,6 @@ final class TemplatePositionalBodyContent extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public Strings $placeholders;
 }

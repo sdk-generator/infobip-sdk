@@ -3,15 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    MergePersonV3DocsSchemaComputedAttributes, MergePersonV3DocsSchemaContactInformation,
-    MergePersonV3DocsSchemaCustomAttributes, Strings
-};
+use \InfobipSDK\Collections\{MergeContactInformationV3DocsSchemaArray, Strings};
+use \InfobipSDK\Collections\MergePersonV3DocsSchema\{ComputedAttributes, CustomAttributes};
 use \InfobipSDK\Enums\{OriginV3, PersonGenderV3, PersonTypeV3};
-use \SDKRuntime\Attributes\{Length, ResponseOnly, Schema};
+use \SDKRuntime\Attributes\{Length, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class MergePersonV3DocsSchema extends DTO
 {
     #[Length(min: 0, max: 256)]
@@ -23,9 +20,9 @@ final class MergePersonV3DocsSchema extends DTO
     public string $city;
 
     #[ResponseOnly]
-    public MergePersonV3DocsSchemaComputedAttributes $computedAttributes;
+    public ComputedAttributes $computedAttributes;
 
-    public MergePersonV3DocsSchemaContactInformation $contactInformation;
+    public MergeContactInformationV3DocsSchemaArray $contactInformation;
 
     #[Length(min: 0, max: 50)]
     public string $country;
@@ -39,7 +36,7 @@ final class MergePersonV3DocsSchema extends DTO
     #[ResponseOnly]
     public OriginV3 $createdFrom;
 
-    public MergePersonV3DocsSchemaCustomAttributes $customAttributes;
+    public CustomAttributes $customAttributes;
 
     #[Length(min: 0, max: 256)]
     public string $externalId;

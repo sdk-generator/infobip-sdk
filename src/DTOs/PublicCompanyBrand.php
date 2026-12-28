@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\NumberRegistration\Resource1\Brands\Get\Address;
 use \InfobipSDK\Enums\{BrandStage, BrandType, StockExchange, Vertical};
 use \SDKRuntime\Attributes\{Discriminator, Length, Pattern, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
@@ -33,7 +34,7 @@ final class PublicCompanyBrand extends DTO
     #[Required, Pattern(''), Length(min: 11, max: 100)]
     public string $website;
 
-    public Address2 $address;
+    public Address $address;
 
     #[Discriminator('type', ['DUNS' => DataUniversalNumberingSystemNumber::class, 'GIIN' => GlobalIntermediaryIdentificationNumber::class, 'LEI' => LegalEntityIdentifier::class])]
     public DataUniversalNumberingSystemNumber|GlobalIntermediaryIdentificationNumber|LegalEntityIdentifier $alternateBusinessId;
@@ -69,7 +70,7 @@ final class PublicCompanyBrand extends DTO
     #[Pattern('\\+?[1-9]\\d{1,14}'), Length(min: 3, max: 16)]
     public string $supportPhone;
 
-    #[Length(min: 0, max: 50)]
+    #[Required, Length(min: 0, max: 50)]
     public string $taxId;
 
     #[Length(min: 1, max: 2)]

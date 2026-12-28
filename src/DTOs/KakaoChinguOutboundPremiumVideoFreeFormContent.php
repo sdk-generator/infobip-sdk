@@ -23,5 +23,6 @@ final class KakaoChinguOutboundPremiumVideoFreeFormContent extends DTO
     #[Length(min: 0, max: 20)]
     public string $header;
 
+    #[Required]
     public FreeFormVideo $video;
 }

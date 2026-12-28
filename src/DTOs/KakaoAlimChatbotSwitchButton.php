@@ -14,9 +14,9 @@ final class KakaoAlimChatbotSwitchButton extends DTO
 
     public KakaoAlimButtonType $type;
 
-    #[RequestOnly, Length(min: 0, max: 50)]
+    #[RequestOnly, Required, Length(min: 0, max: 50)]
     public string $chatEvent;
 
-    #[RequestOnly, Length(min: 0, max: 50)]
+    #[RequestOnly, Required, Length(min: 0, max: 50)]
     public string $chatExtra;
 }

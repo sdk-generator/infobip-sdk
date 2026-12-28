@@ -3,22 +3,26 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AppleMfbOutboundListPickerContentImages;
+use \InfobipSDK\Collections\AppleMfb\Resource1\Events\Post\ImageArray;
 use \InfobipSDK\DTOs\AppleMfbOutboundListPickerContent\{ReceivedMessage, ReplyMessage};
-use \InfobipSDK\Enums\AppleMfbOutboundListPickerContentType;
-use \SDKRuntime\Attributes\Pattern;
+use \InfobipSDK\Enums\AppleMfbOutboundAppClipContentType;
+use \SDKRuntime\Attributes\{Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundListPickerContent extends DTO
 {
-    public AppleMfbOutboundListPickerContentType $type;
+    #[Required]
+    public AppleMfbOutboundAppClipContentType $type;
 
-    public AppleMfbOutboundListPickerContentImages $images;
+    public ImageArray $images;
 
+    #[Required]
     public ListPicker $listPicker;
 
+    #[Required]
     public ReceivedMessage $receivedMessage;
 
+    #[Required]
     public ReplyMessage $replyMessage;
 
     #[Pattern('^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$')]

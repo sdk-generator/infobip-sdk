@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PickerPageItems;
+use \InfobipSDK\Collections\PickerPageItemArray;
 use \InfobipSDK\Enums\FormPageType;
-use \SDKRuntime\Attributes\{Format, Items, Length, Range, Required};
+use \SDKRuntime\Attributes\{Format, Length, Range, Required};
 use \SDKRuntime\Models\DTO;
 
 final class PickerPage extends DTO
@@ -13,13 +13,13 @@ final class PickerPage extends DTO
     #[Required]
     public FormPageType $type;
 
-    #[Items(min: 1)]
-    public PickerPageItems $items;
+    #[Required, Length(min: 1)]
+    public PickerPageItemArray $items;
 
     #[Length(min: 0, max: 20)]
     public string $nextPageIdentifier;
 
-    #[Length(min: 0, max: 20)]
+    #[Required, Length(min: 0, max: 20)]
     public string $pageIdentifier;
 
     #[Length(min: 0, max: 200)]
@@ -30,7 +30,7 @@ final class PickerPage extends DTO
 
     public bool $submitForm;
 
-    #[Length(min: 0, max: 200)]
+    #[Required, Length(min: 0, max: 200)]
     public string $subtitle;
 
     #[Length(min: 0, max: 200)]

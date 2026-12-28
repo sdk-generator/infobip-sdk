@@ -3,17 +3,17 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\NumberResourceFilterCapabilities;
-use \InfobipSDK\Enums\NumberResourceFilterResourceType;
+use \InfobipSDK\Collections\NumberResourceFilter\Capabilities;
+use \InfobipSDK\Enums\AlphaResourceFilterResourceType;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class NumberResourceFilter extends DTO
 {
     #[Required]
-    public NumberResourceFilterResourceType $resourceType;
+    public AlphaResourceFilterResourceType $resourceType;
 
-    public NumberResourceFilterCapabilities $capabilities;
+    public Capabilities $capabilities;
 
     #[Pattern('^[A-Z]{2}$')]
     public string $countryCode;

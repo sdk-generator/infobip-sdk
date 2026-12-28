@@ -4,7 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{StringMap, Strings};
-use \InfobipSDK\Enums\{CallDirection, CallState, HangupSource2};
+use \InfobipSDK\DTOs\Calls\Resource1\Bulks\Post\Platform;
+use \InfobipSDK\Enums\{CallDirection, CallState};
+use \InfobipSDK\Enums\Calls\Resource1\Calls\History\Get\HangupSource;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -39,7 +41,7 @@ final class CallLog extends DTO
 
     public string $from;
 
-    public HangupSource2 $hangupSource;
+    public HangupSource $hangupSource;
 
     public bool $hasCameraVideo;
 
@@ -50,7 +52,7 @@ final class CallLog extends DTO
     #[Length(max: 128)]
     public string $parentCallId;
 
-    public Platform2 $platform;
+    public Platform $platform;
 
     public int $ringDuration;
 

@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageListBodySections;
+use \InfobipSDK\Collections\MessagesApiMessageListSectionArray;
 use \InfobipSDK\Enums\MessagesApiMessageBodyType;
-use \SDKRuntime\Attributes\{Items, Length, Pattern, Required};
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMessageListBody extends DTO
@@ -16,11 +16,11 @@ final class MessagesApiMessageListBody extends DTO
     #[Pattern('')]
     public string $imageUrl;
 
-    #[Items(min: 1)]
-    public MessagesApiMessageListBodySections $sections;
+    #[Required, Length(min: 1)]
+    public MessagesApiMessageListSectionArray $sections;
 
     public string $subtext;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

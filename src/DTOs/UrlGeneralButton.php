@@ -12,7 +12,7 @@ final class UrlGeneralButton extends DTO
     #[Required]
     public GeneralButtonType $type;
 
-    #[Length(min: 1, max: 8)]
+    #[Required, Length(min: 1, max: 8)]
     public string $name;
 
     #[Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1, max: 500)]

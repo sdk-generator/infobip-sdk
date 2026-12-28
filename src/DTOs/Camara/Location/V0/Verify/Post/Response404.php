@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\Location\V0\Verify\Post;
 
-use \InfobipSDK\Enums\Camara\Location\V0\Verify\Post\{Response404Code, Response404Message, Response404Status};
+use \InfobipSDK\Enums\Camara\KycMatch\V03\MatchModel\Post\Response404Status;
+use \InfobipSDK\Enums\Camara\Location\V0\Verify\Post\{Response404Code, Response404Message};
 use \SDKRuntime\Models\DTO;
 
 final class Response404 extends DTO

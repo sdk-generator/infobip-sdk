@@ -3,10 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    MachineDetectionAdvancedOnDetecting, MachineDetectionAdvancedOnHumanDetected,
-    MachineDetectionAdvancedOnMachineDetected, MachineDetectionAdvancedOnTimeout
-};
+use \InfobipSDK\Collections\MachineDetectionAdvanced\{OnDetecting, OnHumanDetected, OnMachineDetected, OnTimeout};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -15,14 +12,14 @@ final class MachineDetectionAdvanced extends DTO
     #[Required]
     public bool $answeringMachineDetection;
 
-    public MachineDetectionAdvancedOnDetecting $onDetecting;
+    public OnDetecting $onDetecting;
 
-    public MachineDetectionAdvancedOnHumanDetected $onHumanDetected;
+    public OnHumanDetected $onHumanDetected;
 
     #[Required]
-    public MachineDetectionAdvancedOnMachineDetected $onMachineDetected;
+    public OnMachineDetected $onMachineDetected;
 
-    public MachineDetectionAdvancedOnTimeout $onTimeout;
+    public OnTimeout $onTimeout;
 
     public AnsweringMachineDetectionOptions $options;
 }

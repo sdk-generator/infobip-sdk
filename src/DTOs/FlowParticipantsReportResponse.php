@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\FlowParticipantsReportResponseParticipants;
+use \InfobipSDK\Collections\AddFlowParticipantResultArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class FlowParticipantsReportResponse extends DTO
     public string $operationId;
 
     #[Required]
-    public FlowParticipantsReportResponseParticipants $participants;
+    public AddFlowParticipantResultArray $participants;
 }

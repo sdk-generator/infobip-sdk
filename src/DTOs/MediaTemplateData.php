@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MediaTemplateDataButtons;
+use \InfobipSDK\Collections\MediaTemplateButtonContentArray;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class MediaTemplateData extends DTO
     public MediaTemplateBodyContent $body;
 
     #[RequestOnly]
-    public MediaTemplateDataButtons $buttons;
+    public MediaTemplateButtonContentArray $buttons;
 
     #[RequestOnly]
     public MediaTemplateHeaderContent $header;

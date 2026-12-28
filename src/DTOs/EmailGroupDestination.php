@@ -3,20 +3,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{EmailGroupDestinationBcc, EmailGroupDestinationCc, EmailGroupDestinationTo};
+use \InfobipSDK\Collections\EmailToDestinationArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class EmailGroupDestination extends DTO
 {
-    public EmailGroupDestinationBcc $bcc;
+    public EmailToDestinationArray $bcc;
 
-    public EmailGroupDestinationCc $cc;
+    public EmailToDestinationArray $cc;
 
     public bool $preserveRecipients;
 
     public string $replyTo;
 
     #[Required]
-    public EmailGroupDestinationTo $to;
+    public EmailToDestinationArray $to;
 }

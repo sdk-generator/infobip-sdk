@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoAlimRequestMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\KakaoAlimMessageArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class KakaoAlimRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public KakaoAlimRequestMessages $messages;
+    #[Required, Length(min: 1)]
+    public KakaoAlimMessageArray $messages;
 
     public KakaoAlimMessageRequestOptions $options;
 }

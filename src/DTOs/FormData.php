@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\FormDataPages;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \InfobipSDK\Collections\FormData\Pages;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class FormData extends DTO
 {
-    #[Required, Items(min: 1)]
-    public FormDataPages $pages;
+    #[Required, Length(min: 1)]
+    public Pages $pages;
 
     public bool $private;
 

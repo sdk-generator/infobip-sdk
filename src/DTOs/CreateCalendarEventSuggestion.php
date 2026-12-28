@@ -15,16 +15,18 @@ final class CreateCalendarEventSuggestion extends DTO
     #[Length(min: 1, max: 500)]
     public string $description;
 
+    #[Required]
     public string $endTime;
 
-    #[Length(min: 1, max: 2024)]
+    #[Required, Length(min: 1, max: 2024)]
     public string $postbackData;
 
+    #[Required]
     public string $startTime;
 
-    #[Length(min: 1, max: 25)]
+    #[Required, Length(min: 1, max: 25)]
     public string $text;
 
-    #[Length(min: 1, max: 100)]
+    #[Required, Length(min: 1, max: 100)]
     public string $title;
 }

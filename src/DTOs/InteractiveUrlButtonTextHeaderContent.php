@@ -11,6 +11,6 @@ final class InteractiveUrlButtonTextHeaderContent extends DTO
     #[Required]
     public string $type;
 
-    #[Length(min: 1, max: 60)]
+    #[Required, Length(min: 1, max: 60)]
     public string $text;
 }

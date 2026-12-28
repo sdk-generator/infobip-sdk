@@ -12,15 +12,15 @@ final class LineOaOutboundLocationContent extends DTO
     #[Required]
     public LineOaOutboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $address;
 
-    #[Range(min: -90, max: 90)]
+    #[Required, Range(min: -90, max: 90)]
     public float $latitude;
 
-    #[Range(min: -180, max: 180)]
+    #[Required, Range(min: -180, max: 180)]
     public float $longitude;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $title;
 }

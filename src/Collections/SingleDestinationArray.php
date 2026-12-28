@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections;
+
+use \InfobipSDK\DTOs\SingleDestination;
+use \TypedArray\TypedCollection;
+
+final class SingleDestinationArray extends TypedCollection
+{
+    protected SingleDestination $type;
+}

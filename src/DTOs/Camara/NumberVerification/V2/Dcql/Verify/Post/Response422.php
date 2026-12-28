@@ -3,9 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\NumberVerification\V2\Dcql\Verify\Post;
 
-use \InfobipSDK\Enums\Camara\NumberVerification\V2\Dcql\Verify\Post\{
-    Response422Code, Response422Message, Response422Status
-};
+use \InfobipSDK\Enums\Camara\KycMatch\V03\MatchModel\Post\{Response422Code, Response422Message, Response422Status};
 use \SDKRuntime\Models\DTO;
 
 final class Response422 extends DTO

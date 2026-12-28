@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiIncomingMessageResponseResults;
+use \InfobipSDK\Collections\MessagesApiIncomingMessageResponse\Results;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class MessagesApiIncomingMessageResponse extends DTO
     public int $pendingMessageCount;
 
     #[Required]
-    public MessagesApiIncomingMessageResponseResults $results;
+    public Results $results;
 }

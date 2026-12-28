@@ -3,20 +3,20 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{PersonMemorySearchApiResponseCurrentFacts, PersonMemorySearchApiResponseResults};
+use \InfobipSDK\Collections\{InteractionFactApiResponseArray, ScoredInteractionMemoryApiResponseArray};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class PersonMemorySearchApiResponse extends DTO
 {
     #[Required]
-    public PersonMemorySearchApiResponseCurrentFacts $currentFacts;
+    public InteractionFactApiResponseArray $currentFacts;
 
     #[Required]
     public bool $expandedSearch;
 
     #[Required]
-    public PersonMemorySearchApiResponseResults $results;
+    public ScoredInteractionMemoryApiResponseArray $results;
 
     public ?TimeRangeApiResponse $searchedTimeRange;
 }

@@ -16,6 +16,6 @@ final class MessagesApiMessageDocumentBody extends DTO
 
     public string $text;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $url;
 }

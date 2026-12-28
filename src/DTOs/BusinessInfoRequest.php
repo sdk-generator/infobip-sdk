@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Enums\BusinessVertical;
-use \SDKRuntime\Attributes\{Items, Length, Pattern};
+use \SDKRuntime\Attributes\{Length, Pattern};
 use \SDKRuntime\Models\DTO;
 
 final class BusinessInfoRequest extends DTO
@@ -27,6 +27,6 @@ final class BusinessInfoRequest extends DTO
 
     public BusinessVertical $vertical;
 
-    #[Items(min: 0, max: 2)]
+    #[Length(min: 0, max: 2)]
     public Strings $websites;
 }

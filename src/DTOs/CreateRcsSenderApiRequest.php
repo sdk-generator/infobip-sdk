@@ -3,9 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    CreateRcsSenderApiRequestEmails, CreateRcsSenderApiRequestPhones, CreateRcsSenderApiRequestWebsites
-};
+use \InfobipSDK\Collections\WebsiteWebAddressArray;
+use \InfobipSDK\Collections\Rcs\Resource1\Senders\Post\{EmailArray, PhoneArray};
 use \InfobipSDK\Enums\{HostingRegion, RcsSenderBillingCategory, RcsUseCase};
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
@@ -30,7 +29,7 @@ final class CreateRcsSenderApiRequest extends DTO
     #[Required, Length(min: 1, max: 40)]
     public string $displayName;
 
-    public CreateRcsSenderApiRequestEmails $emails;
+    public EmailArray $emails;
 
     #[Required]
     public HostingRegion $hostingRegion;
@@ -38,7 +37,7 @@ final class CreateRcsSenderApiRequest extends DTO
     #[Required, Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1, max: 2048)]
     public string $logoUrl;
 
-    public CreateRcsSenderApiRequestPhones $phones;
+    public PhoneArray $phones;
 
     public PlatformParameters $platform;
 
@@ -54,5 +53,5 @@ final class CreateRcsSenderApiRequest extends DTO
     #[Required]
     public RcsUseCase $useCase;
 
-    public CreateRcsSenderApiRequestWebsites $websites;
+    public WebsiteWebAddressArray $websites;
 }

@@ -12,6 +12,7 @@ final class MessagesApiMessageTimePickerBody extends DTO
     #[Required]
     public MessagesApiMessageBodyType $type;
 
+    #[Required]
     public MessagesApiMessageTimePickerEvent $event;
 
     #[Pattern('')]
@@ -19,6 +20,6 @@ final class MessagesApiMessageTimePickerBody extends DTO
 
     public string $subtext;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

@@ -14,6 +14,6 @@ final class TikTokOutboundTextContent extends DTO
 
     public string $replyToMessageId;
 
-    #[Length(min: 0, max: 6000)]
+    #[Required, Length(min: 0, max: 6000)]
     public string $text;
 }

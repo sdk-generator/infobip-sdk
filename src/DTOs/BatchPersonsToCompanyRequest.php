@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\BatchPersonsToCompanyRequestPeople;
+use \InfobipSDK\Collections\PersonsToCompanyEntryArray;
 use \SDKRuntime\Models\DTO;
 
 final class BatchPersonsToCompanyRequest extends DTO
 {
-    public BatchPersonsToCompanyRequestPeople $people;
+    public PersonsToCompanyEntryArray $people;
 }

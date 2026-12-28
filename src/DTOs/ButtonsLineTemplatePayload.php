@@ -3,9 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ButtonsLineTemplatePayloadActions;
-use \InfobipSDK\Enums\{AspectRatio, ImageSize, LineTemplatePayloadType};
-use \SDKRuntime\Attributes\{Discriminator, Items, Length, Pattern, Required};
+use \InfobipSDK\Collections\ButtonsLineTemplatePayload\Actions;
+use \InfobipSDK\DTOs\LineOa\Resource1\Logs\Get\{MessageAction, PostbackAction, UriAction};
+use \InfobipSDK\Enums\{AspectRatio, LineTemplatePayloadType};
+use \InfobipSDK\Enums\LineOa\Resource1\Logs\Get\ImageSize;
+use \SDKRuntime\Attributes\{Discriminator, Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ButtonsLineTemplatePayload extends DTO
@@ -13,11 +15,11 @@ final class ButtonsLineTemplatePayload extends DTO
     #[Required]
     public LineTemplatePayloadType $type;
 
-    #[Items(min: 1, max: 4)]
-    public ButtonsLineTemplatePayloadActions $actions;
+    #[Required, Length(min: 1, max: 4)]
+    public Actions $actions;
 
-    #[Discriminator('type', ['CAMERA' => CameraAction::class, 'CAMERAROLL' => CameraRollAction::class, 'DATETIMEPICKER' => DatetimePickerAction::class, 'LOCATION' => LocationAction::class, 'MESSAGE' => MessageAction2::class, 'POSTBACK' => PostbackAction2::class, 'URI' => UriAction2::class])]
-    public CameraAction|CameraRollAction|DatetimePickerAction|LocationAction|MessageAction2|PostbackAction2|UriAction2 $defaultAction;
+    #[Discriminator('type', ['CAMERA' => CameraAction::class, 'CAMERAROLL' => CameraRollAction::class, 'DATETIMEPICKER' => DatetimePickerAction::class, 'LOCATION' => LocationAction::class, 'MESSAGE' => MessageAction::class, 'POSTBACK' => PostbackAction::class, 'URI' => UriAction::class])]
+    public CameraAction|CameraRollAction|DatetimePickerAction|LocationAction|MessageAction|PostbackAction|UriAction $defaultAction;
 
     public AspectRatio $imageAspectRatio;
 
@@ -26,7 +28,7 @@ final class ButtonsLineTemplatePayload extends DTO
 
     public ImageSize $imageSize;
 
-    #[Length(min: 0, max: 160)]
+    #[Required, Length(min: 0, max: 160)]
     public string $text;
 
     #[Length(min: 0, max: 1000)]

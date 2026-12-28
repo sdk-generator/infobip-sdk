@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CreateCatalogItemDtoValues;
+use \InfobipSDK\Collections\CreateCatalogValueDtoArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class CreateCatalogItemDto extends DTO
 {
     #[Required]
-    public CreateCatalogItemDtoValues $values;
+    public CreateCatalogValueDtoArray $values;
 }

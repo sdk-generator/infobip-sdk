@@ -3,13 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\AppleMfbOutboundVideoContentType;
-use \SDKRuntime\Attributes\{Length, Pattern};
+use \InfobipSDK\Enums\AppleMfbOutboundAppClipContentType;
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundVideoContent extends DTO
 {
-    public AppleMfbOutboundVideoContentType $type;
+    #[Required]
+    public AppleMfbOutboundAppClipContentType $type;
 
     #[Length(min: 0, max: 3500)]
     public string $caption;
@@ -17,6 +18,6 @@ final class AppleMfbOutboundVideoContent extends DTO
     #[Length(min: 0, max: 3500)]
     public string $header;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $url;
 }

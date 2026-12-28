@@ -3,14 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    QueryAiAssistantApiResponseContextOriginalContexts, QueryAiAssistantApiResponseContextRerankedContexts
-};
+use \InfobipSDK\Collections\QueryAiAssistantApiResponseContextChunkArray;
 use \SDKRuntime\Models\DTO;
 
 final class QueryAiAssistantApiResponseContext extends DTO
 {
-    public QueryAiAssistantApiResponseContextOriginalContexts $originalContexts;
+    public QueryAiAssistantApiResponseContextChunkArray $originalContexts;
 
-    public QueryAiAssistantApiResponseContextRerankedContexts $rerankedContexts;
+    public QueryAiAssistantApiResponseContextChunkArray $rerankedContexts;
 }

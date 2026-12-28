@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Language2;
+use \InfobipSDK\Enums\Whatsapp\Resource1\Senders\BySender\Templates\Get\Language;
 use \SDKRuntime\Attributes\{Discriminator, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -20,7 +20,7 @@ final class TemplateUpdatePushEvent extends DTO
     public string $messageTemplateId;
 
     #[Required]
-    public Language2 $messageTemplateLanguage;
+    public Language $messageTemplateLanguage;
 
     #[Required]
     public string $messageTemplateName;

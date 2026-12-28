@@ -3,14 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\GetApiKeysResponseApiKeys;
+use \InfobipSDK\Collections\ApiKeyArray;
+use \InfobipSDK\DTOs\Settings\Resource2\ApiKeys\Get\PagingResponse;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class GetApiKeysResponse extends DTO
 {
-    public GetApiKeysResponseApiKeys $apiKeys;
+    public ApiKeyArray $apiKeys;
 
     #[Required]
-    public PagingResponse2 $paging;
+    public PagingResponse $paging;
 }

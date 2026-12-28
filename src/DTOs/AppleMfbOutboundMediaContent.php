@@ -4,14 +4,15 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\AppleMfbOutboundMediaContentType;
-use \SDKRuntime\Attributes\Items;
+use \InfobipSDK\Enums\AppleMfbOutboundAppClipContentType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundMediaContent extends DTO
 {
-    public AppleMfbOutboundMediaContentType $type;
+    #[Required]
+    public AppleMfbOutboundAppClipContentType $type;
 
-    #[Items(min: 1)]
+    #[Required, Length(min: 1)]
     public Strings $urls;
 }

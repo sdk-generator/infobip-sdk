@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveOmniFailoverInboundMessages\Post\Price;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +16,7 @@ final class InboundMessageBase extends DTO
     public string $messageId;
 
     #[RequestOnly]
-    public Price4 $price;
+    public Price $price;
 
     #[RequestOnly]
     public string $receivedAt;

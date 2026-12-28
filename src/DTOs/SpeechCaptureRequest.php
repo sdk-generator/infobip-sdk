@@ -4,11 +4,11 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Enums\{Language, SpeechCaptureRequestProvider};
-use \SDKRuntime\Attributes\{Format, Pattern, Range, Required, Schema};
+use \InfobipSDK\Enums\SpeechCaptureRequestProvider;
+use \InfobipSDK\Enums\Calls\Resource1\Calls\ByCallId\Capture\Speech\Post\Language;
+use \SDKRuntime\Attributes\{Format, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"keyPhrases":{"uniqueItems":true}}}')]
 final class SpeechCaptureRequest extends DTO
 {
     public bool $advancedFormatting;

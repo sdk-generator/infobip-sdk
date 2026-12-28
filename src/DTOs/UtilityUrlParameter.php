@@ -12,6 +12,6 @@ final class UtilityUrlParameter extends DTO
     #[Required]
     public UtilityButtonParameterType $type;
 
-    #[Length(min: 0, max: 2048)]
+    #[Required, Length(min: 0, max: 2048)]
     public string $url;
 }

@@ -3,17 +3,18 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LiveChatOutboundButtonContentButtonPayloads;
+use \InfobipSDK\Collections\LiveChatOutboundButtonPayloadArray;
 use \InfobipSDK\Enums\LiveChatOutboundContentType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LiveChatOutboundButtonContent extends DTO
 {
     public LiveChatOutboundContentType $type;
 
-    public LiveChatOutboundButtonContentButtonPayloads $buttonPayloads;
+    public LiveChatOutboundButtonPayloadArray $buttonPayloads;
 
+    #[Required]
     public string $text;
 
     #[Length(min: 0, max: 800)]

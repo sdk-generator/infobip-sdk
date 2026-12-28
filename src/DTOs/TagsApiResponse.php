@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TagsApiResponseTags;
+use \InfobipSDK\Collections\TagApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class TagsApiResponse extends DTO
 {
     public Pagination $pagination;
 
-    public TagsApiResponseTags $tags;
+    public TagApiResponseArray $tags;
 }

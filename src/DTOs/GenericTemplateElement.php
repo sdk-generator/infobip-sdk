@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\GenericTemplateElementButtons;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \InfobipSDK\Collections\GenericTemplateElement\Buttons;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class GenericTemplateElement extends DTO
 {
-    #[Items(min: 0, max: 3)]
-    public GenericTemplateElementButtons $buttons;
+    #[Length(min: 0, max: 3)]
+    public Buttons $buttons;
 
     public DefaultAction $defaultAction;
 

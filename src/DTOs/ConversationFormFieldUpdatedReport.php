@@ -14,5 +14,6 @@ final class ConversationFormFieldUpdatedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public FormFieldUpdatedEventPayload $payload;
 }

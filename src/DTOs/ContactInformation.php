@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ContactInformationEmails, ContactInformationPhones, ContactInformationPush};
+use \InfobipSDK\Collections\{ContactInformationEmailArray, ContactInformationPhoneArray, PushApiInstanceArray};
 use \SDKRuntime\Models\DTO;
 
 final class ContactInformation extends DTO
 {
-    public ContactInformationEmails $emails;
+    public ContactInformationEmailArray $emails;
 
-    public ContactInformationPhones $phones;
+    public ContactInformationPhoneArray $phones;
 
-    public ContactInformationPush $push;
+    public PushApiInstanceArray $push;
 }

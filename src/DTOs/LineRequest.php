@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LineRequestMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\LineMessageArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LineRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public LineRequestMessages $messages;
+    #[Required, Length(min: 1)]
+    public LineMessageArray $messages;
 
     public LineMessageRequestOptions $options;
 }

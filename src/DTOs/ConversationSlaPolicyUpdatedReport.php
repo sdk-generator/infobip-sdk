@@ -14,5 +14,6 @@ final class ConversationSlaPolicyUpdatedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public SlaPolicyUpdatedEventPayload $payload;
 }

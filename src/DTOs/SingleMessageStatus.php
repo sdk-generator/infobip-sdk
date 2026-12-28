@@ -8,6 +8,8 @@ use \SDKRuntime\Models\DTO;
 
 final class SingleMessageStatus extends DTO
 {
+    public string $action;
+
     public string $description;
 
     #[Format('int32')]

@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ConferenceRecordingLogCallRecordings, ConferenceRecordingLogComposedFiles};
+use \InfobipSDK\Collections\{PublicCallRecordingArray, PublicRecordingFileArray};
 use \SDKRuntime\Models\DTO;
 
 final class ConferenceRecordingLog extends DTO
 {
-    public ConferenceRecordingLogCallRecordings $callRecordings;
+    public PublicCallRecordingArray $callRecordings;
 
-    public ConferenceRecordingLogComposedFiles $composedFiles;
+    public PublicRecordingFileArray $composedFiles;
 }

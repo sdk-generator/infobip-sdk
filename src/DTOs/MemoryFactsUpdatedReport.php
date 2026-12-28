@@ -15,5 +15,6 @@ final class MemoryFactsUpdatedReport extends DTO
     #[Required]
     public MemoryFactsUpdatedReportType $type;
 
+    #[Required]
     public MemoryFactsUpdatedPayload $payload;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RcsSenderLaunchStatusEventCoverage;
+use \InfobipSDK\Collections\CountryCoverageArray;
 use \InfobipSDK\Enums\RcsSenderStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -11,7 +11,7 @@ use \SDKRuntime\Models\DTO;
 final class RcsSenderLaunchStatusEvent extends DTO
 {
     #[Required]
-    public RcsSenderLaunchStatusEventCoverage $coverage;
+    public CountryCoverageArray $coverage;
 
     #[Required]
     public string $event;

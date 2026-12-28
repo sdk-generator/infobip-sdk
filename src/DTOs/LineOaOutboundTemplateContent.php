@@ -12,9 +12,9 @@ final class LineOaOutboundTemplateContent extends DTO
     #[Required]
     public LineOaOutboundContentType $type;
 
-    #[Length(min: 0, max: 400)]
+    #[Required, Length(min: 0, max: 400)]
     public string $altText;
 
-    #[Discriminator('type', ['BUTTONS' => ButtonsLineTemplatePayload::class, 'CAROUSEL' => CarouselLineTemplatePayload::class, 'CONFIRM' => ConfirmLineTemplatePayload::class, 'IMAGE_CAROUSEL' => ImageCarouselLineTemplatePayload::class])]
+    #[Discriminator('type', ['BUTTONS' => ButtonsLineTemplatePayload::class, 'CAROUSEL' => CarouselLineTemplatePayload::class, 'CONFIRM' => ConfirmLineTemplatePayload::class, 'IMAGE_CAROUSEL' => ImageCarouselLineTemplatePayload::class]), Required]
     public ButtonsLineTemplatePayload|CarouselLineTemplatePayload|ConfirmLineTemplatePayload|ImageCarouselLineTemplatePayload $template;
 }

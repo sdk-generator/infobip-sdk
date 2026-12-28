@@ -4,16 +4,16 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\CardActionType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class URLCardAction extends DTO
 {
     public CardActionType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $postbackData;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $title;
 }

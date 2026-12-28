@@ -3,15 +3,17 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{ComponentType2, Gravity, Height, Position2};
-use \SDKRuntime\Attributes\{Discriminator, Format, Range};
+use \InfobipSDK\DTOs\Line\Resource1\Messages\Post\{MessageAction, PostbackAction, UriAction};
+use \InfobipSDK\Enums\{Gravity, Position};
+use \InfobipSDK\Enums\Line\Resource1\Messages\Post\{ComponentType, Height};
+use \SDKRuntime\Attributes\{Discriminator, Format, Range, Required};
 use \SDKRuntime\Models\DTO;
 
 final class Button extends DTO
 {
-    public ComponentType2 $type;
+    public ComponentType $type;
 
-    #[Discriminator('type', ['MESSAGE' => MessageAction::class, 'POSTBACK' => PostbackAction::class, 'URI' => UriAction::class])]
+    #[Discriminator('type', ['MESSAGE' => MessageAction::class, 'POSTBACK' => PostbackAction::class, 'URI' => UriAction::class]), Required]
     public MessageAction|PostbackAction|UriAction $action;
 
     public string $color;
@@ -33,7 +35,7 @@ final class Button extends DTO
 
     public string $offsetTop;
 
-    public Position2 $position;
+    public Position $position;
 
     public Style $style;
 }

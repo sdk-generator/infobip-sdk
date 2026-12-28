@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\TikTokInboundContentType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class TikTokInboundReferralAdContent extends DTO
@@ -17,7 +17,7 @@ final class TikTokInboundReferralAdContent extends DTO
 
     public string $advertiserId;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $conversationId;
 
     public string $embedUrl;

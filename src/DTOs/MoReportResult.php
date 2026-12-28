@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MoReportResultCustomPayload;
+use \InfobipSDK\Collections\MoReportResult\CustomPayload;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -19,7 +19,7 @@ final class MoReportResult extends DTO
     #[Required]
     public string $cleanText;
 
-    public MoReportResultCustomPayload $customPayload;
+    public CustomPayload $customPayload;
 
     #[Required]
     public string $from;

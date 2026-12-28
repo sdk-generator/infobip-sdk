@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ButtonType;
-use \SDKRuntime\Attributes\Length;
+use \InfobipSDK\Enums\KakaoAlim\Resource1\Logs\Get\ButtonType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ChatbotSwitchButton extends DTO
@@ -17,6 +17,6 @@ final class ChatbotSwitchButton extends DTO
     #[Length(min: 0, max: 50)]
     public string $chatExtra;
 
-    #[Length(min: 0, max: 28)]
+    #[Required, Length(min: 0, max: 28)]
     public string $name;
 }

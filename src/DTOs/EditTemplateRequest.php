@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\EditTemplateRequestParams;
+use \InfobipSDK\Collections\TemplateParameterArray;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class EditTemplateRequest extends DTO
     #[Length(min: 0, max: 400)]
     public string $note;
 
-    public EditTemplateRequestParams $params;
+    public TemplateParameterArray $params;
 
     #[Discriminator('type', ['AUTHENTICATION' => AuthenticationTemplate::class, 'CUSTOM' => CustomTemplate::class, 'PAYMENT_REQUEST' => PaymentRequestTemplate::class, 'SERVICE_REVIEW' => ServiceReviewTemplate::class, 'VOUCHER' => VoucherTemplate::class]), Required]
     public AuthenticationTemplate|CustomTemplate|PaymentRequestTemplate|ServiceReviewTemplate|VoucherTemplate $templateContent;

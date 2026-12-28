@@ -27,7 +27,7 @@ Infobip's OpenAPI example for `POST /ccaas/1/working-hours` places `startTime`, 
 Given a decoded request object `$data` with a complete week and a configured `$connector`, edit the hours in minutes from midnight. The permitted range is 0 through 1440.
 
 ```php
-use \InfobipSDK\Api\Ccaas1WorkingHoursApi;
+use \InfobipSDK\Api\Ccaas\Resource1\WorkingHoursApi;
 use \InfobipSDK\DTOs\WorkingHoursApiRequest;
 
 $hours = WorkingHoursApiRequest::hydrate($data);
@@ -35,7 +35,7 @@ $hours->workWeek->MONDAY->startTime = 480;
 $hours->workWeek->MONDAY->endTime = 1020;
 $hours->workWeek->SUNDAY->enabled = false;
 
-$created = Ccaas1WorkingHoursApi::post($hours, $connector);
+$created = WorkingHoursApi::post($hours, $connector);
 ```
 
 `patchById()` and `putById()` also accept a complete `WorkingHoursApiRequest`. Disabling a day keeps its start and end times in the payload.

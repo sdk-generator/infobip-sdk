@@ -3,21 +3,26 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    AppleMfbInboundCustomInteractiveContentAttachments, AppleMfbInboundCustomInteractiveContentUrlData
-};
-use \InfobipSDK\Enums\AppleMfbInboundCustomInteractiveContentType;
+use \InfobipSDK\Collections\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\{AttachmentArray, ParameterArray};
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundCustomInteractiveContent extends DTO
 {
-    public AppleMfbInboundCustomInteractiveContentType $type;
+    #[Required]
+    public AppleMfbInboundAuthContentType $type;
 
-    public AppleMfbInboundCustomInteractiveContentAttachments $attachments;
+    #[Required]
+    public AttachmentArray $attachments;
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 
+    #[Required]
     public string $sessionIdentifier;
 
-    public AppleMfbInboundCustomInteractiveContentUrlData $urlData;
+    #[Required]
+    public ParameterArray $urlData;
 }

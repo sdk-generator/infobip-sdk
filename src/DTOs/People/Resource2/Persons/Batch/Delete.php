@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\People\Resource2\Persons\Batch;
 
-use \InfobipSDK\Collections\BatchDeleteRequest2People;
+use \InfobipSDK\Collections\People\Resource2\Persons\Batch\Delete\BatchDeleteEntryArray;
 use \SDKRuntime\Models\DTO;
 
 final class Delete extends DTO
 {
-    public BatchDeleteRequest2People $people;
+    public BatchDeleteEntryArray $people;
 }

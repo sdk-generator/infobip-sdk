@@ -14,5 +14,6 @@ final class PersonDeletedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public PersonDeletedPayload $payload;
 }

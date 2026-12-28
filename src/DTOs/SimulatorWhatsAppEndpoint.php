@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
 use \InfobipSDK\Enums\SimulatorCallEndpointType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class SimulatorWhatsAppEndpoint extends DTO
@@ -14,6 +14,6 @@ final class SimulatorWhatsAppEndpoint extends DTO
 
     public StringMap $customData;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $from;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SssRequestV2Priorities;
+use \InfobipSDK\Collections\Provisioning\Resource2\SendingStrategies\Get\PriorityArray;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class SssRequestV2 extends DTO
 
     public Platform $platform;
 
-    public SssRequestV2Priorities $priorities;
+    public PriorityArray $priorities;
 
     public bool $useGeolocatedSender;
 

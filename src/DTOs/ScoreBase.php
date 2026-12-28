@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Channel;
+use \InfobipSDK\Enums\Vocalize\Resource2\Scores\Put\Channel;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

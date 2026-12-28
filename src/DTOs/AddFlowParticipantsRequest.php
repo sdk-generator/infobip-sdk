@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AddFlowParticipantsRequestParticipants;
+use \InfobipSDK\Collections\FlowParticipantArray;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class AddFlowParticipantsRequest extends DTO
     public string $notifyUrl;
 
     #[Required]
-    public AddFlowParticipantsRequestParticipants $participants;
+    public FlowParticipantArray $participants;
 
     public bool $skipMergeDuplicates;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ApiRequestErrorDetailsValidationErrors;
+use \InfobipSDK\Collections\ApiRequestErrorDetails\ValidationErrors;
 use \SDKRuntime\Models\DTO;
 
 final class ApiRequestErrorDetails extends DTO
@@ -12,5 +12,5 @@ final class ApiRequestErrorDetails extends DTO
 
     public string $text;
 
-    public ApiRequestErrorDetailsValidationErrors $validationErrors;
+    public ValidationErrors $validationErrors;
 }

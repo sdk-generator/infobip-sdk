@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\ZaloInboundContentType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ZaloInboundGifContent extends DTO
@@ -13,6 +13,6 @@ final class ZaloInboundGifContent extends DTO
 
     public string $thumbnail;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $url;
 }

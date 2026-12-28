@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\DestinationType;
-use \SDKRuntime\Attributes\{Length, Pattern};
+use \InfobipSDK\Enums\CallLink\Resource1\Links\Get\DestinationType;
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class WebRtcDestination extends DTO
@@ -15,6 +15,6 @@ final class WebRtcDestination extends DTO
 
     public HangupRestriction $hangupRestriction;
 
-    #[Pattern('^[\\p{L}\\p{N}\\-_+=/.]{3,64}$'), Length(min: 1)]
+    #[Required, Pattern('^[\\p{L}\\p{N}\\-_+=/.]{3,64}$'), Length(min: 1)]
     public string $identity;
 }

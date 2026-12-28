@@ -16,11 +16,13 @@ final class MessagesApiMessageOrderStatusBody extends DTO
 
     public string $description;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $id;
 
+    #[Required]
     public MessagesApiMessageOrderStatusOrderStatus $orderStatus;
 
+    #[Required]
     public MessagesApiMessageOrderStatusOrderType $orderType;
 
     public string $title;

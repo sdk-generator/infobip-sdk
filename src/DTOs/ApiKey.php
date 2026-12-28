@@ -3,11 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ApiKeyPlatform, Strings};
-use \SDKRuntime\Attributes\{Required, Schema};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\Settings\Resource2\ApiKeys\Get\PlatformArray;
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"permissions":{"uniqueItems":true},"scopeGuids":{"uniqueItems":true}}}')]
 final class ApiKey extends DTO
 {
     public string $accountId;
@@ -25,7 +25,7 @@ final class ApiKey extends DTO
 
     public Strings $permissions;
 
-    public ApiKeyPlatform $platform;
+    public PlatformArray $platform;
 
     public Strings $scopeGuids;
 

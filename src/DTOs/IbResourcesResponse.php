@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\IbResourcesResponseResults;
+use \InfobipSDK\Collections\IbResourcesResponse\Results;
 use \SDKRuntime\Models\DTO;
 
 final class IbResourcesResponse extends DTO
 {
-    public PageInfo4 $paging;
+    public ProvisioningPageInfo $paging;
 
-    public IbResourcesResponseResults $results;
+    public Results $results;
 }

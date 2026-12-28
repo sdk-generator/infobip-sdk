@@ -3,15 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoAlimDataButtons;
-use \InfobipSDK\Enums\TimeUnit2;
+use \InfobipSDK\Collections\KakaoAlimData\Buttons;
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
 final class KakaoAlimData extends DTO
 {
     #[RequestOnly]
-    public KakaoAlimDataButtons $buttons;
+    public Buttons $buttons;
 
     #[RequestOnly]
     public string $groupKey;
@@ -29,5 +29,5 @@ final class KakaoAlimData extends DTO
     public int $validityPeriod;
 
     #[RequestOnly]
-    public TimeUnit2 $validityPeriodTimeUnit;
+    public TimeUnit $validityPeriodTimeUnit;
 }

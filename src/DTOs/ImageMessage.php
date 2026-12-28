@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Whatsapp\Resource1\Message\Image\Post\ImageContent;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +16,7 @@ final class ImageMessage extends DTO
     public string $callbackData;
 
     #[Required]
-    public ImageContent2 $content;
+    public ImageContent $content;
 
     public MessageContext $context;
 

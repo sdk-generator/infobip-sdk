@@ -14,5 +14,6 @@ final class ConversationAgentStatusChangedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public AgentStatusChanged $payload;
 }

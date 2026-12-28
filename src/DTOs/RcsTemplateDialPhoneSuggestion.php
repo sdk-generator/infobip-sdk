@@ -12,12 +12,12 @@ final class RcsTemplateDialPhoneSuggestion extends DTO
     #[Required]
     public RcsTemplateSuggestionType $type;
 
-    #[Pattern('^\\+?[0-9]\\d{1,14}$')]
+    #[Required, Pattern('^\\+?[0-9]\\d{1,14}$')]
     public string $phoneNumber;
 
-    #[Length(min: 1, max: 2048)]
+    #[Required, Length(min: 1, max: 2048)]
     public string $postbackData;
 
-    #[Length(min: 1, max: 25)]
+    #[Required, Length(min: 1, max: 25)]
     public string $text;
 }

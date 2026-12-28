@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\UpdateOverrideItemRequestSensitivity;
+use \InfobipSDK\Enums\BlockingConfigSensitivity;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -14,5 +14,5 @@ final class UpdateOverrideItemRequest extends DTO
 
     public bool $enabled;
 
-    public UpdateOverrideItemRequestSensitivity $sensitivity;
+    public BlockingConfigSensitivity $sensitivity;
 }

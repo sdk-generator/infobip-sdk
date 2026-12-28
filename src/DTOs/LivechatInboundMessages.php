@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LivechatInboundMessagesResults;
+use \InfobipSDK\Collections\LivechatInboundMessageArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class LivechatInboundMessages extends DTO
     public int $pendingMessageCount;
 
     #[Required]
-    public LivechatInboundMessagesResults $results;
+    public LivechatInboundMessageArray $results;
 }

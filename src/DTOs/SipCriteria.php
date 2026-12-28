@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SipCriteriaHeaders;
+use \InfobipSDK\Collections\SipHeaderArray;
 use \InfobipSDK\Enums\CriteriaType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -13,7 +13,7 @@ final class SipCriteria extends DTO
     #[Required]
     public CriteriaType $type;
 
-    public SipCriteriaHeaders $headers;
+    public SipHeaderArray $headers;
 
     public string $sipTrunkId;
 

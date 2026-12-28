@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class InteractiveOrderUPIPayUPaymentDetails extends DTO
@@ -12,21 +12,21 @@ final class InteractiveOrderUPIPayUPaymentDetails extends DTO
     #[Required]
     public string $type;
 
-    #[Items(min: 0, max: 5)]
+    #[Length(min: 0, max: 5)]
     public Strings $callbackData;
 
-    #[Length(min: 1, max: 50)]
+    #[Required, Length(min: 1, max: 50)]
     public string $customerEmail;
 
-    #[Length(min: 1, max: 60)]
+    #[Required, Length(min: 1, max: 60)]
     public string $customerFirstName;
 
     #[Length(min: 0, max: 20)]
     public string $customerLastName;
 
-    #[Length(min: 1, max: 25)]
+    #[Required, Length(min: 1, max: 25)]
     public string $id;
 
-    #[Length(min: 1, max: 100)]
+    #[Required, Length(min: 1, max: 100)]
     public string $productDescription;
 }

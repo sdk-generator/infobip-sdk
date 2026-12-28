@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Messages\Get\RegionalOptions;
 use \InfobipSDK\Enums\PinType;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
@@ -25,7 +26,7 @@ final class SmsOrVoiceMessage extends DTO
 
     public PinType $pinType;
 
-    public RegionalOptions15 $regional;
+    public RegionalOptions $regional;
 
     public string $repeatDTMF;
 

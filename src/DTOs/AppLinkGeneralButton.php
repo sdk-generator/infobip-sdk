@@ -12,7 +12,7 @@ final class AppLinkGeneralButton extends DTO
     #[Required]
     public GeneralButtonType $type;
 
-    #[Length(min: 1, max: 8)]
+    #[Required, Length(min: 1, max: 8)]
     public string $name;
 
     #[Length(min: 1, max: 500)]

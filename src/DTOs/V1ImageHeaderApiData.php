@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\V1ImageHeaderApiDataFormat;
+use \InfobipSDK\Enums\V1DocumentHeaderApiDataFormat;
 use \SDKRuntime\Models\DTO;
 
 final class V1ImageHeaderApiData extends DTO
 {
-    public V1ImageHeaderApiDataFormat $format;
+    public V1DocumentHeaderApiDataFormat $format;
 }

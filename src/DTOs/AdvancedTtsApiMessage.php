@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{AdvancedTtsApiMessageCallTransfers, AdvancedTtsApiMessageDestinations};
-use \SDKRuntime\Attributes\{Format, Items, Length, Range, Required};
+use \InfobipSDK\Collections\{CallTransferArray, VoiceDestinationArray};
+use \InfobipSDK\DTOs\Tts\Resource3\Advanced\Post\DeliveryTimeWindow;
+use \SDKRuntime\Attributes\{Format, Length, Range, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AdvancedTtsApiMessage extends DTO
@@ -14,15 +15,15 @@ final class AdvancedTtsApiMessage extends DTO
     #[Format('int32')]
     public int $callTimeout;
 
-    public AdvancedTtsApiMessageCallTransfers $callTransfers;
+    public CallTransferArray $callTransfers;
 
     #[Length(min: 0, max: 700)]
     public string $callbackData;
 
-    public DeliveryTimeWindow6 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
-    #[Required, Items(min: 1)]
-    public AdvancedTtsApiMessageDestinations $destinations;
+    #[Required, Length(min: 1)]
+    public VoiceDestinationArray $destinations;
 
     #[Format('int32')]
     public int $dtmfTimeout;

@@ -11,10 +11,13 @@ final class EmailMediaBinaryAttachment extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public string $content;
 
+    #[Required]
     public string $contentType;
 
+    #[Required]
     public string $fileName;
 
     public string $password;

@@ -14,6 +14,6 @@ final class CallbackWebRtcEndpoint extends DTO
 
     public string $displayName;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $identity;
 }

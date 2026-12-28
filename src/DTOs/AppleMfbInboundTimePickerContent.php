@@ -3,24 +3,29 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\AppleMfbInboundTimePickerContentType;
-use \SDKRuntime\Attributes\{Format, Length};
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
+use \SDKRuntime\Attributes\{Format, Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundTimePickerContent extends DTO
 {
-    public AppleMfbInboundTimePickerContentType $type;
+    #[Required]
+    public AppleMfbInboundAuthContentType $type;
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $requestIdentifier;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $selectedDuration;
 
+    #[Required]
     public string $selectedTime;
 
+    #[Required]
     public string $selectedTimeslotIdentifier;
 
     #[Format('int32')]

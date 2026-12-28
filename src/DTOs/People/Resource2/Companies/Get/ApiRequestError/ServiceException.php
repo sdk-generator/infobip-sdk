@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs\People\Resource2\Companies\Get\ApiRequestError;
+
+use \SDKRuntime\Models\DTO;
+
+final class ServiceException extends DTO
+{
+    public string $messageId;
+
+    public string $text;
+}

@@ -3,22 +3,23 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \SDKRuntime\Attributes\Format;
+use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
 final class Status extends DTO
 {
-    public string $action;
-
+    #[Required]
     public string $description;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $groupId;
 
+    #[Required]
     public string $groupName;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $id;
 
+    #[Required]
     public string $name;
 }

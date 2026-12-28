@@ -3,9 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CarouselLineTemplatePayloadColumns;
-use \InfobipSDK\Enums\{AspectRatio, ImageSize, LineTemplatePayloadType};
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\CarouselColumnArray;
+use \InfobipSDK\Enums\{AspectRatio, LineTemplatePayloadType};
+use \InfobipSDK\Enums\LineOa\Resource1\Logs\Get\ImageSize;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class CarouselLineTemplatePayload extends DTO
@@ -13,8 +14,8 @@ final class CarouselLineTemplatePayload extends DTO
     #[Required]
     public LineTemplatePayloadType $type;
 
-    #[Items(min: 1, max: 10)]
-    public CarouselLineTemplatePayloadColumns $columns;
+    #[Required, Length(min: 1, max: 10)]
+    public CarouselColumnArray $columns;
 
     public AspectRatio $imageAspectRatio;
 

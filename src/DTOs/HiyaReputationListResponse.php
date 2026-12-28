@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\HiyaReputationListResponseResults;
+use \InfobipSDK\Collections\PublicReputationArray;
 use \SDKRuntime\Models\DTO;
 
 final class HiyaReputationListResponse extends DTO
 {
-    public HiyaReputationListResponseResults $results;
+    public PublicReputationArray $results;
 }

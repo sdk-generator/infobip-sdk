@@ -12,7 +12,7 @@ final class PushDestinationEmail extends DTO
     #[Required]
     public PushDestinationType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $email;
 
     public string $messageId;

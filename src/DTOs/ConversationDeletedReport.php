@@ -14,5 +14,6 @@ final class ConversationDeletedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public ClosedConversationEventPayload $payload;
 }

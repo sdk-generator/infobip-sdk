@@ -12,9 +12,9 @@ final class MessagesApiTemplateDocumentHeader extends DTO
     #[Required]
     public MessagesApiTemplateHeaderType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $filename;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $url;
 }

@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AllowedTimeWindowDays;
+use \InfobipSDK\Collections\AllowedTimeWindow\Days;
 use \SDKRuntime\Models\DTO;
 
 final class AllowedTimeWindow extends DTO
 {
-    public AllowedTimeWindowDays $days;
+    public Days $days;
 
     public AllowedTimeFrom $from;
 

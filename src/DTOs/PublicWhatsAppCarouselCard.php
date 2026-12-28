@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PublicWhatsAppCarouselCardButtons;
+use \InfobipSDK\Collections\WhatsAppButtonActionArray;
 use \SDKRuntime\Attributes\Discriminator;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class PublicWhatsAppCarouselCard extends DTO
 
     public PublicWhatsAppCarouselUrlButton $button;
 
-    public PublicWhatsAppCarouselCardButtons $buttons;
+    public WhatsAppButtonActionArray $buttons;
 
     #[Discriminator('type', ['DOCUMENT' => WhatsAppDocumentHeader::class, 'IMAGE' => WhatsAppImageHeader::class, 'TEXT' => WhatsAppTextHeader::class, 'VIDEO' => WhatsAppVideoHeader::class])]
     public WhatsAppDocumentHeader|WhatsAppImageHeader|WhatsAppTextHeader|WhatsAppVideoHeader $header;

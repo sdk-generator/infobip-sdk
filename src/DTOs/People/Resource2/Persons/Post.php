@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\People\Resource2\Persons;
 
-use \InfobipSDK\Collections\{IamPersonV22ComputedAttributes, IamPersonV22CustomAttributes, Strings};
-use \InfobipSDK\DTOs\{IamIntegrationsV22, IamPersonContactsV2};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\People\Resource2\Persons\Get\IamPersonV2\{ComputedAttributes, CustomAttributes};
+use \InfobipSDK\DTOs\People\Resource2\Persons\Get\{IamIntegrationsV2, IamPersonContactsV2};
 use \InfobipSDK\Enums\{IamGender, IamOrigin, IamTypeV2};
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;
@@ -18,7 +19,7 @@ final class Post extends DTO
     public string $city;
 
     #[ResponseOnly]
-    public IamPersonV22ComputedAttributes $computedAttributes;
+    public ComputedAttributes $computedAttributes;
 
     public IamPersonContactsV2 $contactInformation;
 
@@ -27,7 +28,7 @@ final class Post extends DTO
     #[ResponseOnly]
     public string $createdAt;
 
-    public IamPersonV22CustomAttributes $customAttributes;
+    public CustomAttributes $customAttributes;
 
     public string $externalId;
 
@@ -39,7 +40,7 @@ final class Post extends DTO
     public int $id;
 
     #[ResponseOnly]
-    public IamIntegrationsV22 $integrations;
+    public IamIntegrationsV2 $integrations;
 
     public string $lastName;
 

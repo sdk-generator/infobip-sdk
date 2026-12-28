@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CallsMarkupLanguageRecordingPageResults;
+use \InfobipSDK\Collections\MarkupLanguageRecordingApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class CallsMarkupLanguageRecordingPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public CallsMarkupLanguageRecordingPageResults $results;
+    public MarkupLanguageRecordingApiResponseArray $results;
 }

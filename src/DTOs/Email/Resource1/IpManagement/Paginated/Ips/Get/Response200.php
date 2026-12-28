@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Email\Resource1\IpManagement\Paginated\Ips\Get;
 
-use \InfobipSDK\Collections\GetAllIpsPaginatedResponse200Results;
-use \InfobipSDK\DTOs\PageInfo4;
+use \InfobipSDK\Collections\IpDetailResponseArray;
+use \InfobipSDK\DTOs\ProvisioningPageInfo;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class Response200 extends DTO
 {
     #[Required]
-    public PageInfo4 $paging;
+    public ProvisioningPageInfo $paging;
 
     #[Required]
-    public GetAllIpsPaginatedResponse200Results $results;
+    public IpDetailResponseArray $results;
 }

@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Email\Resource1\Logs\Get\{Content, Error, Price, Status};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -12,13 +13,13 @@ final class EmailLog extends DTO
 
     public string $bulkId;
 
-    public Content2 $content;
+    public Content $content;
 
     public string $doneAt;
 
     public string $entityId;
 
-    public Error3 $error;
+    public Error $error;
 
     public string $from;
 
@@ -27,11 +28,11 @@ final class EmailLog extends DTO
 
     public string $messageId;
 
-    public Price5 $price;
+    public Price $price;
 
     public string $sentAt;
 
-    public Status4 $status;
+    public Status $status;
 
     public string $text;
 

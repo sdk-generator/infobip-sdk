@@ -3,20 +3,22 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{FlowButtonApiDataFlowAction, FlowButtonApiDataType};
-use \SDKRuntime\Attributes\Length;
+use \InfobipSDK\Enums\{CatalogButtonApiDataType, FlowButtonApiDataFlowAction};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class FlowButtonApiData extends DTO
 {
-    public FlowButtonApiDataType $type;
+    public CatalogButtonApiDataType $type;
 
+    #[Required]
     public FlowButtonApiDataFlowAction $flowAction;
 
+    #[Required]
     public int $flowId;
 
     public string $navigateScreen;
 
-    #[Length(min: 0, max: 25)]
+    #[Required, Length(min: 0, max: 25)]
     public string $text;
 }

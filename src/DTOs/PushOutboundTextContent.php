@@ -12,7 +12,7 @@ final class PushOutboundTextContent extends DTO
     #[Required]
     public PushOutboundContentType $type;
 
-    #[Length(min: 1, max: 4000)]
+    #[Required, Length(min: 1, max: 4000)]
     public string $text;
 
     #[Length(min: 0, max: 50)]

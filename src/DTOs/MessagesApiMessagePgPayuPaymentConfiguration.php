@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Enums\MessagesApiMessagePaymentConfigurationType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMessagePgPayuPaymentConfiguration extends DTO
@@ -15,7 +15,7 @@ final class MessagesApiMessagePgPayuPaymentConfiguration extends DTO
 
     public MessagesApiMessagePaymentBeneficiary $beneficiary;
 
-    #[Items(min: 0, max: 4)]
+    #[Length(min: 0, max: 4)]
     public Strings $callbackData;
 
     public string $id;

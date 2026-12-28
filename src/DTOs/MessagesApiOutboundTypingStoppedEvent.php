@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiOutboundTypingStoppedEventDestinations;
-use \InfobipSDK\Enums\{MessagesApiOutboundEventType, OutboundTypingStoppedEventChannel};
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \InfobipSDK\Collections\ToDestinationArray;
+use \InfobipSDK\Enums\MessagesApiOutboundEventType;
+use \SDKRuntime\Attributes\{Length, Required, Wire};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiOutboundTypingStoppedEvent extends DTO
@@ -13,13 +13,14 @@ final class MessagesApiOutboundTypingStoppedEvent extends DTO
     #[Required]
     public MessagesApiOutboundEventType $event;
 
-    public OutboundTypingStoppedEventChannel $channel;
+    #[Wire('channel')]
+    public const string CHANNEL = 'APPLE_MB';
 
-    #[Items(min: 1)]
-    public MessagesApiOutboundTypingStoppedEventDestinations $destinations;
+    #[Required, Length(min: 1)]
+    public ToDestinationArray $destinations;
 
     public MessagesApiEventOptions $options;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $sender;
 }

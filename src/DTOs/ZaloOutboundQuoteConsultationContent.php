@@ -12,9 +12,9 @@ final class ZaloOutboundQuoteConsultationContent extends DTO
     #[Required]
     public ZaloOutboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $quoteMessageId;
 
-    #[Length(min: 0, max: 2000)]
+    #[Required, Length(min: 0, max: 2000)]
     public string $text;
 }

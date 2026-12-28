@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{Strings, WhatsAppDataContacts};
-use \InfobipSDK\Enums\TimeUnit2;
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\Omni\Resource1\Advanced\Post\ContactArray;
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
 use \SDKRuntime\Attributes\{Format, Pattern, Range, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +17,7 @@ final class WhatsAppData extends DTO
     #[RequestOnly]
     public string $audioUrl;
 
-    public WhatsAppDataContacts $contacts;
+    public ContactArray $contacts;
 
     #[RequestOnly]
     public string $fileUrl;
@@ -58,7 +59,7 @@ final class WhatsAppData extends DTO
     public int $validityPeriod;
 
     #[RequestOnly]
-    public TimeUnit2 $validityPeriodTimeUnit;
+    public TimeUnit $validityPeriodTimeUnit;
 
     #[RequestOnly]
     public string $videoUrl;

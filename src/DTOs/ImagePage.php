@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ImagePageResults;
+use \InfobipSDK\Collections\ImageResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class ImagePage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public ImagePageResults $results;
+    public ImageResponseArray $results;
 }

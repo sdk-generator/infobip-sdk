@@ -3,12 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\NoteEventPayloadTags;
-use \InfobipSDK\Enums\{NoteEventPayloadDirection, NoteEventPayloadPriority, NoteEventPayloadStatus};
-use \SDKRuntime\Attributes\{Required, Schema};
+use \InfobipSDK\Collections\TagArray;
+use \InfobipSDK\Enums\{ClosedConversationEventPayloadPriority, ClosedConversationEventPayloadStatus, WebrtcDirection};
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class NoteEventPayload extends DTO
 {
     #[Required]
@@ -21,7 +20,7 @@ final class NoteEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public NoteEventPayloadDirection $direction;
+    public WebrtcDirection $direction;
 
     #[Required]
     public ConversationForm $form;
@@ -40,7 +39,7 @@ final class NoteEventPayload extends DTO
     public Note $note;
 
     #[Required]
-    public NoteEventPayloadPriority $priority;
+    public ClosedConversationEventPayloadPriority $priority;
 
     #[Required]
     public ConversationQueue $queue;
@@ -48,12 +47,12 @@ final class NoteEventPayload extends DTO
     public string $shortId;
 
     #[Required]
-    public NoteEventPayloadStatus $status;
+    public ClosedConversationEventPayloadStatus $status;
 
     public string $summary;
 
     #[Required]
-    public NoteEventPayloadTags $tags;
+    public TagArray $tags;
 
     public string $timestamp;
 

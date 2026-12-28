@@ -3,14 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AppleMfbRequestMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\AppleMfbMessageArray;
+use \InfobipSDK\DTOs\AppleMfb\Resource1\Messages\Post\DefaultMessageRequestOptions;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public AppleMfbRequestMessages $messages;
+    #[Required, Length(min: 1)]
+    public AppleMfbMessageArray $messages;
 
-    public DefaultMessageRequestOptions3 $options;
+    public DefaultMessageRequestOptions $options;
 }

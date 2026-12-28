@@ -3,13 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{ComponentType4, Size, Spacing};
-use \SDKRuntime\Attributes\Length;
+use \InfobipSDK\Enums\{Size, Spacing};
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\ComponentType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class IconComponent extends DTO
 {
-    public ComponentType4 $type;
+    public ComponentType $type;
 
     public string $aspectRatio;
 
@@ -17,6 +18,6 @@ final class IconComponent extends DTO
 
     public Size $size;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $url;
 }

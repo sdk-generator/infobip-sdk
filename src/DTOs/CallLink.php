@@ -4,6 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
+use \InfobipSDK\DTOs\CallLink\Resource1\Links\Get\Destination;
 use \SDKRuntime\Attributes\{Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +15,7 @@ final class CallLink extends DTO
     public StringMap $customData;
 
     #[Required]
-    public Destination6 $destination;
+    public Destination $destination;
 
     public string $displayName;
 

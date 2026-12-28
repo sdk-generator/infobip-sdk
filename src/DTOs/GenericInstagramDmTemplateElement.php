@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\GenericInstagramDmTemplateElementButtons;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \InfobipSDK\Collections\GenericInstagramDmTemplateElement\Buttons;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class GenericInstagramDmTemplateElement extends DTO
 {
-    #[Items(min: 0, max: 3)]
-    public GenericInstagramDmTemplateElementButtons $buttons;
+    #[Length(min: 0, max: 3)]
+    public Buttons $buttons;
 
     public InstagramDmDefaultAction $defaultAction;
 

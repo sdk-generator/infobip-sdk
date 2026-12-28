@@ -12,18 +12,20 @@ final class LineOaInboundStickerContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
+    #[Required]
     public LineOaInboundAttachment $moAttachment;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $packageId;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $replyToken;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $stickerId;
 
     public string $stickerResourceType;
 
+    #[Required]
     public int $timestamp;
 }

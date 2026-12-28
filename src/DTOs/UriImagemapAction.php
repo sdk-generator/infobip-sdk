@@ -12,8 +12,9 @@ final class UriImagemapAction extends DTO
     #[Required]
     public ImagemapActionType $type;
 
+    #[Required]
     public Area $area;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $linkUri;
 }

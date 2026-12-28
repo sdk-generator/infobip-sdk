@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{RcsSenderEmails, RcsSenderPhones, RcsSenderWebsites};
+use \InfobipSDK\Collections\WebsiteWebAddressArray;
+use \InfobipSDK\Collections\Rcs\Resource1\Senders\Post\{EmailArray, PhoneArray};
 use \InfobipSDK\Enums\{HostingRegion, RcsSenderBillingCategory, RcsSenderStatus, RcsUseCase};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
@@ -28,7 +29,7 @@ final class RcsSender extends DTO
     #[Required]
     public string $displayName;
 
-    public RcsSenderEmails $emails;
+    public EmailArray $emails;
 
     public string $googleAgentId;
 
@@ -38,7 +39,7 @@ final class RcsSender extends DTO
     #[Required, Length(max: 2048)]
     public string $logoUrl;
 
-    public RcsSenderPhones $phones;
+    public PhoneArray $phones;
 
     public PlatformParameters $platform;
 
@@ -60,5 +61,5 @@ final class RcsSender extends DTO
     #[Required]
     public RcsUseCase $useCase;
 
-    public RcsSenderWebsites $websites;
+    public WebsiteWebAddressArray $websites;
 }

@@ -3,6 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\KakaoChingu\Resource1\Logs\Get\{
+    FreeCouponTitleContent, PercentageDiscountCouponTitleContent, PriceDiscountCouponTitleContent,
+    ShippingDiscountCouponTitleContent, UpCouponTitleContent
+};
 use \SDKRuntime\Attributes\{Discriminator, Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 

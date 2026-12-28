@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TreeNodeResponseChildList;
+use \InfobipSDK\Collections\TreeNodeResponseArray;
 use \InfobipSDK\Enums\{ContentScope, ContentSource, ContentVisibility, TreeNodeType};
 use \SDKRuntime\Attributes\{Format, NullableField, Required};
 use \SDKRuntime\Models\DTO;
@@ -13,7 +13,7 @@ final class TreeNodeResponse extends DTO
     #[Required, Format('int32')]
     public int $articleCount;
 
-    public ?TreeNodeResponseChildList $childList;
+    public ?TreeNodeResponseArray $childList;
 
     public bool $hasChildren;
 

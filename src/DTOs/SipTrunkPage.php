@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SipTrunkPageResults;
+use \InfobipSDK\Collections\SipTrunkPage\Results;
 use \SDKRuntime\Models\DTO;
 
 final class SipTrunkPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public SipTrunkPageResults $results;
+    public Results $results;
 }

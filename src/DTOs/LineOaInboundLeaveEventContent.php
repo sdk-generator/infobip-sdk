@@ -12,5 +12,6 @@ final class LineOaInboundLeaveEventContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
+    #[Required]
     public int $timestamp;
 }

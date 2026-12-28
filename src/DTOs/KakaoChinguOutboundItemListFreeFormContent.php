@@ -3,11 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    KakaoChinguOutboundItemListFreeFormContentButtons, KakaoChinguOutboundItemListFreeFormContentItemList
-};
+use \InfobipSDK\Collections\ItemListElementArray;
+use \InfobipSDK\Collections\KakaoChinguOutboundItemListFreeFormContent\Buttons;
 use \InfobipSDK\Enums\KakaoChinguOutboundContentType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class KakaoChinguOutboundItemListFreeFormContent extends DTO
@@ -15,14 +14,14 @@ final class KakaoChinguOutboundItemListFreeFormContent extends DTO
     #[Required]
     public KakaoChinguOutboundContentType $type;
 
-    #[Items(min: 1, max: 2)]
-    public KakaoChinguOutboundItemListFreeFormContentButtons $buttons;
+    #[Length(min: 1, max: 2)]
+    public Buttons $buttons;
 
     public LongDescriptionCoupon $coupon;
 
-    #[Length(min: 1, max: 20)]
+    #[Required, Length(min: 1, max: 20)]
     public string $header;
 
-    #[Items(min: 3, max: 5)]
-    public KakaoChinguOutboundItemListFreeFormContentItemList $itemList;
+    #[Required, Length(min: 3, max: 5)]
+    public ItemListElementArray $itemList;
 }

@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CustomAttributesResponseCustomAttributes;
+use \InfobipSDK\Collections\IamCustomAttributeArray;
 use \SDKRuntime\Attributes\{Format, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
 final class CustomAttributesResponse extends DTO
 {
-    public CustomAttributesResponseCustomAttributes $customAttributes;
+    public IamCustomAttributeArray $customAttributes;
 
     #[Format('int32')]
     public int $limit;

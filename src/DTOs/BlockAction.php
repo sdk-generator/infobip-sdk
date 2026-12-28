@@ -15,5 +15,6 @@ final class BlockAction extends DTO
     #[Required]
     public MoActionType $type;
 
+    #[Required]
     public BlockActionType $blockType;
 }

@@ -3,17 +3,18 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{LiveChatOutboundCarouselContentCards, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\Webhooks\ReceiveInboundLivechatMessages\Post\CardContentArray;
 use \InfobipSDK\Enums\LiveChatOutboundContentType;
-use \SDKRuntime\Attributes\Items;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LiveChatOutboundCarouselContent extends DTO
 {
     public LiveChatOutboundContentType $type;
 
-    #[Items(min: 2, max: 10)]
-    public LiveChatOutboundCarouselContentCards $cards;
+    #[Required, Length(min: 2, max: 10)]
+    public CardContentArray $cards;
 
     public Strings $quickReplies;
 }

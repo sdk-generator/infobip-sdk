@@ -18,6 +18,6 @@ final class MessagesApiTemplateChatbotSwitchButton extends DTO
     #[Length(min: 0, max: 50)]
     public string $chatExtra;
 
-    #[Length(min: 0, max: 28)]
+    #[Required, Length(min: 0, max: 28)]
     public string $text;
 }

@@ -12,9 +12,9 @@ final class LineOaOutboundVideoContent extends DTO
     #[Required]
     public LineOaOutboundContentType $type;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $thumbnailUrl;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $url;
 }

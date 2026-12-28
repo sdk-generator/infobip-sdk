@@ -4,7 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \stdClass;
-use \InfobipSDK\Enums\{ContentType2, MessageChannel, MessageDirection};
+use \InfobipSDK\Enums\{MessageChannel, MessageDirection};
+use \InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\ContentType;
 use \SDKRuntime\Models\DTO;
 
 final class RelatedMessageApiResponse extends DTO
@@ -15,7 +16,7 @@ final class RelatedMessageApiResponse extends DTO
 
     public stdClass $content;
 
-    public ContentType2 $contentType;
+    public ContentType $contentType;
 
     public string $conversationId;
 

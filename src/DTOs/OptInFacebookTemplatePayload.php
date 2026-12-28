@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\{FacebookTemplatePayloadType, ImageAspectRatio, NotificationMessagesCtaText};
-use \SDKRuntime\Attributes\{Length, Pattern};
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class OptInFacebookTemplatePayload extends DTO
@@ -20,7 +20,7 @@ final class OptInFacebookTemplatePayload extends DTO
 
     public string $notificationMessagesTimezone;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $payload;
 
     #[Length(min: 0, max: 65)]

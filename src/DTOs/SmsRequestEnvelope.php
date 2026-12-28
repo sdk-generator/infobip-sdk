@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SmsRequestEnvelopeMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\SmsMessageArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class SmsRequestEnvelope extends DTO
 {
-    #[Required, Items(min: 1)]
-    public SmsRequestEnvelopeMessages $messages;
+    #[Required, Length(min: 1)]
+    public SmsMessageArray $messages;
 
     public SmsMessageRequestOptions $options;
 }

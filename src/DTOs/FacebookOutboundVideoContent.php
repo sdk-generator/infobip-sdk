@@ -12,6 +12,6 @@ final class FacebookOutboundVideoContent extends DTO
     #[Required]
     public FacebookOutboundContentType $type;
 
-    #[Length(min: 0, max: 800)]
+    #[Required, Length(min: 0, max: 800)]
     public string $url;
 }

@@ -3,18 +3,19 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\EndpointType2;
+use \InfobipSDK\DTOs\Callrouting\Resource1\Routes\Get\RingbackGeneration;
+use \InfobipSDK\Enums\Callrouting\Resource1\Routes\Get\EndpointType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class CallRoutingPhoneEndpoint extends DTO
 {
     #[Required]
-    public EndpointType2 $type;
+    public EndpointType $type;
 
     public string $from;
 
     public string $phoneNumber;
 
-    public RingbackGeneration2 $ringbackGeneration;
+    public RingbackGeneration $ringbackGeneration;
 }

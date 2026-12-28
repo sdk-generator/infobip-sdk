@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ExtractionWebhookRequestStatus;
+use \InfobipSDK\Enums\GenericSessionStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class ExtractionWebhookRequest extends DTO
     #[Required]
     public string $sessionId;
 
-    public ExtractionWebhookRequestStatus $status;
+    public GenericSessionStatus $status;
 }

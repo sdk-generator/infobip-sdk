@@ -20,12 +20,12 @@ final class InputPage extends DTO
 
     public InputPageOptions $options;
 
-    #[Length(min: 0, max: 20)]
+    #[Required, Length(min: 0, max: 20)]
     public string $pageIdentifier;
 
     public bool $submitForm;
 
-    #[Length(min: 0, max: 200)]
+    #[Required, Length(min: 0, max: 200)]
     public string $subtitle;
 
     #[Length(min: 0, max: 200)]

@@ -3,14 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{TimeUnit2, TransliterationCode};
+use \InfobipSDK\DTOs\Omni\Resource1\Advanced\Post\Language;
+use \InfobipSDK\Enums\TransliterationCode;
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
 final class SmsData extends DTO
 {
     #[RequestOnly]
-    public Language3 $language;
+    public Language $language;
 
     public RegionalData $regional;
 
@@ -24,5 +26,5 @@ final class SmsData extends DTO
     public int $validityPeriod;
 
     #[RequestOnly]
-    public TimeUnit2 $validityPeriodTimeUnit;
+    public TimeUnit $validityPeriodTimeUnit;
 }

@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\UpdateDailyLimitsRequestLimits;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\CountryLimitRequestArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class UpdateDailyLimitsRequest extends DTO
 {
-    #[Required, Items(min: 1, max: 10)]
-    public UpdateDailyLimitsRequestLimits $limits;
+    #[Required, Length(min: 1, max: 10)]
+    public CountryLimitRequestArray $limits;
 }

@@ -12,9 +12,9 @@ final class MessagesApiTemplateLocationHeader extends DTO
     #[Required]
     public MessagesApiTemplateHeaderType $type;
 
-    #[Range(min: -90, max: 90)]
+    #[Required, Range(min: -90, max: 90)]
     public float $latitude;
 
-    #[Range(min: -180, max: 180)]
+    #[Required, Range(min: -180, max: 180)]
     public float $longitude;
 }

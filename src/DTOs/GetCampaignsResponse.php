@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\GetCampaignsResponseCampaigns;
+use \InfobipSDK\Collections\GetCampaignResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class GetCampaignsResponse extends DTO
 {
-    public GetCampaignsResponseCampaigns $campaigns;
+    public GetCampaignResponseArray $campaigns;
 }

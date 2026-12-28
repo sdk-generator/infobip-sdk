@@ -12,5 +12,6 @@ final class LineOaInboundUnFollowEventContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
+    #[Required]
     public int $timestamp;
 }

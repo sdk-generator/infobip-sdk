@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Email\Resource1\Logs\Get\Content;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +13,7 @@ final class EmailUnificationLog extends DTO
 
     public string $campaignReferenceId;
 
-    public Content2 $content;
+    public Content $content;
 
     public string $destination;
 

@@ -3,17 +3,17 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\InstagramDmOutboundRichCardContentButtons;
+use \InfobipSDK\Collections\InstagramDmOutboundRichCardContent\Buttons;
 use \InfobipSDK\Enums\InstagramDmOutboundContentType;
-use \SDKRuntime\Attributes\{Items, Length};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class InstagramDmOutboundRichCardContent extends DTO
 {
     public InstagramDmOutboundContentType $type;
 
-    #[Items(min: 0, max: 3)]
-    public InstagramDmOutboundRichCardContentButtons $buttons;
+    #[Length(min: 0, max: 3)]
+    public Buttons $buttons;
 
     public InstagramDmDefaultAction $defaultAction;
 
@@ -22,6 +22,6 @@ final class InstagramDmOutboundRichCardContent extends DTO
     #[Length(min: 0, max: 80)]
     public string $subtitle;
 
-    #[Length(min: 0, max: 80)]
+    #[Required, Length(min: 0, max: 80)]
     public string $title;
 }

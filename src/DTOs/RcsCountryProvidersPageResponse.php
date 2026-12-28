@@ -3,15 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RcsCountryProvidersPageResponseResults;
+use \InfobipSDK\Collections\CountryProvidersArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class RcsCountryProvidersPageResponse extends DTO
 {
     #[Required]
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
     #[Required]
-    public RcsCountryProvidersPageResponseResults $results;
+    public CountryProvidersArray $results;
 }

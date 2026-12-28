@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Tts\Resource3\Advanced\Post\DeliveryTimeWindow;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +13,7 @@ final class ClickToCallApiMessage extends DTO
 
     public string $audioFileUrl;
 
-    public DeliveryTimeWindow6 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
     #[Required]
     public string $destinationA;

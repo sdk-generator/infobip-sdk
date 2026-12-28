@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\GetAudiencesResponseAudiences;
+use \InfobipSDK\Collections\GetAudienceResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class GetAudiencesResponse extends DTO
 {
-    public GetAudiencesResponseAudiences $audiences;
+    public GetAudienceResponseArray $audiences;
 }

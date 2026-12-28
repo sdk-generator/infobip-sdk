@@ -3,18 +3,22 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\AppleMfbInboundQuickReplyContentType;
-use \SDKRuntime\Attributes\Length;
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundQuickReplyContent extends DTO
 {
-    public AppleMfbInboundQuickReplyContentType $type;
+    #[Required]
+    public AppleMfbInboundAuthContentType $type;
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 
+    #[Required]
     public QuickReplySelectedItem $quickReplySelectedItem;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $requestIdentifier;
 }

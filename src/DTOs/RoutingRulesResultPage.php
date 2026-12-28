@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RoutingRulesResultPageRoutes;
+use \InfobipSDK\Collections\RuleApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class RoutingRulesResultPage extends DTO
 {
     public Pagination $pagination;
 
-    public RoutingRulesResultPageRoutes $routes;
+    public RuleApiResponseArray $routes;
 }

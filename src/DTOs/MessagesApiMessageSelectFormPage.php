@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageSelectFormPageItems;
+use \InfobipSDK\Collections\MessagesApiMessageFormSelectPageItemArray;
 use \InfobipSDK\Enums\MessagesApiMessageFormPageType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMessageSelectFormPage extends DTO
@@ -13,20 +13,20 @@ final class MessagesApiMessageSelectFormPage extends DTO
     #[Required]
     public MessagesApiMessageFormPageType $type;
 
-    #[Items(min: 1)]
-    public MessagesApiMessageSelectFormPageItems $items;
+    #[Required, Length(min: 1)]
+    public MessagesApiMessageFormSelectPageItemArray $items;
 
     public bool $multipleSelection;
 
     #[Length(min: 0, max: 20)]
     public string $nextPageIdentifier;
 
-    #[Length(min: 0, max: 20)]
+    #[Required, Length(min: 0, max: 20)]
     public string $pageIdentifier;
 
     public bool $submitForm;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 
     public string $title;

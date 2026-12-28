@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MarkupLanguageConfigResponsePageResults;
+use \InfobipSDK\Collections\MarkupLanguageConfigResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class MarkupLanguageConfigResponsePage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public MarkupLanguageConfigResponsePageResults $results;
+    public MarkupLanguageConfigResponseArray $results;
 }

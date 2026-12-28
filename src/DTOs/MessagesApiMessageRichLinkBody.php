@@ -18,15 +18,15 @@ final class MessagesApiMessageRichLinkBody extends DTO
 
     public bool $isVideo;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $redirectUrl;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 
     #[Pattern('')]
     public string $thumbnailUrl;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $url;
 }

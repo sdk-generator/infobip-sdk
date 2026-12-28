@@ -3,16 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{PushDataCustomPayload, Strings};
-use \InfobipSDK\Enums\TimeUnit2;
-use \SDKRuntime\Attributes\{Format, RequestOnly, Schema};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\PushData\CustomPayload;
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
+use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"deviceSubscriptions":{"uniqueItems":true},"personSubscriptions":{"uniqueItems":true}}}')]
 final class PushData extends DTO
 {
     #[RequestOnly]
-    public PushDataCustomPayload $customPayload;
+    public CustomPayload $customPayload;
 
     #[RequestOnly]
     public Strings $deviceSubscriptions;
@@ -36,5 +36,5 @@ final class PushData extends DTO
     public int $validityPeriod;
 
     #[RequestOnly]
-    public TimeUnit2 $validityPeriodTimeUnit;
+    public TimeUnit $validityPeriodTimeUnit;
 }

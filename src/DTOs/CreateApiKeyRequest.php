@@ -3,11 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{CreateApiKeyRequestPermissions, CreateApiKeyRequestPlatform, Strings};
-use \SDKRuntime\Attributes\{Length, Required, Schema};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\CreateApiKeyRequest\Permissions;
+use \InfobipSDK\Collections\Settings\Resource2\ApiKeys\Get\PlatformArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"permissions":{"allOf":[{"enum":["2FA_CLIENT","PUBLIC_API","WEB_SDK"]}]},"scopeGuids":{"uniqueItems":true}}}')]
 final class CreateApiKeyRequest extends DTO
 {
     public string $accountId;
@@ -17,9 +18,9 @@ final class CreateApiKeyRequest extends DTO
     #[Required, Length(min: 1)]
     public string $name;
 
-    public CreateApiKeyRequestPermissions $permissions;
+    public Permissions $permissions;
 
-    public CreateApiKeyRequestPlatform $platform;
+    public PlatformArray $platform;
 
     public Strings $scopeGuids;
 

@@ -14,5 +14,6 @@ final class PersonCreatedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public EventPayloadPersonCreatedRawPayload $payload;
 }

@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PageReportMetadataResults;
+use \InfobipSDK\Collections\ReportMetadataArray;
 use \SDKRuntime\Models\DTO;
 
 final class PageReportMetadata extends DTO
 {
-    public PageInfo4 $paging;
+    public ProvisioningPageInfo $paging;
 
-    public PageReportMetadataResults $results;
+    public ReportMetadataArray $results;
 }

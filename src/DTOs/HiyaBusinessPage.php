@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\HiyaBusinessPageResults;
+use \InfobipSDK\Collections\PublicBusinessArray;
 use \SDKRuntime\Models\DTO;
 
 final class HiyaBusinessPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public HiyaBusinessPageResults $results;
+    public PublicBusinessArray $results;
 }

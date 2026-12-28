@@ -14,5 +14,6 @@ final class PersonTagAddedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public PersonTagAddedPayload $payload;
 }

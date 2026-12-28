@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{EventResourceResponseMetadata, EventResourceResponseProperties};
+use \InfobipSDK\Collections\EventResourceResponse\{Metadata, Properties};
 use \SDKRuntime\Models\DTO;
 
 final class EventResourceResponse extends DTO
@@ -12,9 +12,9 @@ final class EventResourceResponse extends DTO
 
     public string $eventId;
 
-    public ?EventResourceResponseMetadata $metadata;
+    public ?Metadata $metadata;
 
     public string $occurredTime;
 
-    public ?EventResourceResponseProperties $properties;
+    public ?Properties $properties;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\People\Resource2\Persons\Batch\Patch\People\Item;
 
-use \InfobipSDK\Enums\PersonUniqueFieldType2;
+use \InfobipSDK\Enums\People\Resource2\Companies\Persons\Patch\PersonUniqueFieldType;
 use \SDKRuntime\Models\DTO;
 
 final class Query extends DTO
@@ -12,5 +12,5 @@ final class Query extends DTO
 
     public string $sender;
 
-    public PersonUniqueFieldType2 $type;
+    public PersonUniqueFieldType $type;
 }

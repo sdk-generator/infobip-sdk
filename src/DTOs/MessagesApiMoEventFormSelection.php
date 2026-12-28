@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMoEventFormSelectionItems;
+use \InfobipSDK\Collections\MessagesApiMoEventFormItemArray;
 use \InfobipSDK\Enums\MessagesApiMoEventFormSelectionType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -11,7 +11,7 @@ use \SDKRuntime\Models\DTO;
 final class MessagesApiMoEventFormSelection extends DTO
 {
     #[Required]
-    public MessagesApiMoEventFormSelectionItems $items;
+    public MessagesApiMoEventFormItemArray $items;
 
     #[Required]
     public string $pageIdentifier;

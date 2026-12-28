@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\VoiceReportResponseResults;
+use \InfobipSDK\Collections\Tts\Resource3\Reports\Get\VoiceReportArray;
 use \SDKRuntime\Models\DTO;
 
 final class VoiceReportResponse extends DTO
 {
-    public VoiceReportResponseResults $results;
+    public VoiceReportArray $results;
 }

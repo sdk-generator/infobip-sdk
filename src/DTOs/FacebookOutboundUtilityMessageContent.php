@@ -3,9 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\FacebookOutboundUtilityMessageContentButtons;
+use \InfobipSDK\Collections\FacebookOutboundUtilityMessageContent\Buttons;
+use \InfobipSDK\DTOs\Messenger\Resource1\Logs\Get\Language;
 use \InfobipSDK\Enums\FacebookOutboundContentType;
-use \SDKRuntime\Attributes\{Items, Length, Pattern, Required};
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class FacebookOutboundUtilityMessageContent extends DTO
@@ -13,15 +14,17 @@ final class FacebookOutboundUtilityMessageContent extends DTO
     #[Required]
     public FacebookOutboundContentType $type;
 
+    #[Required]
     public UtilityBodyComponent $body;
 
-    #[Items(min: 0, max: 3)]
-    public FacebookOutboundUtilityMessageContentButtons $buttons;
+    #[Length(min: 0, max: 3)]
+    public Buttons $buttons;
 
     public UtilityHeaderComponent $header;
 
-    public Language2 $language;
+    #[Required]
+    public Language $language;
 
-    #[Pattern('^[a-z0-9_]+$'), Length(min: 0, max: 199)]
+    #[Required, Pattern('^[a-z0-9_]+$'), Length(min: 0, max: 199)]
     public string $templateName;
 }

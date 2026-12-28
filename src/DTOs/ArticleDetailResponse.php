@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ArticleDetailResponseLinks, ArticleDetailResponseTags, Strings};
+use \InfobipSDK\Collections\{ArticleLinkDetailResponseArray, Strings, TagSimpleResponseArray};
 use \InfobipSDK\Enums\{ContentScope, ContentSource, ContentVisibility, WorkflowStatus};
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
@@ -46,7 +46,7 @@ final class ArticleDetailResponse extends DTO
     public bool $likedByUser;
 
     #[Required]
-    public ArticleDetailResponseLinks $links;
+    public ArticleLinkDetailResponseArray $links;
 
     #[Required]
     public string $name;
@@ -64,7 +64,7 @@ final class ArticleDetailResponse extends DTO
     public bool $subscribedByUser;
 
     #[Required]
-    public ArticleDetailResponseTags $tags;
+    public TagSimpleResponseArray $tags;
 
     #[Required, Format('int32')]
     public int $viewCount;

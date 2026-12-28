@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\OmniAdvancedRequestDestinations;
+use \InfobipSDK\Collections\Omni\Resource1\Advanced\Post\DestinationArray;
+use \InfobipSDK\DTOs\Omni\Resource1\Advanced\Post\VoiceData;
 use \SDKRuntime\Attributes\{Length, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +17,7 @@ final class OmniAdvancedRequest extends DTO
     public string $callbackData;
 
     #[RequestOnly]
-    public OmniAdvancedRequestDestinations $destinations;
+    public DestinationArray $destinations;
 
     #[RequestOnly]
     public EmailData $email;
@@ -56,7 +57,7 @@ final class OmniAdvancedRequest extends DTO
     public ViberData $viber;
 
     #[RequestOnly]
-    public VoiceData3 $voice;
+    public VoiceData $voice;
 
     public WhatsAppData $whatsApp;
 }

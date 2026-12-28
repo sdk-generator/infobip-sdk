@@ -12,5 +12,6 @@ final class FacebookOutboundSenderActionContent extends DTO
     #[Required]
     public FacebookOutboundContentType $type;
 
+    #[Required]
     public SenderAction $senderAction;
 }

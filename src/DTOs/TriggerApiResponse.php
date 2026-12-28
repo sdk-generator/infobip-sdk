@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TriggerApiResponseExpression;
+use \InfobipSDK\Collections\TriggerApiResponse\Expression;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
 final class TriggerApiResponse extends DTO
 {
-    public TriggerApiResponseExpression $expression;
+    public Expression $expression;
 
     public string $formId;
 

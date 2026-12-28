@@ -12,10 +12,12 @@ final class LineOaInboundImageContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
+    #[Required]
     public LineOaInboundAttachment $moAttachment;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $replyToken;
 
+    #[Required]
     public int $timestamp;
 }

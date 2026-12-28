@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\CallLinkDestination;
-use \SDKRuntime\Attributes\Wire;
+use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Models\DTO;
 
 final class CallLinkApplication extends DTO
@@ -14,14 +14,18 @@ final class CallLinkApplication extends DTO
 
     public string $callLinkConfigId;
 
+    #[Required]
     public string $callLinkId;
 
+    #[Required]
     public string $destinationData;
 
+    #[Required]
     public CallLinkDestination $destinationType;
 
     public string $endTime;
 
+    #[Required]
     public string $id;
 
     public string $startTime;

@@ -14,5 +14,6 @@ final class ConversationCreatedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public ConversationEventPayload $payload;
 }

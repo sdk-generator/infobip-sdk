@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{SegmentResponseDtoEvents, ValueMap};
+use \InfobipSDK\Collections\{EventClauseDtoArray, ValueMap};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class SegmentResponseDto extends DTO
 
     public string $description;
 
-    public SegmentResponseDtoEvents $events;
+    public EventClauseDtoArray $events;
 
     #[Required]
     public int $id;

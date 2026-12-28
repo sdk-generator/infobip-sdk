@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SssV2Priorities;
+use \InfobipSDK\Collections\Provisioning\Resource2\SendingStrategies\Get\PriorityArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class SssV2 extends DTO
 
     public Platform $platform;
 
-    public SssV2Priorities $priorities;
+    public PriorityArray $priorities;
 
     #[Required]
     public string $sendingStrategyId;

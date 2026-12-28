@@ -12,6 +12,6 @@ final class ZaloOutboundStickerContent extends DTO
     #[Required]
     public ZaloOutboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $id;
 }

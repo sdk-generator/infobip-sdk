@@ -11,6 +11,6 @@ final class EmailMediaUploadedReference extends DTO
     #[Required]
     public string $type;
 
-    #[RequestOnly]
+    #[RequestOnly, Required]
     public string $contentId;
 }

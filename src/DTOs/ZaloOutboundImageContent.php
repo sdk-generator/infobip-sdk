@@ -12,9 +12,9 @@ final class ZaloOutboundImageContent extends DTO
     #[Required]
     public ZaloOutboundContentType $type;
 
-    #[Length(min: 0, max: 2000)]
+    #[Required, Length(min: 0, max: 2000)]
     public string $caption;
 
-    #[Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
+    #[Required, Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
     public string $url;
 }

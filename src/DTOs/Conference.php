@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ConferenceParticipants;
+use \InfobipSDK\Collections\ParticipantArray;
+use \InfobipSDK\DTOs\Calls\Resource1\Bulks\Post\Platform;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +17,7 @@ final class Conference extends DTO
 
     public string $name;
 
-    public ConferenceParticipants $participants;
+    public ParticipantArray $participants;
 
-    public Platform2 $platform;
+    public Platform $platform;
 }

@@ -5,10 +5,9 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Enums\{ContentScope, ContentSource, ContentVisibility, InternalType};
-use \SDKRuntime\Attributes\{Required, Schema};
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class CatalogRecordListItemResponse extends DTO
 {
     public ContentSource $contentSource;

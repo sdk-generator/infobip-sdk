@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CallRoutingRecordingPageResults;
+use \InfobipSDK\Collections\CallRoutingRecordingApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class CallRoutingRecordingPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public CallRoutingRecordingPageResults $results;
+    public CallRoutingRecordingApiResponseArray $results;
 }

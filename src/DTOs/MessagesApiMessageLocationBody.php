@@ -15,10 +15,10 @@ final class MessagesApiMessageLocationBody extends DTO
     #[Length(min: 0, max: 1000)]
     public string $address;
 
-    #[Range(min: -90, max: 90)]
+    #[Required, Range(min: -90, max: 90)]
     public float $latitude;
 
-    #[Range(min: -180, max: 180)]
+    #[Required, Range(min: -180, max: 180)]
     public float $longitude;
 
     #[Length(min: 0, max: 1000)]

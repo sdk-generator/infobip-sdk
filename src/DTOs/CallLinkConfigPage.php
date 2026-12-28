@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CallLinkConfigPageResults;
+use \InfobipSDK\Collections\CallLinkConfigArray;
 use \SDKRuntime\Models\DTO;
 
 final class CallLinkConfigPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public CallLinkConfigPageResults $results;
+    public CallLinkConfigArray $results;
 }

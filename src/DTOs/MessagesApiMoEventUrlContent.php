@@ -12,5 +12,6 @@ final class MessagesApiMoEventUrlContent extends DTO
     #[Required]
     public MessagesApiMoEventContentType $type;
 
+    #[Required]
     public string $url;
 }

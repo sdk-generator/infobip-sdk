@@ -4,19 +4,20 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \stdClass;
-use \InfobipSDK\Collections\{TemplateApiResponseAttachments, TemplateApiResponseTags};
-use \InfobipSDK\Enums\{ContentType2, MessageChannel};
+use \InfobipSDK\Collections\{TemplateFileApiResponseArray, TemplateTagApiResponseArray};
+use \InfobipSDK\Enums\MessageChannel;
+use \InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\ContentType;
 use \SDKRuntime\Models\DTO;
 
 final class TemplateApiResponse extends DTO
 {
-    public TemplateApiResponseAttachments $attachments;
+    public TemplateFileApiResponseArray $attachments;
 
     public MessageChannel $channel;
 
     public stdClass $content;
 
-    public ContentType2 $contentType;
+    public ContentType $contentType;
 
     public string $createdAt;
 
@@ -32,7 +33,7 @@ final class TemplateApiResponse extends DTO
 
     public string $sender;
 
-    public TemplateApiResponseTags $tags;
+    public TemplateTagApiResponseArray $tags;
 
     public string $updatedAt;
 }

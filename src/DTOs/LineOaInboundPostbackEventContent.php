@@ -12,7 +12,7 @@ final class LineOaInboundPostbackEventContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $data;
 
     public string $paramDate;
@@ -21,8 +21,9 @@ final class LineOaInboundPostbackEventContent extends DTO
 
     public string $paramTime;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $replyToken;
 
+    #[Required]
     public int $timestamp;
 }

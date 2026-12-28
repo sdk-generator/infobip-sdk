@@ -11,9 +11,12 @@ final class EmailMediaBinaryImage extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public string $content;
 
+    #[Required]
     public string $contentType;
 
+    #[Required]
     public string $fileName;
 }

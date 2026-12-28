@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{Strings, TenDlcAiReviewRequestUseCases};
-use \SDKRuntime\Attributes\{Items, Length, Required, Wire};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\TenDlcAiReviewRequest\UseCases;
+use \SDKRuntime\Attributes\{Length, Required, Wire};
 use \SDKRuntime\Models\DTO;
 
 final class TenDlcAiReviewRequest extends DTO
@@ -21,7 +22,7 @@ final class TenDlcAiReviewRequest extends DTO
     #[Required, Length(min: 1)]
     public string $customerCareEmail;
 
-    #[Required, Items(min: 1)]
+    #[Required, Length(min: 1)]
     public Strings $messageExamples;
 
     public string $privacyPolicyUrl;
@@ -34,28 +35,30 @@ final class TenDlcAiReviewRequest extends DTO
 
     public string $termsAndConditionsUrl;
 
+    #[Required]
     public bool $ageGated;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $ctaWebsite;
 
-    #[Items(min: 1)]
+    #[Required, Length(min: 1)]
     public Strings $ctas;
 
+    #[Required]
     public bool $directLending;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $helpMessage;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $messageFlow;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $optInMessage;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $optOutMessage;
 
-    #[Items(min: 1)]
-    public TenDlcAiReviewRequestUseCases $useCases;
+    #[Required, Length(min: 1)]
+    public UseCases $useCases;
 }

@@ -14,6 +14,6 @@ final class InteractiveUrlButtonDocumentHeaderContent extends DTO
     #[Length(min: 0, max: 240)]
     public string $filename;
 
-    #[Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1, max: 2048)]
+    #[Required, Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1, max: 2048)]
     public string $mediaUrl;
 }

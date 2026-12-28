@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\MemorySentimentUpdatedReportType;
+use \InfobipSDK\Enums\MemoryFactsUpdatedReportType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,8 @@ final class MemorySentimentUpdatedReport extends DTO
     public string $timestamp;
 
     #[Required]
-    public MemorySentimentUpdatedReportType $type;
+    public MemoryFactsUpdatedReportType $type;
 
+    #[Required]
     public MemorySentimentUpdatedPayload $payload;
 }

@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\BlocklistCreateRequestBlocklist;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\BlocklistCreateArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class BlocklistCreateRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public BlocklistCreateRequestBlocklist $blocklist;
+    #[Required, Length(min: 1)]
+    public BlocklistCreateArray $blocklist;
 }

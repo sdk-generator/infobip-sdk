@@ -14,5 +14,6 @@ final class CustomEventReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public CustomEventPayload $payload;
 }

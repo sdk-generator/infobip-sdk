@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PushUnificationRequestMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\PushUnificationMessageArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class PushUnificationRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public PushUnificationRequestMessages $messages;
+    #[Required, Length(min: 1)]
+    public PushUnificationMessageArray $messages;
 
     public PushMessageRequestOptions $options;
 }

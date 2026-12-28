@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Type2;
+use \InfobipSDK\Enums\Webhooks\ReceiveOmniFailoverInboundMessages\Post\MoMessage\Type;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
 final class FileMessage extends DTO
 {
-    public Type2 $type;
+    public Type $type;
 
     #[RequestOnly]
     public string $fileName;

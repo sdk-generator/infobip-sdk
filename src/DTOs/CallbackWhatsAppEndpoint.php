@@ -12,6 +12,6 @@ final class CallbackWhatsAppEndpoint extends DTO
     #[Required]
     public CallbackEndpointType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $phoneNumber;
 }

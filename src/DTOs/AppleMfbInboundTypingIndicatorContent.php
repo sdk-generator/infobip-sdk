@@ -3,14 +3,19 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{AppleMfbInboundTypingIndicatorContentType, TypingIndicatorType};
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\TypingIndicatorType;
+use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundTypingIndicatorContent extends DTO
 {
-    public AppleMfbInboundTypingIndicatorContentType $type;
+    #[Wire('type')]
+    public const string TYPE = 'TYPING_INDICATOR';
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 
+    #[Required]
     public TypingIndicatorType $typingIndicatorType;
 }

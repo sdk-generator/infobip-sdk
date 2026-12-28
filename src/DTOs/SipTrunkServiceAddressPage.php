@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SipTrunkServiceAddressPageResults;
+use \InfobipSDK\Collections\PublicSipTrunkServiceAddressArray;
 use \SDKRuntime\Models\DTO;
 
 final class SipTrunkServiceAddressPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public SipTrunkServiceAddressPageResults $results;
+    public PublicSipTrunkServiceAddressArray $results;
 }

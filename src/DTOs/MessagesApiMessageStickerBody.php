@@ -12,6 +12,6 @@ final class MessagesApiMessageStickerBody extends DTO
     #[Required]
     public MessagesApiMessageBodyType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $reference;
 }

@@ -14,5 +14,6 @@ final class WebSdkSessionStartedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public EventPayloadSessionStartedRawPayload $payload;
 }

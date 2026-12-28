@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\GroupOfDestinationsGroup;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\SingleDestinationArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class GroupOfDestinations extends DTO
 {
-    #[Required, Items(min: 1, max: 200)]
-    public GroupOfDestinationsGroup $group;
+    #[Required, Length(min: 1, max: 200)]
+    public SingleDestinationArray $group;
 }

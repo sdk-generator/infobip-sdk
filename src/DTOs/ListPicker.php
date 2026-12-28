@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ListPickerSections;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\ListPickerSectionArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ListPicker extends DTO
 {
-    #[Required, Items(min: 1)]
-    public ListPickerSections $sections;
+    #[Required, Length(min: 1)]
+    public ListPickerSectionArray $sections;
 }

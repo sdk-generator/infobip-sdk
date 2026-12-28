@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Mms\Resource1\Advanced\Post\DeliveryTimeWindow;
 use \SDKRuntime\Attributes\{Length, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +13,7 @@ final class MmsUnificationMessageOptions extends DTO
     public string $campaignReferenceId;
 
     #[RequestOnly]
-    public DeliveryTimeWindow22 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
     public Platform $platform;
 
@@ -20,5 +21,5 @@ final class MmsUnificationMessageOptions extends DTO
 
     public MmsUnificationSmsFailover $smsFailover;
 
-    public ValidityPeriod2 $validityPeriod;
+    public KakaoSangdamValidityPeriod $validityPeriod;
 }

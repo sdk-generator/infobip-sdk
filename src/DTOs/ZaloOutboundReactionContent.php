@@ -12,8 +12,9 @@ final class ZaloOutboundReactionContent extends DTO
     #[Required]
     public ZaloOutboundContentType $type;
 
+    #[Required]
     public ZaloReactIcon $reactIcon;
 
-    #[Length(min: 0, max: 50)]
+    #[Required, Length(min: 0, max: 50)]
     public string $reactMessageId;
 }

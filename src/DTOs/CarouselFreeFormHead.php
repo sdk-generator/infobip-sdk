@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\KakaoChingu\Resource1\Logs\Get\Image;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +16,7 @@ final class CarouselFreeFormHead extends DTO
     public string $header;
 
     #[Required]
-    public Image2 $image;
+    public Image $image;
 
     public string $schemeAndroid;
 

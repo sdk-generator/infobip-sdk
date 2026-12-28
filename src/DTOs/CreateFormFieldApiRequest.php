@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CreateFormFieldApiRequestConditions;
+use \InfobipSDK\Collections\CreateFieldConditionApiRequestArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class CreateFormFieldApiRequest extends DTO
 {
-    public CreateFormFieldApiRequestConditions $conditions;
+    public CreateFieldConditionApiRequestArray $conditions;
 
     #[Required]
     public string $fieldId;

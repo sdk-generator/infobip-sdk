@@ -12,11 +12,12 @@ final class LineOaInboundTextContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $replyToken;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 
+    #[Required]
     public int $timestamp;
 }

@@ -11,6 +11,6 @@ final class InteractiveOrderBrazilPaymentDetails extends DTO
     #[Required]
     public string $type;
 
-    #[Pattern('[A-Za-z0-9\\-_.]{1,35}')]
+    #[Required, Pattern('[A-Za-z0-9\\-_.]{1,35}')]
     public string $id;
 }

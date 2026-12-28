@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageOrderRequestBodyShippings;
+use \InfobipSDK\Collections\MessagesApiMessageShippingArray;
 use \InfobipSDK\Enums\MessagesApiMessageBodyType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -17,11 +17,13 @@ final class MessagesApiMessageOrderRequestBody extends DTO
 
     public MessagesApiMessageOrder $order;
 
+    #[Required]
     public MessagesApiMessagePayment $payment;
 
-    public MessagesApiMessageOrderRequestBodyShippings $shippings;
+    public MessagesApiMessageShippingArray $shippings;
 
     public string $subtext;
 
+    #[Required]
     public string $text;
 }

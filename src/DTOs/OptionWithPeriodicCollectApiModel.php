@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\OptionWithPeriodicCollectApiModelCollectables;
+use \InfobipSDK\Collections\CollectableApiModelArray;
 use \InfobipSDK\Enums\AudioSourceTypeApiModel;
 use \SDKRuntime\Attributes\Wire;
 use \SDKRuntime\Models\DTO;
@@ -15,7 +15,7 @@ final class OptionWithPeriodicCollectApiModel extends DTO
 
     public DurationApiModel $collectDuration;
 
-    public OptionWithPeriodicCollectApiModelCollectables $collectables;
+    public CollectableApiModelArray $collectables;
 
     public bool $enabled;
 

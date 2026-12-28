@@ -3,18 +3,19 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TextRcsApiMtContentSuggestions;
+use \InfobipSDK\Collections\TextRcsApiMtContent\Suggestions;
 use \InfobipSDK\Enums\FreeFormRcsApiMtContentType;
-use \SDKRuntime\Attributes\{Items, Length};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class TextRcsApiMtContent extends DTO
 {
+    #[Required]
     public FreeFormRcsApiMtContentType $type;
 
-    #[Items(min: 0, max: 10)]
-    public TextRcsApiMtContentSuggestions $suggestions;
+    #[Length(min: 0, max: 10)]
+    public Suggestions $suggestions;
 
-    #[Length(min: 1, max: 1000)]
+    #[Required, Length(min: 1, max: 1000)]
     public string $text;
 }

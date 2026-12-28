@@ -16,9 +16,9 @@ final class MessagesApiMessageOpenUrlButton extends DTO
 
     public string $postbackData;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 
-    #[Pattern('(http|https|viber)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
+    #[Required, Pattern('(http|https|viber)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
     public string $url;
 }

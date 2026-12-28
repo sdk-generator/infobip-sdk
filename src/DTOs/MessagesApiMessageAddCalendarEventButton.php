@@ -14,15 +14,17 @@ final class MessagesApiMessageAddCalendarEventButton extends DTO
 
     public string $description;
 
+    #[Required]
     public string $endTime;
 
     public string $postbackData;
 
+    #[Required]
     public string $startTime;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $title;
 }

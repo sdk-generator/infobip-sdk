@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\UpsertDispositionApiRequestFields;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\UpsertDispositionFieldApiRequestArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class UpsertDispositionApiRequest extends DTO
 {
-    #[Required, Items(min: 1, max: 2147483647)]
-    public UpsertDispositionApiRequestFields $fields;
+    #[Required, Length(min: 1, max: 2147483647)]
+    public UpsertDispositionFieldApiRequestArray $fields;
 }

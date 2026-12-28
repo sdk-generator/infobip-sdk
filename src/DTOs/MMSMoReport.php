@@ -3,7 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{MMSMoReportGroup, MMSMoReportMessage};
+use \InfobipSDK\Collections\MmsMoMessagePartArray;
+use \InfobipSDK\Collections\MMSMoReport\Group;
+use \InfobipSDK\DTOs\Mms\Resource1\Inbox\Reports\Get\Price;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -17,16 +19,16 @@ final class MMSMoReport extends DTO
 
     public string $from;
 
-    public MMSMoReportGroup $group;
+    public Group $group;
 
-    public MMSMoReportMessage $message;
+    public MmsMoMessagePartArray $message;
 
     public string $messageId;
 
     #[Format('int32')]
     public int $mmsCount;
 
-    public Price9 $price;
+    public Price $price;
 
     public string $receivedAt;
 

@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AgentResponseResultPageAgents;
+use \InfobipSDK\Collections\AgentResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class AgentResponseResultPage extends DTO
 {
-    public AgentResponseResultPageAgents $agents;
+    public AgentResponseArray $agents;
 
     public Pagination $pagination;
 }

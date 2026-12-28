@@ -12,9 +12,9 @@ final class BusinessFormTextAndImageButton extends DTO
     #[Required]
     public TextAndImageButtonType $type;
 
-    #[Format('int32'), Range(max: 99999999)]
+    #[Required, Format('int32'), Range(max: 99999999)]
     public int $businessFormId;
 
-    #[Length(min: 1, max: 14)]
+    #[Required, Length(min: 1, max: 14)]
     public string $name;
 }

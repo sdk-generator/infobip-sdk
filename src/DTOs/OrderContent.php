@@ -3,9 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\OrderContentProductItems;
-use \InfobipSDK\Enums\Type;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \InfobipSDK\Collections\Webhooks\ReceiveOmniFailoverInboundMessages\Post\ProductItemArray;
+use \InfobipSDK\DTOs\Webhooks\ReceiveOmniFailoverInboundMessages\Post\{Context, Identity, Referral};
+use \InfobipSDK\Enums\Webhooks\ReceiveOmniFailoverInboundMessages\Post\InboundMessage\Type;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class OrderContent extends DTO
@@ -21,8 +22,8 @@ final class OrderContent extends DTO
     #[Required, Length(min: 0)]
     public string $catalogId;
 
-    #[Required, Items(min: 1)]
-    public OrderContentProductItems $productItems;
+    #[Required, Length(min: 1)]
+    public ProductItemArray $productItems;
 
     public string $text;
 }

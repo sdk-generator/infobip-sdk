@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\MessagesApi\Resource1\Events\Post\{DeliveryTimeWindow, ValidityPeriod};
+use \InfobipSDK\DTOs\MessagesApi\Resource1\Messages\Post\RegionalOptions;
 use \InfobipSDK\Enums\{MessagesApiTrafficType, TransliterationCode};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
@@ -16,13 +18,13 @@ final class MessagesApiMessageOptions extends DTO
     #[Length(min: 1, max: 100)]
     public string $correlationData;
 
-    public DeliveryTimeWindow15 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
     public Platform $platform;
 
     public bool $primaryDevice;
 
-    public RegionalOptions11 $regional;
+    public RegionalOptions $regional;
 
     public bool $sessionRate;
 
@@ -30,5 +32,5 @@ final class MessagesApiMessageOptions extends DTO
 
     public TransliterationCode $transliteration;
 
-    public ValidityPeriod3 $validityPeriod;
+    public ValidityPeriod $validityPeriod;
 }

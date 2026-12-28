@@ -3,12 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TagAddedEventPayloadTags;
-use \InfobipSDK\Enums\{TagAddedEventPayloadDirection, TagAddedEventPayloadPriority, TagAddedEventPayloadStatus};
-use \SDKRuntime\Attributes\{Required, Schema};
+use \InfobipSDK\Collections\TagArray;
+use \InfobipSDK\Enums\{ClosedConversationEventPayloadPriority, ClosedConversationEventPayloadStatus, WebrtcDirection};
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class TagAddedEventPayload extends DTO
 {
     #[Required]
@@ -24,7 +23,7 @@ final class TagAddedEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public TagAddedEventPayloadDirection $direction;
+    public WebrtcDirection $direction;
 
     #[Required]
     public ConversationForm $form;
@@ -40,7 +39,7 @@ final class TagAddedEventPayload extends DTO
     public LastMessageData $lastMessage;
 
     #[Required]
-    public TagAddedEventPayloadPriority $priority;
+    public ClosedConversationEventPayloadPriority $priority;
 
     #[Required]
     public ConversationQueue $queue;
@@ -48,12 +47,12 @@ final class TagAddedEventPayload extends DTO
     public string $shortId;
 
     #[Required]
-    public TagAddedEventPayloadStatus $status;
+    public ClosedConversationEventPayloadStatus $status;
 
     public string $summary;
 
     #[Required]
-    public TagAddedEventPayloadTags $tags;
+    public TagArray $tags;
 
     public string $timestamp;
 

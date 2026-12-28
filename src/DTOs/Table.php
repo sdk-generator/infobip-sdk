@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TableRows;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\TableRowItemArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class Table extends DTO
 {
-    #[Required, Items(min: 2, max: 8)]
-    public TableRows $rows;
+    #[Required, Length(min: 2, max: 8)]
+    public TableRowItemArray $rows;
 }

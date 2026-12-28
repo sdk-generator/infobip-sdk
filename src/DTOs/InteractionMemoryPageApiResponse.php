@@ -3,15 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\InteractionMemoryPageApiResponseResults;
+use \InfobipSDK\Collections\InteractionMemoryApiResponseArray;
+use \InfobipSDK\DTOs\Context\Resource1\Facts\Get\PageInfo;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class InteractionMemoryPageApiResponse extends DTO
 {
     #[Required]
-    public PageInfo3 $paging;
+    public PageInfo $paging;
 
     #[Required]
-    public InteractionMemoryPageApiResponseResults $results;
+    public InteractionMemoryApiResponseArray $results;
 }

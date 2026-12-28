@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\MoActionType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MmsHttpForwardAction extends DTO
@@ -15,6 +15,6 @@ final class MmsHttpForwardAction extends DTO
 
     public string $contentFormat;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $url;
 }

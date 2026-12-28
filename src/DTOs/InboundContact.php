@@ -3,22 +3,24 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{InboundContactAddresses, InboundContactEmails, InboundContactPhones, InboundContactUrls};
+use \InfobipSDK\Collections\{InboundAddressArray, InboundPhoneArray};
+use \InfobipSDK\Collections\Webhooks\ReceiveInboundWhatsappMessages\Post\{EmailArray, UrlArray};
+use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\Organization;
 use \SDKRuntime\Models\DTO;
 
 final class InboundContact extends DTO
 {
-    public InboundContactAddresses $addresses;
+    public InboundAddressArray $addresses;
 
     public string $birthday;
 
-    public InboundContactEmails $emails;
+    public EmailArray $emails;
 
     public InboundName $name;
 
-    public Organization3 $org;
+    public Organization $org;
 
-    public InboundContactPhones $phones;
+    public InboundPhoneArray $phones;
 
-    public InboundContactUrls $urls;
+    public UrlArray $urls;
 }

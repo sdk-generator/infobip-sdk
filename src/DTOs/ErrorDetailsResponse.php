@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ErrorDetailsResponseDetails;
+use \InfobipSDK\Collections\ErrorDetailsItemResponseArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +12,7 @@ final class ErrorDetailsResponse extends DTO
     #[Required, Format('int32')]
     public int $code;
 
-    public ErrorDetailsResponseDetails $details;
+    public ErrorDetailsItemResponseArray $details;
 
     #[Required, Format('int32')]
     public int $index;

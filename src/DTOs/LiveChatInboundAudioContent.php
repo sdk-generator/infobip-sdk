@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\LiveChatInboundContentType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LiveChatInboundAudioContent extends DTO
@@ -19,6 +19,6 @@ final class LiveChatInboundAudioContent extends DTO
 
     public string $id;
 
-    #[Length(min: 0, max: 2000)]
+    #[Required, Length(min: 0, max: 2000)]
     public string $url;
 }

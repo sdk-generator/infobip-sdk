@@ -14,5 +14,6 @@ final class PersonMergedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public EventPayloadPersonMergedRawPayload $payload;
 }

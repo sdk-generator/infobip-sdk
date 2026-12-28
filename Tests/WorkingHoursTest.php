@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace SdkTests;
 
 use \GuzzleHttp\Psr7\Response;
-use \InfobipSDK\Api\Ccaas1WorkingHoursApi;
+use \InfobipSDK\Api\Ccaas\Resource1\WorkingHoursApi;
 use \InfobipSDK\DTOs\{WorkingHoursApiRequest, WorkWeek};
-use \InfobipSDK\Path\IdPath0a6ac936;
+use \InfobipSDK\Path\Ccaas\Resource1\WorkingHours\ById as WorkingHoursPath;
 use \PHPUnit\Framework\TestCase;
 use \Psr\Http\Message\{RequestInterface, ResponseInterface};
 use \SDKClient\Authentication\{ApiKey, Security};
@@ -49,11 +49,11 @@ final class WorkingHoursTest extends TestCase
             transport: $transport,
             security: new Security(['APIKeyHeader' => ApiKey::header('Authorization', 'App test-key')]),
         );
-        $path = new IdPath0a6ac936(['id' => $answer->id]);
+        $path = new WorkingHoursPath(['id' => $answer->id]);
         $results = [
-            Ccaas1WorkingHoursApi::post($body, $connector),
-            Ccaas1WorkingHoursApi::patchById($path, $body, $connector),
-            Ccaas1WorkingHoursApi::putById($path, $body, $connector),
+            WorkingHoursApi::post($body, $connector),
+            WorkingHoursApi::patchById($path, $body, $connector),
+            WorkingHoursApi::putById($path, $body, $connector),
         ];
 
         self::assertCount(3, $transport->requests);

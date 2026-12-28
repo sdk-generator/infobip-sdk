@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Ott\Rcs\Resource1\Message\Post\Regional;
 use \InfobipSDK\Enums\TimeUnitValueRange;
 use \SDKRuntime\Attributes\{Format, Length, Required};
 use \SDKRuntime\Models\DTO;

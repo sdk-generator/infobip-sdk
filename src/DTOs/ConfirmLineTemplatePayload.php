@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ConfirmLineTemplatePayloadActions;
+use \InfobipSDK\Collections\ConfirmLineTemplatePayload\Actions;
 use \InfobipSDK\Enums\LineTemplatePayloadType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ConfirmLineTemplatePayload extends DTO
@@ -13,9 +13,9 @@ final class ConfirmLineTemplatePayload extends DTO
     #[Required]
     public LineTemplatePayloadType $type;
 
-    #[Items(min: 2, max: 2)]
-    public ConfirmLineTemplatePayloadActions $actions;
+    #[Required, Length(min: 2, max: 2)]
+    public Actions $actions;
 
-    #[Length(min: 0, max: 240)]
+    #[Required, Length(min: 0, max: 240)]
     public string $text;
 }

@@ -11,5 +11,6 @@ final class TemplateOrderDetailsButtonContent extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public TemplateOrderDetailsActionContent $action;
 }

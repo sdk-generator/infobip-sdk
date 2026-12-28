@@ -11,6 +11,6 @@ final class TemplateTextHeaderContent extends DTO
     #[Required]
     public string $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $placeholder;
 }

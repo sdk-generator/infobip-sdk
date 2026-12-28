@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\InteractiveOrderDetailsOrderItems;
+use \InfobipSDK\Collections\InteractiveOrderDetailsOrderItemArray;
 use \InfobipSDK\Enums\OrderDetailsType;
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class InteractiveOrderDetailsOrder extends DTO
@@ -14,8 +14,8 @@ final class InteractiveOrderDetailsOrder extends DTO
 
     public InteractiveOrderDetailsDiscount $discount;
 
-    #[Required, Items(min: 1)]
-    public InteractiveOrderDetailsOrderItems $items;
+    #[Required, Length(min: 1)]
+    public InteractiveOrderDetailsOrderItemArray $items;
 
     public OrderDetailsType $orderDetailsType;
 

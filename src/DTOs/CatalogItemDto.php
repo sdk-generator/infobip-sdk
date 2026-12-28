@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CatalogItemDtoValues;
+use \InfobipSDK\Collections\CatalogValueDtoArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class CatalogItemDto extends DTO
     public int $id;
 
     #[Required]
-    public CatalogItemDtoValues $values;
+    public CatalogValueDtoArray $values;
 }

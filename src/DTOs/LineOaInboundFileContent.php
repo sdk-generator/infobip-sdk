@@ -12,15 +12,18 @@ final class LineOaInboundFileContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $fileName;
 
+    #[Required]
     public int $fileSize;
 
+    #[Required]
     public LineOaInboundAttachment $moAttachment;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $replyToken;
 
+    #[Required]
     public int $timestamp;
 }

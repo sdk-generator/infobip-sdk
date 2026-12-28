@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\Collections\Communication\Resource1\Flows\ByCampaignId\Participants\Post\IamPushContactV2;
+
+use \stdClass;
+use \TypedArray\TypedMap;
+
+final class SystemData extends TypedMap
+{
+    protected stdClass $type;
+}

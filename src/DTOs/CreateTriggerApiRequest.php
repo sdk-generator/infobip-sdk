@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CreateTriggerApiRequestExpression;
+use \InfobipSDK\Collections\CreateTriggerApiRequest\Expression;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class CreateTriggerApiRequest extends DTO
 {
     #[Required]
-    public CreateTriggerApiRequestExpression $expression;
+    public Expression $expression;
 
     #[Required]
     public string $formId;

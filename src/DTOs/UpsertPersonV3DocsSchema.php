@@ -3,15 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    Strings, UpsertPersonV3DocsSchemaComputedAttributes, UpsertPersonV3DocsSchemaContactInformation,
-    UpsertPersonV3DocsSchemaCustomAttributes
-};
+use \InfobipSDK\Collections\{Strings, UpsertContactInformationV3DocsSchemaArray};
+use \InfobipSDK\Collections\UpsertPersonV3DocsSchema\{ComputedAttributes, CustomAttributes};
 use \InfobipSDK\Enums\{OriginV3, PersonGenderV3, PersonTypeV3};
-use \SDKRuntime\Attributes\{Length, ResponseOnly, Schema};
+use \SDKRuntime\Attributes\{Length, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class UpsertPersonV3DocsSchema extends DTO
 {
     #[Length(min: 0, max: 256)]
@@ -23,9 +20,9 @@ final class UpsertPersonV3DocsSchema extends DTO
     public string $city;
 
     #[ResponseOnly]
-    public UpsertPersonV3DocsSchemaComputedAttributes $computedAttributes;
+    public ComputedAttributes $computedAttributes;
 
-    public UpsertPersonV3DocsSchemaContactInformation $contactInformation;
+    public UpsertContactInformationV3DocsSchemaArray $contactInformation;
 
     #[Length(min: 0, max: 50)]
     public string $country;
@@ -39,7 +36,7 @@ final class UpsertPersonV3DocsSchema extends DTO
     #[ResponseOnly]
     public OriginV3 $createdFrom;
 
-    public UpsertPersonV3DocsSchemaCustomAttributes $customAttributes;
+    public CustomAttributes $customAttributes;
 
     #[Length(min: 0, max: 256)]
     public string $externalId;

@@ -14,6 +14,6 @@ final class MessagesApiMessageReplyButton extends DTO
 
     public string $postbackData;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

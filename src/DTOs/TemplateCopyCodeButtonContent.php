@@ -11,6 +11,6 @@ final class TemplateCopyCodeButtonContent extends DTO
     #[Required]
     public string $type;
 
-    #[Pattern('^[a-z0-9A-Z]*$'), Length(min: 1, max: 20)]
+    #[Required, Pattern('^[a-z0-9A-Z]*$'), Length(min: 1, max: 20)]
     public string $parameter;
 }

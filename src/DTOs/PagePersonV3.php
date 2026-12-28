@@ -3,15 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PagePersonV3Results;
+use \InfobipSDK\Collections\PersonV3Array;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class PagePersonV3 extends DTO
 {
     #[Required]
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
     #[Required]
-    public PagePersonV3Results $results;
+    public PersonV3Array $results;
 }

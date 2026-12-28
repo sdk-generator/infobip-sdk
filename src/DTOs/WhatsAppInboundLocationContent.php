@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\{Context, Referral};
 use \InfobipSDK\Enums\WhatsAppInboundContentType;
 use \SDKRuntime\Attributes\{Range, Required};
 use \SDKRuntime\Models\DTO;
@@ -14,17 +15,17 @@ final class WhatsAppInboundLocationContent extends DTO
 
     public string $address;
 
-    public Context4 $context;
+    public Context $context;
 
-    #[Range(min: -90, max: 90)]
+    #[Required, Range(min: -90, max: 90)]
     public float $latitude;
 
-    #[Range(min: -180, max: 180)]
+    #[Required, Range(min: -180, max: 180)]
     public float $longitude;
 
     public string $name;
 
-    public Referral2 $referral;
+    public Referral $referral;
 
     public string $url;
 }

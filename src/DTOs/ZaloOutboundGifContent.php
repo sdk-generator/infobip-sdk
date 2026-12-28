@@ -12,15 +12,15 @@ final class ZaloOutboundGifContent extends DTO
     #[Required]
     public ZaloOutboundContentType $type;
 
-    #[Length(min: 0, max: 2000)]
+    #[Required, Length(min: 0, max: 2000)]
     public string $caption;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $height;
 
-    #[Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
+    #[Required, Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
     public string $url;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $width;
 }

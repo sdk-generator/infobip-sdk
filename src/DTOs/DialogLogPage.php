@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\DialogLogPageResults;
+use \InfobipSDK\Collections\DialogLogResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class DialogLogPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public DialogLogPageResults $results;
+    public DialogLogResponseArray $results;
 }

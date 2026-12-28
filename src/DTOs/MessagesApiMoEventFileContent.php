@@ -14,5 +14,6 @@ final class MessagesApiMoEventFileContent extends DTO
 
     public string $text;
 
+    #[Required]
     public string $url;
 }

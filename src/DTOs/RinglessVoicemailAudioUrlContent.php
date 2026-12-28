@@ -12,6 +12,6 @@ final class RinglessVoicemailAudioUrlContent extends DTO
     #[Required]
     public RinglessVoicemailContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $audioUrl;
 }

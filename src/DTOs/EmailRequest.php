@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\EmailRequestMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\Email\Resource4\Messages\Post\EmailMessageArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class EmailRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public EmailRequestMessages $messages;
+    #[Required, Length(min: 1)]
+    public EmailMessageArray $messages;
 
     public EmailMessageRequestOptions $options;
 }

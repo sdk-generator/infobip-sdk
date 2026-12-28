@@ -3,12 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{RecordingMetadataCallRecordings, RecordingMetadataComposedFiles};
+use \InfobipSDK\Collections\RecordedFileArray;
+use \InfobipSDK\Collections\Callrouting\Resource1\Recordings\Get\CallRecordingArray;
 use \SDKRuntime\Models\DTO;
 
 final class RecordingMetadata extends DTO
 {
-    public RecordingMetadataCallRecordings $callRecordings;
+    public CallRecordingArray $callRecordings;
 
-    public RecordingMetadataComposedFiles $composedFiles;
+    public RecordedFileArray $composedFiles;
 }

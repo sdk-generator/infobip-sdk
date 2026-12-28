@@ -3,21 +3,22 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveInboundTiktokMessages\Post\Context;
 use \InfobipSDK\Enums\TikTokInboundContentType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class TikTokInboundTextContent extends DTO
 {
     public TikTokInboundContentType $type;
 
-    public Context3 $context;
+    public Context $context;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $conversationId;
 
     public TikTokReferral $referral;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\InteractionMemoryApiResponseFacts;
+use \InfobipSDK\Collections\InteractionFactApiResponseArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class InteractionMemoryApiResponse extends DTO
     public string $createdAt;
 
     #[Required]
-    public InteractionMemoryApiResponseFacts $facts;
+    public InteractionFactApiResponseArray $facts;
 
     #[Required]
     public string $interactionId;

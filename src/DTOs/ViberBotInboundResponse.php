@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ViberBotInboundResponseResults;
+use \InfobipSDK\Collections\InboundMessageViberBotInboundContentArray;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -15,5 +15,5 @@ final class ViberBotInboundResponse extends DTO
     #[Format('int32')]
     public int $pendingMessageCount;
 
-    public ViberBotInboundResponseResults $results;
+    public InboundMessageViberBotInboundContentArray $results;
 }

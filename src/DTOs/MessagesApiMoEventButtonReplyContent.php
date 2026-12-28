@@ -16,5 +16,6 @@ final class MessagesApiMoEventButtonReplyContent extends DTO
 
     public string $payload;
 
+    #[Required]
     public string $text;
 }

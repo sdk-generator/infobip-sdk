@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{StaticSipTrunkUpdateRequestCodecs, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\StaticSipTrunkUpdateRequest\Codecs;
 use \InfobipSDK\Enums\{
     AnonymizationType, DtmfType, FaxType, NumberPresentationFormat, PegasusSipTrunkType, SelectionStrategy
 };
@@ -20,11 +21,12 @@ final class StaticSipTrunkUpdateRequest extends DTO
     #[Required]
     public string $name;
 
+    #[Required]
     public PegasusSipTrunkType $type;
 
     public AnonymizationType $anonymization;
 
-    public StaticSipTrunkUpdateRequestCodecs $codecs;
+    public Codecs $codecs;
 
     public Strings $destinationHosts;
 

@@ -14,5 +14,6 @@ final class InboundMessageUpdatedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public MessageEventPayload $payload;
 }

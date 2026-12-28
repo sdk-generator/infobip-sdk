@@ -3,15 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{ComponentType4, Gravity, Height2, Spacing, Style};
-use \SDKRuntime\Attributes\{Discriminator, Format, Pattern, Range};
+use \InfobipSDK\Enums\{Gravity, LineOaHeight, Spacing, Style};
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\ComponentType;
+use \SDKRuntime\Attributes\{Discriminator, Format, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ButtonComponent extends DTO
 {
-    public ComponentType4 $type;
+    public ComponentType $type;
 
-    #[Discriminator('type', ['MESSAGE' => MessageButtonAction::class, 'POSTBACK' => PostbackButtonAction::class, 'URI' => UriButtonAction::class])]
+    #[Discriminator('type', ['MESSAGE' => MessageButtonAction::class, 'POSTBACK' => PostbackButtonAction::class, 'URI' => UriButtonAction::class]), Required]
     public MessageButtonAction|PostbackButtonAction|UriButtonAction $action;
 
     #[Pattern('^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$')]
@@ -22,7 +23,7 @@ final class ButtonComponent extends DTO
 
     public Gravity $gravity;
 
-    public Height2 $height;
+    public LineOaHeight $height;
 
     public Spacing $margin;
 

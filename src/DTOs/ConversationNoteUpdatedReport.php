@@ -14,5 +14,6 @@ final class ConversationNoteUpdatedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public NoteEventPayload $payload;
 }

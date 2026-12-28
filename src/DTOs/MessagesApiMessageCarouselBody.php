@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageCarouselBodyCards;
+use \InfobipSDK\Collections\MessagesApiMessageCarouselCardArray;
 use \InfobipSDK\Enums\MessagesApiMessageBodyType;
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMessageCarouselBody extends DTO
@@ -13,6 +13,6 @@ final class MessagesApiMessageCarouselBody extends DTO
     #[Required]
     public MessagesApiMessageBodyType $type;
 
-    #[Items(min: 1)]
-    public MessagesApiMessageCarouselBodyCards $cards;
+    #[Required, Length(min: 1)]
+    public MessagesApiMessageCarouselCardArray $cards;
 }

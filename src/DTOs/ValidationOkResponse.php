@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ValidationOkResponseSkippableViolations;
+use \InfobipSDK\Collections\ApiErrorViolationArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -15,5 +15,5 @@ final class ValidationOkResponse extends DTO
     #[Required]
     public string $description;
 
-    public ValidationOkResponseSkippableViolations $skippableViolations;
+    public ApiErrorViolationArray $skippableViolations;
 }

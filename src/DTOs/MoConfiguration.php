@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{MoConfigurationOtherActionsDetails, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\MoConfiguration\OtherActionsDetails;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +26,7 @@ final class MoConfiguration extends DTO
     public Strings $otherActions;
 
     #[ResponseOnly]
-    public MoConfigurationOtherActionsDetails $otherActionsDetails;
+    public OtherActionsDetails $otherActionsDetails;
 
     public UseConversation $useConversation;
 }

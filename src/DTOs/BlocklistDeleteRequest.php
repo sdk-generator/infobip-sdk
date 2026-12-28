@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\BlocklistDeleteRequestBlocklist;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\BlocklistDeleteArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class BlocklistDeleteRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public BlocklistDeleteRequestBlocklist $blocklist;
+    #[Required, Length(min: 1)]
+    public BlocklistDeleteArray $blocklist;
 }

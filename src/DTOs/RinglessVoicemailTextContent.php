@@ -17,7 +17,7 @@ final class RinglessVoicemailTextContent extends DTO
     #[Range(min: 0.5, max: 2)]
     public float $speechRate;
 
-    #[Length(min: 1, max: 1400)]
+    #[Required, Length(min: 1, max: 1400)]
     public string $text;
 
     public RinglessVoicemailVoice $voice;

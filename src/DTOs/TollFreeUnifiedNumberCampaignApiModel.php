@@ -3,21 +3,21 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{Strings, TollFreeUnifiedNumberCampaignApiModelNumberPreviews};
+use \InfobipSDK\Collections\{NumberPreviewArray, Strings};
+use \InfobipSDK\DTOs\NumberRegistration\Resource1\Brands\Get\Address;
 use \InfobipSDK\Enums\{
-    BusinessRegistrationType, CampaignStage, TollFreeMessageVolume,
-    TollFreeUnifiedNumberCampaignApiModelLegalEntityType, TollFreeUnifiedNumberCampaignApiModelType, TollFreeUseCase
+    BusinessRegistrationType, CampaignStage, TollFreeBrandLegalEntityType, TollFreeMessageVolume,
+    TollFreeUnifiedNumberCampaignApiModelType, TollFreeUseCase
 };
-use \SDKRuntime\Attributes\{Items, Length, Pattern, RequestOnly, Required, ResponseOnly, Schema};
+use \SDKRuntime\Attributes\{Length, Pattern, RequestOnly, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"numberKeys":{"uniqueItems":true},"numbers":{"uniqueItems":true},"optInImageURLs":{"uniqueItems":true}}}')]
 final class TollFreeUnifiedNumberCampaignApiModel extends DTO
 {
     #[Length(min: 0, max: 500)]
     public string $additionalInformation;
 
-    public Address2 $address;
+    public Address $address;
 
     public string $applicationId;
 
@@ -64,7 +64,7 @@ final class TollFreeUnifiedNumberCampaignApiModel extends DTO
     public string $lastModifiedDate;
 
     #[Required]
-    public TollFreeUnifiedNumberCampaignApiModelLegalEntityType $legalEntityType;
+    public TollFreeBrandLegalEntityType $legalEntityType;
 
     #[Required, Length(min: 1, max: 255)]
     public string $legalName;
@@ -75,16 +75,16 @@ final class TollFreeUnifiedNumberCampaignApiModel extends DTO
     #[Required, Pattern('[A-Za-z0-9_ ]*'), Length(min: 1, max: 30)]
     public string $name;
 
-    #[RequestOnly, Items(min: 1, max: 25)]
+    #[RequestOnly, Length(min: 1, max: 25)]
     public Strings $numberKeys;
 
     #[ResponseOnly]
-    public TollFreeUnifiedNumberCampaignApiModelNumberPreviews $numberPreviews;
+    public NumberPreviewArray $numberPreviews;
 
     #[RequestOnly]
     public Strings $numbers;
 
-    #[Required, Items(min: 1)]
+    #[Required, Length(min: 1)]
     public Strings $optInImageURLs;
 
     #[Required]

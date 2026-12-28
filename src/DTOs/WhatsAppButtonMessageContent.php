@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\WhatsAppButtonMessageContentActions;
+use \InfobipSDK\Collections\WhatsAppButtonActionArray;
 use \InfobipSDK\Enums\WhatsAppMessageContentType;
 use \SDKRuntime\Attributes\Discriminator;
 use \SDKRuntime\Models\DTO;
@@ -12,7 +12,7 @@ final class WhatsAppButtonMessageContent extends DTO
 {
     public WhatsAppMessageContentType $type;
 
-    public WhatsAppButtonMessageContentActions $actions;
+    public WhatsAppButtonActionArray $actions;
 
     public string $body;
 

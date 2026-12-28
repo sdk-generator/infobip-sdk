@@ -12,6 +12,6 @@ final class ZaloOutboundTextContent extends DTO
     #[Required]
     public ZaloOutboundContentType $type;
 
-    #[Length(min: 0, max: 2000)]
+    #[Required, Length(min: 0, max: 2000)]
     public string $text;
 }

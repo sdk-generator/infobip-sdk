@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ShortCodeCampaignBuilderResultDataOptInMethods;
+use \InfobipSDK\Collections\CampaignBuilderResultOptInArray;
 use \InfobipSDK\Enums\{CampaignType, TenDlcUseCase};
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
@@ -12,7 +12,7 @@ final class TenDlcCampaignBuilderResultData extends DTO
 {
     public CampaignType $campaignType;
 
-    public ShortCodeCampaignBuilderResultDataOptInMethods $optInMethods;
+    public CampaignBuilderResultOptInArray $optInMethods;
 
     public string $privacyPolicySample;
 

@@ -3,15 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PageArticleListItemResponseResults;
+use \InfobipSDK\Collections\ArticleListItemResponseArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class PageArticleListItemResponse extends DTO
 {
     #[Required]
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
     #[Required]
-    public PageArticleListItemResponseResults $results;
+    public ArticleListItemResponseArray $results;
 }

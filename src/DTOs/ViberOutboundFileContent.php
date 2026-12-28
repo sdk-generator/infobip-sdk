@@ -12,9 +12,9 @@ final class ViberOutboundFileContent extends DTO
     #[Required]
     public ViberOutboundContentType $type;
 
-    #[Pattern('.*\\.(docx?|dotx?|xlsx?|f?ods|f?odt|rtf|odf|txt|info|pdf|xps|pdax|eps|csv|xlsm|xltx)$'), Length(min: 1)]
+    #[Required, Pattern('.*\\.(docx?|dotx?|xlsx?|f?ods|f?odt|rtf|odf|txt|info|pdf|xps|pdax|eps|csv|xlsm|xltx)$'), Length(min: 1)]
     public string $fileName;
 
-    #[Pattern('^(https?)://.*$'), Length(min: 1)]
+    #[Required, Pattern('^(https?)://.*$'), Length(min: 1)]
     public string $mediaUrl;
 }

@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Whatsapp\Resource1\Message\Video\Post\VideoContent;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +16,7 @@ final class VideoMessage extends DTO
     public string $callbackData;
 
     #[Required]
-    public VideoContent2 $content;
+    public VideoContent $content;
 
     public MessageContext $context;
 

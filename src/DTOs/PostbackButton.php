@@ -3,17 +3,17 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ButtonType3;
-use \SDKRuntime\Attributes\Length;
+use \InfobipSDK\Enums\Messenger\Resource1\Logs\Get\ButtonType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class PostbackButton extends DTO
 {
-    public ButtonType3 $type;
+    public ButtonType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $payload;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $title;
 }

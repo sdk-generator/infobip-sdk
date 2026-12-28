@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{RelatedCommentsApiResponseNewerComments, RelatedCommentsApiResponseOlderComments};
+use \InfobipSDK\Collections\RelatedMessageApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class RelatedCommentsApiResponse extends DTO
 {
     public MessageApiResponse $conversationsMessage;
 
-    public RelatedCommentsApiResponseNewerComments $newerComments;
+    public RelatedMessageApiResponseArray $newerComments;
 
-    public RelatedCommentsApiResponseOlderComments $olderComments;
+    public RelatedMessageApiResponseArray $olderComments;
 }

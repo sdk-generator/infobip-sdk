@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RcsConversationStartedEventsResults;
+use \InfobipSDK\Collections\RcsConversationStartedEventArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class RcsConversationStartedEvents extends DTO
     public int $pendingEventCount;
 
     #[Required]
-    public RcsConversationStartedEventsResults $results;
+    public RcsConversationStartedEventArray $results;
 }

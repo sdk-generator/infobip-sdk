@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\QuickReplyButtonApiDataType;
-use \SDKRuntime\Attributes\Length;
+use \InfobipSDK\Enums\CatalogButtonApiDataType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class QuickReplyButtonApiData extends DTO
 {
-    public QuickReplyButtonApiDataType $type;
+    public CatalogButtonApiDataType $type;
 
-    #[Length(min: 0, max: 25)]
+    #[Required, Length(min: 0, max: 25)]
     public string $text;
 }

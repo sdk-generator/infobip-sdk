@@ -14,6 +14,6 @@ final class KakaoChinguUrlButton extends DTO
 
     public KakaoChinguButtonType $type;
 
-    #[RequestOnly, Length(min: 1, max: 500)]
+    #[RequestOnly, Required, Length(min: 1, max: 500)]
     public string $buttonUrl;
 }

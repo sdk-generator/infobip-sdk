@@ -12,9 +12,9 @@ final class ReplySuggestion extends DTO
     #[Required]
     public SuggestionType $type;
 
-    #[Length(min: 1, max: 2024)]
+    #[Required, Length(min: 1, max: 2024)]
     public string $postbackData;
 
-    #[Length(min: 1, max: 25)]
+    #[Required, Length(min: 1, max: 25)]
     public string $text;
 }

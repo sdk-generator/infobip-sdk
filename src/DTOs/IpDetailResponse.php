@@ -3,11 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{IpDetailResponsePools, Strings};
-use \SDKRuntime\Attributes\{Items, Required, Schema};
+use \InfobipSDK\Collections\{IpPoolResponseArray, Strings};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"ipAddresses":{"uniqueItems":true},"pools":{"uniqueItems":true}}}')]
 final class IpDetailResponse extends DTO
 {
     #[Required]
@@ -16,9 +15,9 @@ final class IpDetailResponse extends DTO
     #[Required]
     public string $ip;
 
-    #[Required, Items(min: 1)]
+    #[Required, Length(min: 1)]
     public Strings $ipAddresses;
 
-    #[Required, Items(min: 0)]
-    public IpDetailResponsePools $pools;
+    #[Required, Length(min: 0)]
+    public IpPoolResponseArray $pools;
 }

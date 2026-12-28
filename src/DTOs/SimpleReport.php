@@ -4,14 +4,15 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\DTOs\SimpleReport\Message;
-use \InfobipSDK\Enums\SimpleReportIntegrationType;
+use \InfobipSDK\DTOs\Webhooks\ReceiveOmniFailoverInboundMessages\Post\Price;
+use \InfobipSDK\Enums\Webhooks\ReceiveOmniFailoverInboundMessages\Post\SimpleReport\IntegrationTypeIntegrationType;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 
 final class SimpleReport extends DTO
 {
     #[RequestOnly]
-    public SimpleReportIntegrationType $integrationType;
+    public IntegrationTypeIntegrationType $integrationType;
 
     public Message $message;
 
@@ -28,7 +29,7 @@ final class SimpleReport extends DTO
     public string $pairedMessageId;
 
     #[RequestOnly]
-    public Price4 $price;
+    public Price $price;
 
     #[RequestOnly]
     public string $receivedAt;

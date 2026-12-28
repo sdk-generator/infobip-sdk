@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\NodeDetailsMetadata;
+use \InfobipSDK\Collections\NodeDetails\Metadata;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class NodeDetails extends DTO
     #[Required]
     public string $id;
 
-    public NodeDetailsMetadata $metadata;
+    public Metadata $metadata;
 
     #[Format('int32')]
     public int $startCharIdx;

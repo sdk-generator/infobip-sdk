@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\DialogSayRequestLanguage;
+use \InfobipSDK\Enums\TextPlayContentLanguage;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
 final class DialogSayRequest extends DTO
 {
     #[Required]
-    public DialogSayRequestLanguage $language;
+    public TextPlayContentLanguage $language;
 
     #[Format('int32')]
     public int $loopCount;

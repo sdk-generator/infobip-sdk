@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\BlocklistDeleteDestinations;
+use \InfobipSDK\Collections\ToDeleteArray;
 use \InfobipSDK\Enums\{DeletableChannel, SourceType};
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class BlocklistDelete extends DTO
@@ -14,8 +14,8 @@ final class BlocklistDelete extends DTO
 
     public DeletableChannel $channel;
 
-    #[Required, Items(min: 1)]
-    public BlocklistDeleteDestinations $destinations;
+    #[Required, Length(min: 1)]
+    public ToDeleteArray $destinations;
 
     #[Length(min: 1, max: 255)]
     public string $sender;

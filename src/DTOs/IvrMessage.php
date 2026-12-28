@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{IvrMessageDestinations, StringMap};
-use \SDKRuntime\Attributes\{Format, Items, Required};
+use \InfobipSDK\Collections\{StringMap, VoiceDestinationArray};
+use \InfobipSDK\DTOs\Voice\Ivr\Resource1\Messages\Post\DeliveryTimeWindow;
+use \SDKRuntime\Attributes\{Format, Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class IvrMessage extends DTO
@@ -16,8 +17,8 @@ final class IvrMessage extends DTO
 
     public DeliveryTimeWindow $deliveryTimeWindow;
 
-    #[Required, Items(min: 1)]
-    public IvrMessageDestinations $destinations;
+    #[Required, Length(min: 1)]
+    public VoiceDestinationArray $destinations;
 
     public string $from;
 

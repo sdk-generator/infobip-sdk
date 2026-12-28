@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveEmailTrackingReports\Post\RecipientInfo;
 use \SDKRuntime\Models\DTO;
 
 final class WebhookTrackingPayload extends DTO
@@ -29,7 +30,7 @@ final class WebhookTrackingPayload extends DTO
 
     public string $recipient;
 
-    public RecipientInfo2 $recipientInfo;
+    public RecipientInfo $recipientInfo;
 
     public float $sendDateTime;
 

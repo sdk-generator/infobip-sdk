@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoChinguOutboundCarouselCommerceFreeFormContentElements;
+use \InfobipSDK\Collections\CarouselCommerceFreeFormElementArray;
 use \InfobipSDK\Enums\KakaoChinguOutboundContentType;
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class KakaoChinguOutboundCarouselCommerceFreeFormContent extends DTO
@@ -13,8 +13,8 @@ final class KakaoChinguOutboundCarouselCommerceFreeFormContent extends DTO
     #[Required]
     public KakaoChinguOutboundContentType $type;
 
-    #[Items(min: 0, max: 6)]
-    public KakaoChinguOutboundCarouselCommerceFreeFormContentElements $elements;
+    #[Required, Length(min: 0, max: 6)]
+    public CarouselCommerceFreeFormElementArray $elements;
 
     public CarouselCommerceHead $head;
 

@@ -12,6 +12,6 @@ final class FacebookOutboundTextContent extends DTO
     #[Required]
     public FacebookOutboundContentType $type;
 
-    #[Length(min: 0, max: 2000)]
+    #[Required, Length(min: 0, max: 2000)]
     public string $text;
 }

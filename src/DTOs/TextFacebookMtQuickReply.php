@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\FacebookMtQuickReplyContentType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class TextFacebookMtQuickReply extends DTO
@@ -13,9 +13,9 @@ final class TextFacebookMtQuickReply extends DTO
 
     public string $imageUrl;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $payload;
 
-    #[Length(min: 0, max: 20)]
+    #[Required, Length(min: 0, max: 20)]
     public string $title;
 }

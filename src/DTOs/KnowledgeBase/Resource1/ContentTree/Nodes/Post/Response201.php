@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\KnowledgeBase\Resource1\ContentTree\Nodes\Post;
 
-use \InfobipSDK\Collections\TreeNodeResponseChildList;
+use \InfobipSDK\Collections\TreeNodeResponseArray;
 use \InfobipSDK\Enums\{ContentScope, ContentSource, ContentVisibility};
 use \InfobipSDK\Enums\KnowledgeBase\Resource1\ContentTree\Nodes\Post\Response201Type;
 use \SDKRuntime\Attributes\{Format, NullableField, Required};
@@ -14,7 +14,7 @@ final class Response201 extends DTO
     #[Required, Format('int32')]
     public int $articleCount;
 
-    public ?TreeNodeResponseChildList $childList;
+    public ?TreeNodeResponseArray $childList;
 
     public bool $hasChildren;
 

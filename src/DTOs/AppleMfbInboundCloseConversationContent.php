@@ -3,12 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\AppleMfbInboundCloseConversationContentType;
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundCloseConversationContent extends DTO
 {
-    public AppleMfbInboundCloseConversationContentType $type;
+    #[Required]
+    public AppleMfbInboundAuthContentType $type;
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 }

@@ -3,15 +3,19 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RoadsideAssistanceRequestInboundContentRequest;
+use \InfobipSDK\Collections\RoadsideAssistanceRequestInboundContent\Request;
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Location;
 use \InfobipSDK\Enums\RoadsideAssistanceInboundContentType;
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class RoadsideAssistanceRequestInboundContent extends DTO
 {
     public RoadsideAssistanceInboundContentType $type;
 
-    public Location2 $location;
+    #[Required]
+    public Location $location;
 
-    public RoadsideAssistanceRequestInboundContentRequest $request;
+    #[Required]
+    public Request $request;
 }

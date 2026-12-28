@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{CreateStaticSipTrunkResponseCodecs, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\CreateStaticSipTrunkResponse\Codecs;
 use \InfobipSDK\Enums\{
     AnonymizationType, DtmfType, FaxType, NumberPresentationFormat, PegasusSipTrunkType, SelectionStrategy,
     SipTrunkLocation
@@ -32,7 +33,7 @@ final class CreateStaticSipTrunkResponse extends DTO
 
     public AnonymizationType $anonymization;
 
-    public CreateStaticSipTrunkResponseCodecs $codecs;
+    public Codecs $codecs;
 
     public Strings $destinationHosts;
 

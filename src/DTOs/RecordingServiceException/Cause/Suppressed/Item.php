@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\RecordingServiceException\Cause\Suppressed;
 
-use \InfobipSDK\Collections\RecordingServiceExceptionCauseSuppressedItemStackTrace;
+use \InfobipSDK\Collections\RecordingServiceException\Cause\Suppressed\Item\StackTrace;
 use \SDKRuntime\Models\DTO;
 
 final class Item extends DTO
@@ -12,5 +12,5 @@ final class Item extends DTO
 
     public string $message;
 
-    public RecordingServiceExceptionCauseSuppressedItemStackTrace $stackTrace;
+    public StackTrace $stackTrace;
 }

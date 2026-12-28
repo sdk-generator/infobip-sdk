@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\EventBatchResourceRequest\Item;
 
-use \InfobipSDK\Enums\PersonUniqueFieldType3;
+use \InfobipSDK\Enums\People\Resource3\Events\Post\PersonUniqueFieldType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -15,5 +15,5 @@ final class Identifier extends DTO
     public ?string $sender;
 
     #[Required]
-    public PersonUniqueFieldType3 $type;
+    public PersonUniqueFieldType $type;
 }

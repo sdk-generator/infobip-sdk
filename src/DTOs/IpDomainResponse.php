@@ -3,11 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\IpDomainResponsePools;
-use \SDKRuntime\Attributes\{Items, Range, Required, Schema};
+use \InfobipSDK\Collections\DomainIpApiPoolArray;
+use \SDKRuntime\Attributes\{Length, Range, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"pools":{"uniqueItems":true}}}')]
 final class IpDomainResponse extends DTO
 {
     #[Required, Range(min: 1)]
@@ -16,6 +15,6 @@ final class IpDomainResponse extends DTO
     #[Required]
     public string $name;
 
-    #[Required, Items(min: 0)]
-    public IpDomainResponsePools $pools;
+    #[Required, Length(min: 0)]
+    public DomainIpApiPoolArray $pools;
 }

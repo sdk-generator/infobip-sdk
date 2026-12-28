@@ -12,6 +12,6 @@ final class MessagesApiTemplateCarouselCardVideoHeader extends DTO
     #[Required]
     public MessagesApiTemplateCarouselCardHeaderType $type;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $url;
 }

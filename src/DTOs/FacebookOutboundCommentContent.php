@@ -12,6 +12,6 @@ final class FacebookOutboundCommentContent extends DTO
     #[Required]
     public FacebookOutboundContentType $type;
 
-    #[Discriminator('type', ['AUDIO' => FacebookBodyAudioContent::class, 'DOCUMENT' => FacebookBodyDocumentContent::class, 'IMAGE' => FacebookBodyImageContent::class, 'LOCATION' => FacebookBodyLocationContent::class, 'SENDER_ACTION' => FacebookBodySenderActionContent::class, 'TEMPLATE' => FacebookBodyTemplateContent::class, 'TEXT' => FacebookBodyTextContent::class, 'VIDEO' => FacebookBodyVideoContent::class])]
+    #[Discriminator('type', ['AUDIO' => FacebookBodyAudioContent::class, 'DOCUMENT' => FacebookBodyDocumentContent::class, 'IMAGE' => FacebookBodyImageContent::class, 'LOCATION' => FacebookBodyLocationContent::class, 'SENDER_ACTION' => FacebookBodySenderActionContent::class, 'TEMPLATE' => FacebookBodyTemplateContent::class, 'TEXT' => FacebookBodyTextContent::class, 'VIDEO' => FacebookBodyVideoContent::class]), Required]
     public FacebookBodyAudioContent|FacebookBodyDocumentContent|FacebookBodyImageContent|FacebookBodyLocationContent|FacebookBodySenderActionContent|FacebookBodyTemplateContent|FacebookBodyTextContent|FacebookBodyVideoContent $content;
 }

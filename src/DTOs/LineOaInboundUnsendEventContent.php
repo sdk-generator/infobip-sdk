@@ -12,5 +12,6 @@ final class LineOaInboundUnsendEventContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
+    #[Required]
     public int $timestamp;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamInboundResponseResults;
+use \InfobipSDK\Collections\InboundMessageKakaoSangdamInboundContentArray;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -15,5 +15,5 @@ final class KakaoSangdamInboundResponse extends DTO
     #[Format('int32')]
     public int $pendingMessageCount;
 
-    public KakaoSangdamInboundResponseResults $results;
+    public InboundMessageKakaoSangdamInboundContentArray $results;
 }

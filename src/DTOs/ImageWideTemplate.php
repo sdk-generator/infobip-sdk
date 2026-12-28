@@ -3,9 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ImageWideTemplateButtons;
+use \InfobipSDK\Collections\ImageWideTemplate\Buttons;
+use \InfobipSDK\DTOs\KakaoBrandMessages\Resource1\Templates\Post\Image;
 use \InfobipSDK\Enums\BrandMessagesTemplateTypes;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ImageWideTemplate extends DTO
@@ -13,13 +14,14 @@ final class ImageWideTemplate extends DTO
     #[Required]
     public BrandMessagesTemplateTypes $type;
 
-    #[Items(min: 1, max: 2)]
-    public ImageWideTemplateButtons $buttons;
+    #[Length(min: 1, max: 2)]
+    public Buttons $buttons;
 
     public WideAndVideoTemplateCoupon $coupon;
 
-    public Image3 $image;
+    #[Required]
+    public Image $image;
 
-    #[Length(min: 1, max: 76)]
+    #[Required, Length(min: 1, max: 76)]
     public string $text;
 }

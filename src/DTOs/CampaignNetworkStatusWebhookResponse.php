@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CampaignNetworkStatusWebhookResponseResults;
+use \InfobipSDK\Collections\CampaignNetworkStatusWebhookMessageArray;
 use \SDKRuntime\Models\DTO;
 
 final class CampaignNetworkStatusWebhookResponse extends DTO
 {
-    public CampaignNetworkStatusWebhookResponseResults $results;
+    public CampaignNetworkStatusWebhookMessageArray $results;
 }

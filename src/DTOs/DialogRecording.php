@@ -3,18 +3,18 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{DialogRecordingCallRecordings, DialogRecordingComposedFiles};
+use \InfobipSDK\Collections\Webhooks\CallsEventWebhook\Post\{CallRecordingArray, RecordingFileArray};
 use \SDKRuntime\Models\DTO;
 
 final class DialogRecording extends DTO
 {
     public string $applicationId;
 
-    public DialogRecordingCallRecordings $callRecordings;
+    public CallRecordingArray $callRecordings;
 
     public string $callsConfigurationId;
 
-    public DialogRecordingComposedFiles $composedFiles;
+    public RecordingFileArray $composedFiles;
 
     public string $dialogId;
 

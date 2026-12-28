@@ -12,7 +12,9 @@ final class TemplateCategoryPushEventChange extends DTO
     #[Required]
     public TemplateCategoryPushEventChangeType $type;
 
+    #[Required]
     public NewTemplateCategory $newCategory;
 
+    #[Required]
     public PreviousTemplateCategory $previousCategory;
 }

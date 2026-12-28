@@ -3,14 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\MoReportIntegrationType;
+use \InfobipSDK\DTOs\Webhooks\ReceiveOmniFailoverInboundMessages\Post\{Price, TextMessage};
+use \InfobipSDK\Enums\Webhooks\ReceiveOmniFailoverInboundMessages\Post\MoReport\IntegrationTypeIntegrationType;
 use \SDKRuntime\Attributes\{Discriminator, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
 final class MoReport extends DTO
 {
     #[RequestOnly]
-    public MoReportIntegrationType $integrationType;
+    public IntegrationTypeIntegrationType $integrationType;
 
     #[Discriminator('type', ['FILE' => FileMessage::class, 'TEXT' => TextMessage::class]), RequestOnly]
     public FileMessage|TextMessage $message;
@@ -28,7 +29,7 @@ final class MoReport extends DTO
     public string $pairedMessageId;
 
     #[RequestOnly]
-    public Price4 $price;
+    public Price $price;
 
     #[RequestOnly]
     public string $receivedAt;

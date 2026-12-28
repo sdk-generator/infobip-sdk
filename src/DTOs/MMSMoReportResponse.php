@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MMSMoReportResponseResults;
+use \InfobipSDK\Collections\MMSMoReportArray;
 use \SDKRuntime\Models\DTO;
 
 final class MMSMoReportResponse extends DTO
 {
-    public MMSMoReportResponseResults $results;
+    public MMSMoReportArray $results;
 }

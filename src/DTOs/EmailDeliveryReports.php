@@ -3,15 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{EmailDeliveryReportsEmailResults, EmailDeliveryReportsResults};
+use \InfobipSDK\Collections\EmailDeliveryReportArray;
 use \SDKRuntime\Attributes\{RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 
 final class EmailDeliveryReports extends DTO
 {
     #[RequestOnly]
-    public EmailDeliveryReportsEmailResults $emailResults;
+    public EmailDeliveryReportArray $emailResults;
 
     #[Required]
-    public EmailDeliveryReportsResults $results;
+    public EmailDeliveryReportArray $results;
 }

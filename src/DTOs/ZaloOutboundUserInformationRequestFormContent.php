@@ -12,12 +12,12 @@ final class ZaloOutboundUserInformationRequestFormContent extends DTO
     #[Required]
     public ZaloOutboundContentType $type;
 
-    #[Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
+    #[Required, Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
     public string $imageUrl;
 
-    #[Length(min: 0, max: 500)]
+    #[Required, Length(min: 0, max: 500)]
     public string $subtitle;
 
-    #[Length(min: 0, max: 100)]
+    #[Required, Length(min: 0, max: 100)]
     public string $title;
 }

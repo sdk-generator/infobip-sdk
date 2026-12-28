@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TimeWindowDays;
+use \InfobipSDK\Collections\TimeWindow\Days;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class TimeWindow extends DTO
 {
     #[Required]
-    public TimeWindowDays $days;
+    public Days $days;
 
     public TimeWindowPoint $from;
 

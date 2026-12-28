@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PushUnificationResponseMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\Push\Resource3\Messages\Post\MessageResponseMessageResponseDetailsArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class PushUnificationResponse extends DTO
 {
     public string $bulkId;
 
-    #[Required, Items(min: 1)]
-    public PushUnificationResponseMessages $messages;
+    #[Required, Length(min: 1)]
+    public MessageResponseMessageResponseDetailsArray $messages;
 }

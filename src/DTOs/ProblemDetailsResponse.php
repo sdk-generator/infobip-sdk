@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ProblemDetailsResponseErrors;
+use \InfobipSDK\Collections\ErrorDetailsResponseArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ProblemDetailsResponse extends DTO
 {
-    public ProblemDetailsResponseErrors $errors;
+    public ErrorDetailsResponseArray $errors;
 
     #[Required, Format('int32')]
     public int $status;

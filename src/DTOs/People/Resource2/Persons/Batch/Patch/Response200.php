@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\People\Resource2\Persons\Batch\Patch;
 
-use \InfobipSDK\Collections\BatchUpdateResponseResults;
+use \InfobipSDK\Collections\People\Resource2\Persons\Batch\Patch\BatchUpdateResultArray;
 use \SDKRuntime\Models\DTO;
 
 final class Response200 extends DTO
 {
-    public BatchUpdateResponseResults $results;
+    public BatchUpdateResultArray $results;
 }

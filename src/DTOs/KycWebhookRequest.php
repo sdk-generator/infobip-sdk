@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\KycWebhookRequestStatus;
+use \InfobipSDK\Enums\GenericSessionStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class KycWebhookRequest extends DTO
     #[Required]
     public string $sessionId;
 
-    public KycWebhookRequestStatus $status;
+    public GenericSessionStatus $status;
 }

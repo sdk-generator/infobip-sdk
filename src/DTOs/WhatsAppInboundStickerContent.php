@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\{Context, Referral};
 use \InfobipSDK\Enums\WhatsAppInboundContentType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
@@ -12,10 +13,10 @@ final class WhatsAppInboundStickerContent extends DTO
     #[Required]
     public WhatsAppInboundContentType $type;
 
-    public Context4 $context;
+    public Context $context;
 
-    public Referral2 $referral;
+    public Referral $referral;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $url;
 }

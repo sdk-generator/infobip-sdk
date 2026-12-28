@@ -12,6 +12,6 @@ final class MessagesApiTemplateVideoHeader extends DTO
     #[Required]
     public MessagesApiTemplateHeaderType $type;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $url;
 }

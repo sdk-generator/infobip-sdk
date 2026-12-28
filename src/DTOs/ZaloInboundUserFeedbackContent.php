@@ -5,28 +5,29 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Enums\ZaloInboundContentType;
-use \SDKRuntime\Attributes\{Format, Length};
+use \SDKRuntime\Attributes\{Format, Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ZaloInboundUserFeedbackContent extends DTO
 {
     public ZaloInboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $eventName;
 
     public Strings $feedbacks;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $msgId;
 
     public string $note;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $rate;
 
+    #[Required]
     public string $submitTime;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $trackingId;
 }

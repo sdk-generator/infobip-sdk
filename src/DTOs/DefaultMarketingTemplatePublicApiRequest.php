@@ -3,17 +3,18 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{DefaultMarketingTemplatePublicApiRequestCategory, Language2};
+use \InfobipSDK\Enums\TemplateEditRequestCategory;
+use \InfobipSDK\Enums\Whatsapp\Resource1\Senders\BySender\Templates\Get\Language;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class DefaultMarketingTemplatePublicApiRequest extends DTO
 {
     #[Required, Length(min: 1)]
-    public DefaultMarketingTemplatePublicApiRequestCategory $category;
+    public TemplateEditRequestCategory $category;
 
     #[Required]
-    public Language2 $language;
+    public Language $language;
 
     #[Required, Pattern('^[a-z0-9_]{1,512}$'), Length(min: 1)]
     public string $name;

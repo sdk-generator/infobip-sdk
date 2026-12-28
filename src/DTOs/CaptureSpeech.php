@@ -4,10 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \SDKRuntime\Attributes\{Format, Length, Range, Required, Schema, Wire};
+use \SDKRuntime\Attributes\{Format, Length, Range, Required, Wire};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"keyPhrases":{"uniqueItems":true}}}')]
 final class CaptureSpeech extends DTO
 {
     #[Wire('action')]

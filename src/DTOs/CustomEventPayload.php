@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CustomEventPayloadCustomData;
+use \InfobipSDK\Collections\CustomEventPayload\CustomData;
 use \SDKRuntime\Models\DTO;
 
 final class CustomEventPayload extends DTO
 {
-    public CustomEventPayloadCustomData $customData;
+    public CustomData $customData;
 
     public string $definitionId;
 

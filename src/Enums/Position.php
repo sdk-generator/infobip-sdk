@@ -5,7 +5,6 @@ namespace InfobipSDK\Enums;
 
 enum Position: string
 {
-    case ABOVE = 'ABOVE';
-    case APPEND = 'APPEND';
-    case BELOW = 'BELOW';
+    case ABSOLUTE = 'ABSOLUTE';
+    case RELATIVE = 'RELATIVE';
 }

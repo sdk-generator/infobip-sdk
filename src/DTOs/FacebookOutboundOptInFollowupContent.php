@@ -12,6 +12,6 @@ final class FacebookOutboundOptInFollowupContent extends DTO
     #[Required]
     public FacebookOutboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

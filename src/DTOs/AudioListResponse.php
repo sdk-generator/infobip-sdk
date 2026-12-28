@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AudioListResponseResults;
+use \InfobipSDK\Collections\AudioListItemArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -16,7 +16,7 @@ final class AudioListResponse extends DTO
     public int $page;
 
     #[Required]
-    public AudioListResponseResults $results;
+    public AudioListItemArray $results;
 
     #[Required, Format('int32')]
     public int $size;

@@ -3,13 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\AppleMfbOutboundRichLinkContentType;
-use \SDKRuntime\Attributes\{Length, Pattern};
+use \InfobipSDK\Enums\AppleMfbOutboundAppClipContentType;
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundRichLinkContent extends DTO
 {
-    public AppleMfbOutboundRichLinkContentType $type;
+    #[Required]
+    public AppleMfbOutboundAppClipContentType $type;
 
     #[Pattern('')]
     public string $imageUrl;
@@ -17,7 +18,7 @@ final class AppleMfbOutboundRichLinkContent extends DTO
     #[Length(min: 0, max: 200)]
     public string $linkTitle;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $linkUrl;
 
     #[Pattern('')]

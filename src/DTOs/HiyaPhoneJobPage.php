@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\HiyaPhoneJobPageResults;
+use \InfobipSDK\Collections\PublicPhoneJobArray;
 use \SDKRuntime\Models\DTO;
 
 final class HiyaPhoneJobPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public HiyaPhoneJobPageResults $results;
+    public PublicPhoneJobArray $results;
 }

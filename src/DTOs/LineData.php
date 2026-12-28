@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{LineDataType, TimeUnit2};
+use \InfobipSDK\Enums\LineDataType;
+use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
 use \SDKRuntime\Attributes\{Discriminator, Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -38,5 +39,5 @@ final class LineData extends DTO
     public int $validityPeriod;
 
     #[RequestOnly]
-    public TimeUnit2 $validityPeriodTimeUnit;
+    public TimeUnit $validityPeriodTimeUnit;
 }

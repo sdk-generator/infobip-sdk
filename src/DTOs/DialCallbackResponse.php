@@ -13,12 +13,14 @@ final class DialCallbackResponse extends DTO
 
     public Announcements $announcements;
 
+    #[Required]
     public string $callerId;
 
     public string $clientReferenceId;
 
     public NumberMaskingMachineDetection $machineDetection;
 
+    #[Required]
     public string $phoneNumber;
 
     public NumberMaskingRecording $recording;

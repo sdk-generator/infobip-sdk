@@ -12,10 +12,10 @@ final class MessagesApiMessageShowLocationButton extends DTO
     #[Required]
     public MessagesApiMessageButtonType $type;
 
-    #[Range(min: -90, max: 90)]
+    #[Required, Range(min: -90, max: 90)]
     public float $latitude;
 
-    #[Range(min: -180, max: 180)]
+    #[Required, Range(min: -180, max: 180)]
     public float $longitude;
 
     #[Length(min: 0, max: 1000)]
@@ -23,6 +23,6 @@ final class MessagesApiMessageShowLocationButton extends DTO
 
     public string $postbackData;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

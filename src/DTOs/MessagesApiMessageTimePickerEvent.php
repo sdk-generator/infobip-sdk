@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageTimePickerEventTimeslots;
-use \SDKRuntime\Attributes\{Items, Length, Pattern, Required};
+use \InfobipSDK\Collections\MessagesApiMessageTimePickerTimeslotArray;
+use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMessageTimePickerEvent extends DTO
@@ -14,8 +14,8 @@ final class MessagesApiMessageTimePickerEvent extends DTO
 
     public MessagesApiMessageTimePickerLocation $location;
 
-    #[Required, Items(min: 1)]
-    public MessagesApiMessageTimePickerEventTimeslots $timeslots;
+    #[Required, Length(min: 1)]
+    public MessagesApiMessageTimePickerTimeslotArray $timeslots;
 
     #[Required, Length(min: 1)]
     public string $title;

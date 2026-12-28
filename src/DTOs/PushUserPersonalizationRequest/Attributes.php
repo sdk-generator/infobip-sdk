@@ -3,17 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\PushUserPersonalizationRequest;
 
-use \InfobipSDK\Collections\{PushUserPersonalizationRequestAttributesCustomAttributes, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\PushUserPersonalizationRequest\Attributes\CustomAttributes;
 use \InfobipSDK\Enums\PushApiGender;
-use \SDKRuntime\Attributes\Schema;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class Attributes extends DTO
 {
     public string $birthday;
 
-    public PushUserPersonalizationRequestAttributesCustomAttributes $customAttributes;
+    public CustomAttributes $customAttributes;
 
     public string $firstName;
 

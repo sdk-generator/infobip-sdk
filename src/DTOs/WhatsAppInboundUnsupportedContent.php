@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\Context;
 use \InfobipSDK\Enums\WhatsAppInboundContentType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
@@ -12,5 +13,5 @@ final class WhatsAppInboundUnsupportedContent extends DTO
     #[Required]
     public WhatsAppInboundContentType $type;
 
-    public Context4 $context;
+    public Context $context;
 }

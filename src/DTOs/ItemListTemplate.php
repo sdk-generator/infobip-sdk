@@ -3,9 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ItemListTemplateButtons, ItemListTemplateWideList};
+use \InfobipSDK\Collections\SubItemListElementArray;
+use \InfobipSDK\Collections\ItemListTemplate\Buttons;
 use \InfobipSDK\Enums\BrandMessagesTemplateTypes;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ItemListTemplate extends DTO
@@ -13,16 +14,17 @@ final class ItemListTemplate extends DTO
     #[Required]
     public BrandMessagesTemplateTypes $type;
 
-    #[Items(min: 1, max: 2)]
-    public ItemListTemplateButtons $buttons;
+    #[Length(min: 1, max: 2)]
+    public Buttons $buttons;
 
     public WideAndVideoTemplateCoupon $coupon;
 
-    #[Length(min: 1, max: 20)]
+    #[Required, Length(min: 1, max: 20)]
     public string $header;
 
+    #[Required]
     public MainItemListElement $wide;
 
-    #[Items(min: 2, max: 4)]
-    public ItemListTemplateWideList $wideList;
+    #[Required, Length(min: 2, max: 4)]
+    public SubItemListElementArray $wideList;
 }

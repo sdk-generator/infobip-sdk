@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Messages\ByMsgId\Put;
 
-use \InfobipSDK\DTOs\RegionalOptions15;
+use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Messages\Get\RegionalOptions;
 use \InfobipSDK\Enums\PinType;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
@@ -26,7 +26,7 @@ final class Response200 extends DTO
 
     public PinType $pinType;
 
-    public RegionalOptions15 $regional;
+    public RegionalOptions $regional;
 
     public string $repeatDTMF;
 

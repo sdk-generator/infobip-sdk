@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ChannelDataUpdatedType;
+use \InfobipSDK\Enums\ChannelDataCreatedType;
 use \SDKRuntime\Models\DTO;
 
 final class ChannelDataUpdated extends DTO
@@ -18,5 +18,5 @@ final class ChannelDataUpdated extends DTO
 
     public string $to;
 
-    public ChannelDataUpdatedType $type;
+    public ChannelDataCreatedType $type;
 }

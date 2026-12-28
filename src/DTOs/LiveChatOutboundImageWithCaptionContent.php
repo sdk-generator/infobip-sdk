@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\LiveChatOutboundContentType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LiveChatOutboundImageWithCaptionContent extends DTO
@@ -14,6 +14,6 @@ final class LiveChatOutboundImageWithCaptionContent extends DTO
     #[Length(min: 0, max: 3000)]
     public string $caption;
 
-    #[Length(min: 0, max: 2048)]
+    #[Required, Length(min: 0, max: 2048)]
     public string $url;
 }

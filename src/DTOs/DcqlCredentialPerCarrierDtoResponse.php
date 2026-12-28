@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\DcqlCredentialPerCarrierDtoResponseClaims;
+use \InfobipSDK\Collections\ClaimArray;
 use \SDKRuntime\Models\DTO;
 
 final class DcqlCredentialPerCarrierDtoResponse extends DTO
 {
-    public DcqlCredentialPerCarrierDtoResponseClaims $claims;
+    public ClaimArray $claims;
 
     public string $format;
 

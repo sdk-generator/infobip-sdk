@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Calls\Resource1\Calls\ByCallId\Connect\Post\RingbackGeneration;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -15,5 +16,5 @@ final class ConnectWithNewCallRequest extends DTO
 
     public bool $connectOnEarlyMedia;
 
-    public RingbackGeneration3 $ringbackGeneration;
+    public RingbackGeneration $ringbackGeneration;
 }

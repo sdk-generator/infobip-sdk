@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CreateFieldConditionApiRequestConditionalFields;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\CreateFormConditionalFieldApiRequestArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class CreateFieldConditionApiRequest extends DTO
 {
-    #[Required, Items(min: 1, max: 2147483647)]
-    public CreateFieldConditionApiRequestConditionalFields $conditionalFields;
+    #[Required, Length(min: 1, max: 2147483647)]
+    public CreateFormConditionalFieldApiRequestArray $conditionalFields;
 
     #[Required]
     public string $value;

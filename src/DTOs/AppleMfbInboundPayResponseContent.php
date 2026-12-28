@@ -3,23 +3,29 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AppleMfbInboundPayResponseContentLineItems;
-use \InfobipSDK\Enums\AppleMfbInboundPayResponseContentType;
-use \SDKRuntime\Attributes\Length;
+use \InfobipSDK\Collections\LineItemArray;
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundPayResponseContent extends DTO
 {
-    public AppleMfbInboundPayResponseContentType $type;
+    #[Required]
+    public AppleMfbInboundAuthContentType $type;
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 
-    public AppleMfbInboundPayResponseContentLineItems $lineItems;
+    #[Required]
+    public LineItemArray $lineItems;
 
+    #[Required]
     public bool $paid;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $requestIdentifier;
 
+    #[Required]
     public LineItem $total;
 }

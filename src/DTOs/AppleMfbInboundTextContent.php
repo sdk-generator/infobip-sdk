@@ -3,17 +3,22 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AppleMfbInboundTextContentAttachments;
-use \InfobipSDK\Enums\AppleMfbInboundTextContentType;
+use \InfobipSDK\Collections\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\AttachmentArray;
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundTextContent extends DTO
 {
-    public AppleMfbInboundTextContentType $type;
+    #[Required]
+    public AppleMfbInboundAuthContentType $type;
 
-    public AppleMfbInboundTextContentAttachments $attachments;
+    public AttachmentArray $attachments;
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 
+    #[Required]
     public string $text;
 }

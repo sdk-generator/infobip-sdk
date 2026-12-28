@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\TikTokMessageDestinations;
-use \SDKRuntime\Attributes\{Discriminator, Items, Length, Required};
+use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
+use \InfobipSDK\DTOs\Tiktok\Resource1\Messages\Post\AdvancedWebhooksWithSeen;
+use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class TikTokMessage extends DTO
@@ -12,13 +13,13 @@ final class TikTokMessage extends DTO
     #[Discriminator('type', ['IMAGE' => TikTokOutboundImageContent::class, 'SHARE_POST' => TikTokOutboundSharePostContent::class, 'TEXT' => TikTokOutboundTextContent::class]), Required]
     public TikTokOutboundImageContent|TikTokOutboundSharePostContent|TikTokOutboundTextContent $content;
 
-    #[Required, Items(min: 1)]
-    public TikTokMessageDestinations $destinations;
+    #[Required, Length(min: 1)]
+    public KakaoSangdamToDestinationArray $destinations;
 
     public TikTokMessageOptions $options;
 
     #[Required, Length(min: 1)]
     public string $sender;
 
-    public AdvancedWebhooksWithSeen5 $webhooks;
+    public AdvancedWebhooksWithSeen $webhooks;
 }

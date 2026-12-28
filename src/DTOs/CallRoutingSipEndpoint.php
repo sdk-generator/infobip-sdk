@@ -4,22 +4,23 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\Enums\EndpointType2;
+use \InfobipSDK\DTOs\Callrouting\Resource1\Routes\Get\RingbackGeneration;
+use \InfobipSDK\Enums\Callrouting\Resource1\Routes\Get\EndpointType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class CallRoutingSipEndpoint extends DTO
 {
     #[Required]
-    public EndpointType2 $type;
+    public EndpointType $type;
 
     public StringMap $customHeaders;
 
     public string $from;
 
-    public RingbackGeneration2 $ringbackGeneration;
+    public RingbackGeneration $ringbackGeneration;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $sipTrunkId;
 
     public string $username;

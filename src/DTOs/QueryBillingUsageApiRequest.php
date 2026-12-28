@@ -3,14 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\QueryBillingUsageApiRequestAggregateBy;
-use \SDKRuntime\Attributes\{Required, Schema};
+use \InfobipSDK\Collections\QueryBillingUsageApiRequest\AggregateBy;
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"aggregateBy":{"uniqueItems":true}}}')]
 final class QueryBillingUsageApiRequest extends DTO
 {
-    public QueryBillingUsageApiRequestAggregateBy $aggregateBy;
+    public AggregateBy $aggregateBy;
 
     #[Required]
     public BillingUsageDataFilter $filterBy;

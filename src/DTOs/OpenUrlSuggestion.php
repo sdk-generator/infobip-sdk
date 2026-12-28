@@ -14,13 +14,13 @@ final class OpenUrlSuggestion extends DTO
 
     public OpenUrlApplicationType $application;
 
-    #[Length(min: 1, max: 2024)]
+    #[Required, Length(min: 1, max: 2024)]
     public string $postbackData;
 
-    #[Length(min: 1, max: 25)]
+    #[Required, Length(min: 1, max: 25)]
     public string $text;
 
-    #[Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1, max: 2048)]
+    #[Required, Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1, max: 2048)]
     public string $url;
 
     public WebviewViewModeType $webviewViewMode;

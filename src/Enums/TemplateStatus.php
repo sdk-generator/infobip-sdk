@@ -5,9 +5,7 @@ namespace InfobipSDK\Enums;
 
 enum TemplateStatus: string
 {
-    case ALL = 'ALL';
-    case DISABLED = 'DISABLED';
-    case ENABLED = 'ENABLED';
-    case PENDINGREVIEW = 'PENDING_REVIEW';
-    case REJECTED = 'REJECTED';
+    case APPROVED = 'APPROVED';
+    case DECLINED = 'DECLINED';
+    case PENDING = 'PENDING';
 }

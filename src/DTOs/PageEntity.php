@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PageEntityResults;
+use \InfobipSDK\Collections\EntityArray;
 use \SDKRuntime\Models\DTO;
 
 final class PageEntity extends DTO
 {
-    public PageInfo4 $paging;
+    public ProvisioningPageInfo $paging;
 
-    public PageEntityResults $results;
+    public EntityArray $results;
 }

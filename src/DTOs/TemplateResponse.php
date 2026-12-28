@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Language2, Status4, TemplateResponseCategory};
+use \InfobipSDK\Enums\TemplateResponseCategory;
+use \InfobipSDK\Enums\Whatsapp\Resource1\Senders\BySender\Templates\Get\{Language, Status};
 use \SDKRuntime\Models\DTO;
 
 final class TemplateResponse extends DTO
@@ -14,11 +15,11 @@ final class TemplateResponse extends DTO
 
     public string $id;
 
-    public Language2 $language;
+    public Language $language;
 
     public string $name;
 
-    public Status4 $status;
+    public Status $status;
 
     public V1TemplateStructureApiData $structure;
 }

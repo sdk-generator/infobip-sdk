@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{FieldApiResponseOperators, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\FieldApiResponse\Operators;
 use \InfobipSDK\Enums\FieldTypeApiModel;
 use \SDKRuntime\Models\DTO;
 
@@ -17,7 +18,7 @@ final class FieldApiResponse extends DTO
 
     public bool $isEnabled;
 
-    public FieldApiResponseOperators $operators;
+    public Operators $operators;
 
     public Strings $options;
 

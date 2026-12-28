@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{MessagesAPIMessageDestinations, MessagesAPIMessageFailover};
+use \InfobipSDK\Collections\MessagesAPIMessage\{Destinations, Failover};
 use \InfobipSDK\Enums\OutboundMessageChannel;
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesAPIMessage extends DTO
@@ -16,10 +16,10 @@ final class MessagesAPIMessage extends DTO
     #[Required]
     public MessagesApiMessageContent $content;
 
-    #[Required, Items(min: 1)]
-    public MessagesAPIMessageDestinations $destinations;
+    #[Required, Length(min: 1)]
+    public Destinations $destinations;
 
-    public MessagesAPIMessageFailover $failover;
+    public Failover $failover;
 
     public MessagesApiMessageOptions $options;
 

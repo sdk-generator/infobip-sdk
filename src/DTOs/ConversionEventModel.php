@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ConversionEventModelDetails;
+use \InfobipSDK\Collections\ConversionEventModel\Details;
 use \InfobipSDK\Enums\ConversionType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
@@ -15,7 +15,7 @@ final class ConversionEventModel extends DTO
     #[Required, Length(min: 1)]
     public string $ctwaClickId;
 
-    public ConversionEventModelDetails $details;
+    public Details $details;
 
     #[Required]
     public ConversionType $type;

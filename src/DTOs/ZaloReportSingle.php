@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\ReceiveOutboundZaloDeliveryReports\Post\Price;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -32,11 +33,11 @@ final class ZaloReportSingle extends DTO
     #[Required]
     public string $messageId;
 
-    public Price3 $price;
+    public Price $price;
 
     public string $sentAt;
 
-    public Status2 $status;
+    public Status $status;
 
     #[Required]
     public string $to;

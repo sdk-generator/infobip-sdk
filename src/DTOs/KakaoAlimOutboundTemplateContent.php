@@ -3,24 +3,24 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoAlimOutboundTemplateContentButtons;
+use \InfobipSDK\Collections\KakaoAlimOutboundTemplateContent\Buttons;
 use \InfobipSDK\Enums\KakaoAlimOutboundContentType;
-use \SDKRuntime\Attributes\{Items, Length};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class KakaoAlimOutboundTemplateContent extends DTO
 {
     public KakaoAlimOutboundContentType $type;
 
-    #[Items(min: 0, max: 5)]
-    public KakaoAlimOutboundTemplateContentButtons $buttons;
+    #[Length(min: 0, max: 5)]
+    public Buttons $buttons;
 
     public string $groupKey;
 
-    #[Length(min: 0, max: 30)]
+    #[Required, Length(min: 0, max: 30)]
     public string $templateCode;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $text;
 
     #[Length(min: 0, max: 50)]

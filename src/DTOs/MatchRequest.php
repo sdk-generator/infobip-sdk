@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MatchRequestIdentities;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\ByUniqueRequestParametersArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MatchRequest extends DTO
 {
-    #[Required, Items(min: 1, max: 1000)]
-    public MatchRequestIdentities $identities;
+    #[Required, Length(min: 1, max: 1000)]
+    public ByUniqueRequestParametersArray $identities;
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\{GenesysCloudRegion, PegasusProviderTrunkType};
-use \SDKRuntime\Attributes\ResponseOnly;
+use \SDKRuntime\Attributes\{Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
 final class GenesysCloudProvider extends DTO
@@ -17,5 +17,6 @@ final class GenesysCloudProvider extends DTO
     #[ResponseOnly]
     public string $outboundTerminationFQDN;
 
+    #[Required]
     public GenesysCloudRegion $region;
 }

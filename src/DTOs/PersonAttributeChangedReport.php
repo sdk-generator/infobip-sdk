@@ -14,5 +14,6 @@ final class PersonAttributeChangedReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public EventPayloadPersonAttributeChangedRawPayload $payload;
 }

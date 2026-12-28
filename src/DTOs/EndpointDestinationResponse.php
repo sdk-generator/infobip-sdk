@@ -3,21 +3,21 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\DestinationType2;
-use \SDKRuntime\Attributes\{Discriminator, Format, Range, Required, Schema};
+use \InfobipSDK\DTOs\Callrouting\Resource1\Routes\Get\Recording;
+use \InfobipSDK\Enums\Callrouting\Resource1\Routes\Get\DestinationType;
+use \SDKRuntime\Attributes\{Discriminator, Format, Range, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"connectTimeout":{"exclusiveMinimum":0}}}')]
 final class EndpointDestinationResponse extends DTO
 {
     #[Required]
-    public DestinationType2 $type;
+    public DestinationType $type;
 
-    #[Format('int32'), Range(min: 0)]
+    #[Format('int32'), Range(min: 1)]
     public int $connectTimeout;
 
-    public Recording2 $recording;
+    public Recording $recording;
 
-    #[Discriminator('type', ['PHONE' => CallRoutingPhoneEndpoint::class, 'SIP' => CallRoutingSipEndpoint::class, 'VIBER' => CallRoutingViberEndpoint::class, 'WEBRTC' => WebRTCEndpoint2::class, 'WEBSOCKET' => WebSocketEndpoint::class, 'WHATSAPP' => CallRoutingWhatsAppEndpoint::class])]
-    public CallRoutingPhoneEndpoint|CallRoutingSipEndpoint|CallRoutingViberEndpoint|CallRoutingWhatsAppEndpoint|WebRTCEndpoint2|WebSocketEndpoint $value;
+    #[Discriminator('type', ['PHONE' => CallRoutingPhoneEndpoint::class, 'SIP' => CallRoutingSipEndpoint::class, 'VIBER' => CallRoutingViberEndpoint::class, 'WEBRTC' => WebRTCEndpoint::class, 'WEBSOCKET' => WebSocketEndpoint::class, 'WHATSAPP' => CallRoutingWhatsAppEndpoint::class]), Required]
+    public CallRoutingPhoneEndpoint|CallRoutingSipEndpoint|CallRoutingViberEndpoint|CallRoutingWhatsAppEndpoint|WebRTCEndpoint|WebSocketEndpoint $value;
 }

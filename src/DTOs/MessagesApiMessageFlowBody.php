@@ -12,20 +12,20 @@ final class MessagesApiMessageFlowBody extends DTO
     #[Required]
     public MessagesApiMessageBodyType $type;
 
-    #[Discriminator('type', ['DATA_EXCHANGE' => MessagesApiMessageFlowDataExchangeAction::class, 'NAVIGATE' => MessagesApiMessageFlowNavigateAction::class])]
+    #[Discriminator('type', ['DATA_EXCHANGE' => MessagesApiMessageFlowDataExchangeAction::class, 'NAVIGATE' => MessagesApiMessageFlowNavigateAction::class]), Required]
     public MessagesApiMessageFlowDataExchangeAction|MessagesApiMessageFlowNavigateAction $action;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $buttonText;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $id;
 
     public MessagesApiMessageFlowMode $mode;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $token;
 }

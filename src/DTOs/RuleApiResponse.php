@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RuleApiResponseExpression;
+use \InfobipSDK\Collections\RuleApiResponse\Expression;
 use \InfobipSDK\Enums\ConversationPriority;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
@@ -14,7 +14,7 @@ final class RuleApiResponse extends DTO
 
     public bool $enabled;
 
-    public RuleApiResponseExpression $expression;
+    public Expression $expression;
 
     public string $id;
 

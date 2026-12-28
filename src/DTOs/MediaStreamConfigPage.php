@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MediaStreamConfigPageResults;
+use \InfobipSDK\Collections\MediaStreamConfigPage\Results;
 use \SDKRuntime\Models\DTO;
 
 final class MediaStreamConfigPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public MediaStreamConfigPageResults $results;
+    public Results $results;
 }

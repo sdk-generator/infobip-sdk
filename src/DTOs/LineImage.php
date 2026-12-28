@@ -3,19 +3,21 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Alignment, AspectMode, ComponentImageSize, ComponentType3, Gravity, Position2, Spacing};
+use \InfobipSDK\DTOs\LineOa\Resource1\Logs\Get\{MessageAction, PostbackAction, UriAction};
+use \InfobipSDK\Enums\{AspectMode, ComponentImageSize, Gravity, LineAlignment, Position, Spacing};
+use \InfobipSDK\Enums\LineOa\Resource1\Logs\Get\ComponentType;
 use \SDKRuntime\Attributes\{Discriminator, Format, Length, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LineImage extends DTO
 {
     #[Required]
-    public ComponentType3 $type;
+    public ComponentType $type;
 
-    #[Discriminator('type', ['CAMERA' => CameraAction::class, 'CAMERAROLL' => CameraRollAction::class, 'DATETIMEPICKER' => DatetimePickerAction::class, 'LOCATION' => LocationAction::class, 'MESSAGE' => MessageAction2::class, 'POSTBACK' => PostbackAction2::class, 'URI' => UriAction2::class])]
-    public CameraAction|CameraRollAction|DatetimePickerAction|LocationAction|MessageAction2|PostbackAction2|UriAction2 $action;
+    #[Discriminator('type', ['CAMERA' => CameraAction::class, 'CAMERAROLL' => CameraRollAction::class, 'DATETIMEPICKER' => DatetimePickerAction::class, 'LOCATION' => LocationAction::class, 'MESSAGE' => MessageAction::class, 'POSTBACK' => PostbackAction::class, 'URI' => UriAction::class])]
+    public CameraAction|CameraRollAction|DatetimePickerAction|LocationAction|MessageAction|PostbackAction|UriAction $action;
 
-    public Alignment $align;
+    public LineAlignment $align;
 
     public AspectMode $aspectMode;
 
@@ -39,10 +41,10 @@ final class LineImage extends DTO
 
     public string $offsetTop;
 
-    public Position2 $position;
+    public Position $position;
 
     public ComponentImageSize $size;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $url;
 }

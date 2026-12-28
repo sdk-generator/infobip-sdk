@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Zalo\Resource2\Messages\Post\{DeliveryTimeWindow, NonMsisdnSmsFailover};
 use \InfobipSDK\Enums\ZaloMessageOptionsSendingMode;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
@@ -12,7 +13,7 @@ final class ZaloMessageOptions extends DTO
     #[Length(min: 0, max: 255)]
     public string $campaignReferenceId;
 
-    public DeliveryTimeWindow11 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
     public bool $encrypted;
 
@@ -20,7 +21,7 @@ final class ZaloMessageOptions extends DTO
 
     public ZaloMessageOptionsSendingMode $sendingMode;
 
-    public NonMsisdnSmsFailover4 $smsFailover;
+    public NonMsisdnSmsFailover $smsFailover;
 
-    public ValidityPeriod2 $validityPeriod;
+    public KakaoSangdamValidityPeriod $validityPeriod;
 }

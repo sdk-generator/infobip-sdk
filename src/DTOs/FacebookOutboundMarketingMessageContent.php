@@ -12,9 +12,9 @@ final class FacebookOutboundMarketingMessageContent extends DTO
     #[Required]
     public FacebookOutboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $campaignId;
 
-    #[Discriminator('type', ['TEMPLATE' => FacebookOutboundMarketingTemplateContent::class, 'TEXT' => FacebookOutboundMarketingTextContent::class])]
+    #[Discriminator('type', ['TEMPLATE' => FacebookOutboundMarketingTemplateContent::class, 'TEXT' => FacebookOutboundMarketingTextContent::class]), Required]
     public FacebookOutboundMarketingTemplateContent|FacebookOutboundMarketingTextContent $content;
 }

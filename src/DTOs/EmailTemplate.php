@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\EmailTemplateAttachments;
+use \InfobipSDK\Collections\Email\Resource1\Templates\Post\AttachmentArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class EmailTemplate extends DTO
 {
-    public EmailTemplateAttachments $attachments;
+    public AttachmentArray $attachments;
 
     public string $createdAt;
 

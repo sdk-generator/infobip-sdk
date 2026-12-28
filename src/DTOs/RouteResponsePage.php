@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RouteResponsePageResults;
+use \InfobipSDK\Collections\RouteResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class RouteResponsePage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public RouteResponsePageResults $results;
+    public RouteResponseArray $results;
 }

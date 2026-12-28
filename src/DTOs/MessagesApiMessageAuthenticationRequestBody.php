@@ -18,6 +18,6 @@ final class MessagesApiMessageAuthenticationRequestBody extends DTO
 
     public Strings $scopes;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

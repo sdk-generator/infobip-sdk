@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AwayAudioMessageApiModelCollectables;
+use \InfobipSDK\Collections\CollectableApiModelArray;
 use \SDKRuntime\Attributes\{Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class AwayAudioMessageApiModel extends DTO
 
     public DurationApiModel $collectDuration;
 
-    public AwayAudioMessageApiModelCollectables $collectables;
+    public CollectableApiModelArray $collectables;
 
     #[ResponseOnly]
     public string $id;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{ConversationPriority, PatchConversationApiRequestStatus};
+use \InfobipSDK\Enums\{ConversationApiModelStatus, ConversationPriority};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -17,7 +17,7 @@ final class PatchConversationApiRequest extends DTO
     #[Length(min: 0, max: 255)]
     public string $queueId;
 
-    public PatchConversationApiRequestStatus $status;
+    public ConversationApiModelStatus $status;
 
     #[Length(min: 0, max: 4000)]
     public string $summary;

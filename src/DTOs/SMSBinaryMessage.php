@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SMSBinaryMessageDestinations;
-use \SDKRuntime\Attributes\{Items, Length, RequestOnly, Required};
+use \InfobipSDK\Collections\Sms\Resource2\Binary\Advanced\Post\DestinationArray;
+use \InfobipSDK\DTOs\Sms\Resource2\Binary\Advanced\Post\{BinaryContent, DeliveryTimeWindow, RegionalOptions};
+use \SDKRuntime\Attributes\{Length, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 
 final class SMSBinaryMessage extends DTO
@@ -21,10 +22,10 @@ final class SMSBinaryMessage extends DTO
     public string $campaignReferenceId;
 
     #[RequestOnly]
-    public DeliveryTimeWindow14 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
-    #[RequestOnly, Required, Items(min: 1)]
-    public SMSBinaryMessageDestinations $destinations;
+    #[RequestOnly, Required, Length(min: 1)]
+    public DestinationArray $destinations;
 
     #[RequestOnly, Length(min: 0, max: 66)]
     public string $entityId;
@@ -44,7 +45,7 @@ final class SMSBinaryMessage extends DTO
     #[RequestOnly]
     public string $notifyUrl;
 
-    public RegionalOptions10 $regional;
+    public RegionalOptions $regional;
 
     #[RequestOnly]
     public string $sendAt;

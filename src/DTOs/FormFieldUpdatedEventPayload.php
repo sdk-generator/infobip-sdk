@@ -3,14 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\FormFieldUpdatedEventPayloadTags;
-use \InfobipSDK\Enums\{
-    FormFieldUpdatedEventPayloadDirection, FormFieldUpdatedEventPayloadPriority, FormFieldUpdatedEventPayloadStatus
-};
-use \SDKRuntime\Attributes\{Required, Schema};
+use \InfobipSDK\Collections\TagArray;
+use \InfobipSDK\Enums\{ClosedConversationEventPayloadPriority, ClosedConversationEventPayloadStatus, WebrtcDirection};
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class FormFieldUpdatedEventPayload extends DTO
 {
     #[Required]
@@ -23,7 +20,7 @@ final class FormFieldUpdatedEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public FormFieldUpdatedEventPayloadDirection $direction;
+    public WebrtcDirection $direction;
 
     #[Required]
     public FormField $field;
@@ -42,7 +39,7 @@ final class FormFieldUpdatedEventPayload extends DTO
     public LastMessageData $lastMessage;
 
     #[Required]
-    public FormFieldUpdatedEventPayloadPriority $priority;
+    public ClosedConversationEventPayloadPriority $priority;
 
     #[Required]
     public ConversationQueue $queue;
@@ -50,12 +47,12 @@ final class FormFieldUpdatedEventPayload extends DTO
     public string $shortId;
 
     #[Required]
-    public FormFieldUpdatedEventPayloadStatus $status;
+    public ClosedConversationEventPayloadStatus $status;
 
     public string $summary;
 
     #[Required]
-    public FormFieldUpdatedEventPayloadTags $tags;
+    public TagArray $tags;
 
     public string $timestamp;
 

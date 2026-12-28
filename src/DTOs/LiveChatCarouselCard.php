@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LiveChatCarouselCardActions;
+use \InfobipSDK\Collections\LiveChatActionArray;
 use \SDKRuntime\Models\DTO;
 
 final class LiveChatCarouselCard extends DTO
 {
-    public LiveChatCarouselCardActions $actions;
+    public LiveChatActionArray $actions;
 
     public string $image;
 

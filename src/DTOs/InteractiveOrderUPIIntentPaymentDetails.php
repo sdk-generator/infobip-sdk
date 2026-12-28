@@ -13,9 +13,9 @@ final class InteractiveOrderUPIIntentPaymentDetails extends DTO
 
     public Beneficiary $beneficiary;
 
-    #[Discriminator('type', ['LINK' => UPIIntentPaymentLinkFormat::class])]
+    #[Discriminator('type', ['LINK' => UPIIntentPaymentLinkFormat::class]), Required]
     public UPIIntentPaymentLinkFormat $format;
 
-    #[Pattern('[A-Za-z0-9\\-_.]{1,35}'), Length(min: 1)]
+    #[Required, Pattern('[A-Za-z0-9\\-_.]{1,35}'), Length(min: 1)]
     public string $id;
 }

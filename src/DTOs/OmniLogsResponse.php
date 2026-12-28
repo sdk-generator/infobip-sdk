@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\OmniLogsResponseResults;
+use \InfobipSDK\Collections\OmniLogArray;
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;
 
 final class OmniLogsResponse extends DTO
 {
     #[ResponseOnly]
-    public OmniLogsResponseResults $results;
+    public OmniLogArray $results;
 }

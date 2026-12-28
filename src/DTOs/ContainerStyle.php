@@ -3,15 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\LineOa\Resource1\Logs\Get\BlockStyle;
 use \SDKRuntime\Models\DTO;
 
 final class ContainerStyle extends DTO
 {
-    public BlockStyle2 $body;
+    public BlockStyle $body;
 
-    public BlockStyle2 $footer;
+    public BlockStyle $footer;
 
-    public BlockStyle2 $header;
+    public BlockStyle $header;
 
-    public BlockStyle2 $hero;
+    public BlockStyle $hero;
 }

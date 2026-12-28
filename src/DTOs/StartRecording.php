@@ -3,11 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\StartRecordingRecordingStatusCallbackEvents;
-use \SDKRuntime\Attributes\{Schema, Wire};
+use \InfobipSDK\Collections\StartRecording\RecordingStatusCallbackEvents;
+use \SDKRuntime\Attributes\Wire;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"recordingStatusCallbackEvents":{"uniqueItems":true}}}')]
 final class StartRecording extends DTO
 {
     #[Wire('action')]
@@ -15,7 +14,7 @@ final class StartRecording extends DTO
 
     public bool $playBeep;
 
-    public StartRecordingRecordingStatusCallbackEvents $recordingStatusCallbackEvents;
+    public RecordingStatusCallbackEvents $recordingStatusCallbackEvents;
 
     public CallbackUrl $recordingStatusCallbackUrl;
 }

@@ -3,10 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \SDKRuntime\Attributes\{Format, Length, Range, Required, Schema};
+use \SDKRuntime\Attributes\{Format, Length, Range, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"quantity":{"exclusiveMinimum":0}}}')]
 final class MessagesApiMessageOrderItem extends DTO
 {
     #[Required, Range(min: 0)]
@@ -17,7 +16,7 @@ final class MessagesApiMessageOrderItem extends DTO
     #[Required, Length(min: 1)]
     public string $name;
 
-    #[Format('int32'), Range(min: 0)]
+    #[Format('int32'), Range(min: 1)]
     public int $quantity;
 
     public string $retailerId;

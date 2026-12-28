@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ApiKeyResponsePermissions, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\ApiKeyResponse\Permissions;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -20,7 +21,7 @@ final class ApiKeyResponse extends DTO
     #[Required]
     public string $name;
 
-    public ApiKeyResponsePermissions $permissions;
+    public Permissions $permissions;
 
     public string $publicApiKey;
 

@@ -12,9 +12,9 @@ final class RcsTemplateRequestLocationSuggestion extends DTO
     #[Required]
     public RcsTemplateSuggestionType $type;
 
-    #[Length(min: 1, max: 2048)]
+    #[Required, Length(min: 1, max: 2048)]
     public string $postbackData;
 
-    #[Length(min: 1, max: 25)]
+    #[Required, Length(min: 1, max: 25)]
     public string $text;
 }

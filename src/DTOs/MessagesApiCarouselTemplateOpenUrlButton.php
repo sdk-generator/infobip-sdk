@@ -12,6 +12,6 @@ final class MessagesApiCarouselTemplateOpenUrlButton extends DTO
     #[Required]
     public MessagesApiCarouselTemplateButtonType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $suffix;
 }

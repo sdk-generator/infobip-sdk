@@ -12,5 +12,6 @@ final class FacebookBodySenderActionContent extends DTO
     #[Required]
     public FacebookBodyContentType $type;
 
+    #[Required]
     public SenderAction $senderAction;
 }

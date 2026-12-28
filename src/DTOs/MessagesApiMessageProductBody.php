@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageProductBodySections;
+use \InfobipSDK\Collections\MessagesApiMessageProductSectionArray;
 use \InfobipSDK\Enums\MessagesApiMessageBodyType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMessageProductBody extends DTO
@@ -13,11 +13,11 @@ final class MessagesApiMessageProductBody extends DTO
     #[Required]
     public MessagesApiMessageBodyType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $catalogId;
 
-    #[Items(min: 1)]
-    public MessagesApiMessageProductBodySections $sections;
+    #[Required, Length(min: 1)]
+    public MessagesApiMessageProductSectionArray $sections;
 
     public string $text;
 }

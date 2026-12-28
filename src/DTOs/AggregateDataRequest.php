@@ -3,19 +3,18 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{AggregateDataRequestAggregateBy, AggregateDataRequestMetrics};
-use \SDKRuntime\Attributes\{Items, Required, Schema};
+use \InfobipSDK\Collections\AggregateDataRequest\{AggregateBy, Metrics};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"aggregateBy":{"uniqueItems":true},"metrics":{"uniqueItems":true}}}')]
 final class AggregateDataRequest extends DTO
 {
     #[Required]
-    public AggregateDataRequestAggregateBy $aggregateBy;
+    public AggregateBy $aggregateBy;
 
     #[Required]
     public AggregateDataFilter $filterBy;
 
-    #[Required, Items(min: 1)]
-    public AggregateDataRequestMetrics $metrics;
+    #[Required, Length(min: 1)]
+    public Metrics $metrics;
 }

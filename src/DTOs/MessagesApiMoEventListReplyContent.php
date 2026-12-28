@@ -12,7 +12,9 @@ final class MessagesApiMoEventListReplyContent extends DTO
     #[Required]
     public MessagesApiMoEventContentType $type;
 
+    #[Required]
     public string $id;
 
+    #[Required]
     public string $text;
 }

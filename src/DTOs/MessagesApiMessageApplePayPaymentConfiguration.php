@@ -3,11 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{
-    MessagesApiMessageApplePayPaymentConfigurationMerchantCapabilities,
-    MessagesApiMessageApplePayPaymentConfigurationRequiredBillingFields,
-    MessagesApiMessageApplePayPaymentConfigurationRequiredShippingFields,
-    MessagesApiMessageApplePayPaymentConfigurationSupportedNetworks
+use \InfobipSDK\Collections\MessagesApiMessageApplePayPaymentConfiguration\{
+    MerchantCapabilities, RequiredBillingFields, RequiredShippingFields, SupportedNetworks
 };
 use \InfobipSDK\Enums\MessagesApiMessagePaymentConfigurationType;
 use \SDKRuntime\Attributes\{Pattern, Required};
@@ -24,7 +21,7 @@ final class MessagesApiMessageApplePayPaymentConfiguration extends DTO
     #[Pattern('')]
     public string $fallbackUrl;
 
-    public MessagesApiMessageApplePayPaymentConfigurationMerchantCapabilities $merchantCapabilities;
+    public MerchantCapabilities $merchantCapabilities;
 
     #[Pattern('^[A-Z]{2}$')]
     public string $merchantCountryCode;
@@ -42,9 +39,9 @@ final class MessagesApiMessageApplePayPaymentConfiguration extends DTO
     #[Pattern('')]
     public string $paymentMethodUpdateUrl;
 
-    public MessagesApiMessageApplePayPaymentConfigurationRequiredBillingFields $requiredBillingFields;
+    public RequiredBillingFields $requiredBillingFields;
 
-    public MessagesApiMessageApplePayPaymentConfigurationRequiredShippingFields $requiredShippingFields;
+    public RequiredShippingFields $requiredShippingFields;
 
     #[Pattern('')]
     public string $shippingContactUpdateUrl;
@@ -52,5 +49,5 @@ final class MessagesApiMessageApplePayPaymentConfiguration extends DTO
     #[Pattern('')]
     public string $shippingMethodUpdateUrl;
 
-    public MessagesApiMessageApplePayPaymentConfigurationSupportedNetworks $supportedNetworks;
+    public SupportedNetworks $supportedNetworks;
 }

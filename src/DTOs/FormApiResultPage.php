@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\FormApiResultPageItems;
+use \InfobipSDK\Collections\FormApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class FormApiResultPage extends DTO
 {
-    public FormApiResultPageItems $items;
+    public FormApiResponseArray $items;
 
     public Pagination $pagination;
 }

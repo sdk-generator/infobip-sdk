@@ -3,9 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PaymentRequestTemplateParagraphs;
+use \InfobipSDK\Collections\ParagraphArray;
+use \InfobipSDK\DTOs\Zalo\Resource1\Sender\BySender\Templates\Get\Payment;
 use \InfobipSDK\Enums\{TemplateTag, ZbsTemplateType};
-use \SDKRuntime\Attributes\{Items, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class PaymentRequestTemplate extends DTO
@@ -13,18 +14,22 @@ final class PaymentRequestTemplate extends DTO
     #[Required]
     public ZbsTemplateType $type;
 
+    #[Required]
     public CompactButtons $buttons;
 
+    #[Required]
     public Logo $logo;
 
-    #[Items(min: 1, max: 4)]
-    public PaymentRequestTemplateParagraphs $paragraphs;
+    #[Length(min: 1, max: 4)]
+    public ParagraphArray $paragraphs;
 
-    public Payment2 $payment;
+    #[Required]
+    public Payment $payment;
 
     public Table $table;
 
     public TemplateTag $tag;
 
+    #[Required]
     public Title $title;
 }

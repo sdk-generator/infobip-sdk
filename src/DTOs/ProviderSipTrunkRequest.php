@@ -22,9 +22,10 @@ final class ProviderSipTrunkRequest extends DTO
     #[Required, Length(min: 0, max: 128)]
     public string $name;
 
+    #[Required]
     public PegasusSipTrunkType $type;
 
-    #[Discriminator('type', ['CISCO_WEBEX' => CiscoWebexProvider::class, 'FRESHWORKS' => FreshworksProvider::class, 'GENESYS_CLOUD' => GenesysCloudProvider::class, 'MICROSOFT_DIRECT_ROUTING' => MicrosoftDirectRoutingProvider::class, 'OPENAI_REALTIME' => OpenAiProvider::class, 'TWILIO' => TwilioProvider::class])]
+    #[Discriminator('type', ['CISCO_WEBEX' => CiscoWebexProvider::class, 'FRESHWORKS' => FreshworksProvider::class, 'GENESYS_CLOUD' => GenesysCloudProvider::class, 'MICROSOFT_DIRECT_ROUTING' => MicrosoftDirectRoutingProvider::class, 'OPENAI_REALTIME' => OpenAiProvider::class, 'TWILIO' => TwilioProvider::class]), Required]
     public CiscoWebexProvider|FreshworksProvider|GenesysCloudProvider|MicrosoftDirectRoutingProvider|OpenAiProvider|TwilioProvider $provider;
 
     public bool $tls;

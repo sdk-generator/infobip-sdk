@@ -12,6 +12,6 @@ final class CvVetImportRequest extends DTO
     #[Required]
     public VettingProvider $type;
 
-    #[Pattern('^cv(\\|[^|]+){5}$')]
+    #[Required, Pattern('^cv(\\|[^|]+){5}$')]
     public string $authorizationToken;
 }

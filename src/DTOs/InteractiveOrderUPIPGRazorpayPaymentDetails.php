@@ -16,6 +16,6 @@ final class InteractiveOrderUPIPGRazorpayPaymentDetails extends DTO
 
     public StringMap $callbackData;
 
-    #[Pattern('[A-Za-z0-9\\-_.]{1,35}'), Length(min: 1)]
+    #[Required, Pattern('[A-Za-z0-9\\-_.]{1,35}'), Length(min: 1)]
     public string $id;
 }

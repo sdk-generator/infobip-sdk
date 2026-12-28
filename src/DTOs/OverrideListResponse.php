@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\OverrideListResponseOverrides;
+use \InfobipSDK\Collections\OverrideArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class OverrideListResponse extends DTO
 {
     #[Required]
-    public OverrideListResponseOverrides $overrides;
+    public OverrideArray $overrides;
 }

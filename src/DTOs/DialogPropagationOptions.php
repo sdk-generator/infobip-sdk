@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Calls\Resource1\Dialogs\Post\RingbackGeneration;
 use \SDKRuntime\Models\DTO;
 
 final class DialogPropagationOptions extends DTO
@@ -11,5 +12,5 @@ final class DialogPropagationOptions extends DTO
 
     public bool $childCallRinging;
 
-    public RingbackGeneration5 $ringbackGeneration;
+    public RingbackGeneration $ringbackGeneration;
 }

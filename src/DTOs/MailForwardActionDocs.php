@@ -14,6 +14,6 @@ final class MailForwardActionDocs extends DTO
 
     public string $description;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $mail;
 }

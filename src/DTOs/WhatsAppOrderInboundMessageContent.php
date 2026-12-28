@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\WhatsAppOrderInboundMessageContentItems;
+use \InfobipSDK\Collections\ProductArray;
 use \InfobipSDK\Enums\WhatsAppInboundMessageContentType;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class WhatsAppOrderInboundMessageContent extends DTO
 
     public string $catalogId;
 
-    public WhatsAppOrderInboundMessageContentItems $items;
+    public ProductArray $items;
 
     public string $text;
 }

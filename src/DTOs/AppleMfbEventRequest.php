@@ -3,14 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AppleMfbEventRequestEvents;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\AppleMfbEventArray;
+use \InfobipSDK\DTOs\AppleMfb\Resource1\Events\Post\DefaultEventRequestOptions;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbEventRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public AppleMfbEventRequestEvents $events;
+    #[Required, Length(min: 1)]
+    public AppleMfbEventArray $events;
 
     public DefaultEventRequestOptions $options;
 }

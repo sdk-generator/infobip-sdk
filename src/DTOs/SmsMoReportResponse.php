@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SmsMoReportResponseResults;
+use \InfobipSDK\Collections\SmsMoReportArray;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -15,5 +15,5 @@ final class SmsMoReportResponse extends DTO
     #[Format('int32')]
     public int $pendingMessageCount;
 
-    public SmsMoReportResponseResults $results;
+    public SmsMoReportArray $results;
 }

@@ -12,6 +12,6 @@ final class MessagesApiTemplateCopyCodeButton extends DTO
     #[Required]
     public MessagesApiTemplateButtonType $type;
 
-    #[Length(min: 0, max: 15)]
+    #[Required, Length(min: 0, max: 15)]
     public string $code;
 }

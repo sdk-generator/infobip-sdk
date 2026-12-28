@@ -20,11 +20,11 @@ final class CaptureDtmfCallbackResponse extends DTO
 
     public string $fileUrl;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $maxLength;
 
     public string $terminator;
 
-    #[Format('int32')]
+    #[Required, Format('int32')]
     public int $timeout;
 }

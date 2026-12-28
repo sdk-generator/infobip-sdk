@@ -12,11 +12,11 @@ final class MessagesApiMessageDialPhoneButton extends DTO
     #[Required]
     public MessagesApiMessageButtonType $type;
 
-    #[Pattern('^\\+?[0-9]\\d{1,14}$'), Length(min: 1)]
+    #[Required, Pattern('^\\+?[0-9]\\d{1,14}$'), Length(min: 1)]
     public string $phoneNumber;
 
     public string $postbackData;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\SMSResponseMessages;
+use \InfobipSDK\Collections\SMSResponseDetailsArray;
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class SMSResponse extends DTO
     public string $bulkId;
 
     #[ResponseOnly]
-    public SMSResponseMessages $messages;
+    public SMSResponseDetailsArray $messages;
 }

@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Mms\Resource2\Logs\Get\MmsOutboundContent;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -12,7 +13,7 @@ final class MmsUnificationLogMmsOutboundContent extends DTO
 
     public string $campaignReferenceId;
 
-    public MmsOutboundContent2 $content;
+    public MmsOutboundContent $content;
 
     public string $destination;
 

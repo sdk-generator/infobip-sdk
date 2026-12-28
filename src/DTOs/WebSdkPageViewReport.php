@@ -14,5 +14,6 @@ final class WebSdkPageViewReport extends DTO
     #[Required]
     public string $type;
 
+    #[Required]
     public EventPayloadPageViewRawPayload $payload;
 }

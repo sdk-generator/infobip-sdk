@@ -12,6 +12,6 @@ final class UtilityPostbackParameter extends DTO
     #[Required]
     public UtilityButtonParameterType $type;
 
-    #[Length(min: 0, max: 4000)]
+    #[Required, Length(min: 0, max: 4000)]
     public string $payload;
 }

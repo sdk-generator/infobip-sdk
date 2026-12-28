@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageOrderItems;
+use \InfobipSDK\Collections\MessagesApiMessageOrderItemArray;
 use \InfobipSDK\Enums\{
     MessagesApiMessageOrderCurrency, MessagesApiMessageOrderDetailsType, MessagesApiMessageOrderType
 };
@@ -19,7 +19,7 @@ final class MessagesApiMessageOrder extends DTO
 
     public MessagesApiMessageOrderExpiration $expiration;
 
-    public MessagesApiMessageOrderItems $items;
+    public MessagesApiMessageOrderItemArray $items;
 
     public MessagesApiMessageOrderType $type;
 }

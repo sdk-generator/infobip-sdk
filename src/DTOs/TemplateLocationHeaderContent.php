@@ -11,9 +11,9 @@ final class TemplateLocationHeaderContent extends DTO
     #[Required]
     public string $type;
 
-    #[Range(min: -90, max: 90)]
+    #[Required, Range(min: -90, max: 90)]
     public float $latitude;
 
-    #[Range(min: -180, max: 180)]
+    #[Required, Range(min: -180, max: 180)]
     public float $longitude;
 }

@@ -14,6 +14,6 @@ final class ViberOutboundTextContent extends DTO
 
     public ButtonWithAction $button;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $text;
 }

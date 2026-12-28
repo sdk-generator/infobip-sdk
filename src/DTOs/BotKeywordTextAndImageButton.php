@@ -12,6 +12,6 @@ final class BotKeywordTextAndImageButton extends DTO
     #[Required]
     public TextAndImageButtonType $type;
 
-    #[Length(min: 1, max: 14)]
+    #[Required, Length(min: 1, max: 14)]
     public string $name;
 }

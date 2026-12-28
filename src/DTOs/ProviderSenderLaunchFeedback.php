@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ProviderSenderLaunchFeedbackErrors;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\ProviderSenderLaunchRejectionErrorArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ProviderSenderLaunchFeedback extends DTO
 {
-    #[Required, Items(min: 1, max: 20)]
-    public ProviderSenderLaunchFeedbackErrors $errors;
+    #[Required, Length(min: 1, max: 20)]
+    public ProviderSenderLaunchRejectionErrorArray $errors;
 
     public string $externalRequirementKey;
 

@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{MMSMoWebhookResultGroup, MMSMoWebhookResultMessage};
+use \InfobipSDK\Collections\MMSMoWebhookResult\{Group, Message};
+use \InfobipSDK\DTOs\Mms\Resource1\Inbox\Reports\Get\Price;
 use \SDKRuntime\Models\DTO;
 
 final class MMSMoWebhookResult extends DTO
@@ -16,15 +17,15 @@ final class MMSMoWebhookResult extends DTO
 
     public string $from;
 
-    public MMSMoWebhookResultGroup $group;
+    public Group $group;
 
-    public MMSMoWebhookResultMessage $message;
+    public Message $message;
 
     public string $messageId;
 
     public string $pairedMessageId;
 
-    public Price9 $price;
+    public Price $price;
 
     public string $receivedAt;
 

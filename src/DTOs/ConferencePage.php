@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ConferencePageResults;
+use \InfobipSDK\Collections\ConferenceArray;
 use \SDKRuntime\Models\DTO;
 
 final class ConferencePage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public ConferencePageResults $results;
+    public ConferenceArray $results;
 }

@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CallLogPageResults;
+use \InfobipSDK\Collections\CallLogArray;
 use \SDKRuntime\Models\DTO;
 
 final class CallLogPage extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public CallLogPageResults $results;
+    public CallLogArray $results;
 }

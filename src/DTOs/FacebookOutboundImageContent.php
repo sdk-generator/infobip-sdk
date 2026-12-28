@@ -12,6 +12,6 @@ final class FacebookOutboundImageContent extends DTO
     #[Required]
     public FacebookOutboundContentType $type;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $url;
 }

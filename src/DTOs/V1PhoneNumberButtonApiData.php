@@ -14,6 +14,6 @@ final class V1PhoneNumberButtonApiData extends DTO
 
     public V1PhoneNumberButtonApiDataType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $phoneNumber;
 }

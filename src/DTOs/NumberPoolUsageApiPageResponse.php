@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\NumberPoolUsageApiPageResponseResults;
+use \InfobipSDK\Collections\NumberPoolUsageApiResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class NumberPoolUsageApiPageResponse extends DTO
 {
-    public PageInfo $paging;
+    public KnowledgeBasePageInfo $paging;
 
-    public NumberPoolUsageApiPageResponseResults $results;
+    public NumberPoolUsageApiResponseArray $results;
 }

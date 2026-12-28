@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{DefaultMarketingTemplateApiResponseQuality, Language2, Status4, WhatsAppCategory};
+use \InfobipSDK\Enums\{AuthenticationTemplateApiResponseQuality, WhatsAppCategory};
+use \InfobipSDK\Enums\Whatsapp\Resource1\Senders\BySender\Templates\Get\{Language, Status};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -17,7 +18,7 @@ final class DefaultMarketingTemplateApiResponse extends DTO
 
     public string $id;
 
-    public Language2 $language;
+    public Language $language;
 
     public string $lastUpdatedAt;
 
@@ -27,9 +28,9 @@ final class DefaultMarketingTemplateApiResponse extends DTO
 
     public Platform $platform;
 
-    public DefaultMarketingTemplateApiResponseQuality $quality;
+    public AuthenticationTemplateApiResponseQuality $quality;
 
-    public Status4 $status;
+    public Status $status;
 
     #[Required]
     public DefaultTemplateStructureApiData $structure;

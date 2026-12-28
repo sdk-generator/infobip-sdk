@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace SdkTests;
 
 use GuzzleHttp\Psr7\Response;
-use InfobipSDK\Api\{Calls1FilesApi, VoiceIvr1UploadsApi, VoiceMasking1UploadApi};
+use \InfobipSDK\Api\Calls\Resource1\FilesApi;
+use \InfobipSDK\Api\Voice\Ivr\Resource1\UploadsApi;
+use \InfobipSDK\Api\Voice\Masking\Resource1\UploadApi;
 use InfobipSDK\DTOs\Calls\Resource1\Files\Post;
 use InfobipSDK\Voice\Ivr\Resource1\Uploads;
 use InfobipSDK\Voice\Masking\Resource1\Upload;
@@ -40,10 +42,10 @@ final class CallsFilesMigrationTest extends TestCase
             security: new Security(['APIKeyHeader' => ApiKey::header('Authorization', 'App test-key')]),
         );
 
-        self::assertCount(0, Calls1FilesApi::get(connector: $connector)->results);
+        self::assertCount(0, FilesApi::get(connector: $connector)->results);
         $body = new Post();
         $body->file = 'audio fixture';
-        self::assertSame('greeting.wav', Calls1FilesApi::post($body, connector: $connector)->name);
+        self::assertSame('greeting.wav', FilesApi::post($body, connector: $connector)->name);
 
         self::assertCount(2, $transport->requests);
         foreach (['GET', 'POST'] as $index => $method) {
@@ -56,7 +58,7 @@ final class CallsFilesMigrationTest extends TestCase
 
     public function testRetiredVoiceUploadsAreAbsentFromBothApiSurfaces(): void
     {
-        foreach ([Uploads::class, Upload::class, VoiceIvr1UploadsApi::class, VoiceMasking1UploadApi::class] as $class) {
+        foreach ([Uploads::class, Upload::class, UploadsApi::class, UploadApi::class] as $class) {
             self::assertFalse(class_exists($class), $class);
         }
     }

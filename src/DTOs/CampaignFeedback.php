@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{CampaignFeedbackRejectionDetails, Strings};
+use \InfobipSDK\Collections\{RejectionReasonArray, Strings};
 use \SDKRuntime\Models\DTO;
 
 final class CampaignFeedback extends DTO
 {
     public string $rejectionDate;
 
-    public CampaignFeedbackRejectionDetails $rejectionDetails;
+    public RejectionReasonArray $rejectionDetails;
 
     public Strings $rejectionReasons;
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{PushRequestCustomPayload, PushRequestTo};
+use \InfobipSDK\Collections\PushRequest\{CustomPayload, To};
 use \InfobipSDK\Enums\ValidityPeriodTimeUnit;
 use \SDKRuntime\Attributes\{Length, Range, Required};
 use \SDKRuntime\Models\DTO;
@@ -12,7 +12,7 @@ final class PushRequest extends DTO
 {
     public string $callbackData;
 
-    public PushRequestCustomPayload $customPayload;
+    public CustomPayload $customPayload;
 
     #[Required, Length(min: 1, max: 80)]
     public string $from;
@@ -31,7 +31,7 @@ final class PushRequest extends DTO
     public string $text;
 
     #[Required]
-    public PushRequestTo $to;
+    public To $to;
 
     #[Range(min: 0)]
     public int $validityPeriod;

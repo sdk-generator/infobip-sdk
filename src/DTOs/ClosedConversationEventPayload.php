@@ -3,15 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ClosedConversationEventPayloadFormFields, ClosedConversationEventPayloadTags};
-use \InfobipSDK\Enums\{
-    ClosedConversationEventPayloadDirection, ClosedConversationEventPayloadPriority,
-    ClosedConversationEventPayloadStatus
-};
-use \SDKRuntime\Attributes\{Required, Schema};
+use \InfobipSDK\Collections\{FormFieldArray, TagArray};
+use \InfobipSDK\Enums\{ClosedConversationEventPayloadPriority, ClosedConversationEventPayloadStatus, WebrtcDirection};
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class ClosedConversationEventPayload extends DTO
 {
     #[Required]
@@ -24,13 +20,13 @@ final class ClosedConversationEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public ClosedConversationEventPayloadDirection $direction;
+    public WebrtcDirection $direction;
 
     #[Required]
     public ConversationForm $form;
 
     #[Required]
-    public ClosedConversationEventPayloadFormFields $formFields;
+    public FormFieldArray $formFields;
 
     #[Required]
     public string $id;
@@ -58,7 +54,7 @@ final class ClosedConversationEventPayload extends DTO
     public string $summary;
 
     #[Required]
-    public ClosedConversationEventPayloadTags $tags;
+    public TagArray $tags;
 
     public string $timestamp;
 

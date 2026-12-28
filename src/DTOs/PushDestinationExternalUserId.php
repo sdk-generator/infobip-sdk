@@ -12,7 +12,7 @@ final class PushDestinationExternalUserId extends DTO
     #[Required]
     public PushDestinationType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $externalUserId;
 
     public string $messageId;

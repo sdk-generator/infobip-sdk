@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\ChannelDataDeletedType;
+use \InfobipSDK\Enums\ChannelDataCreatedType;
 use \SDKRuntime\Models\DTO;
 
 final class ChannelDataDeleted extends DTO
@@ -30,7 +30,7 @@ final class ChannelDataDeleted extends DTO
 
     public string $timezone;
 
-    public ChannelDataDeletedType $type;
+    public ChannelDataCreatedType $type;
 
     public string $value;
 }

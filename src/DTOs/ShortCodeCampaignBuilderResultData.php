@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ShortCodeCampaignBuilderResultDataCta, ShortCodeCampaignBuilderResultDataOptInMethods};
+use \InfobipSDK\Collections\{CampaignBuilderResultCtaArray, CampaignBuilderResultOptInArray};
 use \InfobipSDK\Enums\{CampaignType, ShortCodeUseCase};
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
@@ -12,13 +12,13 @@ final class ShortCodeCampaignBuilderResultData extends DTO
 {
     public CampaignType $campaignType;
 
-    public ShortCodeCampaignBuilderResultDataOptInMethods $optInMethods;
+    public CampaignBuilderResultOptInArray $optInMethods;
 
     public string $privacyPolicySample;
 
     public string $termsConditionsSample;
 
-    public ShortCodeCampaignBuilderResultDataCta $cta;
+    public CampaignBuilderResultCtaArray $cta;
 
     public ShortCodeCampaignBuilderResultMessageFlow $messageFlow;
 

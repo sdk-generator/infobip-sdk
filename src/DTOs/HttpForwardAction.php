@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{ContentType, HttpMethod2, MoActionType};
-use \SDKRuntime\Attributes\Length;
+use \InfobipSDK\Enums\MoActionType;
+use \InfobipSDK\Enums\Numbers\Resource2\Numbers\ByNumberKey\Sms\Get\{ContentType, HttpMethod};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class HttpForwardAction extends DTO
@@ -15,8 +16,8 @@ final class HttpForwardAction extends DTO
 
     public ContentType $contentType;
 
-    public HttpMethod2 $httpMethod;
+    public HttpMethod $httpMethod;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $url;
 }

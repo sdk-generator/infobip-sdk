@@ -17,6 +17,6 @@ final class MessagesApiMessageVideoBody extends DTO
     #[Pattern('')]
     public string $thumbnailUrl;
 
-    #[Pattern(''), Length(min: 1)]
+    #[Required, Pattern(''), Length(min: 1)]
     public string $url;
 }

@@ -14,6 +14,6 @@ final class MmsHttpForwardActionDocs extends DTO
 
     public string $format;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $url;
 }

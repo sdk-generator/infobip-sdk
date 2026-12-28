@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{MachineDetectionResult2, RecordingStatus};
+use \InfobipSDK\Enums\Webhooks\ReceiveMaskedCallReport\Post\{MachineDetectionResult, RecordingStatus};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 
@@ -34,7 +34,7 @@ final class StatusRequest extends DTO
     #[Format('int32')]
     public int $inboundDuration;
 
-    public MachineDetectionResult2 $machineDetectionResult;
+    public MachineDetectionResult $machineDetectionResult;
 
     public string $nmCorrelationId;
 

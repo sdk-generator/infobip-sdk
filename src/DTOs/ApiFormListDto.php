@@ -3,14 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ApiFormListDtoForms;
+use \InfobipSDK\Collections\ApiFormDtoArray;
 use \SDKRuntime\Attributes\{Format, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ApiFormListDto extends DTO
 {
     #[Required]
-    public ApiFormListDtoForms $forms;
+    public ApiFormDtoArray $forms;
 
     #[Format('int32')]
     public int $limit;

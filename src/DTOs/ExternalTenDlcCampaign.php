@@ -3,12 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{ExternalTenDlcCampaignNumberPreviews, Strings};
+use \InfobipSDK\Collections\{NumberPreviewArray, Strings};
 use \InfobipSDK\Enums\{CampaignStage, CampaignType, PolicyType};
-use \SDKRuntime\Attributes\{Items, Length, Pattern, Required, ResponseOnly, Schema};
+use \SDKRuntime\Attributes\{Length, Pattern, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"numberKeys":{"uniqueItems":true},"numbers":{"uniqueItems":true}}}')]
 final class ExternalTenDlcCampaign extends DTO
 {
     public string $applicationId;
@@ -40,18 +39,18 @@ final class ExternalTenDlcCampaign extends DTO
 
     public CampaignType $type;
 
-    #[Length(min: 0, max: 100)]
+    #[Required, Length(min: 0, max: 100)]
     public string $externalCampaignId;
 
-    #[Items(min: 0, max: 49)]
+    #[Length(min: 0, max: 49)]
     public Strings $numberKeys;
 
     public NumberPool $numberPool;
 
     #[ResponseOnly]
-    public ExternalTenDlcCampaignNumberPreviews $numberPreviews;
+    public NumberPreviewArray $numberPreviews;
 
-    #[Items(min: 0, max: 49)]
+    #[Length(min: 0, max: 49)]
     public Strings $numbers;
 
     public PolicyType $policy;

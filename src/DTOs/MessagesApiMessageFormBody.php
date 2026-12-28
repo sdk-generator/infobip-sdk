@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiMessageFormBodyPages;
+use \InfobipSDK\Collections\MessagesApiMessageFormBody\Pages;
 use \InfobipSDK\Enums\MessagesApiMessageBodyType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiMessageFormBody extends DTO
@@ -17,14 +17,14 @@ final class MessagesApiMessageFormBody extends DTO
 
     public bool $isPrivate;
 
-    #[Items(min: 1)]
-    public MessagesApiMessageFormBodyPages $pages;
+    #[Required, Length(min: 1)]
+    public Pages $pages;
 
     public bool $showSummary;
 
-    #[Length(min: 0, max: 20)]
+    #[Required, Length(min: 0, max: 20)]
     public string $startPageIdentifier;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $text;
 }

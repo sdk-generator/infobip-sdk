@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CampaignStatusWebhookContentRejectionDetails;
+use \InfobipSDK\Collections\RejectionReasonPayloadArray;
 use \InfobipSDK\Enums\WebhookCampaignStage;
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class CampaignStatusWebhookContent extends DTO
 
     public string $rejectionDate;
 
-    public CampaignStatusWebhookContentRejectionDetails $rejectionDetails;
+    public RejectionReasonPayloadArray $rejectionDetails;
 
     public string $rejectionReasons;
 

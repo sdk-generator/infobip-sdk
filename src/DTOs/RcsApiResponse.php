@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\RcsApiResponseMessages;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\Ott\Rcs\Resource1\Message\Post\SingleMessageInfoArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class RcsApiResponse extends DTO
 {
-    #[Required, Items(min: 1)]
-    public RcsApiResponseMessages $messages;
+    #[Required, Length(min: 1)]
+    public SingleMessageInfoArray $messages;
 }

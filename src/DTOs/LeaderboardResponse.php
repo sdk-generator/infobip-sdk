@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LeaderboardResponseScores;
+use \InfobipSDK\Collections\LeaderboardEntryArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class LeaderboardResponse extends DTO
     public PagingInfo $paging;
 
     #[Required]
-    public LeaderboardResponseScores $scores;
+    public LeaderboardEntryArray $scores;
 }

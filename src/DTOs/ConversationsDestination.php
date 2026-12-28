@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\DestinationType;
+use \InfobipSDK\Enums\CallLink\Resource1\Links\Get\DestinationType;
 use \SDKRuntime\Models\DTO;
 
 final class ConversationsDestination extends DTO

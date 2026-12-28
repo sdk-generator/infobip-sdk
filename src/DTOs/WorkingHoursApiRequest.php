@@ -3,18 +3,17 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\WorkingHoursApiRequestHolidays;
-use \SDKRuntime\Attributes\{Length, Required, ResponseOnly, Schema};
+use \InfobipSDK\Collections\HolidaysApiModelArray;
+use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"holidays":{"uniqueItems":true}}}')]
 final class WorkingHoursApiRequest extends DTO
 {
     public bool $closeConversations;
 
     public bool $enabled;
 
-    public WorkingHoursApiRequestHolidays $holidays;
+    public HolidaysApiModelArray $holidays;
 
     #[ResponseOnly]
     public string $id;

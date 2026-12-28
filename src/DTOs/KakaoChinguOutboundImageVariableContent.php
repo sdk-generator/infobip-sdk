@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{KakaoChinguOutboundImageVariableContentImageData, StringMap};
+use \InfobipSDK\Collections\StringMap;
+use \InfobipSDK\Collections\KakaoChinguOutboundImageVariableContent\ImageData;
 use \InfobipSDK\Enums\KakaoChinguOutboundContentType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
@@ -17,10 +18,10 @@ final class KakaoChinguOutboundImageVariableContent extends DTO
 
     public StringMap $couponData;
 
-    public KakaoChinguOutboundImageVariableContentImageData $imageData;
+    public ImageData $imageData;
 
     public StringMap $messageData;
 
-    #[Length(min: 0, max: 50)]
+    #[Required, Length(min: 0, max: 50)]
     public string $templateCode;
 }

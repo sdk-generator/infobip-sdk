@@ -3,22 +3,26 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AppleMfbOutboundFormContentImages;
+use \InfobipSDK\Collections\AppleMfb\Resource1\Events\Post\ImageArray;
 use \InfobipSDK\DTOs\AppleMfbOutboundFormContent\{ReceivedMessage, ReplyMessage};
-use \InfobipSDK\Enums\AppleMfbOutboundFormContentType;
-use \SDKRuntime\Attributes\Pattern;
+use \InfobipSDK\Enums\AppleMfbOutboundAppClipContentType;
+use \SDKRuntime\Attributes\{Pattern, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundFormContent extends DTO
 {
-    public AppleMfbOutboundFormContentType $type;
+    #[Required]
+    public AppleMfbOutboundAppClipContentType $type;
 
+    #[Required]
     public FormData $data;
 
-    public AppleMfbOutboundFormContentImages $images;
+    public ImageArray $images;
 
+    #[Required]
     public ReceivedMessage $receivedMessage;
 
+    #[Required]
     public ReplyMessage $replyMessage;
 
     #[Pattern('^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$')]

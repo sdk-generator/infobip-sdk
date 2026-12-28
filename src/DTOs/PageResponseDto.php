@@ -3,15 +3,16 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PageResponseDtoResults;
+use \InfobipSDK\Collections\PageResponseDto\Results;
+use \InfobipSDK\DTOs\Catalogs\Resource1\Catalogs\Get\Paging;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class PageResponseDto extends DTO
 {
     #[Required]
-    public Paging2 $paging;
+    public Paging $paging;
 
     #[Required]
-    public PageResponseDtoResults $results;
+    public Results $results;
 }

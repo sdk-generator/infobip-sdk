@@ -12,12 +12,12 @@ final class PushOutboundImageContent extends DTO
     #[Required]
     public PushOutboundContentType $type;
 
-    #[Length(min: 1, max: 4000)]
+    #[Required, Length(min: 1, max: 4000)]
     public string $text;
 
     #[Length(min: 0, max: 50)]
     public string $title;
 
-    #[Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
+    #[Required, Pattern('(http|https)://(\\w+:?\\w*@)?(\\S+)(:[0-9]+)?(/|/([\\w#!:.?+=&%@!\\-/]))?'), Length(min: 1)]
     public string $url;
 }

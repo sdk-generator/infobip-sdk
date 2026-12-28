@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Webhooks\CallLinkStatusWebhook\Post\{PhoneEndpoint, WebRtcEndpoint};
 use \InfobipSDK\Enums\{CallDirection, ConferenceFinalState, ParticipantType};
 use \SDKRuntime\Attributes\{Discriminator, Format, Required};
 use \SDKRuntime\Models\DTO;

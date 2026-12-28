@@ -19,7 +19,7 @@ final class ViberOutboundImageContent extends DTO
 
     public ViberImageFormat $imageFormat;
 
-    #[Pattern(''), Length(min: 0, max: 1000)]
+    #[Required, Pattern(''), Length(min: 0, max: 1000)]
     public string $mediaUrl;
 
     public ViberImageRatio $ratio;

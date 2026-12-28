@@ -3,13 +3,13 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PatchTriggerApiRequestExpression;
+use \InfobipSDK\Collections\PatchTriggerApiRequest\Expression;
 use \SDKRuntime\Attributes\{Format, Length};
 use \SDKRuntime\Models\DTO;
 
 final class PatchTriggerApiRequest extends DTO
 {
-    public PatchTriggerApiRequestExpression $expression;
+    public Expression $expression;
 
     public string $formId;
 

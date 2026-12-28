@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\LineQuickReplyItems;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\LineQuickReplyItemArray;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class LineQuickReply extends DTO
 {
-    #[Required, Items(min: 0, max: 13)]
-    public LineQuickReplyItems $items;
+    #[Required, Length(min: 0, max: 13)]
+    public LineQuickReplyItemArray $items;
 }

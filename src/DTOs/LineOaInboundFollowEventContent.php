@@ -12,8 +12,9 @@ final class LineOaInboundFollowEventContent extends DTO
     #[Required]
     public LineOaInboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $replyToken;
 
+    #[Required]
     public int $timestamp;
 }

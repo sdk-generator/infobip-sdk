@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\PageResourceAssociationResults;
+use \InfobipSDK\Collections\ResourceAssociationResponseArray;
 use \SDKRuntime\Models\DTO;
 
 final class PageResourceAssociation extends DTO
 {
-    public PageInfo4 $paging;
+    public ProvisioningPageInfo $paging;
 
-    public PageResourceAssociationResults $results;
+    public ResourceAssociationResponseArray $results;
 }

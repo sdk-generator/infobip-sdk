@@ -3,14 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\WhatsAppEventRequestEvents;
-use \SDKRuntime\Attributes\{Items, Required};
+use \InfobipSDK\Collections\WhatsAppEventArray;
+use \InfobipSDK\DTOs\Whatsapp\Resource1\Events\Post\DefaultEventRequestOptions;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class WhatsAppEventRequest extends DTO
 {
-    #[Required, Items(min: 1)]
-    public WhatsAppEventRequestEvents $events;
+    #[Required, Length(min: 1)]
+    public WhatsAppEventArray $events;
 
-    public DefaultEventRequestOptions3 $options;
+    public DefaultEventRequestOptions $options;
 }

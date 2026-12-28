@@ -4,11 +4,13 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\PublicPlayContentType;
+use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
 final class TtyPlayContent extends DTO
 {
     public PublicPlayContentType $type;
 
+    #[Required]
     public string $text;
 }

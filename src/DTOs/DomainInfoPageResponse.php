@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\DomainInfoPageResponseResults;
+use \InfobipSDK\Collections\DomainInfoArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,5 +13,5 @@ final class DomainInfoPageResponse extends DTO
     public ApiPageDetails $paging;
 
     #[Required]
-    public DomainInfoPageResponseResults $results;
+    public DomainInfoArray $results;
 }

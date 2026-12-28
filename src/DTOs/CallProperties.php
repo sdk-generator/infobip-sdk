@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CallPropertiesForwardedFrom;
+use \InfobipSDK\Collections\ForwardingInfoArray;
 use \SDKRuntime\Models\DTO;
 
 final class CallProperties extends DTO
@@ -12,7 +12,7 @@ final class CallProperties extends DTO
 
     public Call $call;
 
-    public CallPropertiesForwardedFrom $forwardedFrom;
+    public ForwardingInfoArray $forwardedFrom;
 
     public string $resolvedCnam;
 

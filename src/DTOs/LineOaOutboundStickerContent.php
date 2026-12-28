@@ -12,9 +12,9 @@ final class LineOaOutboundStickerContent extends DTO
     #[Required]
     public LineOaOutboundContentType $type;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $packageId;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $stickerId;
 }

@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\MessagesApiTemplateMultiProductButtonSections;
+use \InfobipSDK\Collections\MessagesApiTemplateMultiProductButtonSectionArray;
 use \InfobipSDK\Enums\MessagesApiTemplateButtonType;
-use \SDKRuntime\Attributes\{Items, Length, Required};
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MessagesApiTemplateMultiProductButton extends DTO
@@ -16,6 +16,6 @@ final class MessagesApiTemplateMultiProductButton extends DTO
     #[Length(min: 0, max: 3000)]
     public string $productId;
 
-    #[Items(min: 1, max: 10)]
-    public MessagesApiTemplateMultiProductButtonSections $sections;
+    #[Required, Length(min: 1, max: 10)]
+    public MessagesApiTemplateMultiProductButtonSectionArray $sections;
 }

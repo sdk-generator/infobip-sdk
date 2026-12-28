@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{SendRequestSchemaAttachment, SendRequestSchemaInlineImage, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\SendRequestSchema\{Attachment, InlineImage};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +14,7 @@ final class SendRequestSchema extends DTO
 
     public string $applicationId;
 
-    public SendRequestSchemaAttachment $attachment;
+    public Attachment $attachment;
 
     public Strings $bcc;
 
@@ -37,7 +38,7 @@ final class SendRequestSchema extends DTO
 
     public string $html;
 
-    public SendRequestSchemaInlineImage $inlineImage;
+    public InlineImage $inlineImage;
 
     public bool $intermediateReport;
 

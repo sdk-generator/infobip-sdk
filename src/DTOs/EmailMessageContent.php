@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{EmailMessageContentAttachments, EmailMessageContentInlineImages};
+use \InfobipSDK\Collections\EmailMediaAttachmentArray;
+use \InfobipSDK\Collections\EmailMessageContent\InlineImages;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -11,7 +12,7 @@ final class EmailMessageContent extends DTO
 {
     public string $ampHtml;
 
-    public EmailMessageContentAttachments $attachments;
+    public EmailMediaAttachmentArray $attachments;
 
     public string $defaultPlaceholders;
 
@@ -19,7 +20,7 @@ final class EmailMessageContent extends DTO
 
     public string $html;
 
-    public EmailMessageContentInlineImages $inlineImages;
+    public InlineImages $inlineImages;
 
     public string $landingPagePlaceholders;
 

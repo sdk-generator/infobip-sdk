@@ -3,11 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{DialRecordingRecordingStatusCallbackEvents, StringMap};
-use \SDKRuntime\Attributes\Schema;
+use \InfobipSDK\Collections\StringMap;
+use \InfobipSDK\Collections\DialRecording\RecordingStatusCallbackEvents;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"recordingStatusCallbackEvents":{"uniqueItems":true}}}')]
 final class DialRecording extends DTO
 {
     public StringMap $customData;
@@ -16,7 +15,7 @@ final class DialRecording extends DTO
 
     public RecordingComposition $recordingComposition;
 
-    public DialRecordingRecordingStatusCallbackEvents $recordingStatusCallbackEvents;
+    public RecordingStatusCallbackEvents $recordingStatusCallbackEvents;
 
     public CallbackUrl $recordingStatusCallbackUrl;
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\ViberBotOutboundContentType;
-use \SDKRuntime\Attributes\Length;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class ViberBotOutboundUrlContent extends DTO
@@ -15,6 +15,6 @@ final class ViberBotOutboundUrlContent extends DTO
 
     public ViberBotSenderDisplayInfo $senderDisplayInfo;
 
-    #[Length(min: 0, max: 2000)]
+    #[Required, Length(min: 0, max: 2000)]
     public string $url;
 }

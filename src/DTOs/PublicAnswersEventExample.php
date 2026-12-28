@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\EventType2;
+use \InfobipSDK\Enums\Webhooks\ReceiveTestMessage\Post\EventType;
 use \SDKRuntime\Models\DTO;
 
 final class PublicAnswersEventExample extends DTO
@@ -18,5 +18,5 @@ final class PublicAnswersEventExample extends DTO
 
     public string $timestamp;
 
-    public EventType2 $type;
+    public EventType $type;
 }

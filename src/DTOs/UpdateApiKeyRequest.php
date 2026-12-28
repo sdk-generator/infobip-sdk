@@ -3,11 +3,11 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{Strings, UpdateApiKeyRequestPermissions, UpdateApiKeyRequestPlatform};
-use \SDKRuntime\Attributes\Schema;
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\Settings\Resource2\ApiKeys\Get\PlatformArray;
+use \InfobipSDK\Collections\UpdateApiKeyRequest\Permissions;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"permissions":{"allOf":[{"enum":["2FA_CLIENT","PUBLIC_API","WEB_SDK"]}]},"scopeGuids":{"uniqueItems":true}}}')]
 final class UpdateApiKeyRequest extends DTO
 {
     public string $accountId;
@@ -18,9 +18,9 @@ final class UpdateApiKeyRequest extends DTO
 
     public string $name;
 
-    public UpdateApiKeyRequestPermissions $permissions;
+    public Permissions $permissions;
 
-    public UpdateApiKeyRequestPlatform $platform;
+    public PlatformArray $platform;
 
     public Strings $scopeGuids;
 

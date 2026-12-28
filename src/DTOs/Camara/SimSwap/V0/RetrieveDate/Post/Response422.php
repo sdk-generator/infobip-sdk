@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\SimSwap\V0\RetrieveDate\Post;
 
-use \InfobipSDK\Enums\Camara\SimSwap\V0\RetrieveDate\Post\{Response422Code, Response422Message, Response422Status};
+use \InfobipSDK\Enums\Camara\KycMatch\V03\MatchModel\Post\{Response422Code, Response422Message, Response422Status};
 use \SDKRuntime\Models\DTO;
 
 final class Response422 extends DTO

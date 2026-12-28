@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\People\Resource2\CustomAttributes;
 
-use \InfobipSDK\Collections\IamCustomAttributeObjectSchema;
+use \InfobipSDK\Collections\IamCustomAttribute\ObjectSchema;
 use \InfobipSDK\Enums\IamAdditionalFieldDataType;
 use \SDKRuntime\Attributes\{Length, ResponseOnly};
 use \SDKRuntime\Models\DTO;
@@ -23,5 +23,5 @@ final class Post extends DTO
 
     public string $name;
 
-    public IamCustomAttributeObjectSchema $objectSchema;
+    public ObjectSchema $objectSchema;
 }

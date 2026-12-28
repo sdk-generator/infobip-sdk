@@ -3,15 +3,14 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoCapabilities;
+use \InfobipSDK\Collections\IbResourceCapabilityArray;
 use \InfobipSDK\Enums\IbResourceType;
-use \SDKRuntime\Attributes\{Pattern, Schema};
+use \SDKRuntime\Attributes\Pattern;
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"capabilities":{"uniqueItems":true}}}')]
 final class Kakao extends DTO
 {
-    public KakaoCapabilities $capabilities;
+    public IbResourceCapabilityArray $capabilities;
 
     #[Pattern('^[A-Z]{2}$')]
     public string $countryCode;

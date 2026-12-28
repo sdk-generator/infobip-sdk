@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{MmsAdvancedMessageDestinations, MmsAdvancedMessageMessageSegments};
-use \SDKRuntime\Attributes\{Items, Length, RequestOnly, Required};
+use \InfobipSDK\Collections\MmsAdvancedMessage\{Destinations, MessageSegments};
+use \InfobipSDK\DTOs\Mms\Resource1\Advanced\Post\{DeliveryTimeWindow, Regional};
+use \SDKRuntime\Attributes\{Length, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 
 final class MmsAdvancedMessage extends DTO
@@ -16,10 +17,10 @@ final class MmsAdvancedMessage extends DTO
     public string $callbackData;
 
     #[RequestOnly]
-    public DeliveryTimeWindow22 $deliveryTimeWindow;
+    public DeliveryTimeWindow $deliveryTimeWindow;
 
-    #[RequestOnly, Required, Items(min: 1)]
-    public MmsAdvancedMessageDestinations $destinations;
+    #[RequestOnly, Required, Length(min: 1)]
+    public Destinations $destinations;
 
     #[RequestOnly, Length(min: 0, max: 255)]
     public string $entityId;
@@ -31,12 +32,12 @@ final class MmsAdvancedMessage extends DTO
     public bool $intermediateReport;
 
     #[RequestOnly, Required]
-    public MmsAdvancedMessageMessageSegments $messageSegments;
+    public MessageSegments $messageSegments;
 
     #[RequestOnly]
     public string $notifyUrl;
 
-    public Regional2 $regional;
+    public Regional $regional;
 
     #[RequestOnly]
     public string $sendAt;

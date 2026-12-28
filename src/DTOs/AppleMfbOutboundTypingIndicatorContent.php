@@ -3,12 +3,15 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{AppleMfbOutboundTypingIndicatorContentType, TypingIndicatorType};
+use \InfobipSDK\Enums\TypingIndicatorType;
+use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbOutboundTypingIndicatorContent extends DTO
 {
-    public AppleMfbOutboundTypingIndicatorContentType $type;
+    #[Wire('type')]
+    public const string TYPE = 'TYPING_INDICATOR';
 
+    #[Required]
     public TypingIndicatorType $typingIndicatorType;
 }

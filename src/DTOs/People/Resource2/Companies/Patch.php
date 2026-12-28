@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\People\Resource2\Companies;
 
-use \InfobipSDK\Collections\{IamCompanyV2CustomAttributes, IamCompanyV2ServiceData, Strings};
+use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\IamCompanyV2\{CustomAttributes, ServiceData};
 use \InfobipSDK\Enums\IamOrigin;
 use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
@@ -19,7 +20,7 @@ final class Patch extends DTO
     #[ResponseOnly]
     public string $createdAt;
 
-    public IamCompanyV2CustomAttributes $customAttributes;
+    public CustomAttributes $customAttributes;
 
     #[Length(min: 0, max: 255)]
     public string $customerStage;
@@ -55,7 +56,7 @@ final class Patch extends DTO
     #[Length(min: 0, max: 255)]
     public string $segment;
 
-    public IamCompanyV2ServiceData $serviceData;
+    public ServiceData $serviceData;
 
     public Strings $tags;
 

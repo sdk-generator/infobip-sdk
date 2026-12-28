@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\CreateAuthenticatedSipTrunkResponseCodecs;
+use \InfobipSDK\Collections\CreateAuthenticatedSipTrunkResponse\Codecs;
 use \InfobipSDK\Enums\{
     AnonymizationType, DtmfType, FaxType, NumberPresentationFormat, PegasusSipTrunkType, SipTrunkLocation
 };
@@ -33,7 +33,7 @@ final class CreateAuthenticatedSipTrunkResponse extends DTO
 
     public SipTrunkAuthenticationWithCredentials $authentication;
 
-    public CreateAuthenticatedSipTrunkResponseCodecs $codecs;
+    public Codecs $codecs;
 
     public DtmfType $dtmf;
 

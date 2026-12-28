@@ -3,22 +3,25 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\AppleMfbInboundFormContentSelections;
-use \InfobipSDK\Enums\AppleMfbInboundFormContentType;
-use \SDKRuntime\Attributes\{Items, Length};
+use \InfobipSDK\Collections\AppleMfbInboundFormContent\Selections;
+use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
+use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
 final class AppleMfbInboundFormContent extends DTO
 {
-    public AppleMfbInboundFormContentType $type;
+    #[Required]
+    public AppleMfbInboundAuthContentType $type;
 
-    public Context2 $context;
+    #[Required]
+    public Context $context;
 
     public bool $privateForm;
 
-    #[Length(min: 1)]
+    #[Required, Length(min: 1)]
     public string $requestIdentifier;
 
-    #[Items(min: 1, max: 2147483647)]
-    public AppleMfbInboundFormContentSelections $selections;
+    #[Required, Length(min: 1, max: 2147483647)]
+    public Selections $selections;
 }

@@ -12,6 +12,6 @@ final class FacebookBodyImageContent extends DTO
     #[Required]
     public FacebookBodyContentType $type;
 
-    #[Length(min: 0, max: 1000)]
+    #[Required, Length(min: 0, max: 1000)]
     public string $url;
 }

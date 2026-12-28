@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\{PersonV3ComputedAttributes, PersonV3ContactInformation, PersonV3CustomAttributes, Strings};
+use \InfobipSDK\Collections\{ContactInformationV3Array, Strings};
+use \InfobipSDK\Collections\PersonV3\{ComputedAttributes, CustomAttributes};
 use \InfobipSDK\Enums\{OriginV3, PersonGenderV3, PersonTypeV3};
-use \SDKRuntime\Attributes\{Length, Pattern, ResponseOnly, Schema};
+use \SDKRuntime\Attributes\{Length, Pattern, ResponseOnly};
 use \SDKRuntime\Models\DTO;
 
-#[Schema('{"properties":{"tags":{"uniqueItems":true}}}')]
 final class PersonV3 extends DTO
 {
     #[Length(min: 0, max: 256)]
@@ -20,9 +20,9 @@ final class PersonV3 extends DTO
     public string $city;
 
     #[ResponseOnly]
-    public PersonV3ComputedAttributes $computedAttributes;
+    public ComputedAttributes $computedAttributes;
 
-    public PersonV3ContactInformation $contactInformation;
+    public ContactInformationV3Array $contactInformation;
 
     #[Length(min: 0, max: 50)]
     public string $country;
@@ -36,7 +36,7 @@ final class PersonV3 extends DTO
     #[ResponseOnly]
     public OriginV3 $createdFrom;
 
-    public PersonV3CustomAttributes $customAttributes;
+    public CustomAttributes $customAttributes;
 
     #[Length(min: 0, max: 256)]
     public string $externalId;

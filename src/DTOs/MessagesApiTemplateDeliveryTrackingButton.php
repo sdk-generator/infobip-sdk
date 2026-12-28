@@ -12,6 +12,6 @@ final class MessagesApiTemplateDeliveryTrackingButton extends DTO
     #[Required]
     public MessagesApiTemplateButtonType $type;
 
-    #[Length(min: 0, max: 28)]
+    #[Required, Length(min: 0, max: 28)]
     public string $text;
 }

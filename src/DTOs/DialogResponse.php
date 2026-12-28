@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\Calls\Resource1\Bulks\Post\Platform;
 use \InfobipSDK\Enums\PublicDialogState;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
@@ -22,7 +23,7 @@ final class DialogResponse extends DTO
 
     public Call $parentCall;
 
-    public Platform2 $platform;
+    public Platform $platform;
 
     public string $startTime;
 

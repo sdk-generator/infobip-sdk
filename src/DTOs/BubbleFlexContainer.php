@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\{BubbleDirection, ContainerType};
-use \SDKRuntime\Attributes\Discriminator;
+use \SDKRuntime\Attributes\{Discriminator, Required};
 use \SDKRuntime\Models\DTO;
 
 final class BubbleFlexContainer extends DTO
@@ -14,6 +14,7 @@ final class BubbleFlexContainer extends DTO
     #[Discriminator('layout', ['BASELINE' => BaselineBoxComponent::class, 'HORIZONTAL' => HorizontalVerticalBoxComponent::class, 'VERTICAL' => HorizontalVerticalBoxComponent::class])]
     public BaselineBoxComponent|HorizontalVerticalBoxComponent $body;
 
+    #[Required]
     public BubbleDirection $direction;
 
     #[Discriminator('layout', ['BASELINE' => BaselineBoxComponent::class, 'HORIZONTAL' => HorizontalVerticalBoxComponent::class, 'VERTICAL' => HorizontalVerticalBoxComponent::class])]
