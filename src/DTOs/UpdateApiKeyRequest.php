@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Collections\Settings\Resource2\ApiKeys\Get\PlatformArray;
+use \InfobipSDK\Collections\ApiKey\PlatformArray;
 use \InfobipSDK\Collections\UpdateApiKeyRequest\Permissions;
 use \SDKRuntime\Models\DTO;
 

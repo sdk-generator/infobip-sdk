@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Ccaas\Voice\Resource2\Recording;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiException;
-use \InfobipSDK\DTOs\Ccaas\Voice\Resource2\AccountRecordingConfig\Post\StatusResponse;
+use \InfobipSDK\DTOs\Ccaas\Voice\StatusResponse;
 use \InfobipSDK\Headers\Ccaas\Voice\Resource2\Recording\Download\ByRecordingId\Get;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

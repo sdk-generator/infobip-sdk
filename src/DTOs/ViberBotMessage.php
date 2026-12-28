@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\ViberBotToDestinationArray;
-use \InfobipSDK\DTOs\ViberBot\Resource1\Messages\Post\{AdvancedWebhooksWithSeen, NonMsisdnMessageFailoverOptions};
+use \InfobipSDK\Collections\ViberBotMessageDestinationArray;
+use \InfobipSDK\DTOs\ViberBotMessage\{AdvancedWebhooksWithSeen, NonMsisdnMessageFailoverOptions};
 use \SDKRuntime\Attributes\{Discriminator, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class ViberBotMessage extends DTO
     public ViberBotOutboundCarouselContent|ViberBotOutboundContactContent|ViberBotOutboundFileContent|ViberBotOutboundImageContent|ViberBotOutboundLocationContent|ViberBotOutboundStickerContent|ViberBotOutboundTextContent|ViberBotOutboundUrlContent|ViberBotOutboundVideoContent $content;
 
     #[Required]
-    public ViberBotToDestinationArray $destinations;
+    public ViberBotMessageDestinationArray $destinations;
 
     public NonMsisdnMessageFailoverOptions $options;
 

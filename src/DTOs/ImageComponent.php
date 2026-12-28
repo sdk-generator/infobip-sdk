@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{AspectMode, Gravity, LineAlignment, Spacing};
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\{ComponentType, ImageSize};
+use \InfobipSDK\Enums\{AspectMode, Gravity, Spacing, TextAlignment};
+use \InfobipSDK\Enums\ImageComponent\{ComponentType, ImageSize};
 use \SDKRuntime\Attributes\{Discriminator, Format, Length, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class ImageComponent extends DTO
     #[Discriminator('type', ['MESSAGE' => MessageButtonAction::class, 'POSTBACK' => PostbackButtonAction::class, 'URI' => UriButtonAction::class])]
     public MessageButtonAction|PostbackButtonAction|UriButtonAction $action;
 
-    public LineAlignment $align;
+    public TextAlignment $align;
 
     public AspectMode $aspectMode;
 

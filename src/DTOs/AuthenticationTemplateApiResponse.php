@@ -4,7 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\{AuthenticationTemplateApiResponseQuality, WhatsAppCategory};
-use \InfobipSDK\Enums\Whatsapp\Resource1\Senders\BySender\Templates\Get\{Language, Status};
+use \InfobipSDK\Enums\TemplateStatusPushEventChange\Status;
+use \InfobipSDK\Enums\TemplateUpdatePushEvent\Language;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \stdClass;
 use \InfobipSDK\Enums\{MessageChannel, MessageDirection};
-use \InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\ContentType;
+use \InfobipSDK\Enums\TemplateApiResponse\ContentType;
 use \SDKRuntime\Models\DTO;
 
 final class RelatedMessageApiResponse extends DTO

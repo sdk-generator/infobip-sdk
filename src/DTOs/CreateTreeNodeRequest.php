@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\{ContentVisibility, CreateTreeNodeRequestType};
-use \InfobipSDK\Enums\KnowledgeBase\Resource1\ContentTree\Nodes\Post\Position;
+use \InfobipSDK\Enums\MoveTreeNodeRequest\Position;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

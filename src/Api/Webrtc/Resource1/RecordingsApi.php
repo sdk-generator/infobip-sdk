@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Webrtc\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, WebrtcRecordingPageResponse};
-use \InfobipSDK\DTOs\Webrtc\Resource1\Recordings\Get\RecordingResponse;
+use \InfobipSDK\DTOs\WebrtcRecordingPageResponse\RecordingResponse;
 use \InfobipSDK\Query\Webrtc\Resource1\Recordings\Get;
 use \InfobipSDK\Query\Webrtc\Resource1\Recordings\ById\Delete;
 use \SDKClient\Methods;

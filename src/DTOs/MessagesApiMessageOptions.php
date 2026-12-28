@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\MessagesApi\Resource1\Events\Post\{DeliveryTimeWindow, ValidityPeriod};
-use \InfobipSDK\DTOs\MessagesApi\Resource1\Messages\Post\RegionalOptions;
+use \InfobipSDK\DTOs\MessagesApiEventOptions\{DeliveryTimeWindow, ValidityPeriod};
+use \InfobipSDK\DTOs\MessagesApiMessageOptions\RegionalOptions;
 use \InfobipSDK\Enums\{MessagesApiTrafficType, TransliterationCode};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;

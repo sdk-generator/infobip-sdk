@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query\MessagesApi\Resource1\Reports;
 
-use \InfobipSDK\Enums\MessagesApi\Resource1\Messages\Post\Channel;
+use \InfobipSDK\Enums\MessagesApiChannelDestination\Channel;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 

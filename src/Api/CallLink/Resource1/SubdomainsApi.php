@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\CallLink\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\SubdomainPage;
-use \InfobipSDK\DTOs\{ApiException, Subdomain, SubdomainRequest, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, Subdomain, SubdomainRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -34,7 +34,7 @@ final class SubdomainsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => SubdomainPage::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => SubdomainPage::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -64,7 +64,7 @@ final class SubdomainsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => Subdomain::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => Subdomain::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -93,7 +93,7 @@ final class SubdomainsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => Subdomain::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => Subdomain::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Callrouting\Resource1\Routes\Get\RingbackGeneration;
-use \InfobipSDK\Enums\Callrouting\Resource1\Routes\Get\EndpointType;
+use \InfobipSDK\DTOs\CallRoutingPhoneEndpoint\RingbackGeneration;
+use \InfobipSDK\Enums\ReceiveUrlDestinationRequest\Endpoint\EndpointType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

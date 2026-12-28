@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\Voice\Resource1;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, ReportResponse, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, ReportResponse};
 use \InfobipSDK\Query\Voice\Resource1\Reports\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -38,7 +38,7 @@ final class ReportsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => ReportResponse::class, 'application/xml' => ReportResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => WhatsappApiException::class, 'application/xml' => WhatsappApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => WhatsappApiException::class, 'application/xml' => WhatsappApiException::class]],
+            responses: [200 => ['application/json' => ReportResponse::class, 'application/xml' => ReportResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

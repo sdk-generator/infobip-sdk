@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\DTOs\Calls\Resource1\Bulks\Post\Platform;
+use \InfobipSDK\DTOs\CallRequest\Platform;
 use \InfobipSDK\Enums\{CallDirection, CallState};
 use \SDKRuntime\Attributes\{Format, Length, Required};
 use \SDKRuntime\Models\DTO;

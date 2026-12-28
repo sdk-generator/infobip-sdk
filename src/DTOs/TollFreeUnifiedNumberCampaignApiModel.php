@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{NumberPreviewArray, Strings};
-use \InfobipSDK\DTOs\NumberRegistration\Resource1\Brands\Get\Address;
+use \InfobipSDK\DTOs\GovernmentBrand\Address;
 use \InfobipSDK\Enums\{
     BusinessRegistrationType, CampaignStage, TollFreeBrandLegalEntityType, TollFreeMessageVolume,
     TollFreeUnifiedNumberCampaignApiModelType, TollFreeUseCase

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\Enums\Callrouting\Resource1\Routes\Get\ApplicationType;
+use \InfobipSDK\Enums\Callrouting\Application\ApplicationType;
 use \SDKRuntime\Attributes\{Format, Length, Range, Required};
 use \SDKRuntime\Models\DTO;
 

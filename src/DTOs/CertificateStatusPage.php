@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\CertificateStatusResponseArray;
-use \InfobipSDK\DTOs\Subscriptions\Resource1\Certificates\Get\PageInfo;
+use \InfobipSDK\DTOs\CertificateDetailsPage\PageInfo;
 use \SDKRuntime\Models\DTO;
 
 final class CertificateStatusPage extends DTO

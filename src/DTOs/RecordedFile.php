@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\Enums\FileFormat;
-use \InfobipSDK\Enums\Callrouting\Resource1\Recordings\Get\RecordingFileLocation;
+use \InfobipSDK\Enums\FileFileFormat;
+use \InfobipSDK\Enums\RecordedFile\RecordingFileLocation;
 use \SDKRuntime\Models\DTO;
 
 final class RecordedFile extends DTO
@@ -18,7 +18,7 @@ final class RecordedFile extends DTO
 
     public string $endTime;
 
-    public FileFormat $fileFormat;
+    public FileFileFormat $fileFormat;
 
     public string $id;
 

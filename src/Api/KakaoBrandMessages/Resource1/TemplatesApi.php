@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\KakaoBrandMessages\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, ModifiedTemplateResponse};
-use \InfobipSDK\DTOs\KakaoBrandMessages\Resource1\Templates\Post\{CreateTemplateRequest, CreateTemplateResponse};
+use \InfobipSDK\DTOs\KakaoBrandMessages\{CreateTemplateRequest, CreateTemplateResponse};
 use \InfobipSDK\Query\KakaoBrandMessages\Resource1\Templates\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

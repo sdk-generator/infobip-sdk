@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Messenger\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, FacebookRequest};
-use \InfobipSDK\DTOs\Messenger\Resource1\Messages\Post\ResponseEnvelopeMessageResponseMessageResponseDetails;
+use \InfobipSDK\DTOs\Messenger\ResponseEnvelopeMessageResponseMessageResponseDetails;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

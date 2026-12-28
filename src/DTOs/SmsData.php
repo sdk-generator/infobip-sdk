@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Omni\Resource1\Advanced\Post\Language;
+use \InfobipSDK\DTOs\SmsData\Language;
 use \InfobipSDK\Enums\TransliterationCode;
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
+use \InfobipSDK\Enums\WhatsAppData\TimeUnit;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 

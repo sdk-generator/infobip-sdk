@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\Calls\Resource1\Recordings;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, ConferenceRecordingPage, PublicConferenceRecording, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, ConferenceRecordingPage, PublicConferenceRecording};
 use \InfobipSDK\Query\Calls\Resource1\Recordings\Conferences\Get;
 use \InfobipSDK\Query\Calls\Resource1\Recordings\Conferences\ByConferenceId\{Delete, Get as ByConferenceIdGet};
 use \SDKClient\Methods;
@@ -37,7 +37,7 @@ final class ConferencesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ConferenceRecordingPage::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ConferenceRecordingPage::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -68,7 +68,7 @@ final class ConferencesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => PublicConferenceRecording::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => PublicConferenceRecording::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -99,7 +99,7 @@ final class ConferencesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => PublicConferenceRecording::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => PublicConferenceRecording::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

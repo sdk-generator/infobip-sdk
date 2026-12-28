@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\ViberBot\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiError;
-use \InfobipSDK\DTOs\ViberBot\Resource1\Reports\Get\DeliveryReports;
+use \InfobipSDK\DTOs\ReceiveOutboundViberBotMessageDeliveryReports\DeliveryReports;
 use \InfobipSDK\Query\ViberBot\Resource1\Reports\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\LocalizationType;
-use \InfobipSDK\Enums\CallLink\Resource1\Configs\Get\LanguageCode;
+use \InfobipSDK\Enums\PresetLocalization\LanguageCode;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

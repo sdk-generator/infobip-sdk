@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api\NumberRegistration\Resource1\Campaigns\ByCampaignId;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, UpdateCampaignRegistrationRequest, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, UpdateCampaignRegistrationRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -36,7 +36,7 @@ final class AddNumbersApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [202 => null, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => 'mixed', 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [202 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => 'mixed', 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }

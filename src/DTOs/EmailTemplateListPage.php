@@ -10,7 +10,7 @@ use \SDKRuntime\Models\DTO;
 final class EmailTemplateListPage extends DTO
 {
     #[Required]
-    public ProvisioningPageInfo $paging;
+    public PageApplicationPageInfo $paging;
 
     #[Required]
     public EmailTemplateListItemArray $results;

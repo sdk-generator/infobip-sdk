@@ -4,8 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\SMSTextualMessageArray;
-use \InfobipSDK\DTOs\Sms\Resource2\Binary\Advanced\Post\SendingSpeedLimit;
-use \InfobipSDK\DTOs\Sms\Resource2\Text\Advanced\Post\Tracking;
+use \InfobipSDK\DTOs\SMSAdvancedTextualRequest\{SendingSpeedLimit, Tracking};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\AppleMfb\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, AppleMfbEventRequest};
-use \InfobipSDK\DTOs\AppleMfb\Resource1\Events\Post\ResponseEnvelopeMessageResponseMessageResponseDetails;
+use \InfobipSDK\DTOs\AppleMfb\ResponseEnvelopeMessageResponseMessageResponseDetails;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

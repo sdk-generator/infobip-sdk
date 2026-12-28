@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Collections\RouteRequest;
 
 use \InfobipSDK\DTOs\{EndpointDestination, UrlDestination};
-use \InfobipSDK\DTOs\Callrouting\Resource1\Routes\Get\ApplicationDestination;
+use \InfobipSDK\DTOs\RouteRequest\ApplicationDestination;
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

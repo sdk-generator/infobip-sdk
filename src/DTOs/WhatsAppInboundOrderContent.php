@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Webhooks\ReceiveInboundWhatsappMessages\Post\ProductItemArray;
+use \InfobipSDK\Collections\WhatsAppInboundOrderContent\ProductItemArray;
 use \InfobipSDK\Enums\WhatsAppInboundContentType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;

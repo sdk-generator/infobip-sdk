@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\{Reason, TemplateCategoryPushEventChangeType};
-use \InfobipSDK\Enums\Whatsapp\Resource1\Senders\BySender\Templates\Get\Status;
+use \InfobipSDK\Enums\TemplateStatusPushEventChange\Status;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

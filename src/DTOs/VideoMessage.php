@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Whatsapp\Resource1\Message\Video\Post\VideoContent;
+use \InfobipSDK\DTOs\VideoMessage\VideoContent;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 

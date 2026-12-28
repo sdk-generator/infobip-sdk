@@ -4,9 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{StringMap, Strings};
-use \InfobipSDK\DTOs\Calls\Resource1\Bulks\Post\Platform;
+use \InfobipSDK\DTOs\CallRequest\Platform;
 use \InfobipSDK\Enums\{CallDirection, CallState};
-use \InfobipSDK\Enums\Calls\Resource1\Calls\History\Get\HangupSource;
+use \InfobipSDK\Enums\CallLog\HangupSource;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\PushUnificationMessage\Destinations;
-use \InfobipSDK\DTOs\Push\Resource3\Messages\Post\Webhooks;
+use \InfobipSDK\DTOs\PushUnificationMessage\Webhooks;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 

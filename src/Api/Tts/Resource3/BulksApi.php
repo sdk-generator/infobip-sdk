@@ -5,9 +5,8 @@ namespace InfobipSDK\Api\Tts\Resource3;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, WhatsappApiException};
-use \InfobipSDK\DTOs\Tts\Resource3\Bulks\Get\BulkResponse;
-use \InfobipSDK\DTOs\Tts\Resource3\Bulks\Put\BulkRequest;
+use \InfobipSDK\DTOs\ApiException;
+use \InfobipSDK\DTOs\Tts\{BulkRequest, BulkResponse};
 use \InfobipSDK\Enums\Tts\Resource3\Bulks\Put\ContentType;
 use \InfobipSDK\Query\Tts\Resource3\Bulks\{Get, Put};
 use \SDKClient\Methods;
@@ -41,7 +40,7 @@ final class BulksApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => BulkResponse::class, 'application/xml' => BulkResponse::class], 400 => ['application/json' => WhatsappApiException::class, 'application/xml' => WhatsappApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => WhatsappApiException::class, 'application/xml' => WhatsappApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ['application/json' => BulkResponse::class, 'application/xml' => BulkResponse::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -77,7 +76,7 @@ final class BulksApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => BulkResponse::class, 'application/xml' => BulkResponse::class], 400 => ['application/json' => WhatsappApiException::class, 'application/xml' => WhatsappApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => WhatsappApiException::class, 'application/xml' => WhatsappApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ['application/json' => BulkResponse::class, 'application/xml' => BulkResponse::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

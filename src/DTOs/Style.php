@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Line\Resource1\Messages\Post\BlockStyle;
+use \InfobipSDK\DTOs\LineNotificationContainer\BlockStyle;
 use \SDKRuntime\Models\DTO;
 
 final class Style extends DTO

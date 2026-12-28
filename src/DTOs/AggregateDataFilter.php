@@ -4,8 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{Integers, Strings, TimeSpanArray};
-use \InfobipSDK\Collections\AggregateDataFilter\{ChannelCodes, Directions, ErrorGroups, StatusGroups};
-use \InfobipSDK\Collections\Billing\Resource1\Usage\Query\Post\PlatformArray;
+use \InfobipSDK\Collections\AggregateDataFilter\{ChannelCodes, Directions, ErrorGroups, PlatformArray, StatusGroups};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

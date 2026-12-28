@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\Camara\Location\V0\Verify\Post;
 
-use \InfobipSDK\Enums\Camara\KycMatch\V03\MatchModel\Post\{Response400Code, Response400Message, Response400Status};
+use \InfobipSDK\Enums\Camara\Location\V0\Verify\Post\{Response400Code, Response400Message, Response400Status};
 use \SDKRuntime\Models\DTO;
 
 final class Response400 extends DTO

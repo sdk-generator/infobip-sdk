@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Email\Resource1\Templates\Post\AttachmentArray;
+use \InfobipSDK\Collections\AttachmentList\AttachmentArray;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

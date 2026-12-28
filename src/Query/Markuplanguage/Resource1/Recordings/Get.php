@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query\Markuplanguage\Resource1\Recordings;
 
 use \InfobipSDK\Enums\{CallsMarkupLanguageRecordingSortColumn, SortDirection};
-use \InfobipSDK\Enums\Callrouting\Resource1\Recordings\Get\RecordingLocation;
+use \InfobipSDK\Enums\Callrouting\RecordingLocation;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 

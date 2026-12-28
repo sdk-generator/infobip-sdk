@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Webhooks\ReceiveTestMessage\Post\EventType;
+use \InfobipSDK\Enums\PublicAnswersEventExample\EventType;
 use \SDKRuntime\Models\DTO;
 
 final class PublicAnswersEventExample extends DTO

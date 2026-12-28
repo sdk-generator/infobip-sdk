@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Viber\Resource1\Message\Text\Post\TextContent;
+use \InfobipSDK\DTOs\ViberTextMessage\TextContent;
 use \InfobipSDK\Enums\Label;
 use \SDKRuntime\Attributes\{Length, Pattern, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;

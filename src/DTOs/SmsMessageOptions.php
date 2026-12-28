@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Sms\Resource3\Messages\Post\{DeliveryTimeWindow, RegionalOptions};
+use \InfobipSDK\DTOs\SmsMessageOptions\{DeliveryTimeWindow, RegionalOptions};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -20,5 +20,5 @@ final class SmsMessageOptions extends DTO
 
     public RegionalOptions $regional;
 
-    public KakaoSangdamValidityPeriod $validityPeriod;
+    public KakaoSangdamMessageValidityPeriod $validityPeriod;
 }

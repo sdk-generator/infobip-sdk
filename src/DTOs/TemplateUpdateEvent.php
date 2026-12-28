@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Webhooks\ReceiveRcsMessageTemplateUpdateEvents\Post\TemplateStatus;
+use \InfobipSDK\Enums\TemplateUpdateEvent\TemplateStatus;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

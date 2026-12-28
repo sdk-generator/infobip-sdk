@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class TikTokEvent extends DTO
     public TikTokOutboundEventMarkAsReadContent|TikTokOutboundEventTypingIndicatorContent $content;
 
     #[Required, Length(min: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public TikTokEventOptions $options;
 

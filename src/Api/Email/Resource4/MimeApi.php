@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Email\Resource4;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, SendMimeRequestSchema};
-use \InfobipSDK\DTOs\Email\Resource3\Send\Post\SendResponse;
+use \InfobipSDK\DTOs\Email\SendResponse;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\CallLink\Resource1\Configs\Get\Webhook;
+use \InfobipSDK\DTOs\CallLinkConfig\Webhook;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

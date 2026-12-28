@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Callrouting\Resource1\Routes\Get\SearchCriteriaArray;
+use \InfobipSDK\Collections\RouteRequest\SearchCriteriaArray;
 use \InfobipSDK\Collections\RouteResponse\Destinations;
 use \InfobipSDK\Enums\RouteStatus;
 use \SDKRuntime\Attributes\{Format, Length, Required};

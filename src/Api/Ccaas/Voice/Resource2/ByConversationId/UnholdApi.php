@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Ccaas\Voice\Resource2\ByConversationId;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiException;
-use \InfobipSDK\DTOs\Ccaas\Voice\Resource2\AccountRecordingConfig\Post\StatusResponse;
+use \InfobipSDK\DTOs\Ccaas\Voice\StatusResponse;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

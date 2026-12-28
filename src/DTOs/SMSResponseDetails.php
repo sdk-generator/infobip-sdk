@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Sms\Resource1\Reports\Get\Status;
+use \InfobipSDK\DTOs\SMSResponseDetails\Status;
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;
 

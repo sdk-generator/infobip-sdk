@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Rcs\Resource1\Events\Post\DeliveryTimeWindow;
-use \InfobipSDK\DTOs\Rcs\Resource2\Messages\Post\DefaultSmsFailover;
+use \InfobipSDK\DTOs\RcsEventOptions\DeliveryTimeWindow;
+use \InfobipSDK\DTOs\RcsFailoverOptions\DefaultSmsFailover;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 

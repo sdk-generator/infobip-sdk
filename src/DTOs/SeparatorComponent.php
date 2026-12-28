@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\Spacing;
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\ComponentType;
+use \InfobipSDK\Enums\ImageComponent\ComponentType;
 use \SDKRuntime\Attributes\Pattern;
 use \SDKRuntime\Models\DTO;
 

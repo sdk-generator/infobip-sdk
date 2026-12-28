@@ -5,17 +5,58 @@
 [![PHPStan level max](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](phpstan.neon)
 [![Packagist](https://img.shields.io/packagist/v/sdk-generator/infobip-sdk.svg)](https://packagist.org/packages/sdk-generator/infobip-sdk)
 
-**The whole Infobip platform API as typed PHP: SMS, MMS, WhatsApp, voice, email, RCS, Viber and more.**
+**Send SMS, MMS, WhatsApp and email messages and manage voice calls with typed PHP.**
 
-More than a thousand operations generated from the platform OpenAPI document Infobip publishes: messaging channels, 2FA, number management, conversations, people and events, and the rest.
+The 1,001 operations in the saved OpenAPI document cover messaging channels, 2FA, number management, conversations, people and events.
 
 > Unofficial. Not affiliated with, endorsed by or supported by Infobip. See [NOTICE.md](NOTICE.md).
 
-## Runtime 4 preview
+## Install
 
-Import [`WorkingHoursApiRequest`](docs/OPERATIONS.md#dto-imports) from `InfobipSDK\DTOs`.
+Version `0.7.0` requires PHP 8.4 or later. Composer installs [SDK Runtime 5](https://github.com/sdk-generator/sdk-runtime/tree/v5.0.0), [SDK Client](https://github.com/sdk-generator/sdk-client) and [Typed Array 2](https://github.com/sdk-generator/typed-array) with the SDK.
 
-Use [`AgentStatusGroup`](docs/OPERATIONS.md#enum-example) for `AgentStatus::$group`.
+```bash
+composer require "sdk-generator/infobip-sdk:^0.7.0"
+```
+
+## Quick start
+
+List 2FA applications. Use the HTTPS base URL for your own Infobip account, including the scheme. Set `INFOBIP_BASE_URL` and `INFOBIP_API_KEY` in your environment.
+
+```php
+<?php
+require __DIR__ . '/vendor/autoload.php';
+
+use \InfobipSDK\Api\N2fa\Resource2\ApplicationsApi;
+use \SDKClient\Authentication\{ApiKey, Security};
+use \SDKRuntime\Connector;
+
+$url = getenv('INFOBIP_BASE_URL') ?: throw new RuntimeException('Set INFOBIP_BASE_URL.');
+$key = getenv('INFOBIP_API_KEY') ?: throw new RuntimeException('Set INFOBIP_API_KEY.');
+$connector = new Connector(
+    $url,
+    http_errors: true,
+    security: new Security(['APIKeyHeader' => ApiKey::header('Authorization', 'App ' . $key)]),
+);
+
+$applications = ApplicationsApi::get(connector: $connector);
+echo count($applications), " applications\n";
+```
+
+Run [examples/quickstart.php](examples/quickstart.php) from a checkout after `composer install`. Browse the [operation index](docs/OPERATIONS.md#operation-index) for all 1,001 calls and their signatures.
+
+## Upgrading from 0.6.0
+
+The generated classes and method signatures have changed. The [previous guide](https://github.com/sdk-generator/infobip-sdk/blob/v0.6.0/README.md) covers the earlier release.
+
+- Import resources from `InfobipSDK\Api` and check the [DTO imports](docs/OPERATIONS.md#dto-imports). Named DTOs follow the schema hierarchy. Inline DTOs follow their route.
+- Replace `Configuration` with `SDKRuntime\Connector`. Pass `connector:` to keep accounts separate, or call `\InfobipSDK\InfobipSDK::connect($connector)` once to set a default for this SDK.
+- PHP checks native types on assignment. The runtime checks request constraints before sending. Extra JSON fields on a response DTO can appear in its next payload. Review them before reusing a response as input.
+- Use the enum declared on the property. See the [example](docs/OPERATIONS.md#enum-example).
+
+The [working hours example](docs/OPERATIONS.md#working-hours) shows how to edit one day and send the complete week.
+
+## Conversation metadata
 
 With a configured `$connector`, pass conversation metadata as an object. An empty object fails validation before the request is sent.
 
@@ -34,52 +75,13 @@ $updated = $response->statusCode === StatusCode::SUCCESS;
 
 PATCH and PUT return [StatusCodeResponse](src/DTOs/StatusCodeResponse.php). See the [generated operations](src/Api) for current signatures and the [file upload test](Tests/CallsFilesMigrationTest.php) for connector setup.
 
-The [working hours example](docs/OPERATIONS.md#working-hours) shows how to edit one day and send the complete week.
+## Handling errors
 
-The rest of this guide describes the published 0.6.0 package on Runtime 3.
-
-## Why this SDK
-
-- 1,001 operations behind one configuration object.
-- Typed requests and answers for every channel, including message content unions.
-- PHPStan at its maximum level checks the generated SDK.
-- **Generated from the contract, never edited by hand.** `src/` is produced from `contract/infobip.json` by [sdk-generator](https://github.com/sdk-generator/sdk-generator) on top of the shared [sdk-runtime](https://github.com/sdk-generator/sdk-runtime): when the contract changes you regenerate, you do not patch.
-- **Typed end to end.** 1,001 operations with typed inputs and responses. A request is a model whose fields are checked where you assign them (PHP 8.4 property hooks); an answer is a model; a list is a typed collection. PHPStan at the maximum level reports no error on the whole SDK.
-- **One way to fail.** An HTTP answer the contract does not declare as success is an `ApiException` that keeps the raw response and, when the API documents it, the decoded error as a model. Network failures keep their own type.
-- **Production controls included.** PSR-18 HTTP client (Guzzle by default), timeouts (30 s / 10 s by default), retries with `Retry-After`, redirect policy, middleware and per-environment servers, all in one `Configuration` object.
-
-## Install
-
-PHP 8.4 or later. The package uses sdk-runtime 3.x.
-
-```bash
-composer require sdk-generator/infobip-sdk
-```
-
-## Quick start
-
-```php
-<?php
-use InfobipSDK\Configuration;
-use InfobipSDK\InfobipOpenAPISpecificationSDK;
-use InfobipSDK\Resource2fa\Resource2\Applications;
-use SDKGenerator\Runtime\Security\SecurityCredentials;
-
-$configuration = new Configuration();
-$configuration->baseUrl = 'https://YOUR-BASE-URL.api.infobip.com'; // your personal base URL
-$configuration->securityCredentials = new SecurityCredentials(['APIKeyHeader' => 'App ' . (getenv('INFOBIP_API_KEY') ?: '')]);
-InfobipOpenAPISpecificationSDK::configure($configuration);
-
-$applications = Applications::get();
-
-echo json_encode($applications), "\n";
-```
-
-The same example is in [examples/quickstart.php](examples/quickstart.php). Every operation is listed in [docs/OPERATIONS.md](docs/OPERATIONS.md).
+Keep `http_errors: true` on the connector. Catch `SDKRuntime\ApiException` for HTTP errors and failed response decoding. Read the status with `$error->response->getStatusCode()`. When available, `$error->error` contains the decoded error. A request that fails model validation raises `SDKRuntime\Models\ValidationException` before any HTTP call.
 
 ## What it covers
 
-1,001 operations. The biggest areas:
+1,001 operations. The table lists the largest areas.
 
 | Area | Operations |
 | --- | --- |
@@ -98,30 +100,11 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 
 …and 56 more areas; the full list is in [docs/OPERATIONS.md](docs/OPERATIONS.md).
 
-## Handling errors
-
-```php
-use SDKGenerator\Runtime\ApiException;
-
-try {
-    // ... any call from the quick start
-} catch (ApiException $e) {
-    echo $e->response->status, "\n";   // the HTTP status
-    echo $e->response->body, "\n";     // the raw body, always kept
-    var_dump($e->error);                // the decoded error model, when the API documents one
-}
-```
-
-## Configuration
-
-`Configuration` is the only place to set anything: `baseUrl`, `securityCredentials`, `headers`, `timeout`, `connectTimeout`, `retryPolicy`, `redirectPolicy`, `middleware`, `httpClient` (any PSR-18 client), `serverVariables`. Use `Client::connect($configuration)` instead of the static facades when you need several independent connections.
-
 ## Good to know
 
-- Infobip's document has several defects that the generator repaired so the SDK could be built; the generation report lists each (see NOTICE.md).
 - Infobip also publishes official libraries; this one is generated and unofficial.
-- The public SDK follows the API contract. Pin a compatible version and review the changelog before upgrading.
-- The SDK has been checked against its contract (generation, static analysis, serialization of requests); it has not been run against the live service unless the section above says so. Use test credentials first.
+- The [working hours section](docs/OPERATIONS.md#working-hours) explains the correction in the local contract.
+- The quick start was checked with a simulated HTTP response. Run it against a test account or development endpoint before using real data.
 
 ## Documentation
 

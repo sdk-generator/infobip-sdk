@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\LineOa\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiError;
-use \InfobipSDK\DTOs\LineOa\Resource1\Reports\Get\DeliveryReports;
+use \InfobipSDK\DTOs\ReceiveOutboundLineOaMessageDeliveryReports\DeliveryReports;
 use \InfobipSDK\Query\LineOa\Resource1\Reports\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

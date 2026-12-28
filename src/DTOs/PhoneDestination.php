@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\CallLink\Resource1\Links\Get\MachineDetection;
-use \InfobipSDK\Enums\CallLink\Resource1\Links\Get\DestinationType;
+use \InfobipSDK\DTOs\PhoneDestination\MachineDetection;
+use \InfobipSDK\Enums\Destination\DestinationType;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 

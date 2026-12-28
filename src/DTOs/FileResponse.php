@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Webrtc\Resource1\Files\Get\FileFormat;
+use \InfobipSDK\Enums\FileResponse\FileFormat;
 use \SDKRuntime\Models\DTO;
 
 final class FileResponse extends DTO

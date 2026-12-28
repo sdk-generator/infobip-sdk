@@ -10,7 +10,7 @@ use \InfobipSDK\DTOs\{
     CreateAuthenticatedSipTrunkResponse, CreateProviderSipTrunkResponse, CreateRegisteredSipTrunkResponse,
     CreateStaticSipTrunkResponse, ProviderSipTrunkRequest, ProviderSipTrunkResponse, ProviderSipTrunkUpdateRequest,
     RegisteredSipTrunkRequest, RegisteredSipTrunkResponse, RegisteredSipTrunkUpdateRequest, SipTrunkPage,
-    StaticSipTrunkRequest, StaticSipTrunkResponse, StaticSipTrunkUpdateRequest, WhatsappApiException
+    StaticSipTrunkRequest, StaticSipTrunkResponse, StaticSipTrunkUpdateRequest
 };
 use \InfobipSDK\Query\Calls\Resource1\SipTrunks\Get;
 use \SDKClient\Methods;
@@ -43,7 +43,7 @@ final class SipTrunksApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => SipTrunkPage::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => SipTrunkPage::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -73,7 +73,7 @@ final class SipTrunksApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [202 => new Discriminator('type', ['AUTHENTICATED' => CreateAuthenticatedSipTrunkResponse::class, 'PROVIDER' => CreateProviderSipTrunkResponse::class, 'REGISTERED' => CreateRegisteredSipTrunkResponse::class, 'STATIC' => CreateStaticSipTrunkResponse::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [202 => new Discriminator('type', ['AUTHENTICATED' => CreateAuthenticatedSipTrunkResponse::class, 'PROVIDER' => CreateProviderSipTrunkResponse::class, 'REGISTERED' => CreateRegisteredSipTrunkResponse::class, 'STATIC' => CreateStaticSipTrunkResponse::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -102,7 +102,7 @@ final class SipTrunksApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [202 => new Discriminator('type', ['AUTHENTICATED' => AuthenticatedSipTrunkResponse::class, 'PROVIDER' => ProviderSipTrunkResponse::class, 'REGISTERED' => RegisteredSipTrunkResponse::class, 'STATIC' => StaticSipTrunkResponse::class]), 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [202 => new Discriminator('type', ['AUTHENTICATED' => AuthenticatedSipTrunkResponse::class, 'PROVIDER' => ProviderSipTrunkResponse::class, 'REGISTERED' => RegisteredSipTrunkResponse::class, 'STATIC' => StaticSipTrunkResponse::class]), 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -131,7 +131,7 @@ final class SipTrunksApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['AUTHENTICATED' => AuthenticatedSipTrunkResponse::class, 'PROVIDER' => ProviderSipTrunkResponse::class, 'REGISTERED' => RegisteredSipTrunkResponse::class, 'STATIC' => StaticSipTrunkResponse::class]), 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['AUTHENTICATED' => AuthenticatedSipTrunkResponse::class, 'PROVIDER' => ProviderSipTrunkResponse::class, 'REGISTERED' => RegisteredSipTrunkResponse::class, 'STATIC' => StaticSipTrunkResponse::class]), 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -163,7 +163,7 @@ final class SipTrunksApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [202 => new Discriminator('type', ['AUTHENTICATED' => AuthenticatedSipTrunkResponse::class, 'PROVIDER' => ProviderSipTrunkResponse::class, 'REGISTERED' => RegisteredSipTrunkResponse::class, 'STATIC' => StaticSipTrunkResponse::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [202 => new Discriminator('type', ['AUTHENTICATED' => AuthenticatedSipTrunkResponse::class, 'PROVIDER' => ProviderSipTrunkResponse::class, 'REGISTERED' => RegisteredSipTrunkResponse::class, 'STATIC' => StaticSipTrunkResponse::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

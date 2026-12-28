@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Voice\RinglessVoicemail\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiError;
-use \InfobipSDK\DTOs\Voice\RinglessVoicemail\Resource1\Reports\Get\DeliveryReports;
+use \InfobipSDK\DTOs\Voice\RinglessVoicemail\DeliveryReports;
 use \InfobipSDK\Query\Voice\RinglessVoicemail\Resource1\Reports\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{FormElementOptionDtoArray, StringMap};
-use \InfobipSDK\Enums\Forms\Resource1\Forms\Get\ComponentType;
+use \InfobipSDK\Enums\FormElementDto\ComponentType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

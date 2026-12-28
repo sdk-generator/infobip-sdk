@@ -8,7 +8,7 @@ use \SDKRuntime\Models\DTO;
 
 final class PageReportMetadata extends DTO
 {
-    public ProvisioningPageInfo $paging;
+    public PageApplicationPageInfo $paging;
 
     public ReportMetadataArray $results;
 }

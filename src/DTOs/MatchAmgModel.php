@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\People\Resource2\Persons\MatchModel\Post\PersonUniqueFieldType;
+use \InfobipSDK\Enums\MatchAmgModel\PersonUniqueFieldType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

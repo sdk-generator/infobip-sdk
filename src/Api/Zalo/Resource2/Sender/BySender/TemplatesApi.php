@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Zalo\Resource2\Sender\BySender;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, EditTemplateRequest, EditTemplateResponse};
-use \InfobipSDK\DTOs\Zalo\Resource2\Sender\BySender\Templates\Post\{CreateTemplateRequest, CreateTemplateResponse};
+use \InfobipSDK\DTOs\Zalo\{CreateTemplateRequest, CreateTemplateResponse};
 use \InfobipSDK\Path\Zalo\Resource2\Sender\BySender\Templates\ByTemplateName;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

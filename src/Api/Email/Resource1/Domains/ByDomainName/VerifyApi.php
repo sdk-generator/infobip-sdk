@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api\Email\Resource1\Domains\ByDomainName;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, WhatsappApiException};
+use \InfobipSDK\DTOs\ApiException;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -33,7 +33,7 @@ final class VerifyApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [202 => null, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [202 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }

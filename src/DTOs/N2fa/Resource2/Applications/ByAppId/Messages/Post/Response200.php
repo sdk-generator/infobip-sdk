@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Messages\Post;
 
-use \InfobipSDK\DTOs\N2fa\Resource2\Applications\ByAppId\Messages\Get\RegionalOptions;
+use \InfobipSDK\DTOs\CreateSmsOrVoiceMessageRequest\RegionalOptions;
 use \InfobipSDK\Enums\PinType;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;

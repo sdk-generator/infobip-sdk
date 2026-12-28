@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\CarouselFreeFormElementAttachment\Buttons;
-use \InfobipSDK\DTOs\KakaoChingu\Resource1\Logs\Get\Image;
+use \InfobipSDK\DTOs\CarouselCommerceFreeFormElementAttachment\Image;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

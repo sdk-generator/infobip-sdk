@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\NumberRegistration\Resource1\Brands\ByBrandId\Vets\ByVe
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, WhatsappApiException};
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Headers\NumberRegistration\Resource1\Brands\ByBrandId\Vets\ByVetId\Report\Get\Response200;
 use \InfobipSDK\Path\NumberRegistration\Resource1\Brands\ByBrandId\Vets\ByVetId\Report;
 use \Psr\Http\Message\ResponseInterface;
@@ -44,7 +44,7 @@ final class ReportApi extends InfobipSDK
                 ],
             ],
             stream: true,
-            responses: [200 => ResponseInterface::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ResponseInterface::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             onResponse: $onResponse,
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');

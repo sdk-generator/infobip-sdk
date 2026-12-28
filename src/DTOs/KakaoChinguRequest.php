@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\KakaoChinguMessageArray;
-use \InfobipSDK\DTOs\KakaoChingu\Resource1\Messages\Post\DefaultMessageRequestOptions;
+use \InfobipSDK\DTOs\KakaoChinguRequest\DefaultMessageRequestOptions;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

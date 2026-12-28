@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query\People\Resource2\Persons\ContactInformation;
 
-use \InfobipSDK\Enums\People\Resource2\Companies\Persons\Patch\PersonUniqueFieldType;
+use \InfobipSDK\Enums\IdentityQuery\PersonUniqueFieldType;
 use \SDKRuntime\Request\QueryParams;
 
 final class Put extends QueryParams

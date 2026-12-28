@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\ParagraphArray;
-use \InfobipSDK\DTOs\Zalo\Resource1\Sender\BySender\Templates\Get\Images;
+use \InfobipSDK\DTOs\CustomTemplate\Images;
 use \InfobipSDK\Enums\{TemplateTag, ZbsTemplateType};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;

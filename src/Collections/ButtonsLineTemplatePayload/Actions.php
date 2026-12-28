@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Collections\ButtonsLineTemplatePayload;
 
 use \InfobipSDK\DTOs\{CameraAction, CameraRollAction, DatetimePickerAction, LocationAction};
-use \InfobipSDK\DTOs\LineOa\Resource1\Logs\Get\{MessageAction, PostbackAction, UriAction};
+use \InfobipSDK\DTOs\LineQuickReplyAction\{MessageAction, PostbackAction, UriAction};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

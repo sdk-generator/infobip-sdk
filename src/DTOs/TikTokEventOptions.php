@@ -9,5 +9,5 @@ final class TikTokEventOptions extends DTO
 {
     public Platform $platform;
 
-    public KakaoSangdamValidityPeriod $validityPeriod;
+    public KakaoSangdamMessageValidityPeriod $validityPeriod;
 }

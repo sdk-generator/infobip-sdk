@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Webhooks\ReceiveViberBotApiIncomingMessages\Post\Location;
+use \InfobipSDK\DTOs\ViberBotLocationNestedInboundMessage\Location;
 use \InfobipSDK\Enums\ViberBotInboundMessageType;
 use \SDKRuntime\Models\DTO;
 

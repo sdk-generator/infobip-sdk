@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Webhooks\ReceiveOmniFailoverInboundMessages\Post\Price;
+use \InfobipSDK\DTOs\InboundMessageBase\Price;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 

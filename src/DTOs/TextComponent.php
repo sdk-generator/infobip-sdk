@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Gravity, LineAlignment, Size, Spacing, Weight};
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\ComponentType;
+use \InfobipSDK\Enums\{Gravity, Size, Spacing, TextAlignment, Weight};
+use \InfobipSDK\Enums\ImageComponent\ComponentType;
 use \SDKRuntime\Attributes\{Discriminator, Format, Length, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class TextComponent extends DTO
     #[Discriminator('type', ['MESSAGE' => MessageButtonAction::class, 'POSTBACK' => PostbackButtonAction::class, 'URI' => UriButtonAction::class])]
     public MessageButtonAction|PostbackButtonAction|UriButtonAction $action;
 
-    public LineAlignment $align;
+    public TextAlignment $align;
 
     #[Pattern('^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$')]
     public string $color;

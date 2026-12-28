@@ -4,8 +4,10 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\TagArray;
-use \InfobipSDK\DTOs\Webhooks\ConversationEventWebhook\Post\Message;
-use \InfobipSDK\Enums\{ClosedConversationEventPayloadPriority, ClosedConversationEventPayloadStatus, WebrtcDirection};
+use \InfobipSDK\DTOs\MessageEventPayload\Message;
+use \InfobipSDK\Enums\{
+    CallRecordingDirection, ClosedConversationEventPayloadPriority, ClosedConversationEventPayloadStatus
+};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -23,7 +25,7 @@ final class MessageEventPayload extends DTO
     public Customer $customer;
 
     #[Required]
-    public WebrtcDirection $direction;
+    public CallRecordingDirection $direction;
 
     #[Required]
     public ConversationForm $form;

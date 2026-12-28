@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Catalogs\Resource1\Catalogs\ByCatalogId\Items;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException as DTOsApiException, CountResponse};
-use \InfobipSDK\DTOs\Catalogs\Resource1\Catalogs\Get\ApiException;
+use \InfobipSDK\DTOs\Catalogs\ApiException;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

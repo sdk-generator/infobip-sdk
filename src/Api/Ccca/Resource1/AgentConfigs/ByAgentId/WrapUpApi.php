@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Ccca\Resource1\AgentConfigs\ByAgentId;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{AgentConfigApiModel, AgentConfigWrapUpApiModel, ApiException};
-use \InfobipSDK\DTOs\Ccaas\Voice\Resource2\AccountRecordingConfig\Post\StatusResponse;
+use \InfobipSDK\DTOs\Ccaas\Voice\StatusResponse;
 use \InfobipSDK\Query\Ccca\Resource1\AgentConfigs\ByAgentId\WrapUp\Put;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

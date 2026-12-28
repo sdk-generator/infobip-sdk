@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\DTOs\InboundMessageBase\Price;
 use \InfobipSDK\DTOs\SimpleReport\Message;
-use \InfobipSDK\DTOs\Webhooks\ReceiveOmniFailoverInboundMessages\Post\Price;
-use \InfobipSDK\Enums\Webhooks\ReceiveOmniFailoverInboundMessages\Post\SimpleReport\IntegrationTypeIntegrationType;
+use \InfobipSDK\Enums\SimpleReport\IntegrationTypeIntegrationType;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query\Ccaas\Voice\Resource2\Recording\Metadata;
 
-use \InfobipSDK\Enums\ContextDirection;
+use \InfobipSDK\Enums\Direction;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 
@@ -49,7 +49,7 @@ final class Get extends QueryParams
 
     public string $sortBy;
 
-    public ContextDirection $sortDirection;
+    public Direction $sortDirection;
 
     public int $startedAtFrom;
 

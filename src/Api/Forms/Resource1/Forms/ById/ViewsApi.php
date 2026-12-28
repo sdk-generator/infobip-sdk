@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\Forms\Resource1\Forms\ById;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, ApiStatusResponse, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, ApiStatusResponse};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\{Headers, UriParams};
@@ -28,7 +28,7 @@ final class ViewsApi extends InfobipSDK
                     'APIKeyHeader' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => ApiStatusResponse::class, 'application/xml' => ApiStatusResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => WhatsappApiException::class, 'application/xml' => WhatsappApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ['application/json' => ApiStatusResponse::class, 'application/xml' => ApiStatusResponse::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query\Zalo\Resource1\Sender\BySender\Templates;
 
-use \InfobipSDK\Enums\Zalo\Resource1\Sender\BySender\Templates\Get\TemplateStatus;
+use \InfobipSDK\Enums\Zalo\TemplateStatus;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 

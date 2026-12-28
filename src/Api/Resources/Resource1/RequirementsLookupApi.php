@@ -5,9 +5,9 @@ namespace InfobipSDK\Api\Resources\Resource1;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiError, RequirementSpecs};
-use \InfobipSDK\DTOs\Resources\Resource1\RequirementsLookup\Post\{
-    AlphaRequirementSpecsRequestApiDoc, NumberRequirementSpecsRequestApiDoc, RcsRequirementSpecsRequestApiDoc
+use \InfobipSDK\DTOs\{
+    AlphaRequirementSpecsRequestApiDoc, ApiError, NumberRequirementSpecsRequestApiDoc, RcsRequirementSpecsRequestApiDoc,
+    RequirementSpecs
 };
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

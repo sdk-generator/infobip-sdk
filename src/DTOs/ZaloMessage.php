@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
-use \InfobipSDK\DTOs\Zalo\Resource2\Messages\Post\Webhooks;
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
+use \InfobipSDK\DTOs\ZaloMessage\Webhooks;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class ZaloMessage extends DTO
     public ZaloOutboundFileContent|ZaloOutboundGifContent|ZaloOutboundImageContent|ZaloOutboundQuoteConsultationContent|ZaloOutboundReactionContent|ZaloOutboundStickerContent|ZaloOutboundTemplateContent|ZaloOutboundTextContent|ZaloOutboundUserInformationRequestFormContent $content;
 
     #[Required, Length(min: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public ZaloMessageOptions $options;
 

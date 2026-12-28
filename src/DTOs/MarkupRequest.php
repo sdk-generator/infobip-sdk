@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Markuplanguage\Resource1\Create\Post\MachineDetection;
+use \InfobipSDK\DTOs\MarkupRequest\MachineDetection;
 use \SDKRuntime\Attributes\{Format, Range, Required};
 use \SDKRuntime\Models\DTO;
 

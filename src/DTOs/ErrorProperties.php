@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Webhooks\CallsEventWebhook\Post\ActionType;
+use \InfobipSDK\Enums\ErrorProperties\ActionType;
 use \SDKRuntime\Models\DTO;
 
 final class ErrorProperties extends DTO

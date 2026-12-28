@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\LineOa\Resource1\Logs\Get\{BubbleContainer, CarouselContainer};
+use \InfobipSDK\DTOs\Container\{BubbleContainer, CarouselContainer};
 use \InfobipSDK\Enums\LineOaOutboundContentType;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;

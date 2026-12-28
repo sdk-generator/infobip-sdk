@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\MMSMoWebhookResult\{Group, Message};
-use \InfobipSDK\DTOs\Mms\Resource1\Inbox\Reports\Get\Price;
+use \InfobipSDK\DTOs\MMSMoReport\Price;
 use \SDKRuntime\Models\DTO;
 
 final class MMSMoWebhookResult extends DTO

@@ -10,7 +10,7 @@ use \SDKRuntime\Models\DTO;
 final class RcsTestNumberPageResponse extends DTO
 {
     #[Required]
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     #[Required]
     public RcsTestNumberArray $results;

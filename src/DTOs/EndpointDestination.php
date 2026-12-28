@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\AllowedTimeWindowArray;
-use \InfobipSDK\DTOs\Callrouting\Resource1\Routes\Get\Recording;
-use \InfobipSDK\Enums\Callrouting\Resource1\Routes\Get\DestinationType;
+use \InfobipSDK\DTOs\EndpointDestination\Recording;
+use \InfobipSDK\Enums\UrlDestinationResponse\DestinationType;
 use \SDKRuntime\Attributes\{Discriminator, Format, Range, Required};
 use \SDKRuntime\Models\DTO;
 

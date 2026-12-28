@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Rcs\Resource2;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiError;
-use \InfobipSDK\DTOs\Rcs\Resource2\Reports\Get\DeliveryReports;
+use \InfobipSDK\DTOs\Rcs\DeliveryReports;
 use \InfobipSDK\Query\Rcs\Resource2\Reports\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

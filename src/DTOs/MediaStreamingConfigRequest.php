@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Calls\Resource1\MediaStreamConfigs\Post\{BasicUrlSecurityConfig, HmacUrlSecurityConfig};
+use \InfobipSDK\DTOs\MediaStreamingConfigRequest\{BasicUrlSecurityConfig, HmacUrlSecurityConfig};
 use \InfobipSDK\Enums\RequestMediaStreamConfigType;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Tts\Resource3\Logs\Get\{Price, SingleMessageStatus};
+use \InfobipSDK\DTOs\LogsReport\{Price, SingleMessageStatus};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 

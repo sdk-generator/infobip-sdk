@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\KakaoChingu\Resource1\Messages\Post\{DefaultSmsFailover, DeliveryTimeWindow};
+use \InfobipSDK\DTOs\KakaoMessageOptions\{DefaultSmsFailover, DeliveryTimeWindow};
 use \InfobipSDK\Enums\KakaoTargeting;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
@@ -21,5 +21,5 @@ final class KakaoMessageOptions extends DTO
 
     public KakaoTargeting $targeting;
 
-    public KakaoSangdamValidityPeriod $validityPeriod;
+    public KakaoSangdamMessageValidityPeriod $validityPeriod;
 }

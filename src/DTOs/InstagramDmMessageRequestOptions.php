@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Instagram\Resource1\Messages\Post\RequestSchedulingSettings;
+use \InfobipSDK\DTOs\InstagramDmMessageRequestOptions\RequestSchedulingSettings;
 use \SDKRuntime\Models\DTO;
 
 final class InstagramDmMessageRequestOptions extends DTO

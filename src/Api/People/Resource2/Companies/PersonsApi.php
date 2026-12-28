@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\People\Resource2\Companies;
 
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiException;
-use \InfobipSDK\DTOs\People\Resource2\Companies\Get\ApiException as GetApiException;
+use \InfobipSDK\DTOs\People\ApiException as PeopleApiException;
 use \InfobipSDK\DTOs\People\Resource2\Companies\Persons\{Delete, Patch};
 use \InfobipSDK\Enums\People\Resource2\Companies\Persons\Delete\ContentType;
 use \InfobipSDK\Enums\People\Resource2\Companies\Persons\Patch\ContentType as PatchContentType;
@@ -41,7 +41,7 @@ final class PersonsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => null, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => GetApiException::class, 'application/xml' => GetApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => GetApiException::class, 'application/xml' => GetApiException::class]],
+            responses: [200 => null, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => PeopleApiException::class, 'application/xml' => PeopleApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => PeopleApiException::class, 'application/xml' => PeopleApiException::class]],
             connector: self::connection($connector),
         );
     }
@@ -72,7 +72,7 @@ final class PersonsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => null, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => GetApiException::class, 'application/xml' => GetApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => GetApiException::class, 'application/xml' => GetApiException::class]],
+            responses: [200 => null, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => PeopleApiException::class, 'application/xml' => PeopleApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => PeopleApiException::class, 'application/xml' => PeopleApiException::class]],
             connector: self::connection($connector),
         );
     }

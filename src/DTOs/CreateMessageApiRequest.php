@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \stdClass;
 use \InfobipSDK\Enums\CreateMessageApiRequestChannel;
-use \InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\ContentType;
+use \InfobipSDK\Enums\TemplateApiResponse\ContentType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

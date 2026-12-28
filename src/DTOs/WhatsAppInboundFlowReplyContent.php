@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\WhatsAppInboundFlowReplyContent\Response;
-use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\Context;
+use \InfobipSDK\DTOs\WhatsAppInboundAudioContent\Context;
 use \InfobipSDK\Enums\WhatsAppInboundContentType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query\Omni\Resource1\Reports;
 
-use \InfobipSDK\Enums\Omni\Resource1\Logs\Get\OmniChannel;
+use \InfobipSDK\Enums\Step\OmniChannel;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 

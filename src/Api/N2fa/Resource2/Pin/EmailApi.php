@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\N2fa\Resource2\Pin;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiException;
-use \InfobipSDK\DTOs\N2fa\Resource2\Applications\Get\ApiException as GetApiException;
+use \InfobipSDK\DTOs\N2fa\ApiException as N2faApiException;
 use \InfobipSDK\DTOs\N2fa\Resource2\Pin\Email\Post;
 use \InfobipSDK\DTOs\N2fa\Resource2\Pin\Email\Post\Response200;
 use \InfobipSDK\Enums\N2fa\Resource2\Pin\Email\Post\ContentType;
@@ -43,7 +43,7 @@ final class EmailApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => Response200::class, 'application/xml' => Response200::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => GetApiException::class, 'application/xml' => GetApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => GetApiException::class, 'application/xml' => GetApiException::class]],
+            responses: [200 => ['application/json' => Response200::class, 'application/xml' => Response200::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '4XX' => ['application/json' => N2faApiException::class, 'application/xml' => N2faApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], '5XX' => ['application/json' => N2faApiException::class, 'application/xml' => N2faApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

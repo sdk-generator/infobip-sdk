@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\KakaoChingu\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, KakaoChinguRequest};
-use \InfobipSDK\DTOs\KakaoChingu\Resource1\Messages\Post\ResponseEnvelopeMessageResponseMessageResponseDetails;
+use \InfobipSDK\DTOs\KakaoChingu\ResponseEnvelopeMessageResponseMessageResponseDetails;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

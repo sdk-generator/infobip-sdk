@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Omni\Resource1\Advanced\Post\DestinationArray;
-use \InfobipSDK\DTOs\Omni\Resource1\Advanced\Post\VoiceData;
+use \InfobipSDK\Collections\OmniAdvancedRequest\DestinationArray;
+use \InfobipSDK\DTOs\OmniAdvancedRequest\VoiceData;
 use \SDKRuntime\Attributes\{Length, RequestOnly};
 use \SDKRuntime\Models\DTO;
 

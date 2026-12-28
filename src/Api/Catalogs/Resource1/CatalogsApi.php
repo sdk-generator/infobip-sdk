@@ -8,7 +8,7 @@ use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{
     ApiException as DTOsApiException, CatalogDto, CountResponse, CreateCatalogDto, PageResponseDto, UpdateCatalogDto
 };
-use \InfobipSDK\DTOs\Catalogs\Resource1\Catalogs\Get\ApiException;
+use \InfobipSDK\DTOs\Catalogs\ApiException;
 use \InfobipSDK\Query\Catalogs\Resource1\Catalogs\Get;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

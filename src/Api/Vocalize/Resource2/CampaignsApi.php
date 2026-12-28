@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Vocalize\Resource2;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{APIError400, APIError404, ApiError, CampaignCreatePayload};
-use \InfobipSDK\DTOs\Vocalize\Resource2\Campaigns\Post\CampaignResponse;
+use \InfobipSDK\DTOs\Vocalize\CampaignResponse;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Whatsapp\Resource1\Message\Image\Post\ImageContent;
+use \InfobipSDK\DTOs\ImageMessage\ImageContent;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 

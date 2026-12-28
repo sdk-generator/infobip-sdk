@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\MessagesApi\Resource1\Messages\Post\Channel;
+use \InfobipSDK\Enums\MessagesApiChannelDestination\Channel;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

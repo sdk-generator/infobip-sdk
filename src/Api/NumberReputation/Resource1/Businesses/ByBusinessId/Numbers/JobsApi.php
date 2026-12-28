@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\NumberReputation\Resource1\Businesses\ByBusinessId\Numb
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, HiyaPhoneJobPage, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, HiyaPhoneJobPage};
 use \InfobipSDK\Query\NumberReputation\Resource1\Businesses\ByBusinessId\Numbers\Jobs\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -38,7 +38,7 @@ final class JobsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => HiyaPhoneJobPage::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => WhatsappApiException::class],
+            responses: [200 => HiyaPhoneJobPage::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => ApiException::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

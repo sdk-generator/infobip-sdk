@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\TemplateEditRequestCategory;
-use \InfobipSDK\Enums\Whatsapp\Resource1\Senders\BySender\Templates\Get\Language;
+use \InfobipSDK\Enums\TemplateUpdatePushEvent\Language;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 

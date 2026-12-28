@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\KakaoAlim\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, KakaoAlimRequest};
-use \InfobipSDK\DTOs\KakaoAlim\Resource1\Messages\Post\ResponseEnvelopeMessageResponseMessageResponseDetails;
+use \InfobipSDK\DTOs\KakaoAlim\ResponseEnvelopeMessageResponseMessageResponseDetails;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Tts\Resource3\Logs\Get\SingleMessageStatus;
+use \InfobipSDK\DTOs\LogsReport\SingleMessageStatus;
 use \SDKRuntime\Models\DTO;
 
 final class VoiceResponseDetails extends DTO

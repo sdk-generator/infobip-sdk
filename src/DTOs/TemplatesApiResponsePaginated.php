@@ -10,7 +10,7 @@ use \SDKRuntime\Models\DTO;
 final class TemplatesApiResponsePaginated extends DTO
 {
     #[Required]
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     #[Required]
     public Results $results;

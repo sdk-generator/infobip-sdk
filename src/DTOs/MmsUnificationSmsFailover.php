@@ -15,5 +15,5 @@ final class MmsUnificationSmsFailover extends DTO
     #[Required]
     public string $text;
 
-    public KakaoSangdamValidityPeriod $validityPeriod;
+    public KakaoSangdamMessageValidityPeriod $validityPeriod;
 }

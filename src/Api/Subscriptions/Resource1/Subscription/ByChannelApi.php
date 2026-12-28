@@ -6,9 +6,7 @@ namespace InfobipSDK\Api\Subscriptions\Resource1\Subscription;
 use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, WhatsappApiException};
-use \InfobipSDK\DTOs\Subscriptions\Resource1\Subscription\ByChannel\Get\SubscriptionResponse;
-use \InfobipSDK\DTOs\Subscriptions\Resource1\Subscription\ByChannel\Post\IdOnlySubscriptionResponse;
+use \InfobipSDK\DTOs\{ApiException, IdOnlySubscriptionResponse, SubscriptionResponse};
 use \InfobipSDK\Path\Subscriptions\Resource1\Subscription\ByChannel\BySubscriptionId;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -38,7 +36,7 @@ final class ByChannelApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => IdOnlySubscriptionResponse::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => WhatsappApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => IdOnlySubscriptionResponse::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -67,7 +65,7 @@ final class ByChannelApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => SubscriptionResponse::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => WhatsappApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => SubscriptionResponse::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -99,7 +97,7 @@ final class ByChannelApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => IdOnlySubscriptionResponse::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => WhatsappApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => IdOnlySubscriptionResponse::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ApiException::class, 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

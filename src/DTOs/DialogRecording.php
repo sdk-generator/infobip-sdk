@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Webhooks\CallsEventWebhook\Post\{CallRecordingArray, RecordingFileArray};
+use \InfobipSDK\Collections\CallRecordingReadyProperties\CallRecordingArray;
+use \InfobipSDK\Collections\DialogRecording\RecordingFileArray;
 use \SDKRuntime\Models\DTO;
 
 final class DialogRecording extends DTO

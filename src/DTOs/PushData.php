@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Collections\PushData\CustomPayload;
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
+use \InfobipSDK\Enums\WhatsAppData\TimeUnit;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 

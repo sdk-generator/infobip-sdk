@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Instagram\Resource1\Messages\Post\DeliveryTimeWindow;
+use \InfobipSDK\DTOs\DefaultMessageOptions\DeliveryTimeWindow;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class DefaultMessageOptions extends DTO
 
     public Platform $platform;
 
-    public ViberBotValidityPeriod $validityPeriod;
+    public ViberBotMessageValidityPeriod $validityPeriod;
 }

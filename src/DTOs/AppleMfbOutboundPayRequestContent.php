@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{ApplePayLineItemArray, ApplePayShippingMethodArray};
-use \InfobipSDK\Collections\AppleMfb\Resource1\Events\Post\ImageArray;
+use \InfobipSDK\Collections\AppleMfbOutboundAuthRequestContent\ImageArray;
 use \InfobipSDK\DTOs\AppleMfbOutboundPayRequestContent\ReceivedMessage;
 use \InfobipSDK\Enums\AppleMfbOutboundAppClipContentType;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};

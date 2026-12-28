@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Whatsapp\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, WhatsAppEventRequest};
-use \InfobipSDK\DTOs\Whatsapp\Resource1\Events\Post\ResponseEnvelopeMessageResponseMessageResponseDetails;
+use \InfobipSDK\DTOs\Whatsapp\ResponseEnvelopeMessageResponseMessageResponseDetails;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

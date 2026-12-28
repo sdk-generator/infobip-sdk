@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Collections\AppleMfb\Resource1\Events\Post\ImageArray;
+use \InfobipSDK\Collections\AppleMfbOutboundAuthRequestContent\ImageArray;
 use \InfobipSDK\DTOs\AppleMfbOutboundAuthRequestContent\{ReceivedMessage, ReplyMessage};
 use \InfobipSDK\Enums\AppleMfbOutboundAppClipContentType;
 use \SDKRuntime\Attributes\{Pattern, Required};

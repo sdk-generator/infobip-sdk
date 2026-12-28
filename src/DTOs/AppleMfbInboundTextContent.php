@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\AttachmentArray;
-use \InfobipSDK\DTOs\Webhooks\ReceiveMessagesAppleMfbIncomingMessages\Post\Context;
+use \InfobipSDK\Collections\AppleMfbInboundCustomInteractiveContent\AttachmentArray;
+use \InfobipSDK\DTOs\AppleMfbInboundAuthContent\Context;
 use \InfobipSDK\Enums\AppleMfbInboundAuthContentType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;

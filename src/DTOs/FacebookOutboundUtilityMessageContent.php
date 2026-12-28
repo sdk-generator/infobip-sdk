@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\FacebookOutboundUtilityMessageContent\Buttons;
-use \InfobipSDK\DTOs\Messenger\Resource1\Logs\Get\Language;
+use \InfobipSDK\DTOs\FacebookOutboundUtilityMessageContent\Language;
 use \InfobipSDK\Enums\FacebookOutboundContentType;
 use \SDKRuntime\Attributes\{Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;

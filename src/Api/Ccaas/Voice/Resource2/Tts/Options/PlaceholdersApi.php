@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Ccaas\Voice\Resource2\Tts\Options;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, GetPlaceholdersApiResponse};
-use \InfobipSDK\DTOs\Ccaas\Voice\Resource2\AccountRecordingConfig\Post\StatusResponse;
+use \InfobipSDK\DTOs\Ccaas\Voice\StatusResponse;
 use \InfobipSDK\Path\Ccaas\Voice\Resource2\Tts\Options\Placeholders\ByTtsPurpose;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

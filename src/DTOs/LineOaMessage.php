@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
-use \InfobipSDK\DTOs\LineOa\Resource1\Messages\Post\{NonMsisdnMessageFailoverOptions, Webhooks};
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
+use \InfobipSDK\DTOs\LineOaMessage\{NonMsisdnMessageFailoverOptions, Webhooks};
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class LineOaMessage extends DTO
     public LineOaOutboundAudioContent|LineOaOutboundFlexContent|LineOaOutboundImageContent|LineOaOutboundImagemapContent|LineOaOutboundLocationContent|LineOaOutboundMultipartContent|LineOaOutboundStickerContent|LineOaOutboundTemplateContent|LineOaOutboundTextContent|LineOaOutboundVideoContent $content;
 
     #[Required, Length(min: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public NonMsisdnMessageFailoverOptions $options;
 

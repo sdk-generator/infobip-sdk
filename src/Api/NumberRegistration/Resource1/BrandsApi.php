@@ -8,7 +8,7 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{
     ApiException, GovernmentBrand, NonProfitBrand, PageResponseBrand, PrivateCompanyBrand, PublicCompanyBrand,
-    TollFreeBrand, WhatsappApiException
+    TollFreeBrand
 };
 use \InfobipSDK\Headers\NumberRegistration\Resource1\Brands\Post;
 use \InfobipSDK\Headers\NumberRegistration\Resource1\Brands\ByBrandId\Put;
@@ -45,7 +45,7 @@ final class BrandsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => PageResponseBrand::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => PageResponseBrand::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -82,7 +82,7 @@ final class BrandsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => new Discriminator('type', ['TENDLC_GOVERNMENT' => GovernmentBrand::class, 'TENDLC_NON_PROFIT' => NonProfitBrand::class, 'TENDLC_PRIVATE_COMPANY' => PrivateCompanyBrand::class, 'TENDLC_PUBLIC_COMPANY' => PublicCompanyBrand::class, 'TOLL_FREE_NUMBER' => TollFreeBrand::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => new Discriminator('type', ['TENDLC_GOVERNMENT' => GovernmentBrand::class, 'TENDLC_NON_PROFIT' => NonProfitBrand::class, 'TENDLC_PRIVATE_COMPANY' => PrivateCompanyBrand::class, 'TENDLC_PUBLIC_COMPANY' => PublicCompanyBrand::class, 'TOLL_FREE_NUMBER' => TollFreeBrand::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             onResponse: $onResponse,
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -111,7 +111,7 @@ final class BrandsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [204 => null, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [204 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }
@@ -139,7 +139,7 @@ final class BrandsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['TENDLC_GOVERNMENT' => GovernmentBrand::class, 'TENDLC_NON_PROFIT' => NonProfitBrand::class, 'TENDLC_PRIVATE_COMPANY' => PrivateCompanyBrand::class, 'TENDLC_PUBLIC_COMPANY' => PublicCompanyBrand::class, 'TOLL_FREE_NUMBER' => TollFreeBrand::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['TENDLC_GOVERNMENT' => GovernmentBrand::class, 'TENDLC_NON_PROFIT' => NonProfitBrand::class, 'TENDLC_PRIVATE_COMPANY' => PrivateCompanyBrand::class, 'TENDLC_PUBLIC_COMPANY' => PublicCompanyBrand::class, 'TOLL_FREE_NUMBER' => TollFreeBrand::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -173,7 +173,7 @@ final class BrandsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['TENDLC_GOVERNMENT' => GovernmentBrand::class, 'TENDLC_NON_PROFIT' => NonProfitBrand::class, 'TENDLC_PRIVATE_COMPANY' => PrivateCompanyBrand::class, 'TENDLC_PUBLIC_COMPANY' => PublicCompanyBrand::class, 'TOLL_FREE_NUMBER' => TollFreeBrand::class]), 202 => new Discriminator('type', ['TENDLC_GOVERNMENT' => GovernmentBrand::class, 'TENDLC_NON_PROFIT' => NonProfitBrand::class, 'TENDLC_PRIVATE_COMPANY' => PrivateCompanyBrand::class, 'TENDLC_PUBLIC_COMPANY' => PublicCompanyBrand::class, 'TOLL_FREE_NUMBER' => TollFreeBrand::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['TENDLC_GOVERNMENT' => GovernmentBrand::class, 'TENDLC_NON_PROFIT' => NonProfitBrand::class, 'TENDLC_PRIVATE_COMPANY' => PrivateCompanyBrand::class, 'TENDLC_PUBLIC_COMPANY' => PublicCompanyBrand::class, 'TOLL_FREE_NUMBER' => TollFreeBrand::class]), 202 => new Discriminator('type', ['TENDLC_GOVERNMENT' => GovernmentBrand::class, 'TENDLC_NON_PROFIT' => NonProfitBrand::class, 'TENDLC_PRIVATE_COMPANY' => PrivateCompanyBrand::class, 'TENDLC_PUBLIC_COMPANY' => PublicCompanyBrand::class, 'TOLL_FREE_NUMBER' => TollFreeBrand::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

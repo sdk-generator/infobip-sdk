@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Webhooks\ReceiveWhatsappDeliveryReports\Post\DeliveryReportArray;
+use \InfobipSDK\Collections\DeliveryResult\DeliveryReportArray;
 use \SDKRuntime\Attributes\RequestOnly;
 use \SDKRuntime\Models\DTO;
 

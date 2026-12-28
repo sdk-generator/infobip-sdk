@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\ApiKeyArray;
-use \InfobipSDK\DTOs\Settings\Resource2\ApiKeys\Get\PagingResponse;
+use \InfobipSDK\DTOs\GetApiKeysResponse\PagingResponse;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

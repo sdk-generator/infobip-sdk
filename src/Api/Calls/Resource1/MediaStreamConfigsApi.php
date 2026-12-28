@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{
     ApiException, MediaStreamConfigPage, MediaStreamingConfigRequest, MediaStreamingConfigResponse,
-    WebsocketEndpointConfigRequest, WebsocketEndpointConfigResponse, WhatsappApiException
+    WebsocketEndpointConfigRequest, WebsocketEndpointConfigResponse
 };
 use \InfobipSDK\Query\Calls\Resource1\MediaStreamConfigs\Get;
 use \SDKClient\Methods;
@@ -40,7 +40,7 @@ final class MediaStreamConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => MediaStreamConfigPage::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => MediaStreamConfigPage::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -70,7 +70,7 @@ final class MediaStreamConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [201 => new Discriminator('type', ['MEDIA_STREAMING' => MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => WebsocketEndpointConfigResponse::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => new Discriminator('type', ['MEDIA_STREAMING' => MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => WebsocketEndpointConfigResponse::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -99,7 +99,7 @@ final class MediaStreamConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['MEDIA_STREAMING' => MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => WebsocketEndpointConfigResponse::class]), 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['MEDIA_STREAMING' => MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => WebsocketEndpointConfigResponse::class]), 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -128,7 +128,7 @@ final class MediaStreamConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['MEDIA_STREAMING' => MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => WebsocketEndpointConfigResponse::class]), 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['MEDIA_STREAMING' => MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => WebsocketEndpointConfigResponse::class]), 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -160,7 +160,7 @@ final class MediaStreamConfigsApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['MEDIA_STREAMING' => MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => WebsocketEndpointConfigResponse::class]), 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['MEDIA_STREAMING' => MediaStreamingConfigResponse::class, 'WEBSOCKET_ENDPOINT' => WebsocketEndpointConfigResponse::class]), 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

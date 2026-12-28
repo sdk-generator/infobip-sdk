@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\EventBatchResourceRequest\Item;
 
-use \InfobipSDK\Enums\People\Resource3\Events\Post\PersonUniqueFieldType;
+use \InfobipSDK\Enums\EventBatchResourceRequest\PersonUniqueFieldType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

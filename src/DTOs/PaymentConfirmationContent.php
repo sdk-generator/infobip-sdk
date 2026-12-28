@@ -3,11 +3,12 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Webhooks\ReceiveOmniFailoverInboundMessages\Post\{Context, Identity, PaymentAmount, Referral};
+use \InfobipSDK\DTOs\InboundMessage\{Context, Identity, Referral};
+use \InfobipSDK\DTOs\PaymentConfirmationContent\PaymentAmount;
 use \InfobipSDK\Enums\{
     PaymentConfirmationContentCurrency, PaymentConfirmationContentStatus, PaymentConfirmationContentTransactionType
 };
-use \InfobipSDK\Enums\Webhooks\ReceiveOmniFailoverInboundMessages\Post\InboundMessage\Type;
+use \InfobipSDK\Enums\InboundMessage\Type;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

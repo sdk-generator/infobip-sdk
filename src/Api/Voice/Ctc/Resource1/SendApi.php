@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Voice\Ctc\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, ClickToCallApiRequest};
-use \InfobipSDK\DTOs\Tts\Resource3\Advanced\Post\StandardVoiceResponse;
+use \InfobipSDK\DTOs\Tts\StandardVoiceResponse;
 use \InfobipSDK\Enums\Voice\Ctc\Resource1\Send\Post\ContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

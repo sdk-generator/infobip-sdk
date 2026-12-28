@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
-use \InfobipSDK\DTOs\Rcs\Resource2\Messages\Post\AdvancedWebhooksWithSeen;
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
+use \InfobipSDK\DTOs\RcsMessage\AdvancedWebhooksWithSeen;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class RcsMessage extends DTO
     public RcsOutboundCardContent|RcsOutboundCarouselContent|RcsOutboundFileContent|RcsOutboundProviderTemplateContent|RcsOutboundTextContent $content;
 
     #[Required, Length(min: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public RcsFailoverOptions $options;
 

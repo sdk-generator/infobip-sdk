@@ -5,9 +5,9 @@ namespace InfobipSDK\Api\Calls\Resource1;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, FilePage, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, FilePage};
 use \InfobipSDK\DTOs\Calls\Resource1\Files\Post;
-use \InfobipSDK\DTOs\Calls\Resource1\Files\Get\File;
+use \InfobipSDK\DTOs\FilePage\File;
 use \InfobipSDK\Query\Calls\Resource1\Files\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -38,7 +38,7 @@ final class FilesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => FilePage::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => FilePage::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -126,7 +126,7 @@ final class FilesApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => File::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => File::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

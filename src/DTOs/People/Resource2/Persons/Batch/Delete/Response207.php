@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\People\Resource2\Persons\Batch\Delete;
 
-use \InfobipSDK\Collections\People\Resource2\Persons\Batch\Delete\BatchDeleteResultArray;
+use \InfobipSDK\Collections\People\Persons\BatchDeleteResultArray;
 use \SDKRuntime\Models\DTO;
 
 final class Response207 extends DTO

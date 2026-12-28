@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Viber\Resource2;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, ViberRequest};
-use \InfobipSDK\DTOs\Viber\Resource2\Messages\Post\ResponseEnvelopeMessageResponseMessageResponseDetails;
+use \InfobipSDK\DTOs\Viber\ResponseEnvelopeMessageResponseMessageResponseDetails;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\MmsUnificationMessage\Destinations;
-use \InfobipSDK\DTOs\Mms\Resource2\Logs\Get\MmsOutboundContent;
-use \InfobipSDK\DTOs\Mms\Resource2\Messages\Post\Webhooks;
+use \InfobipSDK\DTOs\MmsUnificationLogMmsOutboundContent\MmsOutboundContent;
+use \InfobipSDK\DTOs\MmsUnificationMessage\Webhooks;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

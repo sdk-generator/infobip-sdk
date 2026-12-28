@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\GetValidationArray;
-use \InfobipSDK\DTOs\Email\Resource2\Validations\Get\CursorPageInfo;
+use \InfobipSDK\DTOs\GetValidationPageResponse\CursorPageInfo;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

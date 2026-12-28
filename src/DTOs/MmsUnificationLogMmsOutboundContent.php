@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Mms\Resource2\Logs\Get\MmsOutboundContent;
+use \InfobipSDK\DTOs\MmsUnificationLogMmsOutboundContent\MmsOutboundContent;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 

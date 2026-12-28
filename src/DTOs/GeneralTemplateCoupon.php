@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\KakaoBrandMessages\Resource1\Templates\Post\{
+use \InfobipSDK\DTOs\GeneralTemplateCoupon\{
     FreeCouponTitleContent, PercentageDiscountCouponTitleContent, PriceDiscountCouponTitleContent,
     ShippingDiscountCouponTitleContent, UpCouponTitleContent
 };

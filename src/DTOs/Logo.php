@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Zalo\Resource1\Sender\BySender\Templates\Get\Attachment;
+use \InfobipSDK\DTOs\Logo\Attachment;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Collections\Omni\Resource1\Advanced\Post\ContactArray;
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
+use \InfobipSDK\Collections\WhatsAppData\ContactArray;
+use \InfobipSDK\Enums\WhatsAppData\TimeUnit;
 use \SDKRuntime\Attributes\{Format, Pattern, Range, RequestOnly};
 use \SDKRuntime\Models\DTO;
 

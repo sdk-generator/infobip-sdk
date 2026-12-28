@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Ccaas\Voice\Resource2\AwayAudioMessage\ByWorkingHoursConfigId\Get\Action;
+use \InfobipSDK\Enums\CollectableApiModel\Action;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

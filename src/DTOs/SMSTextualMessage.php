@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Sms\Resource2\Binary\Advanced\Post\DestinationArray;
-use \InfobipSDK\DTOs\Sms\Resource1\Preview\Post\Language;
-use \InfobipSDK\DTOs\Sms\Resource2\Binary\Advanced\Post\{DeliveryTimeWindow, RegionalOptions};
+use \InfobipSDK\Collections\SMSBinaryMessage\DestinationArray;
+use \InfobipSDK\DTOs\LanguageConfiguration\Language;
+use \InfobipSDK\DTOs\SMSBinaryMessage\{DeliveryTimeWindow, RegionalOptions};
 use \SDKRuntime\Attributes\{Length, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 

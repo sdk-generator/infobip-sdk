@@ -10,7 +10,7 @@ use \SDKRuntime\Models\DTO;
 final class RcsSenderPageResponse extends DTO
 {
     #[Required]
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     #[Required]
     public RcsSenderBaseDataArray $results;

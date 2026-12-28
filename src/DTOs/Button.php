@@ -3,9 +3,10 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Line\Resource1\Messages\Post\{MessageAction, PostbackAction, UriAction};
-use \InfobipSDK\Enums\{Gravity, Position};
-use \InfobipSDK\Enums\Line\Resource1\Messages\Post\{ComponentType, Height};
+use \InfobipSDK\DTOs\LineNotificationContainer\{MessageAction, PostbackAction, UriAction};
+use \InfobipSDK\Enums\{Gravity, TextPosition};
+use \InfobipSDK\Enums\Button\Height;
+use \InfobipSDK\Enums\Image\ComponentType;
 use \SDKRuntime\Attributes\{Discriminator, Format, Range, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -35,7 +36,7 @@ final class Button extends DTO
 
     public string $offsetTop;
 
-    public Position $position;
+    public TextPosition $position;
 
     public Style $style;
 }

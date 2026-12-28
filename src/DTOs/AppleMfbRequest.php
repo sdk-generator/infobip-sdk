@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\AppleMfbMessageArray;
-use \InfobipSDK\DTOs\AppleMfb\Resource1\Messages\Post\DefaultMessageRequestOptions;
+use \InfobipSDK\DTOs\AppleMfbRequest\DefaultMessageRequestOptions;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

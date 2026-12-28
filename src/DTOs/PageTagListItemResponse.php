@@ -10,7 +10,7 @@ use \SDKRuntime\Models\DTO;
 final class PageTagListItemResponse extends DTO
 {
     #[Required]
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     #[Required]
     public TagListItemResponseArray $results;

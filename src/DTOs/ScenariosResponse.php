@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Omni\Resource1\Scenarios\Get\ScenarioArray;
+use \InfobipSDK\Collections\ScenariosResponse\ScenarioArray;
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;
 

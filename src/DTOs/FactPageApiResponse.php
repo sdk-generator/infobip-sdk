@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\FactApiResponseArray;
-use \InfobipSDK\DTOs\Context\Resource1\Facts\Get\PageInfo;
+use \InfobipSDK\DTOs\FactPageApiResponse\PageInfo;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

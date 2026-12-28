@@ -4,8 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs\People\Resource2\Persons\Put;
 
 use \InfobipSDK\Collections\Strings;
-use \InfobipSDK\Collections\People\Resource2\Persons\Get\IamPersonV2\{ComputedAttributes, CustomAttributes};
-use \InfobipSDK\DTOs\People\Resource2\Persons\Get\{IamIntegrationsV2, IamPersonContactsV2};
+use \InfobipSDK\Collections\BatchCreateRequest\IamPersonV2\{ComputedAttributes, CustomAttributes};
+use \InfobipSDK\DTOs\BatchCreateRequest\IamIntegrationsV2;
+use \InfobipSDK\DTOs\PersonDestinationRequest\IamPersonContactsV2;
 use \InfobipSDK\Enums\{IamGender, IamOrigin, IamTypeV2};
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;

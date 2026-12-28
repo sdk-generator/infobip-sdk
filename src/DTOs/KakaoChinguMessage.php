@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class KakaoChinguMessage extends DTO
     public KakaoChinguOutboundCarouselCommerceFreeFormContent|KakaoChinguOutboundCarouselFreeFormContent|KakaoChinguOutboundCommerceFreeFormContent|KakaoChinguOutboundImageFreeFormContent|KakaoChinguOutboundImageVariableContent|KakaoChinguOutboundImageWideFreeFormContent|KakaoChinguOutboundImageWideVariableContent|KakaoChinguOutboundItemListFreeFormContent|KakaoChinguOutboundItemListVariableContent|KakaoChinguOutboundPremiumVideoFreeFormContent|KakaoChinguOutboundTextFreeFormContent|KakaoChinguOutboundTextVariableContent $content;
 
     #[Required, Length(min: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public KakaoMessageOptions $options;
 

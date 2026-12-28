@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
-use \InfobipSDK\DTOs\AppleMfb\Resource1\Messages\Post\{NonMsisdnMessageFailoverOptions, Webhooks};
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
+use \InfobipSDK\DTOs\AppleMfbMessage\{NonMsisdnMessageFailoverOptions, Webhooks};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class AppleMfbMessage extends DTO
     public AppleMfbOutboundMessageContent $content;
 
     #[Required, Length(min: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public NonMsisdnMessageFailoverOptions $options;
 

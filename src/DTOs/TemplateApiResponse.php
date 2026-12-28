@@ -6,7 +6,7 @@ namespace InfobipSDK\DTOs;
 use \stdClass;
 use \InfobipSDK\Collections\{TemplateFileApiResponseArray, TemplateTagApiResponseArray};
 use \InfobipSDK\Enums\MessageChannel;
-use \InfobipSDK\Enums\Ccaas\Resource1\Conversations\ByConversationId\Messages\Get\ContentType;
+use \InfobipSDK\Enums\TemplateApiResponse\ContentType;
 use \SDKRuntime\Models\DTO;
 
 final class TemplateApiResponse extends DTO

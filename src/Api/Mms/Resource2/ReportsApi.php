@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Mms\Resource2;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiError;
-use \InfobipSDK\DTOs\Mms\Resource2\Reports\Get\DeliveryReports;
+use \InfobipSDK\DTOs\ReceiveOutboundMmsMessageDeliveryReports\DeliveryReports;
 use \InfobipSDK\Query\Mms\Resource2\Reports\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

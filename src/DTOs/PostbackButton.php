@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Messenger\Resource1\Logs\Get\ButtonType;
+use \InfobipSDK\Enums\Messenger\Button\ButtonType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

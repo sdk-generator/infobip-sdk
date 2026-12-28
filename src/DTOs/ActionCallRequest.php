@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\DTOs\Calls\Resource1\Calls\Post\CallRecordingRequest;
+use \InfobipSDK\DTOs\ActionCallRequest\CallRecordingRequest;
 use \SDKRuntime\Attributes\{Format, Range, Required};
 use \SDKRuntime\Models\DTO;
 

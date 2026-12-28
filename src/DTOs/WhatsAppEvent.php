@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class WhatsAppEvent extends DTO
     public WhatsAppOutboundEventTypingIndicatorContent $content;
 
     #[Required, Length(min: 1, max: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public WhatsAppEventOptions $options;
 

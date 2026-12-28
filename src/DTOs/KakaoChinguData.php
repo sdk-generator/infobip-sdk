@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\KakaoChinguData\Buttons;
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
+use \InfobipSDK\Enums\WhatsAppData\TimeUnit;
 use \SDKRuntime\Attributes\{Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 

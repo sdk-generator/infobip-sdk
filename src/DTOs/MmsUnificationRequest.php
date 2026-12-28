@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\MmsUnificationMessageArray;
-use \InfobipSDK\DTOs\Mms\Resource2\Messages\Post\DefaultMessageRequestOptions;
+use \InfobipSDK\DTOs\MmsUnificationRequest\DefaultMessageRequestOptions;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

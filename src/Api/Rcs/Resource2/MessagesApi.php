@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Rcs\Resource2;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, RcsMessageRequest};
-use \InfobipSDK\DTOs\Rcs\Resource1\Events\Post\ResponseEnvelopeMessageResponseMessageResponseDetails;
+use \InfobipSDK\DTOs\Rcs\ResponseEnvelopeMessageResponseMessageResponseDetails;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

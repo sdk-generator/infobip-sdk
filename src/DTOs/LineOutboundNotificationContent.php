@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Line\Resource1\Messages\Post\{BubbleContainer, CarouselContainer};
+use \InfobipSDK\DTOs\LineNotificationContainer\{BubbleContainer, CarouselContainer};
 use \InfobipSDK\Enums\LineOnOutboundContentType;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;

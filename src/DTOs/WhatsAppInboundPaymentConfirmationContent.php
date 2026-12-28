@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\{Context, PaymentAmount};
+use \InfobipSDK\DTOs\WhatsAppInboundAudioContent\Context;
+use \InfobipSDK\DTOs\WhatsAppInboundPaymentConfirmationContent\PaymentAmount;
 use \InfobipSDK\Enums\{PaymentCurrency, PaymentTransactionStatus, PaymentTransactionType, WhatsAppInboundContentType};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;

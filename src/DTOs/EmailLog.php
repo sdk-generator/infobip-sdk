@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Email\Resource1\Logs\Get\{Content, Error, Price, Status};
+use \InfobipSDK\DTOs\EmailLog\{Content, Error, Price, Status};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 

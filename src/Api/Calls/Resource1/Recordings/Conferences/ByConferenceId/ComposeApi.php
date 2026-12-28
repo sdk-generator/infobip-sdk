@@ -5,8 +5,7 @@ namespace InfobipSDK\Api\Calls\Resource1\Recordings\Conferences\ByConferenceId;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, OnDemandComposition, WhatsappApiException};
-use \InfobipSDK\DTOs\Calls\Resource1\Calls\ByCallId\Answer\Post\ActionResponse;
+use \InfobipSDK\DTOs\{ActionResponse, ApiException, OnDemandComposition};
 use \InfobipSDK\Query\Calls\Resource1\Recordings\Conferences\ByConferenceId\Compose\Post;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -42,7 +41,7 @@ final class ComposeApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => ActionResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ActionResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

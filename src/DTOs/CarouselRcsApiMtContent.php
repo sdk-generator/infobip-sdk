@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
+use \InfobipSDK\Collections\CardRcsApiMtContent\CardContentArray;
 use \InfobipSDK\Collections\CarouselRcsApiMtContent\Suggestions;
-use \InfobipSDK\Collections\Ott\Rcs\Resource1\Message\Post\CardContentArray;
 use \InfobipSDK\Enums\{FreeFormRcsApiMtContentType, Width};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;

@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\Markuplanguage\Resource1\Recordings;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, WhatsappApiException};
+use \InfobipSDK\DTOs\ApiException;
 use \InfobipSDK\Headers\Markuplanguage\Resource1\Recordings\Files\ByFileId\Get as ByFileIdGet;
 use \InfobipSDK\Query\Markuplanguage\Resource1\Recordings\Files\ByFileId\Get;
 use \Psr\Http\Message\ResponseInterface;
@@ -43,7 +43,7 @@ final class FilesApi extends InfobipSDK
                 ],
             ],
             stream: true,
-            responses: [200 => ResponseInterface::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ResponseInterface::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

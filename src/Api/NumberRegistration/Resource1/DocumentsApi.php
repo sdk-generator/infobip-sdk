@@ -6,8 +6,8 @@ namespace InfobipSDK\Api\NumberRegistration\Resource1;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, DocumentUploadMetadata, WhatsappApiException};
-use \InfobipSDK\DTOs\NumberRegistration\Resource1\Documents\Post\UploadDocumentApiDoc;
+use \InfobipSDK\DTOs\{ApiException, DocumentUploadMetadata};
+use \InfobipSDK\DTOs\NumberRegistration\UploadDocumentApiDoc;
 use \InfobipSDK\Headers\NumberRegistration\Resource1\Documents\ByDocumentId\Get\Response200;
 use \InfobipSDK\Query\NumberRegistration\Resource1\Documents\Post;
 use \Psr\Http\Message\ResponseInterface;
@@ -43,7 +43,7 @@ final class DocumentsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => DocumentUploadMetadata::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => DocumentUploadMetadata::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

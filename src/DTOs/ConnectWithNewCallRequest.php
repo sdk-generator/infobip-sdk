@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Calls\Resource1\Calls\ByCallId\Connect\Post\RingbackGeneration;
+use \InfobipSDK\DTOs\ConnectWithNewCallRequest\RingbackGeneration;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

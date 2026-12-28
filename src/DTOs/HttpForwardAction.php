@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\MoActionType;
-use \InfobipSDK\Enums\Numbers\Resource2\Numbers\ByNumberKey\Sms\Get\{ContentType, HttpMethod};
+use \InfobipSDK\Enums\HttpForwardAction\{ContentType, HttpMethod};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

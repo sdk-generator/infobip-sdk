@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\AppleMfbEventArray;
-use \InfobipSDK\DTOs\AppleMfb\Resource1\Events\Post\DefaultEventRequestOptions;
+use \InfobipSDK\DTOs\AppleMfbEventRequest\DefaultEventRequestOptions;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

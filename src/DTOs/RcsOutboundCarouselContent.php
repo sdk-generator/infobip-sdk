@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Ott\Rcs\Resource1\Message\Post\CardContentArray;
+use \InfobipSDK\Collections\CardRcsApiMtContent\CardContentArray;
 use \InfobipSDK\Collections\RcsOutboundCarouselContent\Suggestions;
 use \InfobipSDK\Enums\{RcsOutboundMessageContentType, Width};
 use \SDKRuntime\Attributes\{Length, Required};

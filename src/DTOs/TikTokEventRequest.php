@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\TikTokEventArray;
-use \InfobipSDK\DTOs\Tiktok\Resource1\Events\Post\DefaultEventRequestOptions;
+use \InfobipSDK\DTOs\TikTokEventRequest\DefaultEventRequestOptions;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

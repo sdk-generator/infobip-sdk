@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Viber\Resource2\Messages\Post\{DefaultSmsFailover, DeliveryTimeWindow};
+use \InfobipSDK\DTOs\ViberMessageOptions\{DefaultSmsFailover, DeliveryTimeWindow};
 use \InfobipSDK\Enums\Label;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
@@ -30,5 +30,5 @@ final class ViberMessageOptions extends DTO
     #[Length(min: 1, max: 100)]
     public string $trackingData;
 
-    public KakaoSangdamValidityPeriod $validityPeriod;
+    public KakaoSangdamMessageValidityPeriod $validityPeriod;
 }

@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
+use \InfobipSDK\Collections\ApiKey\PlatformArray;
 use \InfobipSDK\Collections\CreateApiKeyRequest\Permissions;
-use \InfobipSDK\Collections\Settings\Resource2\ApiKeys\Get\PlatformArray;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Omni\Resource1\Advanced\Post\Status;
+use \InfobipSDK\DTOs\OmniLog\Status;
 use \SDKRuntime\Models\DTO;
 
 final class OmniResponseDetails extends DTO

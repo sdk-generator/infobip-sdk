@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \stdClass;
-use \InfobipSDK\Collections\Sms\Resource3\Messages\Post\SmsToDestinationArray;
-use \InfobipSDK\DTOs\Sms\Resource3\Messages\Post\Webhooks;
+use \InfobipSDK\Collections\SmsToDestinationArray;
+use \InfobipSDK\DTOs\SmsMessage\Webhooks;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

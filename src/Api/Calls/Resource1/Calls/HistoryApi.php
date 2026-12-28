@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\Calls\Resource1\Calls;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, CallLogPage, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, CallLogPage};
 use \InfobipSDK\Query\Calls\Resource1\Calls\History\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -35,7 +35,7 @@ final class HistoryApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => CallLogPage::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => CallLogPage::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

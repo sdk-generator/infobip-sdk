@@ -3,8 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\CallLink\Resource1\Links\Get\DestinationType;
-use \InfobipSDK\Enums\Webhooks\CallLinkStatusWebhook\Post\{HangupSource, MachineDetectionResult};
+use \InfobipSDK\Enums\Destination\DestinationType;
+use \InfobipSDK\Enums\PhoneCallDetails\MachineDetectionResult;
+use \InfobipSDK\Enums\WebRtcCallDetails\HangupSource;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\PageMarketingSubscriptionResponseArray;
-use \InfobipSDK\DTOs\Messenger\Resource1\Pages\ByPageId\Subscriptions\Get\CursorPageInfo;
+use \InfobipSDK\DTOs\PagedMarketingSubscriptionsResponse\CursorPageInfo;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

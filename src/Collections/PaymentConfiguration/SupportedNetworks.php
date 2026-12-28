@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Collections\PaymentConfiguration;
 
-use \InfobipSDK\Enums\AppleMfb\Resource1\Events\Post\Network;
+use \InfobipSDK\Enums\PaymentConfiguration\Network;
 use \TypedArray\TypedCollection;
 
 final class SupportedNetworks extends TypedCollection

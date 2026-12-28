@@ -5,8 +5,7 @@ namespace InfobipSDK\Api\NumberRegistration\Resource1\Campaigns;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\ApiException;
-use \InfobipSDK\DTOs\NumberRegistration\Resource1\Campaigns\Priorities\Get\Priority;
+use \InfobipSDK\DTOs\{ApiException, Priority};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

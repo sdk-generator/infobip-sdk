@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Enums\SpeechCaptureRequestProvider;
-use \InfobipSDK\Enums\Calls\Resource1\Calls\ByCallId\Capture\Speech\Post\Language;
+use \InfobipSDK\Enums\Transcription\Language;
 use \SDKRuntime\Attributes\{Format, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 

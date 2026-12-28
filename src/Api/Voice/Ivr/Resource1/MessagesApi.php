@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Voice\Ivr\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, LaunchScenarioRequest};
-use \InfobipSDK\DTOs\Voice\Ivr\Resource1\Messages\Post\StandardVoiceResponse;
+use \InfobipSDK\DTOs\Voice\Ivr\StandardVoiceResponse;
 use \InfobipSDK\Enums\Voice\Ivr\Resource1\Messages\Post\ContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

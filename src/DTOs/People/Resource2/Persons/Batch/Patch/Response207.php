@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\People\Resource2\Persons\Batch\Patch;
 
-use \InfobipSDK\Collections\People\Resource2\Persons\Batch\Patch\BatchUpdateResultArray;
+use \InfobipSDK\Collections\People\Persons\BatchUpdateResultArray;
 use \SDKRuntime\Models\DTO;
 
 final class Response207 extends DTO

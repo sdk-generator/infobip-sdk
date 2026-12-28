@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Webhooks\ReceiveOmniFailoverInboundMessages\Post\{Context, Identity, Referral};
-use \InfobipSDK\Enums\Webhooks\ReceiveOmniFailoverInboundMessages\Post\InboundMessage\Type;
+use \InfobipSDK\DTOs\InboundMessage\{Context, Identity, Referral};
+use \InfobipSDK\Enums\InboundMessage\Type;
 use \SDKRuntime\Attributes\{RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 

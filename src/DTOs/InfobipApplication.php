@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
 use \InfobipSDK\Enums\InfobipApplicationId;
-use \InfobipSDK\Enums\Callrouting\Resource1\Routes\Get\ApplicationType;
+use \InfobipSDK\Enums\Callrouting\Application\ApplicationType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

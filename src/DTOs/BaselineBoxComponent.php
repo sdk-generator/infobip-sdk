@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\BaselineBoxComponent\Contents;
 use \InfobipSDK\Enums\{BoxLayout, Spacing};
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\ComponentType;
+use \InfobipSDK\Enums\ImageComponent\ComponentType;
 use \SDKRuntime\Attributes\{Discriminator, Format, Length, Range, Required};
 use \SDKRuntime\Models\DTO;
 

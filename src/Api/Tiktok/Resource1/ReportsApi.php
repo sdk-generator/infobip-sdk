@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Tiktok\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiError;
-use \InfobipSDK\DTOs\Tiktok\Resource1\Reports\Get\DeliveryReports;
+use \InfobipSDK\DTOs\ReceiveOutboundTiktokMessageDeliveryReports\DeliveryReports;
 use \InfobipSDK\Query\Tiktok\Resource1\Reports\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

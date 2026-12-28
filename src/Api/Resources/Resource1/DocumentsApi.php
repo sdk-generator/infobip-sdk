@@ -7,7 +7,7 @@ use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, DocumentIdentifier};
-use \InfobipSDK\DTOs\Resources\Resource1\Documents\Post\UploadDocumentApiDoc;
+use \InfobipSDK\DTOs\Resources\UploadDocumentApiDoc;
 use \InfobipSDK\Headers\Resources\Resource1\Documents\ByDocumentId\Get\Response200;
 use \InfobipSDK\Headers\Resources\Resource1\Documents\Post\Response201;
 use \Psr\Http\Message\ResponseInterface;

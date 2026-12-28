@@ -8,7 +8,7 @@ use \SDKRuntime\Models\DTO;
 
 final class DialogRecordingPage extends DTO
 {
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     public PublicDialogRecordingArray $results;
 }

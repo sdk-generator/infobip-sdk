@@ -6,9 +6,7 @@ namespace InfobipSDK\Api\NumberRegistration\Resource1;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{
-    ApiException, ExternalTenDlcCampaign, PageResponseCampaign, TenDlcCampaign, TollFreeCampaign, WhatsappApiException
-};
+use \InfobipSDK\DTOs\{ApiException, ExternalTenDlcCampaign, PageResponseCampaign, TenDlcCampaign, TollFreeCampaign};
 use \InfobipSDK\Headers\NumberRegistration\Resource1\Campaigns\Post;
 use \InfobipSDK\Headers\NumberRegistration\Resource1\Campaigns\ByCampaignId\Put\Response200;
 use \InfobipSDK\Headers\NumberRegistration\Resource1\Campaigns\Post\Response201;
@@ -44,7 +42,7 @@ final class CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => PageResponseCampaign::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => PageResponseCampaign::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -81,7 +79,7 @@ final class CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             onResponse: $onResponse,
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
@@ -110,7 +108,7 @@ final class CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [204 => null, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [204 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }
@@ -138,7 +136,7 @@ final class CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;
@@ -175,7 +173,7 @@ final class CampaignsApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => new Discriminator('type', ['EXTERNAL_TEN_DIGIT_LONG_CODE' => ExternalTenDlcCampaign::class, 'TEN_DIGIT_LONG_CODE' => TenDlcCampaign::class, 'TOLL_FREE_NUMBER' => TollFreeCampaign::class]), 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => 'mixed', 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             onResponse: $onResponse,
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');

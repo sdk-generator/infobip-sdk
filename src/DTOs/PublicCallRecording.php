@@ -4,9 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\PublicRecordingFileArray;
-use \InfobipSDK\DTOs\Calls\Resource1\Bulks\Post\Platform;
+use \InfobipSDK\DTOs\CallRequest\Platform;
 use \InfobipSDK\Enums\CallDirection;
-use \InfobipSDK\Enums\Calls\Resource1\Conferences\History\Get\RecordingStatus;
+use \InfobipSDK\Enums\PublicCallRecording\RecordingStatus;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

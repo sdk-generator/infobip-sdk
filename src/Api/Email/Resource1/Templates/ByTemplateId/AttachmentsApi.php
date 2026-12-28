@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\AttachmentList;
 use \InfobipSDK\DTOs\{ApiError, Base64EncodedFile};
-use \InfobipSDK\DTOs\Email\Resource1\Templates\Post\Attachment;
+use \InfobipSDK\DTOs\AttachmentList\Attachment;
 use \InfobipSDK\Path\Email\Resource1\Templates\ByTemplateId\Attachments\ByAttachmentId;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

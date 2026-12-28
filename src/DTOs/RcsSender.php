@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\WebsiteWebAddressArray;
-use \InfobipSDK\Collections\Rcs\Resource1\Senders\Post\{EmailArray, PhoneArray};
+use \InfobipSDK\Collections\CreateRcsSenderApiRequest\{EmailArray, PhoneArray};
 use \InfobipSDK\Enums\{HostingRegion, RcsSenderBillingCategory, RcsSenderStatus, RcsUseCase};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;

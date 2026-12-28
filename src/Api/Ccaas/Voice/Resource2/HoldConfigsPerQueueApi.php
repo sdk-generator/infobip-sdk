@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Ccaas\Voice\Resource2;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiException, HoldConfigWithQueuesApiModel};
-use \InfobipSDK\DTOs\Ccaas\Voice\Resource2\AccountRecordingConfig\Post\StatusResponse;
+use \InfobipSDK\DTOs\Ccaas\Voice\StatusResponse;
 use \InfobipSDK\Query\Ccaas\Voice\Resource2\HoldConfigsPerQueue\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

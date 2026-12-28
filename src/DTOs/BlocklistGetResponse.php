@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\BlocklistResponseArray;
-use \InfobipSDK\DTOs\Platform\Resource1\Blocklists\Get\PagingResponse;
+use \InfobipSDK\DTOs\BlocklistGetResponse\PagingResponse;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

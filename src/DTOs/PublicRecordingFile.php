@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\StringMap;
-use \InfobipSDK\Enums\{FileFormat, SftpUploadStatus};
-use \InfobipSDK\Enums\Calls\Resource1\Conferences\History\Get\RecordingFileLocation;
+use \InfobipSDK\Enums\{FileFileFormat, SftpUploadStatus};
+use \InfobipSDK\Enums\PublicRecordingFile\RecordingFileLocation;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -20,7 +20,7 @@ final class PublicRecordingFile extends DTO
     public string $endTime;
 
     #[Required]
-    public FileFormat $fileFormat;
+    public FileFileFormat $fileFormat;
 
     public string $id;
 

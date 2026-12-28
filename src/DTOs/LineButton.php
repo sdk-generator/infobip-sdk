@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\LineOa\Resource1\Logs\Get\{MessageAction, PostbackAction, UriAction};
-use \InfobipSDK\Enums\{Gravity, LineOaHeight, Position, Spacing, Style};
-use \InfobipSDK\Enums\LineOa\Resource1\Logs\Get\ComponentType;
+use \InfobipSDK\DTOs\LineQuickReplyAction\{MessageAction, PostbackAction, UriAction};
+use \InfobipSDK\Enums\{Gravity, LineButtonHeight, Spacing, Style, TextPosition};
+use \InfobipSDK\Enums\HeroComponent\ComponentType;
 use \SDKRuntime\Attributes\{Discriminator, Format, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -25,7 +25,7 @@ final class LineButton extends DTO
 
     public Gravity $gravity;
 
-    public LineOaHeight $height;
+    public LineButtonHeight $height;
 
     public Spacing $margin;
 
@@ -37,7 +37,7 @@ final class LineButton extends DTO
 
     public string $offsetTop;
 
-    public Position $position;
+    public TextPosition $position;
 
     public Style $style;
 }

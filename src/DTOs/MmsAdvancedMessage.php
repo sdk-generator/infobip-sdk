@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\MmsAdvancedMessage\{Destinations, MessageSegments};
-use \InfobipSDK\DTOs\Mms\Resource1\Advanced\Post\{DeliveryTimeWindow, Regional};
+use \InfobipSDK\DTOs\MmsAdvancedMessage\{DeliveryTimeWindow, Regional};
 use \SDKRuntime\Attributes\{Length, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 

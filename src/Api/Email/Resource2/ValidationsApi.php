@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Email\Resource2;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiBulkRequest, ApiError, GetValidationPageResponse};
-use \InfobipSDK\DTOs\Email\Resource2\Validations\Post\BulkResponse;
+use \InfobipSDK\DTOs\Email\BulkResponse;
 use \InfobipSDK\Query\Email\Resource2\Validations\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

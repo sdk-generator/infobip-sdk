@@ -8,7 +8,7 @@ use \SDKRuntime\Models\DTO;
 
 final class NumberPoolUsageApiPageResponse extends DTO
 {
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     public NumberPoolUsageApiResponseArray $results;
 }

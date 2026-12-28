@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query\CallLink\Resource1\Recordings;
 
 use \InfobipSDK\Enums\{CallLinkDestination, RecordingLocation, SortDirection};
-use \InfobipSDK\Enums\CallLink\Resource1\Recordings\Get\RecordingSortColumn;
+use \InfobipSDK\Enums\CallLink\RecordingSortColumn;
 use \SDKRuntime\Attributes\Range;
 use \SDKRuntime\Request\QueryParams;
 

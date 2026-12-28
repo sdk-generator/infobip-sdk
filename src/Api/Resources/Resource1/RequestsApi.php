@@ -5,12 +5,10 @@ namespace InfobipSDK\Api\Resources\Resource1;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiError, PageResourceOrderApiDoc, ResourceOrderIdentifier, UpdateResourceOrderRequest};
-use \InfobipSDK\DTOs\Resources\Resource1\Requests\Get\{
-    AlphaResourceOrderApiDoc, NumberResourceOrderApiDoc, RcsSenderResourceOrderApiDoc
-};
-use \InfobipSDK\DTOs\Resources\Resource1\Requests\Post\{
-    AlphaResourceOrderRequestApiDoc, NumberResourceOrderRequestApiDoc, RcsSenderResourceOrderRequestApiDoc
+use \InfobipSDK\DTOs\{
+    AlphaResourceOrderApiDoc, AlphaResourceOrderRequestApiDoc, ApiError, NumberResourceOrderApiDoc,
+    NumberResourceOrderRequestApiDoc, PageResourceOrderApiDoc, RcsSenderResourceOrderApiDoc,
+    RcsSenderResourceOrderRequestApiDoc, ResourceOrderIdentifier, UpdateResourceOrderRequest
 };
 use \InfobipSDK\Query\Resources\Resource1\Requests\Get;
 use \SDKClient\Methods;

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Push\Resource3;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiError;
-use \InfobipSDK\DTOs\Push\Resource3\Reports\Get\DeliveryReports;
+use \InfobipSDK\DTOs\ReceiveOutboundPushMessageDeliveryReports\DeliveryReports;
 use \InfobipSDK\Query\Push\Resource3\Reports\Get;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

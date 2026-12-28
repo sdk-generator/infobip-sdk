@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Gravity, LineOaHeight, Spacing, Style};
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\ComponentType;
+use \InfobipSDK\Enums\{Gravity, LineButtonHeight, Spacing, Style};
+use \InfobipSDK\Enums\ImageComponent\ComponentType;
 use \SDKRuntime\Attributes\{Discriminator, Format, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -23,7 +23,7 @@ final class ButtonComponent extends DTO
 
     public Gravity $gravity;
 
-    public LineOaHeight $height;
+    public LineButtonHeight $height;
 
     public Spacing $margin;
 

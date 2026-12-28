@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\Query\Peopleevents\Resource2\Persons\ByPersonId\Definitions\ByDefinitionId\Events;
 
-use \InfobipSDK\Enums\People\Resource3\Events\Post\PersonUniqueFieldType;
+use \InfobipSDK\Enums\EventBatchResourceRequest\PersonUniqueFieldType;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Request\QueryParams;
 

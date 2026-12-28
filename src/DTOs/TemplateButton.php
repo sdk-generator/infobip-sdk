@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Zalo\Resource1\Sender\BySender\Templates\Get\ButtonType;
+use \InfobipSDK\Enums\TemplateButton\ButtonType;
 use \SDKRuntime\Models\DTO;
 
 final class TemplateButton extends DTO

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\Webhooks\ReceiveMaskedCallReport\Post\{MachineDetectionResult, RecordingStatus};
+use \InfobipSDK\Enums\StatusRequest\{MachineDetectionResult, RecordingStatus};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 

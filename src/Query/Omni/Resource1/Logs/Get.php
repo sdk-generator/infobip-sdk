@@ -5,7 +5,7 @@ namespace InfobipSDK\Query\Omni\Resource1\Logs;
 
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Enums\IpCoreGeneralStatus;
-use \InfobipSDK\Enums\Omni\Resource1\Logs\Get\OmniChannel;
+use \InfobipSDK\Enums\Step\OmniChannel;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 

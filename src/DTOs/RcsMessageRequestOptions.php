@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Rcs\Resource2\Messages\Post\RequestSchedulingSettings;
+use \InfobipSDK\DTOs\RcsMessageRequestOptions\RequestSchedulingSettings;
 use \SDKRuntime\Models\DTO;
 
 final class RcsMessageRequestOptions extends DTO

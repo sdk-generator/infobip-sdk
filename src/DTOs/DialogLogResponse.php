@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Calls\Resource1\Bulks\Post\Platform;
+use \InfobipSDK\DTOs\CallRequest\Platform;
 use \InfobipSDK\Enums\{DialogHangupSource, PublicDialogState};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;

@@ -4,7 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\InboundContactArray;
-use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\{Context, Referral};
+use \InfobipSDK\DTOs\WhatsAppInboundAudioContent\Context;
+use \InfobipSDK\DTOs\WhatsAppInboundContactsContent\Referral;
 use \InfobipSDK\Enums\WhatsAppInboundContentType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;

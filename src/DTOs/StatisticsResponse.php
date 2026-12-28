@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Push\Resource1\Statistics\Get\ErrorInfo;
+use \InfobipSDK\DTOs\StatisticsResponse\ErrorInfo;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 

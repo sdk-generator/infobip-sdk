@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\Sms\Resource1;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, PreviewRequest, PreviewResponse, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, PreviewRequest, PreviewResponse};
 use \InfobipSDK\Enums\Sms\Resource1\Preview\Post\ContentType;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -40,7 +40,7 @@ final class PreviewApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => ['application/json' => PreviewResponse::class, 'application/xml' => PreviewResponse::class], 400 => ['application/json' => WhatsappApiException::class, 'application/xml' => WhatsappApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => ['application/json' => PreviewResponse::class, 'application/xml' => PreviewResponse::class], 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             headers: $headers ?? (isset($connector->headers['accept']) ? null : new Headers(['Accept' => 'application/json, application/xml'])),
             connector: $connector,
         ) ?? throw new UnexpectedValueException('Missing response body.');

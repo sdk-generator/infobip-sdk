@@ -4,7 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\TemplateResponseCategory;
-use \InfobipSDK\Enums\Whatsapp\Resource1\Senders\BySender\Templates\Get\{Language, Status};
+use \InfobipSDK\Enums\TemplateStatusPushEventChange\Status;
+use \InfobipSDK\Enums\TemplateUpdatePushEvent\Language;
 use \SDKRuntime\Models\DTO;
 
 final class TemplateResponse extends DTO

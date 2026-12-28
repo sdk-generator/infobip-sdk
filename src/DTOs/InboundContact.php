@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\{InboundAddressArray, InboundPhoneArray};
-use \InfobipSDK\Collections\Webhooks\ReceiveInboundWhatsappMessages\Post\{EmailArray, UrlArray};
-use \InfobipSDK\DTOs\Webhooks\ReceiveInboundWhatsappMessages\Post\Organization;
+use \InfobipSDK\Collections\InboundContact\{EmailArray, UrlArray};
+use \InfobipSDK\DTOs\InboundContact\Organization;
 use \SDKRuntime\Models\DTO;
 
 final class InboundContact extends DTO

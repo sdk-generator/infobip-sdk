@@ -4,9 +4,9 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\ButtonsLineTemplatePayload\Actions;
-use \InfobipSDK\DTOs\LineOa\Resource1\Logs\Get\{MessageAction, PostbackAction, UriAction};
+use \InfobipSDK\DTOs\LineQuickReplyAction\{MessageAction, PostbackAction, UriAction};
 use \InfobipSDK\Enums\{AspectRatio, LineTemplatePayloadType};
-use \InfobipSDK\Enums\LineOa\Resource1\Logs\Get\ImageSize;
+use \InfobipSDK\Enums\CarouselLineTemplatePayload\ImageSize;
 use \SDKRuntime\Attributes\{Discriminator, Length, Pattern, Required};
 use \SDKRuntime\Models\DTO;
 

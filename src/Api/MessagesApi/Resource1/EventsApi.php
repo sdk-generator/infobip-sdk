@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\MessagesApi\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, MessagesApiEventRequest};
-use \InfobipSDK\DTOs\MessagesApi\Resource1\Events\Post\ResponseEnvelopeMessageResponseMessageResponseDetails;
+use \InfobipSDK\DTOs\MessagesApi\ResponseEnvelopeMessageResponseMessageResponseDetails;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

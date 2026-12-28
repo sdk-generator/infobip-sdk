@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Sms\Resource2\Binary\Advanced\Post\DestinationArray;
-use \InfobipSDK\DTOs\Sms\Resource2\Binary\Advanced\Post\{BinaryContent, DeliveryTimeWindow, RegionalOptions};
+use \InfobipSDK\Collections\SMSBinaryMessage\DestinationArray;
+use \InfobipSDK\DTOs\SMSBinaryMessage\{BinaryContent, DeliveryTimeWindow, RegionalOptions};
 use \SDKRuntime\Attributes\{Length, RequestOnly, Required};
 use \SDKRuntime\Models\DTO;
 

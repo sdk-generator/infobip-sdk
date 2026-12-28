@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\RcsTemplateInnerCardContent\Suggestions;
-use \InfobipSDK\DTOs\Rcs\Resource1\Senders\BySender\Templates\Post\CardMedia;
+use \InfobipSDK\DTOs\RcsTemplateInnerCardContent\CardMedia;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 

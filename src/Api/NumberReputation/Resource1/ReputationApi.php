@@ -5,7 +5,7 @@ namespace InfobipSDK\Api\NumberReputation\Resource1;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, HiyaReputationListResponse, PublicCheckReputationRequest, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, HiyaReputationListResponse, PublicCheckReputationRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 
@@ -35,7 +35,7 @@ final class ReputationApi extends InfobipSDK
                     'OAuth2' => [],
                 ],
             ],
-            responses: [200 => HiyaReputationListResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => WhatsappApiException::class],
+            responses: [200 => HiyaReputationListResponse::class, 400 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 502 => ApiException::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Query\Webrtc\Resource1\Recordings;
 
 use \InfobipSDK\Enums\{CallType, RecordingLocation, SortDirection};
-use \InfobipSDK\Enums\Webrtc\Resource1\Recordings\Get\RecordingSortColumn;
+use \InfobipSDK\Enums\Webrtc\RecordingSortColumn;
 use \SDKRuntime\Attributes\{Format, Range};
 use \SDKRuntime\Request\QueryParams;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Resources\Resource1\Requests\Get\Attachment;
+use \InfobipSDK\DTOs\DocumentRequirementSpec\Attachment;
 use \InfobipSDK\Enums\{Category, FieldType};
 use \SDKRuntime\Models\DTO;
 

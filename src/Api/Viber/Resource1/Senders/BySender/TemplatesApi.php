@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Viber\Resource1\Senders\BySender;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, GetViberTemplatesResponse, TemplateUpdateRequest, ViberTemplateResponse};
-use \InfobipSDK\DTOs\Viber\Resource1\Senders\BySender\Templates\Post\TemplateRequest;
+use \InfobipSDK\DTOs\Viber\TemplateRequest;
 use \InfobipSDK\Path\Viber\Resource1\Senders\BySender\Templates\ByTemplateId;
 use \InfobipSDK\Query\Viber\Resource1\Senders\BySender\Templates\Get;
 use \SDKClient\Methods;

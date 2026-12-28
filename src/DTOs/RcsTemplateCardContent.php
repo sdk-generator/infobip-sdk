@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\{Orientation, OttAlignment, RcsTemplateContentType};
+use \InfobipSDK\Enums\{Orientation, RcsOutboundCardContentAlignment, RcsTemplateContentType};
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 
@@ -13,7 +13,7 @@ final class RcsTemplateCardContent extends DTO
     public RcsTemplateContentType $type;
 
     #[Required]
-    public OttAlignment $alignment;
+    public RcsOutboundCardContentAlignment $alignment;
 
     #[Required]
     public RcsTemplateInnerCardContent $content;

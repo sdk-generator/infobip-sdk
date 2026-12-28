@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Voice\RinglessVoicemail\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiError, SendRequest};
-use \InfobipSDK\DTOs\Voice\RinglessVoicemail\Resource1\Messages\Post\SendResponse;
+use \InfobipSDK\DTOs\Voice\RinglessVoicemail\SendResponse;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 

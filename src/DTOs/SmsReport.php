@@ -3,7 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Sms\Resource1\Reports\Get\{Error, Price, Status};
+use \InfobipSDK\DTOs\SMSResponseDetails\Status;
+use \InfobipSDK\DTOs\SmsReport\{Error, Price};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 

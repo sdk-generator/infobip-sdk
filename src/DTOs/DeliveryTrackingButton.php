@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Enums\KakaoAlim\Resource1\Logs\Get\ButtonType;
+use \InfobipSDK\Enums\KakaoAlim\Button\ButtonType;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

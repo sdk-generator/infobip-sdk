@@ -5,9 +5,7 @@ namespace InfobipSDK\Api\NumberRegistration\Resource1\Brands\ByBrandId\Vets;
 
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{
-    AegisVetImportRequest, ApiException, BrandVet, CvVetImportRequest, WhatsappApiException, WmcVetImportRequest
-};
+use \InfobipSDK\DTOs\{AegisVetImportRequest, ApiException, BrandVet, CvVetImportRequest, WmcVetImportRequest};
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
@@ -40,7 +38,7 @@ final class ImportApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [200 => BrandVet::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [200 => BrandVet::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
         return $result;

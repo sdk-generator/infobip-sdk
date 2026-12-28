@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\Collections\{CatalogFieldDtoArray, CreateCatalogFieldDtoArray};
 use \InfobipSDK\DTOs\{ApiException as DTOsApiException, CatalogFieldDto, CountResponse, UpdateCatalogFieldDto};
-use \InfobipSDK\DTOs\Catalogs\Resource1\Catalogs\Get\ApiException;
+use \InfobipSDK\DTOs\Catalogs\ApiException;
 use \InfobipSDK\Path\Catalogs\Resource1\Catalogs\ByCatalogId\Fields\ByFieldId;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;

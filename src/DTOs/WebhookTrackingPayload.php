@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Webhooks\ReceiveEmailTrackingReports\Post\RecipientInfo;
+use \InfobipSDK\DTOs\WebhookTrackingPayload\RecipientInfo;
 use \SDKRuntime\Models\DTO;
 
 final class WebhookTrackingPayload extends DTO

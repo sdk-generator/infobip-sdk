@@ -8,7 +8,7 @@ use \SDKRuntime\Models\DTO;
 
 final class HiyaPhoneJobPage extends DTO
 {
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     public PublicPhoneJobArray $results;
 }

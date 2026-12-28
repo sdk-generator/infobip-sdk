@@ -6,7 +6,7 @@ namespace InfobipSDK\DTOs;
 use \InfobipSDK\Collections\Strings;
 use \InfobipSDK\Collections\NumberResponse\Capabilities;
 use \InfobipSDK\Enums\ReservationStatus;
-use \InfobipSDK\Enums\Numbers\Resource1\Numbers\Get\NumberType;
+use \InfobipSDK\Enums\NumberResponse\NumberType;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 

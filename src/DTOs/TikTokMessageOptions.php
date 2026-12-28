@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Tiktok\Resource1\Messages\Post\{DefaultSmsFailover, DeliveryTimeWindow};
+use \InfobipSDK\DTOs\TikTokMessageOptions\{DefaultSmsFailover, DeliveryTimeWindow};
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -18,5 +18,5 @@ final class TikTokMessageOptions extends DTO
 
     public DefaultSmsFailover $smsFailover;
 
-    public KakaoSangdamValidityPeriod $validityPeriod;
+    public KakaoSangdamMessageValidityPeriod $validityPeriod;
 }

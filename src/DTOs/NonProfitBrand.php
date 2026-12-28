@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\NumberRegistration\Resource1\Brands\Get\Address;
+use \InfobipSDK\DTOs\GovernmentBrand\Address;
 use \InfobipSDK\Enums\{BrandStage, BrandType, Vertical};
 use \SDKRuntime\Attributes\{Discriminator, Length, Pattern, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;

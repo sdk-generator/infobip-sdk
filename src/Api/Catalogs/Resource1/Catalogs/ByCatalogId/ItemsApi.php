@@ -9,7 +9,7 @@ use \InfobipSDK\Collections\{
     CatalogItemDtoArray, CatalogValueDtoArray, CreateCatalogItemDtoArray, UpdateCatalogValueDtoArray
 };
 use \InfobipSDK\DTOs\{ApiException as DTOsApiException, CatalogItemDto, CountResponse, PageResponseDto};
-use \InfobipSDK\DTOs\Catalogs\Resource1\Catalogs\Get\ApiException;
+use \InfobipSDK\DTOs\Catalogs\ApiException;
 use \InfobipSDK\Path\Catalogs\Resource1\Catalogs\ByCatalogId\Items\ByItemId;
 use \InfobipSDK\Query\Catalogs\Resource1\Catalogs\ByCatalogId\Items\{Delete, Get, Patch};
 use \Psr\Http\Message\ResponseInterface;

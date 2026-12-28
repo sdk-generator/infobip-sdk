@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Email\Resource1;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\{ApiErrorResponse, ApiException};
-use \InfobipSDK\DTOs\Email\Resource1\Content\Post\UploadBinaryResult;
+use \InfobipSDK\DTOs\Email\UploadBinaryResult;
 use \InfobipSDK\Headers\Email\Resource1\Content\Post;
 use \Psr\Http\Message\StreamInterface;
 use \SDKClient\Methods;

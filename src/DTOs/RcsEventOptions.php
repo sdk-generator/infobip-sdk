@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Rcs\Resource1\Events\Post\DeliveryTimeWindow;
+use \InfobipSDK\DTOs\RcsEventOptions\DeliveryTimeWindow;
 use \SDKRuntime\Models\DTO;
 
 final class RcsEventOptions extends DTO

@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\NumberRegistration\Resource1\Campaigns;
 use \Closure;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, TollFreeUnifiedNumberCampaignApiModel, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, TollFreeUnifiedNumberCampaignApiModel};
 use \InfobipSDK\Headers\NumberRegistration\Resource1\Campaigns\TollFree\Post\Response201;
 use \Psr\Http\Message\ResponseInterface;
 use \SDKClient\Methods;
@@ -43,7 +43,7 @@ final class TollFreeApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [201 => TollFreeUnifiedNumberCampaignApiModel::class, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [201 => TollFreeUnifiedNumberCampaignApiModel::class, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             onResponse: $onResponse,
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');

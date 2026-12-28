@@ -4,8 +4,8 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\CardRcsApiMtContent\Suggestions;
-use \InfobipSDK\DTOs\Ott\Rcs\Resource1\Message\Post\CardContent;
-use \InfobipSDK\Enums\{FreeFormRcsApiMtContentType, Orientation, OttAlignment};
+use \InfobipSDK\DTOs\CardRcsApiMtContent\CardContent;
+use \InfobipSDK\Enums\{FreeFormRcsApiMtContentType, Orientation, RcsOutboundCardContentAlignment};
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class CardRcsApiMtContent extends DTO
     public FreeFormRcsApiMtContentType $type;
 
     #[Required]
-    public OttAlignment $alignment;
+    public RcsOutboundCardContentAlignment $alignment;
 
     #[Required]
     public CardContent $content;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\PushUnificationMessageOptions\CustomPayload;
-use \InfobipSDK\DTOs\Push\Resource3\Messages\Post\{DeliveryTimeWindow, ValidityPeriod};
+use \InfobipSDK\DTOs\PushUnificationMessageOptions\{DeliveryTimeWindow, ValidityPeriod};
 use \InfobipSDK\Enums\{
     PushOutboundContentOptionsInAppExpirationTimeUnit, PushOutboundContentOptionsInAppStyle,
     PushOutboundContentOptionsInboxMessageExpirationTimeUnit

@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\ViberMessageArray;
-use \InfobipSDK\DTOs\Viber\Resource2\Messages\Post\DefaultMessageRequestOptions;
+use \InfobipSDK\DTOs\ViberRequest\DefaultMessageRequestOptions;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

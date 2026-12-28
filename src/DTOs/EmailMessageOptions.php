@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Email\Resource4\Messages\Post\DeliveryTimeWindow;
+use \InfobipSDK\DTOs\EmailMessageOptions\DeliveryTimeWindow;
 use \SDKRuntime\Attributes\Length;
 use \SDKRuntime\Models\DTO;
 
@@ -16,5 +16,5 @@ final class EmailMessageOptions extends DTO
 
     public Platform $platform;
 
-    public KakaoSangdamValidityPeriod $validityPeriod;
+    public KakaoSangdamMessageValidityPeriod $validityPeriod;
 }

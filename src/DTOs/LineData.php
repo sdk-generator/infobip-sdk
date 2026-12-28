@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Enums\LineDataType;
-use \InfobipSDK\Enums\Omni\Resource1\Advanced\Post\TimeUnit;
+use \InfobipSDK\Enums\WhatsAppData\TimeUnit;
 use \SDKRuntime\Attributes\{Discriminator, Format, RequestOnly};
 use \SDKRuntime\Models\DTO;
 

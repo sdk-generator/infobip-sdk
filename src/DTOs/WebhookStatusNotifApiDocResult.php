@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\DTOs;
 
 use \stdClass;
-use \InfobipSDK\DTOs\Resources\Resource1\Requests\Get\Platform;
+use \InfobipSDK\DTOs\AlphaResourceOrderApiDoc\Platform;
 use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Models\DTO;
 

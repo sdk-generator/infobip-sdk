@@ -10,7 +10,7 @@ use \SDKRuntime\Models\DTO;
 final class PageTreeNodeResponse extends DTO
 {
     #[Required]
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     #[Required]
     public TreeNodeResponseArray $results;

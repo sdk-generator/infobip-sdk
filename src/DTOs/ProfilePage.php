@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\Subscriptions\Resource1\Profiles\Get\ProfileResponseArray;
-use \InfobipSDK\DTOs\Subscriptions\Resource1\Certificates\Get\PageInfo;
+use \InfobipSDK\Collections\ProfileResponseArray;
+use \InfobipSDK\DTOs\CertificateDetailsPage\PageInfo;
 use \SDKRuntime\Models\DTO;
 
 final class ProfilePage extends DTO

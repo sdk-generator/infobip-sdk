@@ -10,7 +10,7 @@ use \SDKRuntime\Models\DTO;
 final class PagePersonV3 extends DTO
 {
     #[Required]
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     #[Required]
     public PersonV3Array $results;

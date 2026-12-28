@@ -3,9 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Calls\Resource1\Calls\ByCallId\Capture\Dtmf\Post\{
-    FilePlayContent, RecordingPlayContent, UrlPlayContent
-};
+use \InfobipSDK\DTOs\PublicPlayContent\{FilePlayContent, RecordingPlayContent, UrlPlayContent};
 use \SDKRuntime\Attributes\{Discriminator, Format, Required};
 use \SDKRuntime\Models\DTO;
 

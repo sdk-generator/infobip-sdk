@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
 use \InfobipSDK\Collections\FacebookMessage\QuickReplies;
-use \InfobipSDK\DTOs\Messenger\Resource1\Messages\Post\{AdvancedWebhooksWithSeen, NonMsisdnMessageFailoverOptions};
+use \InfobipSDK\DTOs\FacebookMessage\{AdvancedWebhooksWithSeen, NonMsisdnMessageFailoverOptions};
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -15,7 +15,7 @@ final class FacebookMessage extends DTO
     public FacebookOutboundAudioContent|FacebookOutboundCommentContent|FacebookOutboundDocumentContent|FacebookOutboundImageContent|FacebookOutboundLocationContent|FacebookOutboundMarketingMessageContent|FacebookOutboundOptInFollowupContent|FacebookOutboundPostContent|FacebookOutboundSenderActionContent|FacebookOutboundTemplateContent|FacebookOutboundTextContent|FacebookOutboundUtilityMessageContent|FacebookOutboundVideoContent $content;
 
     #[Required, Length(min: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public NonMsisdnMessageFailoverOptions $options;
 

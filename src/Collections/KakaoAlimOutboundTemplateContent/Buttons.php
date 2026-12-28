@@ -7,7 +7,7 @@ use \InfobipSDK\DTOs\{
     AddChannelButton, AppLinkButton, BotKeywordButton, ChatbotSwitchButton, DeliveryTrackingButton,
     MessageDeliveryButton
 };
-use \InfobipSDK\DTOs\KakaoAlim\Resource1\Logs\Get\UrlButton;
+use \InfobipSDK\DTOs\AddChannelButton\UrlButton;
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

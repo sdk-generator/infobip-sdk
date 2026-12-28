@@ -3,9 +3,9 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\LineOa\Resource1\Logs\Get\{MessageAction, PostbackAction, UriAction};
-use \InfobipSDK\Enums\{AspectMode, ComponentImageSize, Gravity, LineAlignment, Position, Spacing};
-use \InfobipSDK\Enums\LineOa\Resource1\Logs\Get\ComponentType;
+use \InfobipSDK\DTOs\LineQuickReplyAction\{MessageAction, PostbackAction, UriAction};
+use \InfobipSDK\Enums\{AspectMode, ComponentImageSize, Gravity, Spacing, TextAlignment, TextPosition};
+use \InfobipSDK\Enums\HeroComponent\ComponentType;
 use \SDKRuntime\Attributes\{Discriminator, Format, Length, Pattern, Range, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -17,7 +17,7 @@ final class LineImage extends DTO
     #[Discriminator('type', ['CAMERA' => CameraAction::class, 'CAMERAROLL' => CameraRollAction::class, 'DATETIMEPICKER' => DatetimePickerAction::class, 'LOCATION' => LocationAction::class, 'MESSAGE' => MessageAction::class, 'POSTBACK' => PostbackAction::class, 'URI' => UriAction::class])]
     public CameraAction|CameraRollAction|DatetimePickerAction|LocationAction|MessageAction|PostbackAction|UriAction $action;
 
-    public LineAlignment $align;
+    public TextAlignment $align;
 
     public AspectMode $aspectMode;
 
@@ -41,7 +41,7 @@ final class LineImage extends DTO
 
     public string $offsetTop;
 
-    public Position $position;
+    public TextPosition $position;
 
     public ComponentImageSize $size;
 

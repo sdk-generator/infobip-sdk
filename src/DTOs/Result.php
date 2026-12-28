@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Email\Resource1\Logs\Get\Content;
-use \InfobipSDK\DTOs\Webhooks\ReceiveEmailDeliveryReports\Post\{EmailStatus, ErrorInfo};
+use \InfobipSDK\DTOs\EmailLog\Content;
+use \InfobipSDK\DTOs\Result\{EmailStatus, ErrorInfo};
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 

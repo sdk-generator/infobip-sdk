@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Collections;
 
 use \InfobipSDK\DTOs\{CaptureDtmf, CaptureSpeech, Fetch, Hangup, SendDtmf, StartRecording, StopRecording};
-use \InfobipSDK\DTOs\Webhooks\DialCallback\Post\{Dial, Pause, Play, Record, Say};
+use \InfobipSDK\DTOs\CmlScript\{Dial, Pause, Play, Record, Say};
 use \SDKRuntime\Attributes\Discriminator;
 use \TypedArray\TypedCollection;
 

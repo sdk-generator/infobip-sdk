@@ -6,7 +6,7 @@ namespace InfobipSDK\Api\Ccaas\Voice\Resource2\Agent\ByAgentId\WrapUpTime;
 use \UnexpectedValueException;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiException;
-use \InfobipSDK\DTOs\Ccaas\Voice\Resource2\AccountRecordingConfig\Post\StatusResponse;
+use \InfobipSDK\DTOs\Ccaas\Voice\StatusResponse;
 use \InfobipSDK\Path\Ccaas\Voice\Resource2\Agent\ByAgentId\WrapUpTime\Add\BySeconds;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;

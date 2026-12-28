@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs\BatchTagEntry;
 
-use \InfobipSDK\Enums\People\Resource2\Companies\Persons\Patch\PersonUniqueFieldType;
+use \InfobipSDK\Enums\IdentityQuery\PersonUniqueFieldType;
 use \SDKRuntime\Models\DTO;
 
 final class Query extends DTO

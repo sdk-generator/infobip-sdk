@@ -8,7 +8,7 @@ use \SDKRuntime\Models\DTO;
 
 final class ConferencePage extends DTO
 {
-    public KnowledgeBasePageInfo $paging;
+    public PageArticleListItemResponsePageInfo $paging;
 
     public ConferenceArray $results;
 }

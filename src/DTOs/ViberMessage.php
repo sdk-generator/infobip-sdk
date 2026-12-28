@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\Collections\KakaoSangdamToDestinationArray;
-use \InfobipSDK\DTOs\Viber\Resource2\Messages\Post\AdvancedWebhooksWithSeen;
+use \InfobipSDK\Collections\KakaoSangdamMessageDestinationArray;
+use \InfobipSDK\DTOs\ViberMessage\AdvancedWebhooksWithSeen;
 use \SDKRuntime\Attributes\{Discriminator, Length, Required};
 use \SDKRuntime\Models\DTO;
 
@@ -14,7 +14,7 @@ final class ViberMessage extends DTO
     public ViberOutboundCarouselContent|ViberOutboundFileContent|ViberOutboundImageContent|ViberOutboundQuickReplyContent|ViberOutboundTextContent|ViberOutboundTransactionalTemplateContent|ViberOutboundVideoContent $content;
 
     #[Required, Length(min: 1)]
-    public KakaoSangdamToDestinationArray $destinations;
+    public KakaoSangdamMessageDestinationArray $destinations;
 
     public ViberMessageOptions $options;
 

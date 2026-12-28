@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \stdClass;
 use \InfobipSDK\InfobipSDK;
 use \InfobipSDK\DTOs\ApiException;
-use \InfobipSDK\DTOs\Mms\Resource1\Content\Post\UploadBinaryResult;
+use \InfobipSDK\DTOs\Mms\UploadBinaryResult;
 use \InfobipSDK\Headers\Mms\Resource1\Content\Post;
 use \Psr\Http\Message\StreamInterface;
 use \SDKClient\Methods;

@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\CarouselColumnArray;
 use \InfobipSDK\Enums\{AspectRatio, LineTemplatePayloadType};
-use \InfobipSDK\Enums\LineOa\Resource1\Logs\Get\ImageSize;
+use \InfobipSDK\Enums\CarouselLineTemplatePayload\ImageSize;
 use \SDKRuntime\Attributes\{Length, Required};
 use \SDKRuntime\Models\DTO;
 

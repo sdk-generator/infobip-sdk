@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace InfobipSDK\Api\Whatsapp\Resource1\EmbeddedSignup\Registrations\Senders\BySender;
 
 use \InfobipSDK\InfobipSDK;
-use \InfobipSDK\DTOs\{ApiException, OtpRequest, VerifyCodeRequest, WhatsappApiException};
+use \InfobipSDK\DTOs\{ApiException, OtpRequest, VerifyCodeRequest};
 use \InfobipSDK\Path\Whatsapp\Resource1\EmbeddedSignup\Registrations\Senders\BySender\Verification;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
@@ -36,7 +36,7 @@ final class VerificationApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [202 => null, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [202 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }
@@ -66,7 +66,7 @@ final class VerificationApi extends InfobipSDK
                     'Basic' => [],
                 ],
             ],
-            responses: [202 => null, 400 => WhatsappApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => WhatsappApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
+            responses: [202 => null, 400 => ApiException::class, 401 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 403 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 404 => ApiException::class, 429 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class], 500 => ['application/json' => ApiException::class, 'application/xml' => ApiException::class]],
             connector: self::connection($connector),
         );
     }

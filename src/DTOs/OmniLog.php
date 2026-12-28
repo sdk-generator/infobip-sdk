@@ -3,9 +3,8 @@ declare(strict_types=1);
 
 namespace InfobipSDK\DTOs;
 
-use \InfobipSDK\DTOs\Omni\Resource1\Advanced\Post\Status;
-use \InfobipSDK\DTOs\Omni\Resource1\Logs\Get\Price;
-use \InfobipSDK\Enums\Omni\Resource1\Logs\Get\OmniChannel;
+use \InfobipSDK\DTOs\OmniLog\{Price, Status};
+use \InfobipSDK\Enums\Step\OmniChannel;
 use \SDKRuntime\Attributes\ResponseOnly;
 use \SDKRuntime\Models\DTO;
 

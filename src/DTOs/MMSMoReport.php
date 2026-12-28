@@ -5,7 +5,7 @@ namespace InfobipSDK\DTOs;
 
 use \InfobipSDK\Collections\MmsMoMessagePartArray;
 use \InfobipSDK\Collections\MMSMoReport\Group;
-use \InfobipSDK\DTOs\Mms\Resource1\Inbox\Reports\Get\Price;
+use \InfobipSDK\DTOs\MMSMoReport\Price;
 use \SDKRuntime\Attributes\Format;
 use \SDKRuntime\Models\DTO;
 

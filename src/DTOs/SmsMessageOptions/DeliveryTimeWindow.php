@@ -1,0 +1,19 @@
+<?php
+declare(strict_types=1);
+
+namespace InfobipSDK\DTOs\SmsMessageOptions;
+
+use \InfobipSDK\Collections\SmsMessageOptions\DeliveryTimeWindow\Days;
+use \InfobipSDK\DTOs\DeliveryTime;
+use \SDKRuntime\Attributes\{Length, Required};
+use \SDKRuntime\Models\DTO;
+
+final class DeliveryTimeWindow extends DTO
+{
+    #[Required, Length(min: 1)]
+    public Days $days;
+
+    public DeliveryTime $from;
+
+    public DeliveryTime $to;
+}
